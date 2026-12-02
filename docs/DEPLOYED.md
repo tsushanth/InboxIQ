@@ -2,6 +2,11 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## 2026-12-02 Android 0.6.2 (16), core flavor: raised from 50% to 100% on Google Play production
+- Raised on the owner's go on 2026-12-02 ("just test on my phone and go 100 on all"; the 48 h floors waived by the owner). Play read back after the commit: production 0.6.2 (16) completed, 0.6.1 (15) replaced. Same AAB and tag `play/0.6.2-16` as below.
+- Basis: 0.6.2 could NOT be put on the Pixel 9 Pro (the installed 0.6.1 is a sideload and Play offers no update to it; reinstalling would need an uninstall, which was not done). The installed 0.6.1 launched and went through foreground and background with 0 FATAL or ANR on 2026-12-02. No Play error cluster on the new versionCode (release-approvals evidence, 2026-12-02); Play crash and ANR rates are withheld at our volume, so no rate comparison was possible. The app does not report to the failure reporter; data is thin (about 7 device-days in 28).
+
+
 ## 2026-12-01 Android 0.6.2 (16), core flavor, raised from 20% to 50% on Google Play production
 
 - Raised on the owner's go (Play Developer API edit: 0.6.2 (16) userFraction 0.5, validated, committed). Play read back: 0.6.2 (16) inProgress 0.5, 0.6.1 (15) completed. Same AAB and tag `play/0.6.2-16` as below.
