@@ -10,7 +10,7 @@ WHAT IT DOES
 • Makes spam and scams easy to spot: spam and suspected scams go to Junk, and risky-looking links get a warning before you open them.
 • Verification codes get a Copy code button.
 • Block numbers, search messages, dark mode, and contact names instead of raw numbers.
-• Voice memos: hold the button to dictate. The audio is turned into text on your phone (English only) and is not saved or sent.
+• Voice memos: hold the button to dictate. The audio is turned into text on your phone (English only; the first use downloads a speech model of about 75 MB from Google Play) and is not saved or sent.
 
 YOUR PRIVACY
 
