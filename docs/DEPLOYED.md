@@ -5,7 +5,7 @@ Newest first. Parity rule: whatever runs in production is on `main` (tree compar
 ## 2026-12-04 Android 0.6.3 (17), core flavor: Google Play internal testing, then production at 20%
 
 - Play tracks read back after each commit (Play Developer API): internal 0.6.3 (17) completed; then production 0.6.3 (17) inProgress at userFraction 0.2, 0.6.2 (16) completed. Alpha and beta were left at 16.
-- Review: Play Console Publishing overview at 14:11 PT listed under "Changes in review" the production 20% rollout and the en-US full description, with the automatic quick checks still running and managed publishing off. The review result was not seen.
+- Review: Play Console Publishing overview at 14:11 PT listed under "Changes in review" the production 20% rollout and the en-US full description, with managed publishing off; at 14:40 PT, after the automatic quick checks, it said the changes were in review. No manual "Send changes for review" step was needed. The review result was not seen.
 - Built from commit `7e2ba9d`, whose tree (`768c9083`) is identical to `main` `79d1877` (#39, squash); tag `play/0.6.3-17`. `:app:bundleCoreRelease`, no minify, the gitignored sorting-model file as for 16, the real `ratingkit` module.
 - AAB sha256 `8bce1ad2e1f10f0fce1477ba55b6c95c5e18774ae304040387ed4b12708194ea`, signed with the upload key. No `INTERNET` permission. The permission list is identical to 16, both in the bundle manifest and in the Play-generated base APK.
 - Release note (en-US): "A much smaller download. Voice-to-text now gets its speech model from Google Play the first time you use it (about 75 MB, English only). If you used voice-to-text before, there is nothing new to download."
