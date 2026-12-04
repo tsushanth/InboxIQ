@@ -21,8 +21,8 @@ android {
         applicationId = "com.inboxiq.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 16
-        versionName = "0.6.2"
+        versionCode = 17
+        versionName = "0.6.3"
 
         // Native whisper.cpp build for on-device voice-memo transcription (zero network).
         ndk {
@@ -43,7 +43,8 @@ android {
     // MID tier's Gemma 3 270M model ships as an on-demand Play asset pack, not an
     // APK asset — it's a ~125MB opt-in download, and this way it never needs the
     // INTERNET permission in this module (Play's own infra handles the transfer).
-    assetPacks += setOf(":gemma_model_pack")
+    // The speech model for voice-to-text (voice_model_pack) is delivered the same way, on first use.
+    assetPacks += setOf(":gemma_model_pack", ":voice_model_pack")
 
     signingConfigs {
         create("release") {
@@ -178,7 +179,7 @@ dependencies {
     // On-device LLM runtime for the MID/HIGH classifier tiers (Gemma 3 270M / Qwen 1.5B)
     implementation("com.google.ai.edge.litertlm:litertlm-android:0.15.0")
 
-    // Downloads the gemma_model_pack asset pack on-demand when the user opts into MID tier
+    // Downloads the on-demand asset packs: gemma_model_pack (MID tier opt-in) and voice_model_pack (first voice-to-text use)
     implementation("com.google.android.play:asset-delivery-ktx:2.3.0")
 
     // WebSocket client for the cloud MCP relay (inboxiq-mcp-backend). `relay` variant ONLY:

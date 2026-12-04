@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Λήψη φωνής σε κείμενο;</string>
+    <string name="voice_model_offer_body">Η μετατροπή φωνής σε κείμενο χρειάζεται μία εφάπαξ λήψη περίπου 75 MB από το Google Play. Λειτουργεί μόνο στα αγγλικά. Ο ήχος σας μένει σε αυτό το τηλέφωνο.</string>
+    <string name="voice_model_download">Λήψη</string>
+    <string name="voice_model_progress_title">Λήψη φωνής σε κείμενο</string>
+    <string name="voice_model_waiting_play">Αναμονή για το Google Play</string>
+    <string name="voice_model_progress">%1$d%% από %2$s</string>
+    <string name="voice_model_stalled">Αυτό διαρκεί περισσότερο από το συνηθισμένο. Ελέγξτε ότι είστε συνδεδεμένοι.</string>
+    <string name="voice_model_cancel">Ακύρωση λήψης</string>
+    <string name="voice_model_hide">Απόκρυψη</string>
+    <string name="voice_model_wifi">Το Google Play περιμένει Wi-Fi. Μπορείτε να περιμένετε ή να επιτρέψετε τη λήψη με δεδομένα κινητής.</string>
+    <string name="voice_model_use_mobile">Χρήση δεδομένων κινητής</string>
+    <string name="voice_model_confirm">Το Google Play χρειάζεται να επιβεβαιώσετε αυτή τη λήψη.</string>
+    <string name="voice_model_ready_title">Η φωνή σε κείμενο είναι έτοιμη</string>
+    <string name="voice_model_failed_title">Η φωνή σε κείμενο δεν λήφθηκε</string>
+    <string name="voice_model_error_offline">Είστε εκτός σύνδεσης. Συνδεθείτε στο διαδίκτυο και δοκιμάστε ξανά.</string>
+    <string name="voice_model_error_space">Δεν υπάρχει αρκετός ελεύθερος χώρος. Ελευθερώστε περίπου 200 MB και δοκιμάστε ξανά.</string>
+    <string name="voice_model_error_not_play">Αυτό το αντίγραφο του InboxIQ δεν εγκαταστάθηκε από το Google Play, επομένως το μοντέλο ομιλίας δεν μπορεί να ληφθεί. Η φωνή σε κείμενο χρειάζεται την έκδοση του Google Play.</string>
+    <string name="voice_model_error_other">Η λήψη δεν ολοκληρώθηκε. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</string>
+</resources>

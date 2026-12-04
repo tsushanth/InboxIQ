@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Voice-to-text model download (voice_model_pack). -->
+    <string name="voice_model_offer_title">Download voice-to-text?</string>
+    <string name="voice_model_offer_body">Voice-to-text needs a one-time download of about 75 MB from Google Play. It works in English only. Your audio stays on this phone.</string>
+    <string name="voice_model_download">Download</string>
+    <string name="voice_model_progress_title">Downloading voice-to-text</string>
+    <string name="voice_model_waiting_play">Waiting for Google Play</string>
+    <string name="voice_model_progress">%1$d%% of %2$s</string>
+    <string name="voice_model_stalled">This is taking longer than usual. Check that you are online.</string>
+    <string name="voice_model_cancel">Cancel download</string>
+    <string name="voice_model_hide">Hide</string>
+    <string name="voice_model_wifi">Google Play is waiting for Wi-Fi. You can wait, or allow the download over mobile data.</string>
+    <string name="voice_model_use_mobile">Use mobile data</string>
+    <string name="voice_model_confirm">Google Play needs you to confirm this download.</string>
+    <string name="voice_model_ready_title">Voice-to-text is ready</string>
+    <string name="voice_model_failed_title">Voice-to-text did not download</string>
+    <string name="voice_model_error_offline">You are offline. Connect to the internet and try again.</string>
+    <string name="voice_model_error_space">There is not enough free space. Free up about 200 MB and try again.</string>
+    <string name="voice_model_error_not_play">This copy of InboxIQ was not installed from Google Play, so the speech model cannot be downloaded. Voice-to-text needs the Google Play version.</string>
+    <string name="voice_model_error_other">The download did not finish. Check your connection and try again.</string>
+</resources>

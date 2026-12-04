@@ -33,7 +33,7 @@
     <string name="proof_step_2">V Nastavení Androidu otevři seznam využití dat. InboxIQ by neměl vykazovat žádná použitá data.</string>
     <string name="proof_step_3">Kód je veřejný na github.com/tsushanth/InboxIQ. Manifest aplikace neobsahuje položku INTERNET.</string>
     <string name="proof_step_4">S počítačem a laděním přes USB: adb shell dumpsys package com.inboxiq.app | grep INTERNET nevypíše nic.</string>
-    <string name="proof_exception">Jedna volitelná výjimka: pokud v Nastavení zvolíš větší model pro třídění, stáhne ho Google Play. Samotný InboxIQ stále žádné připojení neotevírá.</string>
+    <string name="proof_exception">Volitelné výjimky: pokud v Nastavení zvolíte větší třídicí model nebo si stáhnete model pro převod hlasu na text, stáhne ho Google Play. Samotná aplikace InboxIQ stále nenavazuje žádné připojení.</string>
     <string name="intro_next_hint">Dál ti Android ukáže vlastní potvrzovací obrazovku. Dokud tam nepotvrdíš, nic se nezmění.</string>
     <string name="intro_cta_choose">Vybrat InboxIQ jako výchozí aplikaci pro SMS</string>
     <string name="intro_cta_declined">Android tvou výchozí aplikaci pro SMS nepřepnul, takže se nic nezměnilo. Můžeš to zkusit znovu, kdykoli budeš chtít.</string>

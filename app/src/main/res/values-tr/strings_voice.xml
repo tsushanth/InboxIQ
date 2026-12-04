@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Sesten metne indirilsin mi?</string>
+    <string name="voice_model_offer_body">Sesten metne için Google Play’den bir defalık yaklaşık 75 MB indirme gerekir. Yalnızca İngilizce çalışır. Ses kaydınız bu telefonda kalır.</string>
+    <string name="voice_model_download">İndir</string>
+    <string name="voice_model_progress_title">Sesten metne indiriliyor</string>
+    <string name="voice_model_waiting_play">Google Play bekleniyor</string>
+    <string name="voice_model_progress">%1$d%% / %2$s</string>
+    <string name="voice_model_stalled">Bu işlem normalden uzun sürüyor. Çevrimiçi olduğunuzu kontrol edin.</string>
+    <string name="voice_model_cancel">İndirmeyi iptal et</string>
+    <string name="voice_model_hide">Gizle</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi bekliyor. Bekleyebilir veya mobil veriyle indirmeye izin verebilirsiniz.</string>
+    <string name="voice_model_use_mobile">Mobil veri kullan</string>
+    <string name="voice_model_confirm">Google Play bu indirmeyi onaylamanızı istiyor.</string>
+    <string name="voice_model_ready_title">Sesten metne hazır</string>
+    <string name="voice_model_failed_title">Sesten metne indirilemedi</string>
+    <string name="voice_model_error_offline">Çevrimdışısınız. İnternete bağlanıp tekrar deneyin.</string>
+    <string name="voice_model_error_space">Yeterli boş alan yok. Yaklaşık 200 MB yer açıp tekrar deneyin.</string>
+    <string name="voice_model_error_not_play">InboxIQ’nun bu kopyası Google Play’den yüklenmediği için konuşma modeli indirilemiyor. Sesten metne için Google Play sürümü gerekir.</string>
+    <string name="voice_model_error_other">İndirme tamamlanmadı. Bağlantınızı kontrol edip tekrar deneyin.</string>
+</resources>

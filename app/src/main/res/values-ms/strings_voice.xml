@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Muat turun suara ke teks?</string>
+    <string name="voice_model_offer_body">Suara ke teks memerlukan satu muat turun kira-kira 75 MB daripada Google Play. Ia berfungsi dalam bahasa Inggeris sahaja. Audio anda kekal pada telefon ini.</string>
+    <string name="voice_model_download">Muat turun</string>
+    <string name="voice_model_progress_title">Memuat turun suara ke teks</string>
+    <string name="voice_model_waiting_play">Menunggu Google Play</string>
+    <string name="voice_model_progress">%1$d%% daripada %2$s</string>
+    <string name="voice_model_stalled">Ini mengambil masa lebih lama daripada biasa. Pastikan anda dalam talian.</string>
+    <string name="voice_model_cancel">Batalkan muat turun</string>
+    <string name="voice_model_hide">Sembunyikan</string>
+    <string name="voice_model_wifi">Google Play sedang menunggu Wi-Fi. Anda boleh tunggu, atau benarkan muat turun melalui data mudah alih.</string>
+    <string name="voice_model_use_mobile">Guna data mudah alih</string>
+    <string name="voice_model_confirm">Google Play memerlukan pengesahan anda untuk muat turun ini.</string>
+    <string name="voice_model_ready_title">Suara ke teks sudah sedia</string>
+    <string name="voice_model_failed_title">Suara ke teks tidak dimuat turun</string>
+    <string name="voice_model_error_offline">Anda di luar talian. Sambung ke internet dan cuba lagi.</string>
+    <string name="voice_model_error_space">Ruang kosong tidak mencukupi. Kosongkan kira-kira 200 MB dan cuba lagi.</string>
+    <string name="voice_model_error_not_play">Salinan InboxIQ ini tidak dipasang daripada Google Play, jadi model pertuturan tidak boleh dimuat turun. Suara ke teks memerlukan versi Google Play.</string>
+    <string name="voice_model_error_other">Muat turun tidak selesai. Semak sambungan anda dan cuba lagi.</string>
+</resources>

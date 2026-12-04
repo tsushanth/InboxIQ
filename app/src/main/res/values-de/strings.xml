@@ -33,7 +33,7 @@
     <string name="proof_step_2">Öffne in den Android-Einstellungen die Liste der Datennutzung. Bei InboxIQ sollte keine Datennutzung angezeigt werden.</string>
     <string name="proof_step_3">Der Code ist öffentlich unter github.com/tsushanth/InboxIQ. Das App-Manifest enthält keinen INTERNET-Eintrag.</string>
     <string name="proof_step_4">Mit einem Computer und USB-Debugging: adb shell dumpsys package com.inboxiq.app | grep INTERNET gibt nichts aus.</string>
-    <string name="proof_exception">Eine optionale Ausnahme: Wenn du in den Einstellungen das größere Sortiermodell wählst, lädt Google Play es herunter. InboxIQ selbst baut weiterhin keine Verbindung auf.</string>
+    <string name="proof_exception">Optionale Ausnahmen: Wenn du in den Einstellungen das größere Sortiermodell wählst oder das Modell für die Spracheingabe herunterlädst, lädt Google Play es herunter. InboxIQ selbst baut weiterhin keine Verbindung auf.</string>
     <string name="intro_next_hint">Als Nächstes zeigt Android seinen eigenen Bestätigungsbildschirm. Es ändert sich nichts, bis du dort bestätigst.</string>
     <string name="intro_cta_choose">InboxIQ als Standard-SMS-App wählen</string>
     <string name="intro_cta_declined">Android hat deine Standard-SMS-App nicht gewechselt, es hat sich also nichts geändert. Du kannst es jederzeit erneut versuchen.</string>

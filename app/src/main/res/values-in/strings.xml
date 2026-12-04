@@ -33,7 +33,7 @@
     <string name="proof_step_2">Di Setelan Android, buka daftar penggunaan data. InboxIQ seharusnya tidak menunjukkan data yang terpakai.</string>
     <string name="proof_step_3">Kodenya terbuka untuk umum di github.com/tsushanth/InboxIQ. Manifes aplikasi tidak memiliki entri INTERNET.</string>
     <string name="proof_step_4">Dengan komputer dan debugging USB: adb shell dumpsys package com.inboxiq.app | grep INTERNET tidak menampilkan apa-apa.</string>
-    <string name="proof_exception">Satu pengecualian opsional: jika Anda memilih model pemilahan yang lebih besar di Setelan, Google Play yang mengunduhnya. InboxIQ sendiri tetap tidak membuka koneksi apa pun.</string>
+    <string name="proof_exception">Pengecualian opsional: jika Anda memilih model penyortiran yang lebih besar di Setelan, atau mengunduh model suara ke teks, Google Play yang mengunduhnya. InboxIQ sendiri tetap tidak membuka koneksi apa pun.</string>
     <string name="intro_next_hint">Selanjutnya, Android menampilkan layar konfirmasinya sendiri. Tidak ada yang berubah sampai Anda mengonfirmasi di sana.</string>
     <string name="intro_cta_choose">Pilih InboxIQ sebagai aplikasi SMS default</string>
     <string name="intro_cta_declined">Android tidak mengganti aplikasi SMS default Anda, jadi tidak ada yang berubah. Anda dapat mencoba lagi kapan pun Anda mau.</string>

@@ -33,7 +33,7 @@
     <string name="proof_step_2">Android Ayarlar\'da veri kullanımı listesini aç. InboxIQ için hiç veri kullanımı görünmemelidir.</string>
     <string name="proof_step_3">Kod github.com/tsushanth/InboxIQ adresinde herkese açıktır. Uygulama bildiriminde INTERNET girdisi yoktur.</string>
     <string name="proof_step_4">Bir bilgisayar ve USB hata ayıklama ile: adb shell dumpsys package com.inboxiq.app | grep INTERNET komutu hiçbir şey yazdırmaz.</string>
-    <string name="proof_exception">İsteğe bağlı tek istisna: Ayarlar\'da daha büyük sıralama modelini seçersen model Google Play tarafından indirilir. InboxIQ\'nun kendisi yine de hiçbir bağlantı açmaz.</string>
+    <string name="proof_exception">İsteğe bağlı istisnalar: Ayarlar’da daha büyük sıralama modelini seçerseniz veya sesten metne modelini indirirseniz, indirmeyi Google Play yapar. InboxIQ’nun kendisi yine hiçbir bağlantı açmaz.</string>
     <string name="intro_next_hint">Ardından Android kendi onay ekranını gösterir. Orada onaylamadan hiçbir şey değişmez.</string>
     <string name="intro_cta_choose">InboxIQ\'yu varsayılan SMS uygulaması yap</string>
     <string name="intro_cta_declined">Android varsayılan SMS uygulamanı değiştirmedi, yani hiçbir şey değişmedi. İstediğin zaman tekrar deneyebilirsin.</string>

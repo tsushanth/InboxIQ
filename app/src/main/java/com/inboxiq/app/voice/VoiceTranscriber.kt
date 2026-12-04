@@ -8,17 +8,16 @@ import androidx.core.content.ContextCompat
 import com.inboxiq.app.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import java.io.File
 
 /**
  * Voice memo -> text, entirely on-device via whisper.cpp (see app/src/main/cpp/).
- * Model is bundled as an APK asset (assets/models/ggml-tiny.en.bin, ~75MB, English-only —
- * the smallest/fastest variant, appropriate for short SMS-length voice memos), copied to
- * internal storage once on first use. No network call anywhere in this path.
+ * The model (ggml-tiny.en, about 78 MB, English only, the smallest and fastest variant) is not part of the install:
+ * Google Play delivers it as an on-demand asset pack the first time voice-to-text is used (see [VoiceModelStore]).
+ * InboxIQ opens no network connection anywhere in this path.
  */
 class VoiceTranscriber private constructor(private val context: Context) {
 
-    private val whisper = WhisperLib(context)
+    private val whisper = WhisperLib()
     private val recorder = AudioRecorder()
     @Volatile private var initialized = false
 
@@ -57,24 +56,15 @@ class VoiceTranscriber private constructor(private val context: Context) {
     }
 
     private suspend fun ensureModelLoaded(): Boolean = withContext(Dispatchers.IO) {
-        val modelFile = File(context.filesDir, "models/$MODEL_FILE_NAME")
-        if (!modelFile.exists()) {
-            modelFile.parentFile?.mkdirs()
-            runCatching {
-                context.assets.open("$MODEL_ASSET_DIR/$MODEL_FILE_NAME").use { input ->
-                    modelFile.outputStream().use { output -> input.copyTo(output) }
-                }
-            }.onFailure { return@withContext false }
-        }
+        val store = VoiceModelStore.get(context)
+        val modelFile = store.modelFile() ?: return@withContext false
         val ok = whisper.initialize(modelFile.absolutePath)
+        if (!ok) store.discardUnloadable(modelFile)
         initialized = ok
         ok
     }
 
     companion object {
-        private const val MODEL_ASSET_DIR = "models"
-        private const val MODEL_FILE_NAME = "ggml-tiny.en.bin"
-
         @Volatile private var instance: VoiceTranscriber? = null
 
         fun getInstance(context: Context): VoiceTranscriber =

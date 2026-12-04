@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Завантажити голосовий ввід?</string>
+    <string name="voice_model_offer_body">Для голосового вводу потрібно один раз завантажити близько 75 МБ із Google Play. Він працює лише англійською. Аудіо залишається на цьому телефоні.</string>
+    <string name="voice_model_download">Завантажити</string>
+    <string name="voice_model_progress_title">Завантаження голосового вводу</string>
+    <string name="voice_model_waiting_play">Очікування Google Play</string>
+    <string name="voice_model_progress">%1$d%% з %2$s</string>
+    <string name="voice_model_stalled">Це триває довше, ніж зазвичай. Перевірте, чи є інтернет.</string>
+    <string name="voice_model_cancel">Скасувати завантаження</string>
+    <string name="voice_model_hide">Сховати</string>
+    <string name="voice_model_wifi">Google Play чекає на Wi-Fi. Можна зачекати або дозволити завантаження через мобільний інтернет.</string>
+    <string name="voice_model_use_mobile">Використати мобільний інтернет</string>
+    <string name="voice_model_confirm">Google Play потрібне ваше підтвердження цього завантаження.</string>
+    <string name="voice_model_ready_title">Голосовий ввід готовий</string>
+    <string name="voice_model_failed_title">Голосовий ввід не завантажено</string>
+    <string name="voice_model_error_offline">Немає з’єднання. Підключіться до інтернету й спробуйте ще раз.</string>
+    <string name="voice_model_error_space">Недостатньо вільного місця. Звільніть близько 200 МБ і спробуйте ще раз.</string>
+    <string name="voice_model_error_not_play">Цю копію InboxIQ встановлено не з Google Play, тому мовну модель завантажити не можна. Для голосового вводу потрібна версія з Google Play.</string>
+    <string name="voice_model_error_other">Завантаження не завершилося. Перевірте з’єднання й спробуйте ще раз.</string>
+</resources>

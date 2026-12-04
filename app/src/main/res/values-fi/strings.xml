@@ -33,7 +33,7 @@
     <string name="proof_step_2">Avaa Androidin Asetuksissa datankäyttölista. InboxIQin kohdalla ei pitäisi näkyä käytettyä dataa.</string>
     <string name="proof_step_3">Koodi on julkinen osoitteessa github.com/tsushanth/InboxIQ. Sovelluksen manifestissa ei ole INTERNET-merkintää.</string>
     <string name="proof_step_4">Tietokoneella ja USB-virheenkorjauksella: adb shell dumpsys package com.inboxiq.app | grep INTERNET ei tulosta mitään.</string>
-    <string name="proof_exception">Yksi valinnainen poikkeus: jos valitset Asetuksissa suuremman lajittelumallin, Google Play lataa sen. InboxIQ itse ei silti avaa yhteyksiä.</string>
+    <string name="proof_exception">Valinnaiset poikkeukset: jos valitset asetuksissa suuremman lajittelumallin tai lataat puhe tekstiksi -mallin, Google Play lataa sen. InboxIQ itse ei vieläkään avaa yhteyksiä.</string>
     <string name="intro_next_hint">Seuraavaksi Android näyttää oman vahvistusnäkymänsä. Mikään ei muutu, ennen kuin vahvistat siellä.</string>
     <string name="intro_cta_choose">Valitse InboxIQ oletustekstiviestisovellukseksi</string>
     <string name="intro_cta_declined">Android ei vaihtanut oletustekstiviestisovellustasi, joten mikään ei muuttunut. Voit yrittää uudelleen milloin haluat.</string>

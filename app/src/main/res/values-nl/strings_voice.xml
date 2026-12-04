@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Spraak-naar-tekst downloaden?</string>
+    <string name="voice_model_offer_body">Spraak-naar-tekst vraagt een eenmalige download van ongeveer 75 MB via Google Play. Het werkt alleen in het Engels. Je audio blijft op deze telefoon.</string>
+    <string name="voice_model_download">Downloaden</string>
+    <string name="voice_model_progress_title">Spraak-naar-tekst downloaden</string>
+    <string name="voice_model_waiting_play">Wachten op Google Play</string>
+    <string name="voice_model_progress">%1$d%% van %2$s</string>
+    <string name="voice_model_stalled">Dit duurt langer dan gewoonlijk. Controleer of je online bent.</string>
+    <string name="voice_model_cancel">Download annuleren</string>
+    <string name="voice_model_hide">Verbergen</string>
+    <string name="voice_model_wifi">Google Play wacht op wifi. Je kunt wachten of downloaden via mobiele data toestaan.</string>
+    <string name="voice_model_use_mobile">Mobiele data gebruiken</string>
+    <string name="voice_model_confirm">Google Play wil dat je deze download bevestigt.</string>
+    <string name="voice_model_ready_title">Spraak-naar-tekst is klaar</string>
+    <string name="voice_model_failed_title">Spraak-naar-tekst is niet gedownload</string>
+    <string name="voice_model_error_offline">Je bent offline. Maak verbinding met internet en probeer het opnieuw.</string>
+    <string name="voice_model_error_space">Niet genoeg vrije ruimte. Maak ongeveer 200 MB vrij en probeer het opnieuw.</string>
+    <string name="voice_model_error_not_play">Deze versie van InboxIQ is niet via Google Play geïnstalleerd, dus het spraakmodel kan niet worden gedownload. Spraak-naar-tekst heeft de Google Play-versie nodig.</string>
+    <string name="voice_model_error_other">De download is niet voltooid. Controleer je verbinding en probeer het opnieuw.</string>
+</resources>

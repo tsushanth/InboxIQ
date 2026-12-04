@@ -33,7 +33,7 @@
     <string name="proof_step_2">Öppna listan över dataanvändning i Androids inställningar. InboxIQ bör inte visa någon använd data.</string>
     <string name="proof_step_3">Koden är offentlig på github.com/tsushanth/InboxIQ. Appens manifest har ingen INTERNET-post.</string>
     <string name="proof_step_4">Med en dator och USB-felsökning: adb shell dumpsys package com.inboxiq.app | grep INTERNET skriver inte ut något.</string>
-    <string name="proof_exception">Ett valfritt undantag: om du väljer den större sorteringsmodellen i Inställningar laddar Google Play ned den. InboxIQ i sig öppnar fortfarande ingen anslutning.</string>
+    <string name="proof_exception">Valfria undantag: om du väljer den större sorteringsmodellen i Inställningar, eller laddar ner modellen för röst till text, är det Google Play som laddar ner den. InboxIQ självt öppnar fortfarande ingen anslutning.</string>
     <string name="intro_next_hint">Därefter visar Android sin egen bekräftelseskärm. Inget ändras förrän du bekräftar där.</string>
     <string name="intro_cta_choose">Välj InboxIQ som standardapp för sms</string>
     <string name="intro_cta_declined">Android bytte inte din standardapp för sms, så inget har ändrats. Du kan försöka igen när du vill.</string>

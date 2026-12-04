@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Transferir voz para texto?</string>
+    <string name="voice_model_offer_body">A voz para texto precisa de uma única transferência de cerca de 75 MB do Google Play. Funciona apenas em inglês. O áudio fica neste telemóvel.</string>
+    <string name="voice_model_download">Transferir</string>
+    <string name="voice_model_progress_title">A transferir voz para texto</string>
+    <string name="voice_model_waiting_play">A aguardar o Google Play</string>
+    <string name="voice_model_progress">%1$d%% de %2$s</string>
+    <string name="voice_model_stalled">Está a demorar mais do que o habitual. Verifique se está online.</string>
+    <string name="voice_model_cancel">Cancelar transferência</string>
+    <string name="voice_model_hide">Ocultar</string>
+    <string name="voice_model_wifi">O Google Play está a aguardar Wi-Fi. Pode esperar ou permitir a transferência com dados móveis.</string>
+    <string name="voice_model_use_mobile">Usar dados móveis</string>
+    <string name="voice_model_confirm">O Google Play precisa que confirme esta transferência.</string>
+    <string name="voice_model_ready_title">A voz para texto está pronta</string>
+    <string name="voice_model_failed_title">A voz para texto não foi transferida</string>
+    <string name="voice_model_error_offline">Está offline. Ligue-se à internet e tente novamente.</string>
+    <string name="voice_model_error_space">Não há espaço livre suficiente. Liberte cerca de 200 MB e tente novamente.</string>
+    <string name="voice_model_error_not_play">Esta cópia do InboxIQ não foi instalada a partir do Google Play, por isso não é possível transferir o modelo de voz. A voz para texto precisa da versão do Google Play.</string>
+    <string name="voice_model_error_other">A transferência não terminou. Verifique a ligação e tente novamente.</string>
+</resources>

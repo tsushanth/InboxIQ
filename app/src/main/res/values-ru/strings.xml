@@ -33,7 +33,7 @@
     <string name="proof_step_2">В настройках Android откройте список использования трафика. У InboxIQ не должно быть израсходованного трафика.</string>
     <string name="proof_step_3">Код открыт по адресу github.com/tsushanth/InboxIQ. В манифесте приложения нет записи INTERNET.</string>
     <string name="proof_step_4">С компьютера с включённой отладкой по USB: команда adb shell dumpsys package com.inboxiq.app | grep INTERNET ничего не выводит.</string>
-    <string name="proof_exception">Одно необязательное исключение: если вы выберете в настройках более крупную модель сортировки, её скачает Google Play. Само InboxIQ по-прежнему не устанавливает никаких соединений.</string>
+    <string name="proof_exception">Необязательные исключения: если вы выберете в настройках более крупную модель сортировки или скачаете модель голосового ввода, её скачает Google Play. Само InboxIQ по-прежнему не устанавливает никаких соединений.</string>
     <string name="intro_next_hint">Затем Android покажет собственный экран подтверждения. Ничего не изменится, пока вы не подтвердите там.</string>
     <string name="intro_cta_choose">Выбрать InboxIQ приложением для СМС по умолчанию</string>
     <string name="intro_cta_declined">Android не изменил ваше приложение для СМС по умолчанию, так что ничего не изменилось. Вы можете попробовать снова, когда захотите.</string>

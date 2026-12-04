@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">¿Descargar voz a texto?</string>
+    <string name="voice_model_offer_body">La función de voz a texto necesita una única descarga de unos 75 MB desde Google Play. Solo funciona en inglés. Tu audio no sale de este teléfono.</string>
+    <string name="voice_model_download">Descargar</string>
+    <string name="voice_model_progress_title">Descargando voz a texto</string>
+    <string name="voice_model_waiting_play">Esperando a Google Play</string>
+    <string name="voice_model_progress">%1$d%% de %2$s</string>
+    <string name="voice_model_stalled">Está tardando más de lo normal. Comprueba que tienes conexión.</string>
+    <string name="voice_model_cancel">Cancelar descarga</string>
+    <string name="voice_model_hide">Ocultar</string>
+    <string name="voice_model_wifi">Google Play está esperando una red Wi-Fi. Puedes esperar o permitir la descarga con datos móviles.</string>
+    <string name="voice_model_use_mobile">Usar datos móviles</string>
+    <string name="voice_model_confirm">Google Play necesita que confirmes esta descarga.</string>
+    <string name="voice_model_ready_title">Voz a texto está lista</string>
+    <string name="voice_model_failed_title">No se descargó voz a texto</string>
+    <string name="voice_model_error_offline">No tienes conexión. Conéctate a internet e inténtalo de nuevo.</string>
+    <string name="voice_model_error_space">No hay suficiente espacio libre. Libera unos 200 MB e inténtalo de nuevo.</string>
+    <string name="voice_model_error_not_play">Esta copia de InboxIQ no se instaló desde Google Play, así que no se puede descargar el modelo de voz. Voz a texto necesita la versión de Google Play.</string>
+    <string name="voice_model_error_other">La descarga no terminó. Comprueba tu conexión e inténtalo de nuevo.</string>
+</resources>

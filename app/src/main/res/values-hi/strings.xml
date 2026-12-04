@@ -33,7 +33,7 @@
     <string name="proof_step_2">Android सेटिंग में डेटा उपयोग की सूची खोलें। InboxIQ में कोई डेटा उपयोग नहीं दिखना चाहिए।</string>
     <string name="proof_step_3">कोड github.com/tsushanth/InboxIQ पर सार्वजनिक है। ऐप के मैनिफ़ेस्ट में कोई INTERNET एंट्री नहीं है।</string>
     <string name="proof_step_4">कंप्यूटर और USB डिबगिंग के साथ: adb shell dumpsys package com.inboxiq.app | grep INTERNET कुछ भी प्रिंट नहीं करता।</string>
-    <string name="proof_exception">एक वैकल्पिक अपवाद: यदि आप सेटिंग में बड़ा सॉर्टिंग मॉडल चुनते हैं, तो उसे Google Play डाउनलोड करता है। InboxIQ खुद फिर भी कोई कनेक्शन नहीं खोलता।</string>
+    <string name="proof_exception">वैकल्पिक अपवाद: अगर आप सेटिंग में बड़ा सॉर्टिंग मॉडल चुनते हैं या वॉइस-टू-टेक्स्ट मॉडल डाउनलोड करते हैं, तो Google Play उसे डाउनलोड करता है। InboxIQ खुद अब भी कोई कनेक्शन नहीं खोलता।</string>
     <string name="intro_next_hint">इसके बाद Android अपनी पुष्टि स्क्रीन दिखाएगा। वहाँ पुष्टि करने तक कुछ भी नहीं बदलता।</string>
     <string name="intro_cta_choose">InboxIQ को डिफ़ॉल्ट SMS ऐप चुनें</string>
     <string name="intro_cta_declined">Android ने आपका डिफ़ॉल्ट SMS ऐप नहीं बदला, इसलिए कुछ भी नहीं बदला। आप जब चाहें फिर से कोशिश कर सकते हैं।</string>

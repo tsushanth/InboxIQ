@@ -33,7 +33,7 @@
     <string name="proof_step_2">Dans les Paramètres d’Android, ouvre la liste de consommation de données. InboxIQ ne doit afficher aucune donnée utilisée.</string>
     <string name="proof_step_3">Le code est public sur github.com/tsushanth/InboxIQ. Le manifeste de l’application ne contient aucune entrée INTERNET.</string>
     <string name="proof_step_4">Avec un ordinateur et le débogage USB : adb shell dumpsys package com.inboxiq.app | grep INTERNET n’affiche rien.</string>
-    <string name="proof_exception">Une exception facultative : si tu choisis le modèle de tri plus volumineux dans les Paramètres, Google Play le télécharge. InboxIQ lui-même n’ouvre toujours aucune connexion.</string>
+    <string name="proof_exception">Exceptions facultatives : si vous choisissez le plus grand modèle de tri dans les paramètres, ou si vous téléchargez le modèle de dictée vocale, Google Play le télécharge. InboxIQ n’ouvre toujours aucune connexion.</string>
     <string name="intro_next_hint">Ensuite, Android affiche son propre écran de confirmation. Rien ne change tant que tu ne confirmes pas là-bas.</string>
     <string name="intro_cta_choose">Choisir InboxIQ comme application SMS par défaut</string>
     <string name="intro_cta_declined">Android n’a pas changé ton application SMS par défaut, donc rien n’a changé. Tu peux réessayer quand tu veux.</string>

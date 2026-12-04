@@ -32,13 +32,17 @@ a declaration, but it is not safe without a device test, and the checks below sa
    InboxIQ service with a foreground type, service and permission together, no foreground-service API in app source), so any
    change is deliberate.
 
-Only the optional Gemma on-device tier (a Settings opt-in) touches this path. Nothing in the default install does.
+Two things touch this path, both only when the user asks: the optional Gemma on-device tier (a Settings opt-in) and,
+from 0.6.3, the speech model pack downloaded the first time voice-to-text is used (`voice_model_pack`). The default
+install downloads neither. Because voice-to-text depends on it, do not remove the two entries without testing both
+downloads.
 
 ## What the owner must do
 Pick one:
 1. Declare it (no code change, recommended until a device test says otherwise). In Play Console > App content > Foreground
-   service permissions, add `dataSync` and answer: "Used only by the Google Play Asset Delivery library while Play extracts the
-   optional on-device model pack the user chose to download in Settings. The app's own code starts no foreground service."
+   service permissions, add `dataSync` and answer: "Used only by the Google Play Asset Delivery library while Play extracts an
+   optional on-device model pack the user asked to download (the larger sorting model, or the voice-to-text model).
+   The app's own code starts no foreground service."
    Demo video: record Settings > on-device model download. The 0.5.0 review passed without this form appearing, so Play may
    never ask; if it does, this is the answer.
 2. Remove it, only after a spare-phone test of the Gemma download: add to `AndroidManifest.xml`

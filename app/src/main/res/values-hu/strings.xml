@@ -33,7 +33,7 @@
     <string name="proof_step_2">Az Android Beállításokban nyisd meg az adathasználati listát. Az InboxIQ-nál nem szabad adathasználatnak szerepelnie.</string>
     <string name="proof_step_3">A kód nyilvános a github.com/tsushanth/InboxIQ címen. Az app manifestjében nincs INTERNET bejegyzés.</string>
     <string name="proof_step_4">Számítógéppel és USB-hibakereséssel: az adb shell dumpsys package com.inboxiq.app | grep INTERNET parancs semmit nem ír ki.</string>
-    <string name="proof_exception">Egy opcionális kivétel: ha a Beállításokban a nagyobb rendezőmodellt választod, a Google Play tölti le. Maga az InboxIQ ettől még nem nyit kapcsolatot.</string>
+    <string name="proof_exception">Választható kivételek: ha a Beállításokban a nagyobb rendező modellt választja, vagy letölti a beszédfelismerő modellt, azt a Google Play tölti le. Maga az InboxIQ továbbra sem nyit kapcsolatot.</string>
     <string name="intro_next_hint">Ezután az Android megjeleníti a saját megerősítő képernyőjét. Addig semmi sem változik, amíg ott meg nem erősíted.</string>
     <string name="intro_cta_choose">InboxIQ beállítása alapértelmezett SMS-appként</string>
     <string name="intro_cta_declined">Az Android nem váltotta át az alapértelmezett SMS-appodat, ezért semmi sem változott. Bármikor újra megpróbálhatod.</string>

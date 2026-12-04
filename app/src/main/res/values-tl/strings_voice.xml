@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">I-download ang voice-to-text?</string>
+    <string name="voice_model_offer_body">Kailangan ng voice-to-text ng isang beses na download na humigit-kumulang 75 MB mula sa Google Play. English lang ito gumagana. Nananatili sa teleponong ito ang iyong audio.</string>
+    <string name="voice_model_download">I-download</string>
+    <string name="voice_model_progress_title">Dina-download ang voice-to-text</string>
+    <string name="voice_model_waiting_play">Hinihintay ang Google Play</string>
+    <string name="voice_model_progress">%1$d%% ng %2$s</string>
+    <string name="voice_model_stalled">Mas matagal ito kaysa karaniwan. Tiyaking online ka.</string>
+    <string name="voice_model_cancel">Kanselahin ang download</string>
+    <string name="voice_model_hide">Itago</string>
+    <string name="voice_model_wifi">Naghihintay ang Google Play ng Wi-Fi. Maaari kang maghintay, o payagan ang download gamit ang mobile data.</string>
+    <string name="voice_model_use_mobile">Gumamit ng mobile data</string>
+    <string name="voice_model_confirm">Kailangan ng Google Play ang kumpirmasyon mo para sa download na ito.</string>
+    <string name="voice_model_ready_title">Handa na ang voice-to-text</string>
+    <string name="voice_model_failed_title">Hindi na-download ang voice-to-text</string>
+    <string name="voice_model_error_offline">Offline ka. Kumonekta sa internet at subukan ulit.</string>
+    <string name="voice_model_error_space">Kulang ang bakanteng espasyo. Magbakante ng humigit-kumulang 200 MB at subukan ulit.</string>
+    <string name="voice_model_error_not_play">Hindi na-install mula sa Google Play ang kopyang ito ng InboxIQ, kaya hindi ma-download ang speech model. Kailangan ng voice-to-text ang bersyon mula sa Google Play.</string>
+    <string name="voice_model_error_other">Hindi natapos ang download. Suriin ang koneksyon at subukan ulit.</string>
+</resources>

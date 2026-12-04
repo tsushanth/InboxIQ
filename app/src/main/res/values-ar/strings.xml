@@ -33,7 +33,7 @@
     <string name="proof_step_2">في إعدادات Android، افتح قائمة استخدام البيانات. يجب ألا يظهر لـ InboxIQ أي استخدام للبيانات.</string>
     <string name="proof_step_3">الكود عام على github.com/tsushanth/InboxIQ. ولا يحتوي ملف بيان التطبيق على أي إدخال INTERNET.</string>
     <string name="proof_step_4">باستخدام كمبيوتر وتصحيح أخطاء USB: الأمر adb shell dumpsys package com.inboxiq.app | grep INTERNET لا يطبع شيئًا.</string>
-    <string name="proof_exception">استثناء واحد اختياري: إذا اخترت نموذج الفرز الأكبر في الإعدادات، يقوم Google Play بتنزيله. ويظل InboxIQ نفسه لا يفتح أي اتصال.</string>
+    <string name="proof_exception">استثناءات اختيارية: إذا اخترت نموذج الفرز الأكبر في الإعدادات، أو نزّلت نموذج تحويل الصوت إلى نص، يقوم Google Play بتنزيله. ويظل InboxIQ نفسه لا يفتح أي اتصال.</string>
     <string name="intro_next_hint">بعد ذلك، يعرض Android شاشة التأكيد الخاصة به. لن يتغير شيء حتى تؤكد هناك.</string>
     <string name="intro_cta_choose">اختيار InboxIQ كتطبيق الرسائل النصية القصيرة الافتراضي</string>
     <string name="intro_cta_declined">لم يغيّر Android تطبيق الرسائل النصية القصيرة الافتراضي لديك، لذا لم يتغير شيء. يمكنك المحاولة مرة أخرى متى شئت.</string>

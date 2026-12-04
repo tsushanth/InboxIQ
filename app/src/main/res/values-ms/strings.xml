@@ -33,7 +33,7 @@
     <string name="proof_step_2">Dalam Tetapan Android, buka senarai penggunaan data. InboxIQ sepatutnya tidak menunjukkan sebarang data digunakan.</string>
     <string name="proof_step_3">Kodnya terbuka kepada umum di github.com/tsushanth/InboxIQ. Manifes aplikasi tidak mempunyai entri INTERNET.</string>
     <string name="proof_step_4">Dengan komputer dan penyahpepijatan USB: adb shell dumpsys package com.inboxiq.app | grep INTERNET tidak mencetak apa-apa.</string>
-    <string name="proof_exception">Satu pengecualian pilihan: jika anda memilih model pengisihan yang lebih besar dalam Tetapan, Google Play memuat turunnya. InboxIQ sendiri masih tidak membuka sebarang sambungan.</string>
+    <string name="proof_exception">Pengecualian pilihan: jika anda memilih model isihan yang lebih besar dalam Tetapan, atau memuat turun model suara ke teks, Google Play yang memuat turunnya. InboxIQ sendiri masih tidak membuka sebarang sambungan.</string>
     <string name="intro_next_hint">Seterusnya, Android menunjukkan skrin pengesahannya sendiri. Tiada apa yang berubah sehingga anda mengesahkan di sana.</string>
     <string name="intro_cta_choose">Pilih InboxIQ sebagai aplikasi SMS lalai</string>
     <string name="intro_cta_declined">Android tidak menukar aplikasi SMS lalai anda, jadi tiada apa yang berubah. Anda boleh mencuba lagi pada bila-bila masa.</string>

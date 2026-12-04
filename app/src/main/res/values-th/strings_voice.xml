@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">ดาวน์โหลดการแปลงเสียงเป็นข้อความไหม</string>
+    <string name="voice_model_offer_body">การแปลงเสียงเป็นข้อความต้องดาวน์โหลดจาก Google Play ครั้งเดียวประมาณ 75 MB ใช้ได้เฉพาะภาษาอังกฤษ เสียงของคุณอยู่ในโทรศัพท์เครื่องนี้</string>
+    <string name="voice_model_download">ดาวน์โหลด</string>
+    <string name="voice_model_progress_title">กำลังดาวน์โหลดการแปลงเสียงเป็นข้อความ</string>
+    <string name="voice_model_waiting_play">กำลังรอ Google Play</string>
+    <string name="voice_model_progress">%1$d%% จาก %2$s</string>
+    <string name="voice_model_stalled">ใช้เวลานานกว่าปกติ โปรดตรวจสอบว่าคุณออนไลน์อยู่</string>
+    <string name="voice_model_cancel">ยกเลิกการดาวน์โหลด</string>
+    <string name="voice_model_hide">ซ่อน</string>
+    <string name="voice_model_wifi">Google Play กำลังรอ Wi-Fi คุณรอต่อได้ หรืออนุญาตให้ดาวน์โหลดผ่านเน็ตมือถือ</string>
+    <string name="voice_model_use_mobile">ใช้เน็ตมือถือ</string>
+    <string name="voice_model_confirm">Google Play ต้องให้คุณยืนยันการดาวน์โหลดนี้</string>
+    <string name="voice_model_ready_title">การแปลงเสียงเป็นข้อความพร้อมแล้ว</string>
+    <string name="voice_model_failed_title">ดาวน์โหลดการแปลงเสียงเป็นข้อความไม่สำเร็จ</string>
+    <string name="voice_model_error_offline">คุณออฟไลน์อยู่ เชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+    <string name="voice_model_error_space">พื้นที่ว่างไม่พอ เพิ่มพื้นที่ว่างประมาณ 200 MB แล้วลองอีกครั้ง</string>
+    <string name="voice_model_error_not_play">InboxIQ ชุดนี้ไม่ได้ติดตั้งจาก Google Play จึงดาวน์โหลดโมเดลเสียงพูดไม่ได้ การแปลงเสียงเป็นข้อความต้องใช้เวอร์ชันจาก Google Play</string>
+    <string name="voice_model_error_other">การดาวน์โหลดไม่เสร็จสิ้น ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Ladda ner röst till text?</string>
+    <string name="voice_model_offer_body">Röst till text kräver en engångsnedladdning på cirka 75 MB från Google Play. Funktionen fungerar bara på engelska. Ljudet stannar i den här telefonen.</string>
+    <string name="voice_model_download">Ladda ner</string>
+    <string name="voice_model_progress_title">Laddar ner röst till text</string>
+    <string name="voice_model_waiting_play">Väntar på Google Play</string>
+    <string name="voice_model_progress">%1$d%% av %2$s</string>
+    <string name="voice_model_stalled">Det tar längre tid än vanligt. Kontrollera att du är online.</string>
+    <string name="voice_model_cancel">Avbryt nedladdningen</string>
+    <string name="voice_model_hide">Dölj</string>
+    <string name="voice_model_wifi">Google Play väntar på wifi. Du kan vänta eller tillåta nedladdning via mobildata.</string>
+    <string name="voice_model_use_mobile">Använd mobildata</string>
+    <string name="voice_model_confirm">Google Play behöver att du bekräftar nedladdningen.</string>
+    <string name="voice_model_ready_title">Röst till text är klart</string>
+    <string name="voice_model_failed_title">Röst till text laddades inte ner</string>
+    <string name="voice_model_error_offline">Du är offline. Anslut till internet och försök igen.</string>
+    <string name="voice_model_error_space">Det finns inte tillräckligt med ledigt utrymme. Frigör cirka 200 MB och försök igen.</string>
+    <string name="voice_model_error_not_play">Den här kopian av InboxIQ installerades inte från Google Play, så talmodellen kan inte laddas ner. Röst till text kräver Google Play-versionen.</string>
+    <string name="voice_model_error_other">Nedladdningen slutfördes inte. Kontrollera anslutningen och försök igen.</string>
+</resources>
