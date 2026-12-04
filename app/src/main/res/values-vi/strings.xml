@@ -33,7 +33,7 @@
     <string name="proof_step_2">Trong Cài đặt Android, mở danh sách mức sử dụng dữ liệu. InboxIQ sẽ không hiển thị dữ liệu nào đã dùng.</string>
     <string name="proof_step_3">Mã nguồn được công khai tại github.com/tsushanth/InboxIQ. Tệp manifest của ứng dụng không có mục INTERNET.</string>
     <string name="proof_step_4">Với máy tính và gỡ lỗi USB: lệnh adb shell dumpsys package com.inboxiq.app | grep INTERNET không in ra gì.</string>
-    <string name="proof_exception">Một ngoại lệ tùy chọn: nếu bạn chọn mô hình sắp xếp lớn hơn trong Cài đặt, Google Play sẽ tải xuống mô hình đó. Bản thân InboxIQ vẫn không mở kết nối nào.</string>
+    <string name="proof_exception">Ngoại lệ tùy chọn: nếu bạn chọn mô hình phân loại lớn hơn trong Cài đặt, hoặc tải mô hình giọng nói thành văn bản, Google Play sẽ tải mô hình đó. Bản thân InboxIQ vẫn không mở kết nối nào.</string>
     <string name="intro_next_hint">Tiếp theo, Android sẽ hiện màn hình xác nhận riêng. Không có gì thay đổi cho đến khi bạn xác nhận ở đó.</string>
     <string name="intro_cta_choose">Chọn InboxIQ làm ứng dụng SMS mặc định</string>
     <string name="intro_cta_declined">Android chưa chuyển ứng dụng SMS mặc định của bạn, nên không có gì thay đổi. Bạn có thể thử lại bất cứ lúc nào.</string>

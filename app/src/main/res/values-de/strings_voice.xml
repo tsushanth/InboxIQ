@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Spracheingabe herunterladen?</string>
+    <string name="voice_model_offer_body">Für die Spracheingabe lädt Google Play einmalig etwa 75 MB herunter. Sie funktioniert nur auf Englisch. Deine Aufnahmen bleiben auf diesem Telefon.</string>
+    <string name="voice_model_download">Herunterladen</string>
+    <string name="voice_model_progress_title">Spracheingabe wird heruntergeladen</string>
+    <string name="voice_model_waiting_play">Warten auf Google Play</string>
+    <string name="voice_model_progress">%1$d%% von %2$s</string>
+    <string name="voice_model_stalled">Das dauert länger als gewöhnlich. Prüfe, ob du online bist.</string>
+    <string name="voice_model_cancel">Download abbrechen</string>
+    <string name="voice_model_hide">Ausblenden</string>
+    <string name="voice_model_wifi">Google Play wartet auf WLAN. Du kannst warten oder den Download über mobile Daten erlauben.</string>
+    <string name="voice_model_use_mobile">Mobile Daten nutzen</string>
+    <string name="voice_model_confirm">Google Play braucht deine Bestätigung für diesen Download.</string>
+    <string name="voice_model_ready_title">Spracheingabe ist bereit</string>
+    <string name="voice_model_failed_title">Spracheingabe wurde nicht heruntergeladen</string>
+    <string name="voice_model_error_offline">Du bist offline. Verbinde dich mit dem Internet und versuche es erneut.</string>
+    <string name="voice_model_error_space">Nicht genug freier Speicher. Gib etwa 200 MB frei und versuche es erneut.</string>
+    <string name="voice_model_error_not_play">Diese Version von InboxIQ wurde nicht aus Google Play installiert, daher kann das Sprachmodell nicht heruntergeladen werden. Die Spracheingabe benötigt die Google-Play-Version.</string>
+    <string name="voice_model_error_other">Der Download wurde nicht abgeschlossen. Prüfe deine Verbindung und versuche es erneut.</string>
+</resources>

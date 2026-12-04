@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Letölti a beszédfelismerést?</string>
+    <string name="voice_model_offer_body">A beszédfelismeréshez egyszeri, körülbelül 75 MB-os letöltés szükséges a Google Playről. Csak angolul működik. A hangfelvétel ezen a telefonon marad.</string>
+    <string name="voice_model_download">Letöltés</string>
+    <string name="voice_model_progress_title">Beszédfelismerés letöltése</string>
+    <string name="voice_model_waiting_play">Várakozás a Google Playre</string>
+    <string name="voice_model_progress">%1$d%%, összesen %2$s</string>
+    <string name="voice_model_stalled">Ez a szokásosnál tovább tart. Ellenőrizze, hogy online van-e.</string>
+    <string name="voice_model_cancel">Letöltés megszakítása</string>
+    <string name="voice_model_hide">Elrejtés</string>
+    <string name="voice_model_wifi">A Google Play Wi-Fire vár. Várhat, vagy engedélyezheti a letöltést mobiladat-kapcsolaton.</string>
+    <string name="voice_model_use_mobile">Mobiladat használata</string>
+    <string name="voice_model_confirm">A Google Playnek az Ön megerősítése kell ehhez a letöltéshez.</string>
+    <string name="voice_model_ready_title">A beszédfelismerés készen áll</string>
+    <string name="voice_model_failed_title">A beszédfelismerés nem töltődött le</string>
+    <string name="voice_model_error_offline">Nincs internetkapcsolat. Csatlakozzon az internethez, és próbálja újra.</string>
+    <string name="voice_model_error_space">Nincs elég szabad hely. Szabadítson fel körülbelül 200 MB-ot, és próbálja újra.</string>
+    <string name="voice_model_error_not_play">Az InboxIQ ezen példánya nem a Google Playről lett telepítve, ezért a beszédmodell nem tölthető le. A beszédfelismeréshez a Google Play-es verzió szükséges.</string>
+    <string name="voice_model_error_other">A letöltés nem fejeződött be. Ellenőrizze a kapcsolatot, és próbálja újra.</string>
+</resources>

@@ -33,7 +33,7 @@
     <string name="proof_step_2">在 Android 设置中打开流量使用情况列表。InboxIQ 应显示未使用任何流量。</string>
     <string name="proof_step_3">代码公开在 github.com/tsushanth/InboxIQ。应用清单中没有 INTERNET 条目。</string>
     <string name="proof_step_4">如果使用电脑和 USB 调试：运行 adb shell dumpsys package com.inboxiq.app | grep INTERNET，不会输出任何内容。</string>
-    <string name="proof_exception">有一个可选的例外：如果您在设置中选择更大的分类模型，则由 Google Play 下载该模型。InboxIQ 本身仍然不会建立任何连接。</string>
+    <string name="proof_exception">可选的例外情况：如果您在设置中选择更大的分类模型，或下载语音转文字模型，则由 Google Play 下载。InboxIQ 自身仍然不会建立任何连接。</string>
     <string name="intro_next_hint">接下来，Android 会显示其自带的确认界面。在那里确认之前，不会有任何变化。</string>
     <string name="intro_cta_choose">选择 InboxIQ 作为默认短信应用</string>
     <string name="intro_cta_declined">Android 没有切换您的默认短信应用，因此没有任何变化。您可以随时重试。</string>

@@ -33,7 +33,7 @@
     <string name="proof_step_2">Στις Ρυθμίσεις του Android, άνοιξε τη λίστα χρήσης δεδομένων. Το InboxIQ δεν πρέπει να εμφανίζει καμία χρήση δεδομένων.</string>
     <string name="proof_step_3">Ο κώδικας είναι δημόσιος στο github.com/tsushanth/InboxIQ. Το manifest της εφαρμογής δεν έχει καταχώριση INTERNET.</string>
     <string name="proof_step_4">Με υπολογιστή και USB debugging: το adb shell dumpsys package com.inboxiq.app | grep INTERNET δεν εκτυπώνει τίποτα.</string>
-    <string name="proof_exception">Μία προαιρετική εξαίρεση: αν επιλέξεις το μεγαλύτερο μοντέλο ταξινόμησης στις Ρυθμίσεις, το κατεβάζει το Google Play. Το ίδιο το InboxIQ εξακολουθεί να μην ανοίγει καμία σύνδεση.</string>
+    <string name="proof_exception">Προαιρετικές εξαιρέσεις: αν επιλέξετε το μεγαλύτερο μοντέλο ταξινόμησης στις Ρυθμίσεις ή κατεβάσετε το μοντέλο φωνής σε κείμενο, το κατεβάζει το Google Play. Το ίδιο το InboxIQ εξακολουθεί να μην ανοίγει καμία σύνδεση.</string>
     <string name="intro_next_hint">Στη συνέχεια, το Android εμφανίζει τη δική του οθόνη επιβεβαίωσης. Τίποτα δεν αλλάζει μέχρι να επιβεβαιώσεις εκεί.</string>
     <string name="intro_cta_choose">Επιλογή του InboxIQ ως προεπιλεγμένης εφαρμογής SMS</string>
     <string name="intro_cta_declined">Το Android δεν άλλαξε την προεπιλεγμένη εφαρμογή SMS σου, επομένως δεν άλλαξε τίποτα. Μπορείς να το δοκιμάσεις ξανά όποτε θέλεις.</string>

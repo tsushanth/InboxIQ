@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Télécharger la dictée vocale ?</string>
+    <string name="voice_model_offer_body">La dictée vocale nécessite un téléchargement unique d’environ 75 Mo depuis Google Play. Elle fonctionne uniquement en anglais. Votre audio reste sur ce téléphone.</string>
+    <string name="voice_model_download">Télécharger</string>
+    <string name="voice_model_progress_title">Téléchargement de la dictée vocale</string>
+    <string name="voice_model_waiting_play">En attente de Google Play</string>
+    <string name="voice_model_progress">%1$d%% sur %2$s</string>
+    <string name="voice_model_stalled">C’est plus long que d’habitude. Vérifiez que vous êtes en ligne.</string>
+    <string name="voice_model_cancel">Annuler le téléchargement</string>
+    <string name="voice_model_hide">Masquer</string>
+    <string name="voice_model_wifi">Google Play attend le Wi-Fi. Vous pouvez patienter ou autoriser le téléchargement avec les données mobiles.</string>
+    <string name="voice_model_use_mobile">Utiliser les données mobiles</string>
+    <string name="voice_model_confirm">Google Play a besoin que vous confirmiez ce téléchargement.</string>
+    <string name="voice_model_ready_title">La dictée vocale est prête</string>
+    <string name="voice_model_failed_title">La dictée vocale n’a pas été téléchargée</string>
+    <string name="voice_model_error_offline">Vous êtes hors ligne. Connectez-vous à internet et réessayez.</string>
+    <string name="voice_model_error_space">Espace libre insuffisant. Libérez environ 200 Mo et réessayez.</string>
+    <string name="voice_model_error_not_play">Cette copie d’InboxIQ n’a pas été installée depuis Google Play, le modèle vocal ne peut donc pas être téléchargé. La dictée vocale nécessite la version Google Play.</string>
+    <string name="voice_model_error_other">Le téléchargement n’a pas abouti. Vérifiez votre connexion et réessayez.</string>
+</resources>

@@ -19,7 +19,7 @@ These are separate works under their own licences; they are not relicensed by th
 | Component | Where | Licence |
 |---|---|---|
 | whisper.cpp / ggml | `app/src/main/cpp/whisper.cpp` (MIT text in that folder) | MIT |
-| Whisper `tiny.en` model weights (OpenAI) | `app/src/main/assets/models/ggml-tiny.en.bin` | MIT |
+| Whisper `tiny.en` model weights (OpenAI) | `voice_model_pack/src/main/assets/models/ggml-tiny.en.bin` (Play on-demand asset pack) | MIT |
 | ONNX Runtime Mobile | Gradle dependency | MIT |
 | bert-tiny SMS spam classifier: ONNX export (embeddings stored as int8) of `mrm8488/bert-tiny-finetuned-sms-spam-detection`; the architecture matches Google's Apache-2.0 BERT-Tiny, trained on the UCI SMS Spam Collection (CC BY 4.0). Vocabulary: standard uncased BERT word pieces (Apache-2.0) | `app/src/main/assets/spam_classifier_v1_q8.onnx`, `spam_classifier_vocab.txt` | **Licence unconfirmed.** The fine-tune's model page states no licence and does not name its base model; see "Open points" and `docs/SPAM_MODEL_LICENCE.md` |
 | Fossify `mmslib` (fork of klinker `android-smsmms`) | Gradle dependency | Apache-2.0 (stated in its README; the fork has no separate licence file) |

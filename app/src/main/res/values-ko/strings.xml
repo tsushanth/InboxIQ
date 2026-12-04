@@ -33,7 +33,7 @@
     <string name="proof_step_2">Android 설정에서 데이터 사용량 목록을 여세요. InboxIQ의 데이터 사용량은 없다고 표시될 거예요.</string>
     <string name="proof_step_3">코드는 github.com/tsushanth/InboxIQ에 공개되어 있어요. 앱 매니페스트에는 INTERNET 항목이 없어요.</string>
     <string name="proof_step_4">컴퓨터와 USB 디버깅을 사용하는 경우: adb shell dumpsys package com.inboxiq.app | grep INTERNET을 실행하면 아무것도 출력되지 않아요.</string>
-    <string name="proof_exception">선택 사항인 예외가 하나 있어요. 설정에서 더 큰 분류 모델을 선택하면 Google Play가 이를 다운로드해요. InboxIQ 자체는 여전히 어떤 연결도 열지 않아요.</string>
+    <string name="proof_exception">선택적 예외: 설정에서 더 큰 분류 모델을 선택하거나 음성 입력 모델을 다운로드하면 Google Play가 내려받습니다. InboxIQ 자체는 여전히 어떤 연결도 열지 않습니다.</string>
     <string name="intro_next_hint">다음으로 Android에서 자체 확인 화면이 표시돼요. 그곳에서 확인하기 전까지는 아무것도 바뀌지 않아요.</string>
     <string name="intro_cta_choose">InboxIQ를 기본 SMS 앱으로 선택</string>
     <string name="intro_cta_declined">Android에서 기본 SMS 앱이 전환되지 않았으므로 바뀐 것은 없어요. 언제든지 다시 시도할 수 있어요.</string>

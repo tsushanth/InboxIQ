@@ -33,7 +33,7 @@
     <string name="proof_step_2">Sa Mga Setting ng Android, buksan ang listahan ng paggamit ng data. Dapat na walang data na nagamit ang InboxIQ.</string>
     <string name="proof_step_3">Pampubliko ang code sa github.com/tsushanth/InboxIQ. Walang INTERNET entry ang manifest ng app.</string>
     <string name="proof_step_4">Gamit ang computer at USB debugging: walang ipinapakita ang adb shell dumpsys package com.inboxiq.app | grep INTERNET.</string>
-    <string name="proof_exception">Isang opsyonal na eksepsiyon: kung pipiliin mo ang mas malaking sorting model sa Mga Setting, ang Google Play ang magda-download nito. Wala pa ring binubuksang koneksyon ang InboxIQ mismo.</string>
+    <string name="proof_exception">Mga opsyonal na eksepsiyon: kung pipiliin mo ang mas malaking sorting model sa Settings, o ida-download ang voice-to-text model, Google Play ang magda-download nito. Ang InboxIQ mismo ay hindi pa rin nagbubukas ng anumang koneksyon.</string>
     <string name="intro_next_hint">Susunod, ipapakita ng Android ang sarili nitong confirmation screen. Walang magbabago hangga\'t hindi ka nagko-confirm doon.</string>
     <string name="intro_cta_choose">Piliin ang InboxIQ bilang default na SMS app</string>
     <string name="intro_cta_declined">Hindi pinalitan ng Android ang default na SMS app mo, kaya walang nagbago. Maaari mong subukan ulit kahit kailan mo gusto.</string>

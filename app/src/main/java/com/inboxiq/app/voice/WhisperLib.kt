@@ -1,23 +1,18 @@
 package com.inboxiq.app.voice
 
-import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import java.io.File
-import java.io.FileOutputStream
 
 /**
  * Kotlin wrapper for whisper.cpp native library.
  * Provides speech-to-text transcription using OpenAI's Whisper model.
  */
-class WhisperLib(private val context: Context) {
+class WhisperLib {
 
     companion object {
         init {
             System.loadLibrary("whisper_jni")
         }
-
-        private const val TAG = "WhisperLib"
     }
 
     private var contextPtr: Long = 0
@@ -33,30 +28,6 @@ class WhisperLib(private val context: Context) {
         }
         contextPtr = initContext(modelPath)
         contextPtr != 0L
-    }
-
-    /**
-     * Initialize with a model from assets.
-     * Copies the model to internal storage if needed.
-     */
-    suspend fun initializeFromAsset(assetName: String): Boolean = withContext(Dispatchers.IO) {
-        val modelFile = File(context.filesDir, "models/$assetName")
-
-        if (!modelFile.exists()) {
-            modelFile.parentFile?.mkdirs()
-            try {
-                context.assets.open(assetName).use { input ->
-                    FileOutputStream(modelFile).use { output ->
-                        input.copyTo(output)
-                    }
-                }
-            } catch (e: Exception) {
-                android.util.Log.e(TAG, "Failed to copy model from assets", e)
-                return@withContext false
-            }
-        }
-
-        initialize(modelFile.absolutePath)
     }
 
     /**

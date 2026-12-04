@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">音声入力をダウンロードしますか？</string>
+    <string name="voice_model_offer_body">音声入力には、Google Playから約75 MBのダウンロードが一度だけ必要です。対応言語は英語のみです。音声はこの端末から出ません。</string>
+    <string name="voice_model_download">ダウンロード</string>
+    <string name="voice_model_progress_title">音声入力をダウンロード中</string>
+    <string name="voice_model_waiting_play">Google Playを待っています</string>
+    <string name="voice_model_progress">%2$s中%1$d%%</string>
+    <string name="voice_model_stalled">通常より時間がかかっています。オンラインになっているか確認してください。</string>
+    <string name="voice_model_cancel">ダウンロードをキャンセル</string>
+    <string name="voice_model_hide">隠す</string>
+    <string name="voice_model_wifi">Google PlayはWi-Fiを待っています。このまま待つか、モバイルデータでのダウンロードを許可できます。</string>
+    <string name="voice_model_use_mobile">モバイルデータを使う</string>
+    <string name="voice_model_confirm">このダウンロードにはGoogle Playでの確認が必要です。</string>
+    <string name="voice_model_ready_title">音声入力の準備ができました</string>
+    <string name="voice_model_failed_title">音声入力をダウンロードできませんでした</string>
+    <string name="voice_model_error_offline">オフラインです。インターネットに接続して、もう一度お試しください。</string>
+    <string name="voice_model_error_space">空き容量が足りません。約200 MBを空けてから、もう一度お試しください。</string>
+    <string name="voice_model_error_not_play">このInboxIQはGoogle Playからインストールされていないため、音声モデルをダウンロードできません。音声入力にはGoogle Play版が必要です。</string>
+    <string name="voice_model_error_other">ダウンロードが完了しませんでした。接続を確認して、もう一度お試しください。</string>
+</resources>

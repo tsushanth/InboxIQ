@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Descărcați funcția voce în text?</string>
+    <string name="voice_model_offer_body">Funcția voce în text necesită o singură descărcare de aproximativ 75 MB din Google Play. Funcționează doar în engleză. Sunetul rămâne pe acest telefon.</string>
+    <string name="voice_model_download">Descărcați</string>
+    <string name="voice_model_progress_title">Se descarcă funcția voce în text</string>
+    <string name="voice_model_waiting_play">Se așteaptă Google Play</string>
+    <string name="voice_model_progress">%1$d%% din %2$s</string>
+    <string name="voice_model_stalled">Durează mai mult decât de obicei. Verificați dacă sunteți online.</string>
+    <string name="voice_model_cancel">Anulați descărcarea</string>
+    <string name="voice_model_hide">Ascundeți</string>
+    <string name="voice_model_wifi">Google Play așteaptă o rețea Wi-Fi. Puteți aștepta sau puteți permite descărcarea prin date mobile.</string>
+    <string name="voice_model_use_mobile">Folosiți datele mobile</string>
+    <string name="voice_model_confirm">Google Play are nevoie să confirmați această descărcare.</string>
+    <string name="voice_model_ready_title">Funcția voce în text este gata</string>
+    <string name="voice_model_failed_title">Funcția voce în text nu s-a descărcat</string>
+    <string name="voice_model_error_offline">Sunteți offline. Conectați-vă la internet și încercați din nou.</string>
+    <string name="voice_model_error_space">Nu există suficient spațiu liber. Eliberați aproximativ 200 MB și încercați din nou.</string>
+    <string name="voice_model_error_not_play">Această copie a InboxIQ nu a fost instalată din Google Play, deci modelul vocal nu poate fi descărcat. Funcția voce în text necesită versiunea din Google Play.</string>
+    <string name="voice_model_error_other">Descărcarea nu s-a încheiat. Verificați conexiunea și încercați din nou.</string>
+</resources>

@@ -41,7 +41,7 @@
     <string name="proof_step_2">In Android Settings, open the data usage list. InboxIQ should show no data used.</string>
     <string name="proof_step_3">The code is public at github.com/tsushanth/InboxIQ. The app manifest has no INTERNET entry.</string>
     <string name="proof_step_4">With a computer and USB debugging: adb shell dumpsys package com.inboxiq.app | grep INTERNET prints nothing.</string>
-    <string name="proof_exception">One optional exception: if you choose the larger sorting model in Settings, Google Play downloads it. InboxIQ itself still opens no connection.</string>
+    <string name="proof_exception">Optional exceptions: if you choose the larger sorting model in Settings, or download the voice-to-text model, Google Play downloads it. InboxIQ itself still opens no connection.</string>
 
     <string name="intro_next_hint">Next, Android shows its own confirmation screen. Nothing changes until you confirm there.</string>
     <string name="intro_cta_choose">Choose InboxIQ as default SMS app</string>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Scaricare la dettatura vocale?</string>
+    <string name="voice_model_offer_body">La dettatura vocale richiede un unico download di circa 75 MB da Google Play. Funziona solo in inglese. L’audio resta su questo telefono.</string>
+    <string name="voice_model_download">Scarica</string>
+    <string name="voice_model_progress_title">Download della dettatura vocale</string>
+    <string name="voice_model_waiting_play">In attesa di Google Play</string>
+    <string name="voice_model_progress">%1$d%% di %2$s</string>
+    <string name="voice_model_stalled">Ci sta mettendo più del solito. Controlla di essere online.</string>
+    <string name="voice_model_cancel">Annulla download</string>
+    <string name="voice_model_hide">Nascondi</string>
+    <string name="voice_model_wifi">Google Play è in attesa del Wi-Fi. Puoi aspettare o consentire il download con i dati mobili.</string>
+    <string name="voice_model_use_mobile">Usa dati mobili</string>
+    <string name="voice_model_confirm">Google Play ha bisogno che tu confermi questo download.</string>
+    <string name="voice_model_ready_title">La dettatura vocale è pronta</string>
+    <string name="voice_model_failed_title">La dettatura vocale non è stata scaricata</string>
+    <string name="voice_model_error_offline">Sei offline. Collegati a internet e riprova.</string>
+    <string name="voice_model_error_space">Spazio libero insufficiente. Libera circa 200 MB e riprova.</string>
+    <string name="voice_model_error_not_play">Questa copia di InboxIQ non è stata installata da Google Play, quindi il modello vocale non può essere scaricato. La dettatura vocale richiede la versione di Google Play.</string>
+    <string name="voice_model_error_other">Il download non è terminato. Controlla la connessione e riprova.</string>
+</resources>

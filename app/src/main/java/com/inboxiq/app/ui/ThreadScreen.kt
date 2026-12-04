@@ -130,6 +130,7 @@ import com.inboxiq.app.inbox.LinkSafety
 import com.inboxiq.app.inbox.MuteDuration
 import com.inboxiq.app.inbox.OtpExtractor
 import com.inboxiq.app.ui.theme.CodeStyle
+import com.inboxiq.app.voice.VoiceModelStore
 import com.inboxiq.app.voice.VoiceTranscriber
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -881,12 +882,18 @@ private fun Composer(
     }
 }
 
-/** Hold to record, release to transcribe. Entirely on-device (see VoiceTranscriber). */
+/**
+ * Hold to record, release to transcribe. Entirely on-device (see VoiceTranscriber). The first use offers to download
+ * the speech model through Google Play (see VoiceModelStore).
+ */
 @Composable
 private fun VoiceButton(onText: (String) -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val transcriber = remember { VoiceTranscriber.getInstance(context) }
+    val modelStore = remember { VoiceModelStore.get(context) }
+    var offerModel by remember { mutableStateOf(false) }
+    if (offerModel) VoiceModelDialogHost(modelStore) { offerModel = false }
     var isRecording by remember { mutableStateOf(false) }
     var isTranscribing by remember { mutableStateOf(false) }
     val transcribingDescription = stringResource(R.string.voice_transcribing_description)
@@ -908,6 +915,9 @@ private fun VoiceButton(onText: (String) -> Unit) {
                 .semantics { contentDescription = if (isRecording) recordingDescription else holdToRecordDescription }
                 .pointerInput(Unit) {
                     detectTapGestures(onPress = {
+                        if (modelStore.modelFile() == null) {
+                            offerModel = true; return@detectTapGestures
+                        }
                         if (!transcriber.hasRecordPermission()) {
                             requestMic.launch(Manifest.permission.RECORD_AUDIO); return@detectTapGestures
                         }

@@ -17,6 +17,7 @@ dependencyResolutionManagement {
 rootProject.name = "InboxIQ"
 include(":app")
 include(":gemma_model_pack")
+include(":voice_model_pack")
 // RatingKit (in-app review prompts) is a separate repository that is not public. A build finds the real module in this
 // order: -Pratingkit.dir=<path> or $RATINGKIT_DIR, ~/Documents/GitHub/RatingKit-Android/ratingkit, ../RatingKit-Android/ratingkit.
 // If none exists (any plain clone), ratingkit-stub is used: same API, does nothing. -Pratingkit.dir=stub forces the stub.

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Tải tính năng giọng nói thành văn bản?</string>
+    <string name="voice_model_offer_body">Giọng nói thành văn bản cần tải một lần khoảng 75 MB từ Google Play. Tính năng chỉ hoạt động bằng tiếng Anh. Âm thanh của bạn ở lại trên điện thoại này.</string>
+    <string name="voice_model_download">Tải xuống</string>
+    <string name="voice_model_progress_title">Đang tải giọng nói thành văn bản</string>
+    <string name="voice_model_waiting_play">Đang chờ Google Play</string>
+    <string name="voice_model_progress">%1$d%% trên %2$s</string>
+    <string name="voice_model_stalled">Việc này lâu hơn bình thường. Hãy kiểm tra xem bạn có đang trực tuyến không.</string>
+    <string name="voice_model_cancel">Hủy tải xuống</string>
+    <string name="voice_model_hide">Ẩn</string>
+    <string name="voice_model_wifi">Google Play đang chờ Wi-Fi. Bạn có thể chờ hoặc cho phép tải bằng dữ liệu di động.</string>
+    <string name="voice_model_use_mobile">Dùng dữ liệu di động</string>
+    <string name="voice_model_confirm">Google Play cần bạn xác nhận lượt tải này.</string>
+    <string name="voice_model_ready_title">Giọng nói thành văn bản đã sẵn sàng</string>
+    <string name="voice_model_failed_title">Chưa tải được giọng nói thành văn bản</string>
+    <string name="voice_model_error_offline">Bạn đang ngoại tuyến. Hãy kết nối internet rồi thử lại.</string>
+    <string name="voice_model_error_space">Không đủ dung lượng trống. Hãy giải phóng khoảng 200 MB rồi thử lại.</string>
+    <string name="voice_model_error_not_play">Bản InboxIQ này không được cài từ Google Play nên không thể tải mô hình giọng nói. Giọng nói thành văn bản cần phiên bản trên Google Play.</string>
+    <string name="voice_model_error_other">Tải xuống chưa hoàn tất. Hãy kiểm tra kết nối rồi thử lại.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Ladataanko puhe tekstiksi?</string>
+    <string name="voice_model_offer_body">Puhe tekstiksi vaatii kertaluonteisen, noin 75 Mt:n latauksen Google Playsta. Se toimii vain englanniksi. Äänesi pysyy tässä puhelimessa.</string>
+    <string name="voice_model_download">Lataa</string>
+    <string name="voice_model_progress_title">Ladataan puhe tekstiksi -toimintoa</string>
+    <string name="voice_model_waiting_play">Odotetaan Google Playta</string>
+    <string name="voice_model_progress">%1$d%% / %2$s</string>
+    <string name="voice_model_stalled">Tämä kestää tavallista kauemmin. Tarkista, että olet verkossa.</string>
+    <string name="voice_model_cancel">Peruuta lataus</string>
+    <string name="voice_model_hide">Piilota</string>
+    <string name="voice_model_wifi">Google Play odottaa Wi-Fi-yhteyttä. Voit odottaa tai sallia latauksen mobiilidatalla.</string>
+    <string name="voice_model_use_mobile">Käytä mobiilidataa</string>
+    <string name="voice_model_confirm">Google Play tarvitsee vahvistuksesi tähän lataukseen.</string>
+    <string name="voice_model_ready_title">Puhe tekstiksi on valmis</string>
+    <string name="voice_model_failed_title">Puhe tekstiksi -toimintoa ei ladattu</string>
+    <string name="voice_model_error_offline">Olet offline-tilassa. Muodosta internetyhteys ja yritä uudelleen.</string>
+    <string name="voice_model_error_space">Vapaata tilaa ei ole tarpeeksi. Vapauta noin 200 Mt ja yritä uudelleen.</string>
+    <string name="voice_model_error_not_play">Tätä InboxIQ-versiota ei asennettu Google Playsta, joten puhemallia ei voi ladata. Puhe tekstiksi vaatii Google Play -version.</string>
+    <string name="voice_model_error_other">Lataus ei valmistunut. Tarkista yhteytesi ja yritä uudelleen.</string>
+</resources>

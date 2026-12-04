@@ -33,7 +33,7 @@
     <string name="proof_step_2">Open in de Android-instellingen de lijst met datagebruik. InboxIQ zou geen gebruikte data moeten tonen.</string>
     <string name="proof_step_3">De code is openbaar op github.com/tsushanth/InboxIQ. Het app-manifest bevat geen INTERNET-vermelding.</string>
     <string name="proof_step_4">Met een computer en USB-foutopsporing: adb shell dumpsys package com.inboxiq.app | grep INTERNET geeft niets weer.</string>
-    <string name="proof_exception">Eén optionele uitzondering: als je in Instellingen het grotere sorteermodel kiest, downloadt Google Play dat. InboxIQ zelf maakt nog steeds geen verbinding.</string>
+    <string name="proof_exception">Optionele uitzonderingen: als je in Instellingen het grotere sorteermodel kiest, of het model voor spraak-naar-tekst downloadt, downloadt Google Play het. InboxIQ zelf opent nog steeds geen verbinding.</string>
     <string name="intro_next_hint">Daarna toont Android een eigen bevestigingsscherm. Er verandert niets totdat je daar bevestigt.</string>
     <string name="intro_cta_choose">InboxIQ kiezen als standaard sms-app</string>
     <string name="intro_cta_declined">Android heeft je standaard sms-app niet gewijzigd, dus er is niets veranderd. Je kunt het opnieuw proberen wanneer je wilt.</string>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Pobrać zamianę mowy na tekst?</string>
+    <string name="voice_model_offer_body">Zamiana mowy na tekst wymaga jednorazowego pobrania około 75 MB z Google Play. Działa tylko po angielsku. Twoje nagranie zostaje na tym telefonie.</string>
+    <string name="voice_model_download">Pobierz</string>
+    <string name="voice_model_progress_title">Pobieranie zamiany mowy na tekst</string>
+    <string name="voice_model_waiting_play">Oczekiwanie na Google Play</string>
+    <string name="voice_model_progress">%1$d%% z %2$s</string>
+    <string name="voice_model_stalled">To trwa dłużej niż zwykle. Sprawdź, czy masz połączenie z internetem.</string>
+    <string name="voice_model_cancel">Anuluj pobieranie</string>
+    <string name="voice_model_hide">Ukryj</string>
+    <string name="voice_model_wifi">Google Play czeka na Wi-Fi. Możesz poczekać albo zezwolić na pobieranie przez dane komórkowe.</string>
+    <string name="voice_model_use_mobile">Użyj danych komórkowych</string>
+    <string name="voice_model_confirm">Google Play wymaga potwierdzenia tego pobierania.</string>
+    <string name="voice_model_ready_title">Zamiana mowy na tekst jest gotowa</string>
+    <string name="voice_model_failed_title">Nie pobrano zamiany mowy na tekst</string>
+    <string name="voice_model_error_offline">Jesteś offline. Połącz się z internetem i spróbuj ponownie.</string>
+    <string name="voice_model_error_space">Za mało wolnego miejsca. Zwolnij około 200 MB i spróbuj ponownie.</string>
+    <string name="voice_model_error_not_play">Ta kopia InboxIQ nie została zainstalowana z Google Play, więc nie można pobrać modelu mowy. Zamiana mowy na tekst wymaga wersji z Google Play.</string>
+    <string name="voice_model_error_other">Pobieranie nie zostało ukończone. Sprawdź połączenie i spróbuj ponownie.</string>
+</resources>

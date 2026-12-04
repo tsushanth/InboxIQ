@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">Unduh suara ke teks?</string>
+    <string name="voice_model_offer_body">Suara ke teks memerlukan satu kali unduhan sekitar 75 MB dari Google Play. Fitur ini hanya berfungsi dalam bahasa Inggris. Audio Anda tetap di ponsel ini.</string>
+    <string name="voice_model_download">Unduh</string>
+    <string name="voice_model_progress_title">Mengunduh suara ke teks</string>
+    <string name="voice_model_waiting_play">Menunggu Google Play</string>
+    <string name="voice_model_progress">%1$d%% dari %2$s</string>
+    <string name="voice_model_stalled">Ini lebih lama dari biasanya. Pastikan Anda online.</string>
+    <string name="voice_model_cancel">Batalkan unduhan</string>
+    <string name="voice_model_hide">Sembunyikan</string>
+    <string name="voice_model_wifi">Google Play menunggu Wi-Fi. Anda bisa menunggu, atau mengizinkan unduhan lewat data seluler.</string>
+    <string name="voice_model_use_mobile">Gunakan data seluler</string>
+    <string name="voice_model_confirm">Google Play memerlukan konfirmasi Anda untuk unduhan ini.</string>
+    <string name="voice_model_ready_title">Suara ke teks sudah siap</string>
+    <string name="voice_model_failed_title">Suara ke teks tidak terunduh</string>
+    <string name="voice_model_error_offline">Anda sedang offline. Sambungkan ke internet lalu coba lagi.</string>
+    <string name="voice_model_error_space">Ruang kosong tidak cukup. Kosongkan sekitar 200 MB lalu coba lagi.</string>
+    <string name="voice_model_error_not_play">Salinan InboxIQ ini tidak diinstal dari Google Play, sehingga model suara tidak bisa diunduh. Suara ke teks memerlukan versi Google Play.</string>
+    <string name="voice_model_error_other">Unduhan tidak selesai. Periksa koneksi Anda lalu coba lagi.</string>
+</resources>

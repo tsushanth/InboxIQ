@@ -83,8 +83,13 @@ Settings; release builds follow `-PautoResponder`. If another build of InboxIQ i
     adb: `adb shell dumpsys package com.inboxiq.app | grep -E "permission|INTERNET"` must not list INTERNET for the core
     build, and must list RECEIVE_SMS, SEND_SMS, READ_SMS, RECEIVE_MMS, RECEIVE_WAP_PUSH, READ_CONTACTS, POST_NOTIFICATIONS, RECORD_AUDIO and
     the two library permissions FOREGROUND_SERVICE and FOREGROUND_SERVICE_DATA_SYNC (and nothing else sensitive).
-21. **Microphone.** Hold the voice-memo button in a thread. *Expect:* the microphone prompt only now, a transcript appears,
-    airplane mode does not matter.
+21. **Voice-to-text (Play internal-testing install only for a fresh phone).** On a phone that never used voice-to-text,
+    tap the microphone in a thread. *Expect:* a dialog offering a one-time download of about 75 MB, no microphone prompt yet.
+    Turn on airplane mode and choose Download: *expect* "You are offline". Turn it off, Try again: progress, then "Voice-to-text
+    is ready". Start it again on another phone (or after clearing storage) and use Cancel download: the offer returns.
+    Hold the microphone: *expect* the microphone prompt only now, then a transcript; airplane mode no longer matters.
+    On a phone updated from 0.6.2 or earlier that had already used voice-to-text: *expect* no dialog and no download.
+    A sideloaded build must say it was not installed from Google Play, and must not crash.
 
 ## D. Low-memory phone
 

@@ -33,7 +33,7 @@
     <string name="proof_step_2">У налаштуваннях Android відкрийте список використання даних. Для InboxIQ має бути вказано, що дані не використовувалися.</string>
     <string name="proof_step_3">Код відкритий: github.com/tsushanth/InboxIQ. У маніфесті застосунку немає запису INTERNET.</string>
     <string name="proof_step_4">За допомогою комп’ютера та налагодження через USB: adb shell dumpsys package com.inboxiq.app | grep INTERNET нічого не виводить.</string>
-    <string name="proof_exception">Один необов’язковий виняток: якщо ви виберете більшу модель сортування в налаштуваннях, її завантажить Google Play. Сам InboxIQ як і раніше не відкриває жодних з’єднань.</string>
+    <string name="proof_exception">Необов’язкові винятки: якщо ви виберете в налаштуваннях більшу модель сортування або завантажите модель голосового вводу, її завантажить Google Play. Сам InboxIQ, як і раніше, не відкриває жодних з’єднань.</string>
     <string name="intro_next_hint">Далі Android покаже власний екран підтвердження. Нічого не зміниться, доки ви не підтвердите там.</string>
     <string name="intro_cta_choose">Вибрати InboxIQ застосунком для SMS за умовчанням</string>
     <string name="intro_cta_declined">Android не змінив ваш застосунок для SMS за умовчанням, тож нічого не змінилося. Ви можете спробувати ще раз, коли захочете.</string>

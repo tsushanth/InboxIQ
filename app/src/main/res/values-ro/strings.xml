@@ -33,7 +33,7 @@
     <string name="proof_step_2">În Setările Android, deschide lista de utilizare a datelor. InboxIQ ar trebui să nu arate nicio dată folosită.</string>
     <string name="proof_step_3">Codul este public la github.com/tsushanth/InboxIQ. Manifestul aplicației nu are nicio intrare INTERNET.</string>
     <string name="proof_step_4">Cu un computer și depanare USB: adb shell dumpsys package com.inboxiq.app | grep INTERNET nu afișează nimic.</string>
-    <string name="proof_exception">O singură excepție opțională: dacă alegi modelul de sortare mai mare în Setări, Google Play îl descarcă. InboxIQ în sine tot nu deschide nicio conexiune.</string>
+    <string name="proof_exception">Excepții opționale: dacă alegeți în Setări modelul de sortare mai mare sau descărcați modelul voce în text, Google Play îl descarcă. InboxIQ în sine nu deschide nicio conexiune.</string>
     <string name="intro_next_hint">În continuare, Android afișează propriul ecran de confirmare. Nu se schimbă nimic până nu confirmi acolo.</string>
     <string name="intro_cta_choose">Alege InboxIQ ca aplicație SMS implicită</string>
     <string name="intro_cta_declined">Android nu ți-a schimbat aplicația SMS implicită, deci nu s-a schimbat nimic. Poți încerca din nou oricând dorești.</string>

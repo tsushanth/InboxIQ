@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">वॉइस-टू-टेक्स्ट डाउनलोड करें?</string>
+    <string name="voice_model_offer_body">वॉइस-टू-टेक्स्ट के लिए Google Play से लगभग 75 MB का एक बार का डाउनलोड चाहिए। यह केवल अंग्रेज़ी में काम करता है। आपकी आवाज़ इसी फ़ोन पर रहती है।</string>
+    <string name="voice_model_download">डाउनलोड करें</string>
+    <string name="voice_model_progress_title">वॉइस-टू-टेक्स्ट डाउनलोड हो रहा है</string>
+    <string name="voice_model_waiting_play">Google Play की प्रतीक्षा है</string>
+    <string name="voice_model_progress">%2$s में से %1$d%%</string>
+    <string name="voice_model_stalled">इसमें सामान्य से अधिक समय लग रहा है। जाँचें कि आप ऑनलाइन हैं।</string>
+    <string name="voice_model_cancel">डाउनलोड रद्द करें</string>
+    <string name="voice_model_hide">छिपाएँ</string>
+    <string name="voice_model_wifi">Google Play वाई-फ़ाई की प्रतीक्षा कर रहा है। आप प्रतीक्षा कर सकते हैं या मोबाइल डेटा पर डाउनलोड की अनुमति दे सकते हैं।</string>
+    <string name="voice_model_use_mobile">मोबाइल डेटा इस्तेमाल करें</string>
+    <string name="voice_model_confirm">Google Play को इस डाउनलोड के लिए आपकी पुष्टि चाहिए।</string>
+    <string name="voice_model_ready_title">वॉइस-टू-टेक्स्ट तैयार है</string>
+    <string name="voice_model_failed_title">वॉइस-टू-टेक्स्ट डाउनलोड नहीं हुआ</string>
+    <string name="voice_model_error_offline">आप ऑफ़लाइन हैं। इंटरनेट से कनेक्ट करें और फिर कोशिश करें।</string>
+    <string name="voice_model_error_space">पर्याप्त खाली जगह नहीं है। लगभग 200 MB जगह खाली करें और फिर कोशिश करें।</string>
+    <string name="voice_model_error_not_play">InboxIQ की यह कॉपी Google Play से इंस्टॉल नहीं की गई थी, इसलिए स्पीच मॉडल डाउनलोड नहीं हो सकता। वॉइस-टू-टेक्स्ट के लिए Google Play वाला वर्शन चाहिए।</string>
+    <string name="voice_model_error_other">डाउनलोड पूरा नहीं हुआ। अपना कनेक्शन जाँचें और फिर कोशिश करें।</string>
+</resources>

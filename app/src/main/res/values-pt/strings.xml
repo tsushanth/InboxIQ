@@ -33,7 +33,7 @@
     <string name="proof_step_2">Nas configurações do Android, abra a lista de uso de dados. O InboxIQ não deve mostrar nenhum dado usado.</string>
     <string name="proof_step_3">O código é público em github.com/tsushanth/InboxIQ. O manifesto do app não tem nenhuma entrada INTERNET.</string>
     <string name="proof_step_4">Com um computador e a depuração USB: adb shell dumpsys package com.inboxiq.app | grep INTERNET não imprime nada.</string>
-    <string name="proof_exception">Uma exceção opcional: se você escolher o modelo de classificação maior nas Configurações, o Google Play faz o download dele. O próprio InboxIQ continua sem abrir nenhuma conexão.</string>
+    <string name="proof_exception">Exceções opcionais: se escolher o modelo de ordenação maior nas Definições, ou transferir o modelo de voz para texto, é o Google Play que o transfere. O InboxIQ continua sem abrir qualquer ligação.</string>
     <string name="intro_next_hint">Em seguida, o Android mostra a própria tela de confirmação. Nada muda até você confirmar lá.</string>
     <string name="intro_cta_choose">Escolher o InboxIQ como app de SMS padrão</string>
     <string name="intro_cta_declined">O Android não trocou o seu app de SMS padrão, então nada mudou. Você pode tentar de novo quando quiser.</string>

@@ -33,7 +33,7 @@
     <string name="proof_step_2">Androidの設定でデータ使用量の一覧を開きます。InboxIQのデータ使用量は0と表示されるはずです。</string>
     <string name="proof_step_3">コードは github.com/tsushanth/InboxIQ で公開されています。アプリのマニフェストにINTERNETの記載はありません。</string>
     <string name="proof_step_4">パソコンとUSBデバッグを使う場合：adb shell dumpsys package com.inboxiq.app | grep INTERNET を実行しても何も表示されません。</string>
-    <string name="proof_exception">唯一の任意の例外：設定でより大きな仕分けモデルを選ぶと、Google Playがそれをダウンロードします。InboxIQ自体は引き続き接続を一切開きません。</string>
+    <string name="proof_exception">任意の例外：設定でより大きな仕分けモデルを選ぶか、音声入力モデルをダウンロードすると、Google Playがダウンロードします。InboxIQ自体は引き続き接続を一切開きません。</string>
     <string name="intro_next_hint">次に、Android独自の確認画面が表示されます。そこで確定するまでは何も変わりません。</string>
     <string name="intro_cta_choose">InboxIQをデフォルトのSMSアプリにする</string>
     <string name="intro_cta_declined">AndroidはデフォルトのSMSアプリを切り替えなかったため、何も変わっていません。いつでももう一度お試しいただけます。</string>

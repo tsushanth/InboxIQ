@@ -1,0 +1,1 @@
+A much smaller download. Voice-to-text now gets its speech model from Google Play the first time you use it (about 75 MB, English only). If you used voice-to-text before, there is nothing new to download.

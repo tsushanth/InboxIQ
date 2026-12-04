@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_model_offer_title">تنزيل تحويل الصوت إلى نص؟</string>
+    <string name="voice_model_offer_body">يحتاج تحويل الصوت إلى نص إلى تنزيل لمرة واحدة بحجم 75 ميغابايت تقريبًا من Google Play. يعمل باللغة الإنجليزية فقط. يبقى صوتك على هذا الهاتف.</string>
+    <string name="voice_model_download">تنزيل</string>
+    <string name="voice_model_progress_title">جارٍ تنزيل تحويل الصوت إلى نص</string>
+    <string name="voice_model_waiting_play">بانتظار Google Play</string>
+    <string name="voice_model_progress">%1$d%% من %2$s</string>
+    <string name="voice_model_stalled">يستغرق هذا وقتًا أطول من المعتاد. تأكد من أنك متصل بالإنترنت.</string>
+    <string name="voice_model_cancel">إلغاء التنزيل</string>
+    <string name="voice_model_hide">إخفاء</string>
+    <string name="voice_model_wifi">ينتظر Google Play شبكة Wi-Fi. يمكنك الانتظار أو السماح بالتنزيل عبر بيانات الجوال.</string>
+    <string name="voice_model_use_mobile">استخدام بيانات الجوال</string>
+    <string name="voice_model_confirm">يحتاج Google Play إلى تأكيدك لهذا التنزيل.</string>
+    <string name="voice_model_ready_title">تحويل الصوت إلى نص جاهز</string>
+    <string name="voice_model_failed_title">لم يتم تنزيل تحويل الصوت إلى نص</string>
+    <string name="voice_model_error_offline">أنت غير متصل. اتصل بالإنترنت وحاول مرة أخرى.</string>
+    <string name="voice_model_error_space">لا توجد مساحة خالية كافية. وفّر 200 ميغابايت تقريبًا وحاول مرة أخرى.</string>
+    <string name="voice_model_error_not_play">لم يتم تثبيت هذه النسخة من InboxIQ من Google Play، لذلك لا يمكن تنزيل نموذج الكلام. يتطلب تحويل الصوت إلى نص نسخة Google Play.</string>
+    <string name="voice_model_error_other">لم يكتمل التنزيل. تحقق من اتصالك وحاول مرة أخرى.</string>
+</resources>

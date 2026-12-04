@@ -33,7 +33,7 @@
     <string name="proof_step_2">ในการตั้งค่า Android ให้เปิดรายการการใช้อินเทอร์เน็ต InboxIQ ควรแสดงว่าไม่ได้ใช้ข้อมูลเลย</string>
     <string name="proof_step_3">โค้ดเปิดเผยต่อสาธารณะที่ github.com/tsushanth/InboxIQ ไฟล์ manifest ของแอปไม่มีรายการ INTERNET</string>
     <string name="proof_step_4">เมื่อใช้คอมพิวเตอร์และการแก้ไขข้อบกพร่องผ่าน USB: คำสั่ง adb shell dumpsys package com.inboxiq.app | grep INTERNET จะไม่แสดงผลอะไรเลย</string>
-    <string name="proof_exception">ข้อยกเว้นที่เป็นทางเลือกอย่างหนึ่ง: หากคุณเลือกโมเดลจัดเรียงที่ใหญ่กว่าในการตั้งค่า Google Play จะเป็นผู้ดาวน์โหลดโมเดลนั้น ตัว InboxIQ เองยังคงไม่เปิดการเชื่อมต่อใด ๆ</string>
+    <string name="proof_exception">ข้อยกเว้นที่เป็นทางเลือก: หากคุณเลือกโมเดลจัดเรียงที่ใหญ่กว่าในการตั้งค่า หรือดาวน์โหลดโมเดลแปลงเสียงเป็นข้อความ Google Play จะเป็นผู้ดาวน์โหลด ตัว InboxIQ เองยังคงไม่เปิดการเชื่อมต่อใด ๆ</string>
     <string name="intro_next_hint">จากนั้น Android จะแสดงหน้าจอยืนยันของตัวเอง จะไม่มีอะไรเปลี่ยนจนกว่าคุณจะยืนยันที่นั่น</string>
     <string name="intro_cta_choose">เลือก InboxIQ เป็นแอป SMS เริ่มต้น</string>
     <string name="intro_cta_declined">Android ไม่ได้เปลี่ยนแอป SMS เริ่มต้นของคุณ จึงไม่มีอะไรเปลี่ยนแปลง คุณลองอีกครั้งได้ทุกเมื่อ</string>
