@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Kārtošana notiek šajā tālrunī. InboxIQ nav kontu, reklāmu vai analītikas, un tam nav piekļuves internetam: jūsu ziņojumi nevar atstāt tālruni.</string>
+</resources>

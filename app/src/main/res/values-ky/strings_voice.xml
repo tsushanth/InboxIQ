@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Үндү текстке айландыруу жүктөлсүнбү?</string>
+    <string name="voice_model_offer_body">Үндү текстке айландыруу үчүн Google Play\'ден болжол менен 75 MB бир жолу жүктөө керек. Ал англис тилинде гана иштейт. Аудиоңуз ушул телефондо кала берет.</string>
+    <string name="voice_model_download">Жүктөө</string>
+    <string name="voice_model_progress_title">Үндү текстке айландыруу жүктөлүүдө</string>
+    <string name="voice_model_waiting_play">Google Play күтүлүүдө</string>
+    <string name="voice_model_progress">%2$s ичинен %1$d%%</string>
+    <string name="voice_model_stalled">Бул адаттагыдан узакка созулууда. Интернетке туташканыңызды текшериңиз.</string>
+    <string name="voice_model_cancel">Жүктөөнү токтотуу</string>
+    <string name="voice_model_hide">Жашыруу</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi\'ды күтүп жатат. Күтсөңүз болот же жүктөөгө мобилдик маалыматты колдонууга уруксат бере аласыз.</string>
+    <string name="voice_model_use_mobile">Мобилдик маалыматты колдонуу</string>
+    <string name="voice_model_confirm">Google Play бул жүктөөнү ырастооңузду талап кылат.</string>
+    <string name="voice_model_ready_title">Үндү текстке айландыруу даяр</string>
+    <string name="voice_model_failed_title">Үндү текстке айландыруу жүктөлгөн жок</string>
+    <string name="voice_model_error_offline">Сиз офлайнсыз. Интернетке туташып, кайра аракет кылыңыз.</string>
+    <string name="voice_model_error_space">Бош орун жетишсиз. Болжол менен 200 MB бошотуп, кайра аракет кылыңыз.</string>
+    <string name="voice_model_error_not_play">InboxIQ\'тин бул нускасы Google Play\'ден орнотулган эмес, ошондуктан кеп моделин жүктөө мүмкүн эмес. Үндү текстке айландыруу үчүн Google Play нускасы керек.</string>
+    <string name="voice_model_error_other">Жүктөө аякталган жок. Туташууңузду текшерип, кайра аракет кылыңыз.</string>
+</resources>

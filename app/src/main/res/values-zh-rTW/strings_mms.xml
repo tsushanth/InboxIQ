@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">圖片尚未下載。點一下即可重試。</string>
+    <string name="mms_picture_unavailable">無法載入這張圖片。請請對方再傳送一次。</string>
+    <string name="mms_retry_action">重試下載</string>
+    <string name="mms_retry_started">正在嘗試重新下載圖片</string>
+</resources>

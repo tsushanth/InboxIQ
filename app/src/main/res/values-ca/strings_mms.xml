@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">La imatge encara no s\'ha baixat. Toca per tornar-ho a provar.</string>
+    <string name="mms_picture_unavailable">No s\'ha pogut carregar aquesta imatge. Demana al remitent que la torni a enviar.</string>
+    <string name="mms_retry_action">Torna a provar la baixada</string>
+    <string name="mms_retry_started">S\'està provant de baixar la imatge de nou</string>
+</resources>

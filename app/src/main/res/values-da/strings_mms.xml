@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Billedet er ikke hentet endnu. Tryk for at prøve igen.</string>
+    <string name="mms_picture_unavailable">Billedet kunne ikke indlæses. Bed afsenderen sende det igen.</string>
+    <string name="mms_retry_action">Prøv at hente igen</string>
+    <string name="mms_retry_started">Prøver at hente billedet igen</string>
+</resources>

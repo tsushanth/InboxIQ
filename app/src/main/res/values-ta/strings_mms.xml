@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">படம் இன்னும் பதிவிறக்கப்படவில்லை. மீண்டும் முயல தட்டவும்.</string>
+    <string name="mms_picture_unavailable">இந்தப் படத்தை ஏற்ற முடியவில்லை. அனுப்புநரை மீண்டும் அனுப்பச் சொல்லுங்கள்.</string>
+    <string name="mms_retry_action">பதிவிறக்கத்தை மீண்டும் முயலவும்</string>
+    <string name="mms_retry_started">படத்தை மீண்டும் பதிவிறக்க முயல்கிறது</string>
+</resources>

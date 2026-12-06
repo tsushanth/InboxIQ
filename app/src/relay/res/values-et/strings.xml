@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Sortimine toimub selles telefonis. InboxIQ-l pole kontosid, reklaame ega analüütikat. Miski ei lahku telefonist, kui sa allpool ei lülita sisse valikut Ühenda Claude\'iga, ja siis ainult siis, kui InboxIQ on avatud.</string>
+    <string name="intro_relay_exception">Ühenda Claude\'iga seadetes on välja lülitatud, kuni sa selle sisse lülitad. See on ainus funktsioon, mis saadab sõnumite sisu telefonist välja, ja alles pärast seadistamist. See töötab ainult siis, kui InboxIQ on sinu ekraanil avatud.</string>
+    <string name="relay_section_blurb">Valikuline. Kui InboxIQ on sinu ekraanil avatud, saab Claude (claude.ai või Claude Desktop, sisse logitud sinu kontole) lugeda sinu tekstsõnumeid ja koostada vastuste mustandeid. Rakenduse sulgemine lõpetab juurdepääsu. Välja lülitatud, kuni sa selle sisse lülitad.</string>
+    <string name="relay_consent_title">Kas jagada oma sõnumeid Claude\'iga, kui InboxIQ on avatud?</string>
+    <string name="relay_consent_body">Kui lülitad selle sisse:\n\n- Claude pääseb sinu sõnumitele ligi ainult siis, kui InboxIQ on sinu ekraanil avatud. Kui sulged rakenduse, vahetad teise rakenduse peale või lülitad ekraani välja, katkeb ühendus mõne sekundi jooksul ja taustal ei tööta midagi. Ühendus ei taastu enne, kui avad InboxIQ uuesti.\n- Ühenduse ajal ja ainult siis, kui sa Claude\'ilt küsid, saab ta loetleda sinu vestlusi, otsida sinu sõnumeid ja lugeda terveid vestlusi. Ta näeb sõnumite teksti, saatjate telefoninumbreid, kontaktide nimesid ja ajatempleid nende sõnumite kohta, mida ta küsib, sealhulgas pankade ja muude teenuste sõnumeid. Ühekordsed paroolid on peidetud.\n- Need andmed lähevad sellest telefonist InboxIQ vahendusteenusesse (mcp.kreativekoala.llc, mida haldab InboxIQ avaldaja Fly.io-s) ja sealt edasi Claude\'ile sinu enda Claude\'i konto konnektori kaudu, mis töötleb neid selle konto tingimuste ja privaatsusseadete alusel. Vahendusteenus edastab sõnumid ega salvesta neid. Sinu telefoninumbrit salvestatakse, et vahendusteenus leiaks selle telefoni. Numbri kinnitamiseks helistab vahendusteenus sellele automaatse häälkõnega, mis loeb ette 6-kohalise koodi, ja selle sisestad sa InboxIQ-sse.\n- Claude saab koostada ainult sõnumite mustandeid. Midagi ei saadeta enne, kui avad InboxIQ ja puudutad iga mustandi juures nuppu Saada.\n- Selle väljalülitamine katkestab ühenduse kohe, kustutab selle telefoni vahendusvõtme ning palub vahendusteenusel see ja sinu Claude\'i konnektori juurdepääs tühistada. Konnektori eemaldamiseks kustuta InboxIQ Claude\'i menüüs Settings, Connectors.\n\nInboxIQ sinu postkasti sortimine jääb nii või naa sellesse telefoni.</string>
+    <string name="relay_consent_accept">Jaga minu sõnumeid</string>
+    <string name="relay_consent_decline">Mitte praegu</string>
+    <string name="relay_status_off">Olek: väljas</string>
+    <string name="relay_status_connecting">Olek: ühendan</string>
+    <string name="relay_status_connected">Olek: ühendatud. Claude pääseb sinu sõnumitele ligi, kuni see ekraan on avatud.</string>
+    <string name="relay_status_offline">Olek: ühenduseta. Vahendusteenusega ei saa ühendust, proovin uuesti, kuni InboxIQ on avatud.</string>
+    <string name="relay_status_paused">Olek: peatatud (rakendus suletud). Ühenduse taastamiseks ava InboxIQ uuesti.</string>
+    <string name="relay_status_reconnect_needed">Vaja on uuesti ühendada. Vahendusteenus ei võta selle telefoni võtit enam vastu, seega kinnita see telefon uuesti.</string>
+    <string name="relay_reconnect_action">Ühenda uuesti</string>
+    <string name="relay_status_replaced">Vaja on uuesti ühendada. Teine InboxIQ install võttis selle numbri üle või ühendus katkestati mujal. Kinnita koodiga, et seda selles telefonis uuesti kasutada.</string>
+    <string name="relay_verify_action">Kinnita koodiga</string>
+    <string name="relay_code_label">6-kohaline kood kõnest</string>
+    <string name="relay_code_confirm">Kinnita</string>
+    <string name="relay_code_resend">Helista uuesti</string>
+    <string name="relay_code_resend_wait">Helista uuesti %1$d s pärast</string>
+    <string name="relay_code_cancel">Tühista</string>
+    <string name="relay_try_again_in">Võid uuesti proovida %1$s pärast.</string>
+    <string name="relay_notice_enter_phone">Sisesta kõigepealt oma telefoninumber.</string>
+    <string name="relay_notice_code_sent">Helistame praegu sellele numbrile. Sisesta kuuldud 6-kohaline kood.</string>
+    <string name="relay_notice_wrong_code">See kood ei ole õige. Kontrolli numbreid ja proovi uuesti.</string>
+    <string name="relay_notice_code_expired">See kood aegus. Telli uus kõne.</string>
+    <string name="relay_notice_six_digits">Sisesta kõik 6 numbrit.</string>
+    <string name="relay_notice_locked">Selle numbri jaoks sisestati liiga palju valesid koode. See on lukus kuni tunni. Proovi hiljem uuesti.</string>
+    <string name="relay_notice_locked_after">Selle numbri jaoks sisestati liiga palju valesid koode. Proovi uuesti %1$s pärast.</string>
+    <string name="relay_notice_rate_limited">Selle numbri jaoks tehti liiga palju kinnituskõnesid. Proovi hiljem uuesti.</string>
+    <string name="relay_notice_rate_limited_after">Selle numbri jaoks tehti liiga palju kinnituskõnesid. Proovi uuesti %1$s pärast.</string>
+    <string name="relay_notice_invalid_phone">See ei tundu olevat kehtiv telefoninumber. Kasuta rahvusvahelist vormingut, näiteks +14155551234.</string>
+    <string name="relay_notice_destination">Kinnituskõned sellele numbrile ei ole toetatud.</string>
+    <string name="relay_notice_delivery_failed">Kinnituskõnet ei õnnestunud teha. Proovi mõne minuti pärast uuesti.</string>
+    <string name="relay_notice_network">Ühendamine ebaõnnestus. Kontrolli ühendust ja proovi uuesti.</string>
+    <string name="relay_notice_conflict">See number on seotud teise InboxIQ installiga. Kinnita koodiga, et see üle võtta.</string>
+    <string name="relay_notice_disconnected_unreachable">Selles telefonis ühendus katkestatud; serveriga ei saanud ühendust, juurdepääs lõpeb, kui luba aegub.</string>
+    <string name="relay_notice_disconnected_no_revoke">Selles telefonis ühendus katkestatud. See vahendusteenuse versioon ei saa juurdepääsu kaugtühistada, seega vana võti jääb serveris kehtima, kuid see telefon on selle kustutanud.</string>
+    <string name="relay_foreground_only_note">Töötab ainult siis, kui InboxIQ on sinu ekraanil avatud. Rakenduse sulgemine, teise rakenduse peale vahetamine või ekraani väljalülitamine lõpetab juurdepääsu mõne sekundi jooksul.</string>
+</resources>

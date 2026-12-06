@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Slika još nije preuzeta. Dodirnite za ponovni pokušaj.</string>
+    <string name="mms_picture_unavailable">Ova se slika nije mogla učitati. Zamolite pošiljatelja da je pošalje ponovno.</string>
+    <string name="mms_retry_action">Ponovi preuzimanje</string>
+    <string name="mms_retry_started">Ponovno pokušavam preuzeti sliku</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">ചിത്രം ഇതുവരെ ഡൗൺലോഡ് ആയിട്ടില്ല. വീണ്ടും ശ്രമിക്കാൻ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="mms_picture_unavailable">ഈ ചിത്രം ലോഡ് ചെയ്യാനായില്ല. ഇത് വീണ്ടും അയയ്ക്കാൻ അയച്ചയാളോട് ആവശ്യപ്പെടുക.</string>
+    <string name="mms_retry_action">ഡൗൺലോഡ് വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="mms_retry_started">ചിത്രം വീണ്ടും ഡൗൺലോഡ് ചെയ്യാൻ ശ്രമിക്കുന്നു</string>
+</resources>

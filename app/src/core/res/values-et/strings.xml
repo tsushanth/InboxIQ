@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Sortimine toimub selles telefonis. InboxIQ-l pole kontosid, reklaame ega analüütikat ning sellel puudub internetiühendus: teie sõnumid ei saa telefonist lahkuda.</string>
+</resources>

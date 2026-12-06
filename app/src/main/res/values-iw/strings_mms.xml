@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">התמונה עדיין לא הורדה. הקש כדי לנסות שוב.</string>
+    <string name="mms_picture_unavailable">לא ניתן לטעון את התמונה הזו. בקש מהשולח לשלוח אותה שוב.</string>
+    <string name="mms_retry_action">ניסיון הורדה חוזר</string>
+    <string name="mms_retry_started">מנסה להוריד את התמונה שוב</string>
+</resources>

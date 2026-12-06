@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Дуу-текст татах уу?</string>
+    <string name="voice_model_offer_body">Дуу-текст нь Google Play-ээс ойролцоогоор 75 MB нэг удаа татахыг шаардана. Зөвхөн англи хэлээр ажиллана. Таны аудио энэ утсан дээрээ л үлдэнэ.</string>
+    <string name="voice_model_download">Татах</string>
+    <string name="voice_model_progress_title">Дуу-текстийг татаж байна</string>
+    <string name="voice_model_waiting_play">Google Play-г хүлээж байна</string>
+    <string name="voice_model_progress">%2$s-ийн %1$d%%</string>
+    <string name="voice_model_stalled">Энэ ердийнхөөс удаж байна. Онлайн эсэхээ шалгана уу.</string>
+    <string name="voice_model_cancel">Татахыг цуцлах</string>
+    <string name="voice_model_hide">Нуух</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi-г хүлээж байна. Хүлээж болно, эсвэл гар утасны дата ашиглан татахыг зөвшөөрч болно.</string>
+    <string name="voice_model_use_mobile">Гар утасны дата ашиглах</string>
+    <string name="voice_model_confirm">Google Play энэ таталтыг баталгаажуулахыг танаас хүсч байна.</string>
+    <string name="voice_model_ready_title">Дуу-текст бэлэн боллоо</string>
+    <string name="voice_model_failed_title">Дуу-текст татагдсангүй</string>
+    <string name="voice_model_error_offline">Та офлайн байна. Интернэтэд холбогдоод дахин оролдоно уу.</string>
+    <string name="voice_model_error_space">Хангалттай сул зай алга. Ойролцоогоор 200 MB чөлөөлөөд дахин оролдоно уу.</string>
+    <string name="voice_model_error_not_play">InboxIQ-ийн энэ хуулбар Google Play-ээс суугаагүй тул яриа таних загварыг татах боломжгүй. Дуу-текст нь Google Play-ийн хувилбарыг шаарддаг.</string>
+    <string name="voice_model_error_other">Таталт дуусаагүй. Холболтоо шалгаад дахин оролдоно уу.</string>
+</resources>

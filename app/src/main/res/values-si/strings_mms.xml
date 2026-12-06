@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">පින්තූරය තවම බාගත වී නැත. නැවත උත්සාහ කිරීමට තට්ටු කරන්න.</string>
+    <string name="mms_picture_unavailable">මේ පින්තූරය පූරණය කළ නොහැකි විය. එය නැවත එවන ලෙස යවන්නාගෙන් ඉල්ලන්න.</string>
+    <string name="mms_retry_action">බාගැනීම නැවත උත්සාහ කරන්න</string>
+    <string name="mms_retry_started">පින්තූරය නැවත බාගැනීමට උත්සාහ කරමින්</string>
+</resources>

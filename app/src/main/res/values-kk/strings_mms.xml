@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Сурет әлі жүктелмеген. Қайталау үшін түртіңіз.</string>
+    <string name="mms_picture_unavailable">Бұл суретті жүктеу мүмкін болмады. Ж³берушіден оны қайта жіберуін сұраңыз.</string>
+    <string name="mms_retry_action">Жүктеуді қайталау</string>
+    <string name="mms_retry_started">Суретті қайта жүктеуге тырысуда</string>
+</resources>

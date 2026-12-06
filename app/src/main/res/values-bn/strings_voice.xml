@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">ভয়েস-টু-টেক্সট ডাউনলোড করবেন?</string>
+    <string name="voice_model_offer_body">ভয়েস-টু-টেক্সটের জন্য Google Play থেকে একবার প্রায় 75 MB ডাউনলোড করতে হয়। এটি শুধু ইংরেজিতে কাজ করে। আপনার অডিও এই ফোনেই থাকে।</string>
+    <string name="voice_model_download">ডাউনলোড</string>
+    <string name="voice_model_progress_title">ভয়েস-টু-টেক্সট ডাউনলোড হচ্ছে</string>
+    <string name="voice_model_waiting_play">Google Play-এর জন্য অপেক্ষা করা হচ্ছে</string>
+    <string name="voice_model_progress">%2$s-এর %1$d%%</string>
+    <string name="voice_model_stalled">স্বাভাবিকের চেয়ে বেশি সময় লাগছে। আপনি অনলাইনে আছেন কি না দেখুন।</string>
+    <string name="voice_model_cancel">ডাউনলোড বাতিল করুন</string>
+    <string name="voice_model_hide">লুকান</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi-এর জন্য অপেক্ষা করছে। আপনি অপেক্ষা করতে পারেন, অথবা মোবাইল ডেটায় ডাউনলোডের অনুমতি দিন।</string>
+    <string name="voice_model_use_mobile">মোবাইল ডেটা ব্যবহার করুন</string>
+    <string name="voice_model_confirm">Google Play-এর জন্য এই ডাউনলোড আপনাকে নিশ্চিত করতে হবে।</string>
+    <string name="voice_model_ready_title">ভয়েস-টু-টেক্সট প্রস্তুত</string>
+    <string name="voice_model_failed_title">ভয়েস-টু-টেক্সট ডাউনলোড হয়নি</string>
+    <string name="voice_model_error_offline">আপনি অফলাইনে আছেন। ইন্টারনেটে সংযুক্ত হয়ে আবার চেষ্টা করুন।</string>
+    <string name="voice_model_error_space">যথেষ্ট খালি জায়গা নেই। প্রায় 200 MB খালি করে আবার চেষ্টা করুন।</string>
+    <string name="voice_model_error_not_play">InboxIQ-এর এই কপি Google Play থেকে ইনস্টল করা হয়নি, তাই স্পিচ মডেল ডাউনলোড করা যাচ্ছে না। ভয়েস-টু-টেক্সটের জন্য Google Play সংস্করণ দরকার।</string>
+    <string name="voice_model_error_other">ডাউনলোড সম্পূর্ণ হয়নি। আপনার সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
+</resources>

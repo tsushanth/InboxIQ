@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Isithombe asikalandwa. Thepha ukuze uzame futhi.</string>
+    <string name="mms_picture_unavailable">Asikwazanga ukulayisha lesi sithombe. Cela umthumeli akuthumele futhi.</string>
+    <string name="mms_retry_action">Zama ukulanda futhi</string>
+    <string name="mms_retry_started">Kuzanywa ukulanda isithombe futhi</string>
+</resources>

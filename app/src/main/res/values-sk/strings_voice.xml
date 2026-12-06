@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Stiahnuť prevod hlasu na text?</string>
+    <string name="voice_model_offer_body">Prevod hlasu na text vyžaduje jednorazové stiahnutie približne 75 MB z Google Play. Funguje iba v angličtine. Váš zvuk zostáva v tomto telefóne.</string>
+    <string name="voice_model_download">Stiahnuť</string>
+    <string name="voice_model_progress_title">Sťahuje sa prevod hlasu na text</string>
+    <string name="voice_model_waiting_play">Čaká sa na Google Play</string>
+    <string name="voice_model_progress">%1$d %% z %2$s</string>
+    <string name="voice_model_stalled">Trvá to dlhšie ako zvyčajne. Skontrolujte, či ste online.</string>
+    <string name="voice_model_cancel">Zrušiť sťahovanie</string>
+    <string name="voice_model_hide">Skryť</string>
+    <string name="voice_model_wifi">Google Play čaká na Wi-Fi. Môžete počkať alebo povoliť sťahovanie cez mobilné dáta.</string>
+    <string name="voice_model_use_mobile">Použiť mobilné dáta</string>
+    <string name="voice_model_confirm">Google Play vyžaduje potvrdenie tohto sťahovania.</string>
+    <string name="voice_model_ready_title">Prevod hlasu na text je pripravený</string>
+    <string name="voice_model_failed_title">Prevod hlasu na text sa nestiahol</string>
+    <string name="voice_model_error_offline">Ste offline. Pripojte sa k internetu a skúste to znova.</string>
+    <string name="voice_model_error_space">Nie je dostatok voľného miesta. Uvoľnite približne 200 MB a skúste to znova.</string>
+    <string name="voice_model_error_not_play">Táto kópia InboxIQ nebola nainštalovaná z Google Play, preto sa model rozpoznávania reči nedá stiahnuť. Prevod hlasu na text vyžaduje verziu z Google Play.</string>
+    <string name="voice_model_error_other">Sťahovanie sa nedokončilo. Skontrolujte pripojenie a skúste to znova.</string>
+</resources>

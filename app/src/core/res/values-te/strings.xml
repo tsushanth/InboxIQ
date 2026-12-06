@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">సార్టింగ్ ఈ ఫోన్‌లోనే జరుగుతుంది. InboxIQ‌లో ఖాతాలు, ప్రకటనలు, అనలిటిక్స్ లేవు, ఇంటర్నెట్ యాక్సెస్ కూడా లేదు: మీ సందేశాలు ఫోన్ దాటి వెళ్లలేవు.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">వాయిస్-టు-టెక్స్ట్ డౌన్‌లోడ్ చేయాలా?</string>
+    <string name="voice_model_offer_body">వాయిస్-టు-టెక్స్ట్‌కు Google Play నుండి సుమారు 75 MB ఒకసారి డౌన్‌లోడ్ చేయాలి. ఇది ఇంగ్లీష్‌లో మాత్రమే పని చేస్తుంది. మీ ఆడియో ఈ ఫోన్‌లోనే ఉంటుంది.</string>
+    <string name="voice_model_download">డౌన్‌లోడ్ చేయండి</string>
+    <string name="voice_model_progress_title">వాయిస్-టు-టెక్స్ట్ డౌన్‌లోడ్ అవుతోంది</string>
+    <string name="voice_model_waiting_play">Google Play కోసం వేచి ఉంది</string>
+    <string name="voice_model_progress">%2$sలో %1$d%%</string>
+    <string name="voice_model_stalled">సాధారణం కంటే ఎక్కువ సమయం పడుతోంది. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో చూడండి.</string>
+    <string name="voice_model_cancel">డౌన్‌లోడ్ రద్దు చేయండి</string>
+    <string name="voice_model_hide">దాచండి</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi కోసం వేచి ఉంది. మీరు వేచి ఉండవచ్చు, లేదా మొబైల్ డేటాపై డౌన్‌లోడ్‌ను అనుమతించవచ్చు.</string>
+    <string name="voice_model_use_mobile">మొబైల్ డేటా ఉపయోగించండి</string>
+    <string name="voice_model_confirm">ఈ డౌన్‌లోడ్‌ను మీరు నిర్ధారించాలని Google Play కోరుతోంది.</string>
+    <string name="voice_model_ready_title">వాయిస్-టు-టెక్స్ట్ సిద్ధంగా ఉంది</string>
+    <string name="voice_model_failed_title">వాయిస్-టు-టెక్స్ట్ డౌన్‌లోడ్ కాలేదు</string>
+    <string name="voice_model_error_offline">మీరు ఆఫ్‌లైన్‌లో ఉన్నారు. ఇంటర్నెట్‌కు కనెక్ట్ అయి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="voice_model_error_space">తగినంత ఖాళీ స్థలం లేదు. సుమారు 200 MB ఖాళీ చేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="voice_model_error_not_play">InboxIQ యొక్క ఈ కాపీ Google Play నుండి ఇన్‌స్టాల్ చేయబడలేదు, కాబట్టి స్పీచ్ మోడల్‌ను డౌన్‌లోడ్ చేయలేము. వాయిస్-టు-టెక్స్ట్‌కు Google Play వెర్షన్ అవసరం.</string>
+    <string name="voice_model_error_other">డౌన్‌లోడ్ పూర్తి కాలేదు. మీ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</string>
+</resources>

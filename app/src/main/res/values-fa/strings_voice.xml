@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">دانلود تبدیل گفتار به متن؟</string>
+    <string name="voice_model_offer_body">تبدیل گفتار به متن به یک بار دانلود حدود 75 MB از Google Play نیاز دارد. فقط به زبان انگلیسی کار می‌کند. صدای شما روی همین گوشی می‌ماند.</string>
+    <string name="voice_model_download">دانلود</string>
+    <string name="voice_model_progress_title">در حال دانلود تبدیل گفتار به متن</string>
+    <string name="voice_model_waiting_play">در انتظار Google Play</string>
+    <string name="voice_model_progress">%1$d%% از %2$s</string>
+    <string name="voice_model_stalled">این کار بیش از حد معمول طول کشیده است. مطمئن شوید آنلاین هستید.</string>
+    <string name="voice_model_cancel">لغو دانلود</string>
+    <string name="voice_model_hide">پنهان کردن</string>
+    <string name="voice_model_wifi">Google Play منتظر Wi-Fi است. می‌توانید صبر کنید یا دانلود با داده تلفن همراه را مجاز کنید.</string>
+    <string name="voice_model_use_mobile">استفاده از داده تلفن همراه</string>
+    <string name="voice_model_confirm">Google Play از شما می‌خواهد این دانلود را تأیید کنید.</string>
+    <string name="voice_model_ready_title">تبدیل گفتار به متن آماده است</string>
+    <string name="voice_model_failed_title">تبدیل گفتار به متن دانلود نشد</string>
+    <string name="voice_model_error_offline">آفلاین هستید. به اینترنت وصل شوید و دوباره تلاش کنید.</string>
+    <string name="voice_model_error_space">فضای خالی کافی نیست. حدود 200 MB فضا آزاد کنید و دوباره تلاش کنید.</string>
+    <string name="voice_model_error_not_play">این نسخه از InboxIQ از Google Play نصب نشده است، بنابراین مدل گفتار دانلود نمی‌شود. تبدیل گفتار به متن به نسخه Google Play نیاز دارد.</string>
+    <string name="voice_model_error_other">دانلود کامل نشد. اتصال خود را بررسی کنید و دوباره تلاش کنید.</string>
+</resources>

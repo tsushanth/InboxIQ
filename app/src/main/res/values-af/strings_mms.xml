@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Prent is nog nie afgelaai nie. Tik om weer te probeer.</string>
+    <string name="mms_picture_unavailable">Kon nie hierdie prent laai nie. Vra die sender om dit weer te stuur.</string>
+    <string name="mms_retry_action">Probeer aflaai weer</string>
+    <string name="mms_retry_started">Probeer tans om die prent weer af te laai</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">အသံမှစာသားသို့ ဒေါင်းလုဒ်လုပ်မလား။</string>
+    <string name="voice_model_offer_body">အသံမှစာသားသို့ လုပ်ဆောင်ချက်အတွက် Google Play မှ ၇၅ MB ခန့် တစ်ကြိမ်ဒေါင်းလုဒ်လုပ်ရန် လိုအပ်သည်။ အင်္ဂလိပ်ဘာသာဖြင့်သာ အလုပ်လုပ်သည်။ သင့်အသံသည် ဤဖုန်းတွင်သာ ရှိနေမည်။</string>
+    <string name="voice_model_download">ဒေါင်းလုဒ်</string>
+    <string name="voice_model_progress_title">အသံမှစာသားသို့ ဒေါင်းလုဒ်လုပ်နေသည်</string>
+    <string name="voice_model_waiting_play">Google Play ကို စောင့်နေသည်</string>
+    <string name="voice_model_progress">%2$s ၏ %1$d%%</string>
+    <string name="voice_model_stalled">ပုံမှန်ထက် ပိုကြာနေသည်။ အွန်လိုင်းဖြစ်နေကြောင်း စစ်ဆေးပါ။</string>
+    <string name="voice_model_cancel">ဒေါင်းလုဒ်ကို ပယ်ဖျက်ရန်</string>
+    <string name="voice_model_hide">ဝှက်ရန်</string>
+    <string name="voice_model_wifi">Google Play သည် Wi-Fi ကို စောင့်နေသည်။ စောင့်နိုင်သလို မိုဘိုင်းဒေတာဖြင့် ဒေါင်းလုဒ်လုပ်ရန်လည်း ခွင့်ပြုနိုင်သည်။</string>
+    <string name="voice_model_use_mobile">မိုဘိုင်းဒေတာသုံးရန်</string>
+    <string name="voice_model_confirm">ဤဒေါင်းလုဒ်ကို သင်အတည်ပြုရန် Google Play က လိုအပ်သည်။</string>
+    <string name="voice_model_ready_title">အသံမှစာသားသို့ အသုံးပြုရန် အဆင်သင့်ဖြစ်ပြီ</string>
+    <string name="voice_model_failed_title">အသံမှစာသားသို့ ဒေါင်းလုဒ်မလုပ်နိုင်ပါ</string>
+    <string name="voice_model_error_offline">သင်အော့ဖ်လိုင်းဖြစ်နေသည်။ အင်တာနက်ချိတ်ဆက်ပြီး ထပ်စမ်းပါ။</string>
+    <string name="voice_model_error_space">နေရာလွတ် မလုံလောက်ပါ။ ၂၀၀ MB ခန့် နေရာလွတ်လုပ်ပြီး ထပ်စမ်းပါ။</string>
+    <string name="voice_model_error_not_play">ဤ InboxIQ ကို Google Play မှ ထည့်သွင်းထားခြင်း မဟုတ်သဖြင့် စကားပြောမော်ဒယ်ကို ဒေါင်းလုဒ်လုပ်၍ မရပါ။ အသံမှစာသားသို့ လုပ်ဆောင်ချက်အတွက် Google Play ဗားရှင်း လိုအပ်သည်။</string>
+    <string name="voice_model_error_other">ဒေါင်းလုဒ် မပြီးစီးပါ။ ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းပါ။</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">বাছাই এই ফোনেই হয়। InboxIQ-তে কোনো অ্যাকাউন্ট, বিজ্ঞাপন বা অ্যানালিটিক্স নেই, এবং এর ইন্টারনেট অ্যাক্সেসও নেই: আপনার মেসেজ ফোনের বাইরে যেতে পারে না।</string>
+</resources>

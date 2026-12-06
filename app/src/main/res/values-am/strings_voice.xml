@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">ድምፅ-ወደ-ጽሑፍ ይውረድ?</string>
+    <string name="voice_model_offer_body">ድምፅ-ወደ-ጽሑፍ ከGoogle Play አንድ ጊዜ ወደ 75 MB ማውረድ ይፈልጋል። የሚሰራው በእንግሊዝኛ ብቻ ነው። ድምጽዎ በዚህ ስልክ ላይ ብቻ ይቆያል።</string>
+    <string name="voice_model_download">አውርድ</string>
+    <string name="voice_model_progress_title">ድምፅ-ወደ-ጽሑፍ በመውረድ ላይ</string>
+    <string name="voice_model_waiting_play">Google Playን በመጠበቅ ላይ</string>
+    <string name="voice_model_progress">ከ%2$s %1$d%%</string>
+    <string name="voice_model_stalled">ይህ ከወትሮው በላይ እየወሰደ ነው። መስመር ላይ መሆንዎን ያረጋግጡ።</string>
+    <string name="voice_model_cancel">ማውረዱን ሰርዝ</string>
+    <string name="voice_model_hide">ደብቅ</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi እየጠበቀ ነው። መጠበቅ ወይም በሞባይል ዳታ ማውረድን መፍቀድ ይችላሉ።</string>
+    <string name="voice_model_use_mobile">የሞባይል ዳታ ተጠቀም</string>
+    <string name="voice_model_confirm">Google Play ይህን ማውረድ እንዲያረጋግጡ ይፈልጋል።</string>
+    <string name="voice_model_ready_title">ድምፅ-ወደ-ጽሑፍ ዝግጁ ነው</string>
+    <string name="voice_model_failed_title">ድምፅ-ወደ-ጽሑፍ አልወረደም</string>
+    <string name="voice_model_error_offline">ከመስመር ውጭ ነዎት። ከበይነመረብ ጋር ይገናኙና እንደገና ይሞክሩ።</string>
+    <string name="voice_model_error_space">በቂ ነጻ ቦታ የለም። ወደ 200 MB ያህል ቦታ ያስለቅቁና እንደገና ይሞክሩ።</string>
+    <string name="voice_model_error_not_play">ይህ የInboxIQ ቅጂ ከGoogle Play አልተጫነም፣ ስለዚህ የንግግር ሞዴሉን ማውረድ አይቻልም። ድምፅ-ወደ-ጽሑፍ የGoogle Play ስሪት ይፈልጋል።</string>
+    <string name="voice_model_error_other">ማውረዱ አልተጠናቀቀም። ግንኙነትዎን ያረጋግጡና እንደገና ይሞክሩ።</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">වර්ගීකරණය සිදුවන්නේ මේ දුරකථනයේය. InboxIQ හි ගිණුම්, දැන්වීම් හෝ විශ්ලේෂණ නැත, අන්තර්ජාල ප්‍රවේශයද නැත: ඔබේ පණිවිඩ දුරකථනයෙන් පිටතට යා නොහැක.</string>
+</resources>

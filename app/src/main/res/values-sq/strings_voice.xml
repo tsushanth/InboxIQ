@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Të shkarkohet kthimi i zërit në tekst?</string>
+    <string name="voice_model_offer_body">Kthimi i zërit në tekst kërkon një shkarkim të vetëm prej rreth 75 MB nga Google Play. Funksionon vetëm në anglisht. Audioja juaj mbetet në këtë telefon.</string>
+    <string name="voice_model_download">Shkarko</string>
+    <string name="voice_model_progress_title">Po shkarkohet kthimi i zërit në tekst</string>
+    <string name="voice_model_waiting_play">Po pritet Google Play</string>
+    <string name="voice_model_progress">%1$d%% nga %2$s</string>
+    <string name="voice_model_stalled">Po zgjat më shumë se zakonisht. Kontrolloni që jeni në linjë.</string>
+    <string name="voice_model_cancel">Anulo shkarkimin</string>
+    <string name="voice_model_hide">Fshih</string>
+    <string name="voice_model_wifi">Google Play po pret për Wi-Fi. Mund të prisni ose të lejoni shkarkimin me të dhëna celulare.</string>
+    <string name="voice_model_use_mobile">Përdor të dhënat celulare</string>
+    <string name="voice_model_confirm">Google Play kërkon që ta konfirmoni këtë shkarkim.</string>
+    <string name="voice_model_ready_title">Kthimi i zërit në tekst është gati</string>
+    <string name="voice_model_failed_title">Kthimi i zërit në tekst nuk u shkarkua</string>
+    <string name="voice_model_error_offline">Jeni jashtë linje. Lidhuni me internetin dhe provoni përsëri.</string>
+    <string name="voice_model_error_space">Nuk ka hapësirë të mjaftueshme. Lironi rreth 200 MB dhe provoni përsëri.</string>
+    <string name="voice_model_error_not_play">Kjo kopje e InboxIQ nuk është instaluar nga Google Play, ndaj modeli i të folurit nuk mund të shkarkohet. Kthimi i zërit në tekst kërkon versionin nga Google Play.</string>
+    <string name="voice_model_error_other">Shkarkimi nuk u përfundua. Kontrolloni lidhjen dhe provoni përsëri.</string>
+</resources>

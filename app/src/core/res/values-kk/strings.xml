@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Сұрыптау осы телефонда орындалады. InboxIQ-те аккаунттар, жарнама және аналитика жоқ, интернетке қолжетімділігі де жоқ: хабарламаларыңыз телефоннан шықпайды.</string>
+</resources>

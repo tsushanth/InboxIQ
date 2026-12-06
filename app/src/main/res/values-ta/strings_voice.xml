@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">குரலிலிருந்து உரை வசதியைப் பதிவிறக்கவா?</string>
+    <string name="voice_model_offer_body">குரலிலிருந்து உரை வசதிக்கு Google Play-இலிருந்து சுமார் 75 MB ஒருமுறை பதிவிறக்க வேண்டும். இது ஆங்கிலத்தில் மட்டுமே செயல்படும். உங்கள் ஒலிப்பதிவு இந்தத் தொலைபேசியிலேயே இருக்கும்.</string>
+    <string name="voice_model_download">பதிவிறக்கு</string>
+    <string name="voice_model_progress_title">குரலிலிருந்து உரை வசதி பதிவிறக்கப்படுகிறது</string>
+    <string name="voice_model_waiting_play">Google Play-க்காகக் காத்திருக்கிறது</string>
+    <string name="voice_model_progress">%2$s இல் %1$d%%</string>
+    <string name="voice_model_stalled">வழக்கத்தை விட அதிக நேரம் ஆகிறது. நீங்கள் ஆன்லைனில் இருக்கிறீர்களா எனப் பாருங்கள்.</string>
+    <string name="voice_model_cancel">பதிவிறக்கத்தை ரத்துசெய்</string>
+    <string name="voice_model_hide">மறை</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi-க்காகக் காத்திருக்கிறது. நீங்கள் காத்திருக்கலாம் அல்லது மொபைல் டேட்டாவில் பதிவிறக்க அனுமதிக்கலாம்.</string>
+    <string name="voice_model_use_mobile">மொபைல் டேட்டாவைப் பயன்படுத்து</string>
+    <string name="voice_model_confirm">இந்தப் பதிவிறக்கத்தை நீங்கள் உறுதிப்படுத்த Google Play கேட்கிறது.</string>
+    <string name="voice_model_ready_title">குரலிலிருந்து உரை வசதி தயாராக உள்ளது</string>
+    <string name="voice_model_failed_title">குரலிலிருந்து உரை வசதி பதிவிறக்கப்படவில்லை</string>
+    <string name="voice_model_error_offline">நீங்கள் ஆஃப்லைனில் உள்ளீர்கள். இணையத்துடன் இணைந்து மீண்டும் முயலுங்கள்.</string>
+    <string name="voice_model_error_space">போதுமான காலி இடம் இல்லை. சுமார் 200 MB இடத்தைக் காலிசெய்து மீண்டும் முயலுங்கள்.</string>
+    <string name="voice_model_error_not_play">InboxIQ-இன் இந்தப் பிரதி Google Play-இலிருந்து நிறுவப்படவில்லை, எனவே பேச்சு மாதிரியைப் பதிவிறக்க முடியாது. குரலிலிருந்து உரை வசதிக்கு Google Play பதிப்பு தேவை.</string>
+    <string name="voice_model_error_other">பதிவிறக்கம் முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலுங்கள்.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">وائس ٹو ٹیکسٹ ڈاؤن لوڈ کریں؟</string>
+    <string name="voice_model_offer_body">وائس ٹو ٹیکسٹ کے لیے Google Play سے تقریباً 75 MB کا ایک بار ڈاؤن لوڈ درکار ہے۔ یہ صرف انگریزی میں کام کرتا ہے۔ آپ کی آڈیو اسی فون پر رہتی ہے۔</string>
+    <string name="voice_model_download">ڈاؤن لوڈ کریں</string>
+    <string name="voice_model_progress_title">وائس ٹو ٹیکسٹ ڈاؤن لوڈ ہو رہا ہے</string>
+    <string name="voice_model_waiting_play">Google Play کا انتظار ہے</string>
+    <string name="voice_model_progress">%2$s میں سے %1$d%%</string>
+    <string name="voice_model_stalled">اس میں معمول سے زیادہ وقت لگ رہا ہے۔ دیکھیں کہ آپ آن لائن ہیں۔</string>
+    <string name="voice_model_cancel">ڈاؤن لوڈ منسوخ کریں</string>
+    <string name="voice_model_hide">چھپائیں</string>
+    <string name="voice_model_wifi">Google Play کو Wi-Fi کا انتظار ہے۔ آپ انتظار کر سکتے ہیں، یا موبائل ڈیٹا پر ڈاؤن لوڈ کی اجازت دے سکتے ہیں۔</string>
+    <string name="voice_model_use_mobile">موبائل ڈیٹا استعمال کریں</string>
+    <string name="voice_model_confirm">Google Play کو اس ڈاؤن لوڈ کی آپ سے تصدیق درکار ہے۔</string>
+    <string name="voice_model_ready_title">وائس ٹو ٹیکسٹ تیار ہے</string>
+    <string name="voice_model_failed_title">وائس ٹو ٹیکسٹ ڈاؤن لوڈ نہیں ہوا</string>
+    <string name="voice_model_error_offline">آپ آف لائن ہیں۔ انٹرنیٹ سے جڑیں اور دوبارہ کوشش کریں۔</string>
+    <string name="voice_model_error_space">کافی خالی جگہ نہیں ہے۔ تقریباً 200 MB خالی کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="voice_model_error_not_play">InboxIQ کی یہ کاپی Google Play سے انسٹال نہیں کی گئی تھی، اس لیے اسپیچ ماڈل ڈاؤن لوڈ نہیں ہو سکتا۔ وائس ٹو ٹیکسٹ کے لیے Google Play ورژن درکار ہے۔</string>
+    <string name="voice_model_error_other">ڈاؤن لوڈ مکمل نہیں ہوا۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+</resources>

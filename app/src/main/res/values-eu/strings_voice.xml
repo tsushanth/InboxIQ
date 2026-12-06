@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Ahotsa testu bihurtzeko eredua deskargatu?</string>
+    <string name="voice_model_offer_body">Ahotsa testu bihurtzeko, Google Play-tik 75 MB inguruko deskarga bakarra egin behar da. Ingelesez soilik funtzionatzen du. Zure audioa telefono honetan geratzen da.</string>
+    <string name="voice_model_download">Deskargatu</string>
+    <string name="voice_model_progress_title">Ahotsa testu bihurtzeko eredua deskargatzen</string>
+    <string name="voice_model_waiting_play">Google Play-ren zain</string>
+    <string name="voice_model_progress">%1$d%% / %2$s</string>
+    <string name="voice_model_stalled">Ohi baino gehiago irauten ari da. Egiaztatu lineaz kanpo ez zaudela.</string>
+    <string name="voice_model_cancel">Utzi deskarga</string>
+    <string name="voice_model_hide">Ezkutatu</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi-aren zain dago. Itxaron dezakezu, edo deskarga datu mugikorrekin baimendu.</string>
+    <string name="voice_model_use_mobile">Erabili datu mugikorrak</string>
+    <string name="voice_model_confirm">Google Play-k deskarga hau berresteko eskatzen du.</string>
+    <string name="voice_model_ready_title">Ahotsa testu bihurtzea prest dago</string>
+    <string name="voice_model_failed_title">Ahotsa testu bihurtzea ez da deskargatu</string>
+    <string name="voice_model_error_offline">Lineaz kanpo zaude. Konektatu internetera eta saiatu berriro.</string>
+    <string name="voice_model_error_space">Ez dago nahikoa toki librerik. Egin toki 200 MB inguru eta saiatu berriro.</string>
+    <string name="voice_model_error_not_play">InboxIQ-en kopia hau ez da Google Play-tik instalatu, beraz hizketa-eredua ezin da deskargatu. Ahotsa testu bihurtzeko, Google Play bertsioa behar da.</string>
+    <string name="voice_model_error_other">Deskargak ez du amaitu. Egiaztatu konexioa eta saiatu berriro.</string>
+</resources>

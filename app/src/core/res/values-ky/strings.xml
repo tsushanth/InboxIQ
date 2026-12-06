@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Иргөө ушул телефондо аткарылат. InboxIQ\'те аккаунттар, жарнамалар жана аналитика жок, ошондой эле интернетке кирүү мүмкүнчүлүгү жок: билдирүүлөрүңүз телефондон чыга албайт.</string>
+</resources>

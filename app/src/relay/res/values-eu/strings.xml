@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Sailkapena telefono honetan egiten da. InboxIQ-ek ez du konturik, iragarkirik ez analitikarik. Ez da ezer telefonotik ateratzen, behean Konektatu Claude-rekin aktibatzen ez baduzu, eta orduan ere InboxIQ irekita dagoen bitartean soilik.</string>
+    <string name="intro_relay_exception">Ezarpenetako Konektatu Claude-rekin desaktibatuta dago aktibatzen duzun arte. Mezuen edukia telefonotik kanpora bidaltzen duen funtzio bakarra da, eta konfiguratu ondoren soilik. InboxIQ zure pantailan irekita dagoen bitartean soilik funtzionatzen du.</string>
+    <string name="relay_section_blurb">Aukerakoa. InboxIQ zure pantailan irekita dagoen bitartean, Claude-k (claude.ai edo Claude Desktop, zure kontuarekin saioa hasita) zure testu-mezuak irakur ditzake eta erantzunen zirriborroak egin. Aplikazioa itxiz gero, sarbidea amaitzen da. Desaktibatuta dago aktibatzen duzun arte.</string>
+    <string name="relay_consent_title">Zure mezuak Claude-rekin partekatu InboxIQ irekita dagoen bitartean?</string>
+    <string name="relay_consent_body">Aktibatzen baduzu:\n\n- Claude-k zure mezuetara InboxIQ zure pantailan irekita dagoen bitartean soilik izan dezake sarbidea. Aplikazioa itxi, beste aplikazio batera aldatu edo pantaila itzaltzen duzunean, konexioa segundo gutxitan amaitzen da eta ez da ezer exekutatzen atzeko planoan. Ez da berriro konektatzen InboxIQ berriro ireki arte.\n- Konektatuta dagoen bitartean, eta zuk Claude-ri eskatzen diozunean soilik, zure elkarrizketak zerrenda ditzake, zure testuak bilatu eta hari osoak irakurri. Eskatzen dituen mezuen testua, bidaltzaileen telefono-zenbakiak, kontaktuen izenak eta denbora-zigiluak ikusten ditu, bankuen eta beste zerbitzu batzuen mezuak barne. Aldi bakarrerako pasahitzak ezkutatuta daude.\n- Datu horiek telefono honetatik InboxIQ relay zerbitzura doaz (mcp.kreativekoala.llc, InboxIQ-en argitaratzaileak Fly.io-n kudeatua), eta handik Claude-ra, zure Claude kontuko konektorearen bidez; kontu horren baldintzen eta pribatutasun-ezarpenen arabera tratatzen ditu. Relay-ak mezuak igaro egiten ditu eta ez ditu gordetzen. Zure telefono-zenbakia gordetzen da, relay-ak telefono hau aurki dezan. Zenbakia zurea dela berresteko, relay-ak ahots-dei automatizatu bat egiten dio, 6 digituko kode bat irakurtzen duena, eta zuk InboxIQ-en idazten duzu.\n- Claude-k testuen zirriborroak soilik egin ditzake. Ez da ezer bidaltzen InboxIQ ireki eta zirriborro bakoitzean Bidali sakatzen duzun arte.\n- Hau desaktibatzen baduzu, berehala deskonektatzen da, telefono honen relay-gakoa baztertzen du eta relay-ari eskatzen dio hura eta zure Claude konektorearen sarbidea ezeztatzeko. Konektorea ere kentzeko, ezabatu InboxIQ Claude-ko Ezarpenak, Konektoreak atalean.\n\nInboxIQ-ek zure sarrera-ontziaren sailkapena telefono honetan egiten du, nolanahi ere.</string>
+    <string name="relay_consent_accept">Partekatu nire mezuak</string>
+    <string name="relay_consent_decline">Orain ez</string>
+    <string name="relay_status_off">Egoera: desaktibatuta</string>
+    <string name="relay_status_connecting">Egoera: konektatzen</string>
+    <string name="relay_status_connected">Egoera: konektatuta. Claude-k zure mezuetara iritsi daiteke pantaila hau irekita dagoen bitartean.</string>
+    <string name="relay_status_offline">Egoera: lineaz kanpo. Ezin da relay-ra iritsi, berriro saiatzen InboxIQ irekita dagoen bitartean.</string>
+    <string name="relay_status_paused">Egoera: geldituta (aplikazioa itxita). Ireki InboxIQ berriro konektatzeko.</string>
+    <string name="relay_status_reconnect_needed">Berriro konektatu behar da. Relay-ak ez du telefono honen gakoa onartzen, beraz egiaztatu telefono hau berriro.</string>
+    <string name="relay_reconnect_action">Konektatu berriro</string>
+    <string name="relay_status_replaced">Berriro konektatu behar da. InboxIQ-en beste instalazio batek zenbaki hau hartu du, edo beste nonbait deskonektatu da. Egiaztatu kode batekin telefono honetan berriro erabiltzeko.</string>
+    <string name="relay_verify_action">Egiaztatu kode batekin</string>
+    <string name="relay_code_label">Deiaren 6 digituko kodea</string>
+    <string name="relay_code_confirm">Berretsi</string>
+    <string name="relay_code_resend">Deitu berriro</string>
+    <string name="relay_code_resend_wait">Deitu berriro %1$d s barru</string>
+    <string name="relay_code_cancel">Utzi</string>
+    <string name="relay_try_again_in">Berriro saia zaitezke %1$s barru.</string>
+    <string name="relay_notice_enter_phone">Idatzi lehenengo zure telefono-zenbakia.</string>
+    <string name="relay_notice_code_sent">Zenbaki honetara deitzen ari gara orain. Idatzi entzuten duzun 6 digituko kodea.</string>
+    <string name="relay_notice_wrong_code">Kode hori ez da zuzena. Egiaztatu digituak eta saiatu berriro.</string>
+    <string name="relay_notice_code_expired">Kode hori iraungi da. Eskatu dei berri bat.</string>
+    <string name="relay_notice_six_digits">Idatzi 6 digituak.</string>
+    <string name="relay_notice_locked">Kode oker gehiegi zenbaki honetarako. Ordu bat arte blokeatuta dago. Saiatu berriro geroago.</string>
+    <string name="relay_notice_locked_after">Kode oker gehiegi zenbaki honetarako. Saiatu berriro %1$s barru.</string>
+    <string name="relay_notice_rate_limited">Egiaztatze-dei gehiegi zenbaki honetarako. Saiatu berriro geroago.</string>
+    <string name="relay_notice_rate_limited_after">Egiaztatze-dei gehiegi zenbaki honetarako. Saiatu berriro %1$s barru.</string>
+    <string name="relay_notice_invalid_phone">Hori ez dirudi telefono-zenbaki baliozko bat. Erabili nazioarteko formatua, adibidez +14155551234.</string>
+    <string name="relay_notice_destination">Zenbaki honetara egiaztatze-deiak ez dira onartzen.</string>
+    <string name="relay_notice_delivery_failed">Ezin izan da egiaztatze-deia egin. Saiatu berriro minutu batzuk barru.</string>
+    <string name="relay_notice_network">Ezin izan da konektatu. Egiaztatu konexioa eta saiatu berriro.</string>
+    <string name="relay_notice_conflict">Zenbaki hau InboxIQ-en beste instalazio bati lotuta dago. Egiaztatu kode batekin hartzeko.</string>
+    <string name="relay_notice_disconnected_unreachable">Telefono honetan deskonektatuta; ezin izan da zerbitzaria atzitu, sarbidea tokena iraungitzen denean amaitzen da.</string>
+    <string name="relay_notice_disconnected_no_revoke">Telefono honetan deskonektatuta. Relay bertsio honek ezin du sarbidea urrunetik ezeztatu, beraz gako zaharrak baliozkoa izaten jarraitzen du zerbitzarian, baina telefono honek ezabatu egin du.</string>
+    <string name="relay_foreground_only_note">InboxIQ zure pantailan irekita dagoen bitartean soilik funtzionatzen du. Aplikazioa itxi, aplikazioz aldatu edo pantaila itzaltzen baduzu, sarbidea segundo gutxitan amaitzen da.</string>
+</resources>

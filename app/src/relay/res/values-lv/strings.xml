@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Šķirošana notiek šajā tālrunī. InboxIQ nav kontu, reklāmu vai analītikas. Nekas neatstāj tālruni, ja vien zemāk neieslēdzat Savienot ar Claude, un arī tad tikai tad, kad InboxIQ ir atvērts.</string>
+    <string name="intro_relay_exception">Savienot ar Claude iestatījumos ir izslēgts, līdz to ieslēdzat. Tā ir vienīgā funkcija, kas sūta ziņu saturu ārpus tālruņa, un tikai pēc tās iestatīšanas. Tā darbojas tikai tad, kad InboxIQ ir atvērts jūsu ekrānā.</string>
+    <string name="relay_section_blurb">Pēc izvēles. Kamēr InboxIQ ir atvērts jūsu ekrānā, Claude (claude.ai vai Claude Desktop, pierakstījies jūsu kontā) var lasīt jūsu īsziņas un sagatavot atbilžu melnrakstus. Aizverot lietotni, piekļuve beidzas. Izslēgts, līdz to ieslēdzat.</string>
+    <string name="relay_consent_title">Kopīgot jūsu ziņas ar Claude, kamēr InboxIQ ir atvērts?</string>
+    <string name="relay_consent_body">Ja to ieslēgsiet:\n\n- Claude var piekļūt jūsu ziņām tikai tad, kad InboxIQ ir atvērts jūsu ekrānā. Kad aizverat lietotni, pārslēdzaties uz citu lietotni vai izslēdzat ekrānu, savienojums beidzas dažu sekunžu laikā un fonā nekas nedarbojas. Tas neatjaunojas, kamēr atkal neatverat InboxIQ.\n- Kamēr savienojums ir izveidots un tikai tad, kad to lūdzat Claude, tas var parādīt jūsu sarunu sarakstu, meklēt jūsu ziņās un lasīt pilnas sarunas. Tas redz ziņu tekstu, sūtītāju tālruņa numurus, kontaktpersonu vārdus un laika zīmogus ziņām, ko tas pieprasa, tostarp ziņām no bankām un citiem pakalpojumiem. Vienreizējās piekļuves kodi ir paslēpti.\n- Šie dati no šī tālruņa nonāk InboxIQ releja pakalpojumā (mcp.kreativekoala.llc, ko uztur InboxIQ izdevējs vietnē Fly.io), un no turienes pie Claude, izmantojot savienotāju jūsu Claude kontā, kas tos apstrādā saskaņā ar šī konta noteikumiem un konfidencialitātes iestatījumiem. Relejs ziņas tikai pārsūta un tās neglabā. Jūsu tālruņa numurs tiek glabāts, lai relejs varētu atrast šo tālruni. Lai apstiprinātu, ka numurs ir jūsu, relejs uz to veic automātisku balss zvanu, kurā nolasa 6 ciparu kodu, ko ievadāt InboxIQ.\n- Claude var sagatavot tikai ziņu melnrakstus. Nekas netiek nosūtīts, kamēr neatverat InboxIQ un nepieskaraties Sūtīt pie katra melnraksta.\n- Izslēdzot šo funkciju, savienojums tiek pārtraukts uzreiz, šī tālruņa releja atslēga tiek izdzēsta un relejam tiek lūgts atsaukt to un jūsu Claude savienotāja piekļuvi. Lai noņemtu arī savienotāju, izdzēsiet InboxIQ sadaļā Settings, Connectors lietotnē Claude.\n\nInboxIQ veiktā jūsu iesūtnes šķirošana abos gadījumos paliek šajā tālrunī.</string>
+    <string name="relay_consent_accept">Kopīgot manas ziņas</string>
+    <string name="relay_consent_decline">Ne tagad</string>
+    <string name="relay_status_off">Statuss: izslēgts</string>
+    <string name="relay_status_connecting">Statuss: notiek savienošana</string>
+    <string name="relay_status_connected">Statuss: savienots. Claude var piekļūt jūsu ziņām, kamēr šis ekrāns ir atvērts.</string>
+    <string name="relay_status_offline">Statuss: bezsaistē. Nevar sasniegt releju, mēģinām vēlreiz, kamēr InboxIQ ir atvērts.</string>
+    <string name="relay_status_paused">Statuss: apturēts (lietotne aizvērta). Atkal atveriet InboxIQ, lai izveidotu savienojumu.</string>
+    <string name="relay_status_reconnect_needed">Nepieciešams atkārtots savienojums. Relejs vairs nepieņem šī tālruņa atslēgu, tāpēc vēlreiz verificējiet šo tālruni.</string>
+    <string name="relay_reconnect_action">Savienot vēlreiz</string>
+    <string name="relay_status_replaced">Nepieciešams atkārtots savienojums. Cita InboxIQ instalācija pārņēma šo numuru, vai arī savienojums tika pārtraukts citur. Verificējiet ar kodu, lai to atkal izmantotu šajā tālrunī.</string>
+    <string name="relay_verify_action">Verificēt ar kodu</string>
+    <string name="relay_code_label">6 ciparu kods no zvana</string>
+    <string name="relay_code_confirm">Apstiprināt</string>
+    <string name="relay_code_resend">Zvanīt vēlreiz</string>
+    <string name="relay_code_resend_wait">Zvanīt vēlreiz pēc %1$d s</string>
+    <string name="relay_code_cancel">Atcelt</string>
+    <string name="relay_try_again_in">Varat mēģināt vēlreiz pēc %1$s.</string>
+    <string name="relay_notice_enter_phone">Vispirms ievadiet savu tālruņa numuru.</string>
+    <string name="relay_notice_code_sent">Tagad zvanām uz šo numuru. Ievadiet 6 ciparu kodu, ko dzirdat.</string>
+    <string name="relay_notice_wrong_code">Šis kods nav pareizs. Pārbaudiet ciparus un mēģiniet vēlreiz.</string>
+    <string name="relay_notice_code_expired">Šī koda derīgums ir beidzies. Pieprasiet jaunu zvanu.</string>
+    <string name="relay_notice_six_digits">Ievadiet visus 6 ciparus.</string>
+    <string name="relay_notice_locked">Pārāk daudz nepareizu kodu šim numuram. Tas ir bloķēts uz stundu. Mēģiniet vēlāk.</string>
+    <string name="relay_notice_locked_after">Pārāk daudz nepareizu kodu šim numuram. Mēģiniet vēlreiz pēc %1$s.</string>
+    <string name="relay_notice_rate_limited">Pārāk daudz verifikācijas zvanu šim numuram. Mēģiniet vēlāk.</string>
+    <string name="relay_notice_rate_limited_after">Pārāk daudz verifikācijas zvanu šim numuram. Mēģiniet vēlreiz pēc %1$s.</string>
+    <string name="relay_notice_invalid_phone">Šķiet, ka tas nav derīgs tālruņa numurs. Izmantojiet starptautisko formātu, piemēram, +14155551234.</string>
+    <string name="relay_notice_destination">Verifikācijas zvani uz šo numuru netiek atbalstīti.</string>
+    <string name="relay_notice_delivery_failed">Verifikācijas zvanu neizdevās veikt. Mēģiniet vēlreiz pēc dažām minūtēm.</string>
+    <string name="relay_notice_network">Neizdevās izveidot savienojumu. Pārbaudiet savienojumu un mēģiniet vēlreiz.</string>
+    <string name="relay_notice_conflict">Šis numurs ir saistīts ar citu InboxIQ instalāciju. Verificējiet ar kodu, lai to pārņemtu.</string>
+    <string name="relay_notice_disconnected_unreachable">Šajā tālrunī savienojums pārtraukts; serveri nevarēja sasniegt, piekļuve beigsies, kad token derīgums beigsies.</string>
+    <string name="relay_notice_disconnected_no_revoke">Šajā tālrunī savienojums pārtraukts. Šī releja versija nevar atsaukt piekļuvi attālināti, tāpēc vecā atslēga serverī paliek derīga, bet šis tālrunis to ir izdzēsis.</string>
+    <string name="relay_foreground_only_note">Darbojas tikai tad, kad InboxIQ ir atvērts jūsu ekrānā. Aizverot lietotni, pārslēdzoties uz citu lietotni vai izslēdzot ekrānu, piekļuve beidzas dažu sekunžu laikā.</string>
+</resources>

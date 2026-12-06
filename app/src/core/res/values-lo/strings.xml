@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">ການຈັດຮຽງເກີດຂຶ້ນໃນໂທລະສັບເຄື່ອງນີ້. InboxIQ ບໍ່ມີບັນຊີ, ໂຄສະນາ ຫຼື ການວິເຄາະ ແລະ ບໍ່ມີການເຂົ້າເຖິງອິນເຕີເນັດ: ຂໍ້ຄວາມຂອງທ່ານບໍ່ສາມາດອອກຈາກໂທລະສັບໄດ້.</string>
+</resources>

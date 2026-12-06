@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">सorting यो फोनमै हुन्छ। InboxIQ मा खाता, विज्ञापन वा एनालिटिक्स छैन, र यसलाई इन्टरनेट पहुँच पनि छैन: तपाईंका सन्देश फोनबाट बाहिर जान सक्दैनन्।</string>
+</resources>

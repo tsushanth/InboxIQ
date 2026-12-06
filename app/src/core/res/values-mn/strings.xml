@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Ангилал энэ утсан дээр хийгдэнэ. InboxIQ-д бүртгэл, сурталчилгаа, аналитик байхгүй, мөн интернет хандалтгүй тул таны зурвасууд утаснаас гарч чадахгүй.</string>
+</resources>

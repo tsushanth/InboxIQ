@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">చిత్రం ఇంకా డౌన్‌లోడ్ కాలేదు. మళ్లీ ప్రయత్నించడానికి ట్యాప్ చేయండి.</string>
+    <string name="mms_picture_unavailable">ఈ చిత్రాన్ని లోడ్ చేయలేకపోయాం. మళ్లీ పంపమని పంపినవారిని అడగండి.</string>
+    <string name="mms_retry_action">డౌన్‌లోడ్‌ను మళ్లీ ప్రయత్నించండి</string>
+    <string name="mms_retry_started">చిత్రాన్ని మళ్లీ డౌన్‌లోడ్ చేయడానికి ప్రయత్నిస్తోంది</string>
+</resources>

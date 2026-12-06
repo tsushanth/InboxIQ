@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">分類工作在這部手機上進行。InboxIQ 沒有帳戶、廣告或分析功能,也沒有互聯網連線:你的訊息不會離開這部手機。</string>
+</resources>

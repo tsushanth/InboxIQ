@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">להוריד הקלדה קולית?</string>
+    <string name="voice_model_offer_body">הקלדה קולית דורשת הורדה חד-פעמית של כ-75 MB מ-Google Play. היא פועלת באנגלית בלבד. האודיו שלכם נשאר בטלפון הזה.</string>
+    <string name="voice_model_download">הורדה</string>
+    <string name="voice_model_progress_title">מוריד הקלדה קולית</string>
+    <string name="voice_model_waiting_play">ממתין ל-Google Play</string>
+    <string name="voice_model_progress">%1$d%% מתוך %2$s</string>
+    <string name="voice_model_stalled">זה לוקח יותר זמן מהרגיל. ודאו שאתם מחוברים לאינטרנט.</string>
+    <string name="voice_model_cancel">ביטול ההורדה</string>
+    <string name="voice_model_hide">הסתרה</string>
+    <string name="voice_model_wifi">Google Play ממתין ל-Wi-Fi. אפשר להמתין, או לאפשר הורדה דרך חבילת הגלישה.</string>
+    <string name="voice_model_use_mobile">שימוש בחבילת גלישה</string>
+    <string name="voice_model_confirm">Google Play מבקש שתאשרו את ההורדה הזו.</string>
+    <string name="voice_model_ready_title">ההקלדה הקולית מוכנה</string>
+    <string name="voice_model_failed_title">ההקלדה הקולית לא הורדה</string>
+    <string name="voice_model_error_offline">אתם לא מחוברים. התחברו לאינטרנט ונסו שוב.</string>
+    <string name="voice_model_error_space">אין מספיק מקום פנוי. פנו כ-200 MB ונסו שוב.</string>
+    <string name="voice_model_error_not_play">העותק הזה של InboxIQ לא הותקן מ-Google Play, ולכן אי אפשר להוריד את מודל הדיבור. הקלדה קולית דורשת את הגרסה מ-Google Play.</string>
+    <string name="voice_model_error_other">ההורדה לא הסתיימה. בדקו את החיבור ונסו שוב.</string>
+</resources>

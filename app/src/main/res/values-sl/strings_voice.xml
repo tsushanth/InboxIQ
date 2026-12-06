@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Prenesem glasovno narekovanje?</string>
+    <string name="voice_model_offer_body">Glasovno narekovanje potrebuje enkratni prenos približno 75 MB iz trgovine Google Play. Deluje samo v angleščini. Vaš zvok ostane v tem telefonu.</string>
+    <string name="voice_model_download">Prenesi</string>
+    <string name="voice_model_progress_title">Prenos glasovnega narekovanja</string>
+    <string name="voice_model_waiting_play">Čakanje na Google Play</string>
+    <string name="voice_model_progress">%1$d%% od %2$s</string>
+    <string name="voice_model_stalled">To traja dlje kot običajno. Preverite, ali ste povezani v splet.</string>
+    <string name="voice_model_cancel">Prekliči prenos</string>
+    <string name="voice_model_hide">Skrij</string>
+    <string name="voice_model_wifi">Google Play čaka na Wi-Fi. Počakate lahko ali pa dovolite prenos prek mobilnih podatkov.</string>
+    <string name="voice_model_use_mobile">Uporabi mobilne podatke</string>
+    <string name="voice_model_confirm">Google Play potrebuje vašo potrditev tega prenosa.</string>
+    <string name="voice_model_ready_title">Glasovno narekovanje je pripravljeno</string>
+    <string name="voice_model_failed_title">Glasovno narekovanje ni bilo preneseno</string>
+    <string name="voice_model_error_offline">Niste povezani v splet. Vzpostavite internetno povezavo in poskusite znova.</string>
+    <string name="voice_model_error_space">Ni dovolj prostega prostora. Sprostite približno 200 MB in poskusite znova.</string>
+    <string name="voice_model_error_not_play">Ta kopija aplikacije InboxIQ ni bila nameščena iz trgovine Google Play, zato govornega modela ni mogoče prenesti. Glasovno narekovanje zahteva različico iz trgovine Google Play.</string>
+    <string name="voice_model_error_other">Prenos se ni končal. Preverite povezavo in poskusite znova.</string>
+</resources>

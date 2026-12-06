@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">下載語音轉文字？</string>
+    <string name="voice_model_offer_body">語音轉文字需要從 Google Play 進行一次性下載，大小約 75 MB。僅支援英文。您的音訊只會留在這支手機上。</string>
+    <string name="voice_model_download">下載</string>
+    <string name="voice_model_progress_title">正在下載語音轉文字</string>
+    <string name="voice_model_waiting_play">正在等待 Google Play</string>
+    <string name="voice_model_progress">%1$d%%（共 %2$s）</string>
+    <string name="voice_model_stalled">耗時比平常久。請確認您已連上網路。</string>
+    <string name="voice_model_cancel">取消下載</string>
+    <string name="voice_model_hide">隱藏</string>
+    <string name="voice_model_wifi">Google Play 正在等待 Wi-Fi。您可以等待，或允許使用行動數據下載。</string>
+    <string name="voice_model_use_mobile">使用行動數據</string>
+    <string name="voice_model_confirm">Google Play 需要您確認此下載。</string>
+    <string name="voice_model_ready_title">語音轉文字已就緒</string>
+    <string name="voice_model_failed_title">語音轉文字下載失敗</string>
+    <string name="voice_model_error_offline">您目前處於離線狀態。請連上網路後再試一次。</string>
+    <string name="voice_model_error_space">可用空間不足。請釋出約 200 MB 的空間後再試一次。</string>
+    <string name="voice_model_error_not_play">此版本的 InboxIQ 並非從 Google Play 安裝，因此無法下載語音模型。語音轉文字需要 Google Play 版本。</string>
+    <string name="voice_model_error_other">下載未完成。請檢查網路連線後再試一次。</string>
+</resources>

@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Ukuhlela kwenzeka kule foni. I-InboxIQ ayinawo ama-akhawunti, ukukhangisa noma ukuhlaziya. Akukho okushiya efonini ngaphandle uma ukhanyisa u-Xhuma ku-Claude ngezansi, bese kuphela ngenkathi i-InboxIQ ivuliwe.</string>
+    <string name="intro_relay_exception">U-Xhuma ku-Claude, ezilungiselelweni, uvaliwe kuze kube ukhanyisa. Yisona kuphela isici esithumela okuqukethwe imilayezo ngaphandle kwefoni, futhi kuphela ngemva kokusilungisa. Sisebenza kuphela ngenkathi i-InboxIQ ivuliwe esikrinini sakho.</string>
+    <string name="relay_section_blurb">Okungakhethwa. Ngenkathi i-InboxIQ ivuliwe esikrinini sakho, i-Claude (claude.ai noma i-Claude Desktop, ingene ku-akhawunti yakho) ingafunda imilayezo yakho yombhalo futhi iqambe amadrafti eziphendulo. Ukuvala uhlelo lokusebenza kuphelisa ukufinyelela. Kuvaliwe kuze kube ukhanyisa.</string>
+    <string name="relay_consent_title">Yabelana ngemilayezo yakho ne-Claude ngenkathi i-InboxIQ ivuliwe?</string>
+    <string name="relay_consent_body">Uma ukhanyisa lokhu:\n\n- I-Claude ingafinyelela imilayezo yakho kuphela ngenkathi i-InboxIQ ivuliwe esikrinini sakho. Uma uvala uhlelo lokusebenza, ushintshela kolunye, noma uvala isikrini, uxhumano luyaphela emasekhondini ambalwa futhi akukho okusebenza ngemuva. Aluphinde luxhume kuze kube uvula i-InboxIQ futhi.\n- Ngenkathi ixhumile, futhi kuphela uma uyicela, i-Claude ingabhala ohlwini izingxoxo zakho, iseshe imilayezo yakho, futhi ifunde izingxoxo ezigcwele. Ibona umbhalo womlayezo, izinombolo zocingo zabathumeli, amagama oxhumana nabo nezikhathi zemilayezo eyicelayo, kuhlanganise imilayezo evela emabhange nakwezinye izinsiza. Amakhodi okusebenza kanye ayafihlwa.\n- Leyo datha isuka kule foni iye kusevisi yerelay ye-InboxIQ (mcp.kreativekoala.llc, ephethwe umshicileli we-InboxIQ ku-Fly.io), bese isuka lapho iye ku-Claude ngesixhumi ku-akhawunti yakho ye-Claude, esiyiphatha ngaphansi kwemigomo nezilungiselelo zobumfihlo zalo akhawunti. Irelay idlulisa imilayezo futhi ayiyigcini. Inombolo yakho yocingo iyagcinwa ukuze irelay ithole le foni. Ukuqinisekisa ukuthi inombolo ngeyakho, irelay iyishayela ucingo olwenziwa ngokuzenzakalelayo olufundela ikhodi enamadijithi angu-6, oyibhala ku-InboxIQ.\n- I-Claude ingaqamba amadrafti emilayezo kuphela. Akukho okuthunyelwayo kuze kube uvula i-InboxIQ uthinte Thumela kudrafti ngayinye.\n- Ukukucisha lokhu kunqamula ngokushesha, kulahle ukhiye werelay wale foni futhi kucele irelay ukuthi ikhansele lona kanye nokufinyelela kwesixhumi sakho se-Claude. Ukususa nesixhumi, susa i-InboxIQ ku-Izilungiselelo, Izixhumi ku-Claude.\n\nUkuhlelwa kwebhokisi lakho lemilayezo yi-InboxIQ kuhlala kule foni noma kunjani.</string>
+    <string name="relay_consent_accept">Yabelana ngemilayezo yami</string>
+    <string name="relay_consent_decline">Hhayi manje</string>
+    <string name="relay_status_off">Isimo: Kuvaliwe</string>
+    <string name="relay_status_connecting">Isimo: Iyaxhuma</string>
+    <string name="relay_status_connected">Isimo: Ixhumile. I-Claude ingafinyelela imilayezo yakho ngenkathi lesi sikrini sivuliwe.</string>
+    <string name="relay_status_offline">Isimo: Ayixhumile. Ayikwazi ukufinyelela irelay, izama futhi ngenkathi i-InboxIQ ivuliwe.</string>
+    <string name="relay_status_paused">Isimo: Imiswe okwesikhashana (uhlelo lokusebenza luvaliwe). Vula i-InboxIQ futhi ukuze uxhume.</string>
+    <string name="relay_status_reconnect_needed">Kudingeka ukuxhuma futhi. Irelay ayisakwemukeli ukhiye wale foni, ngakho qinisekisa le foni futhi.</string>
+    <string name="relay_reconnect_action">Xhuma futhi</string>
+    <string name="relay_status_replaced">Kudingeka ukuxhuma futhi. Enye ifakwa ye-InboxIQ ithathe le nombolo, noma yanqanyulwa kwenye indawo. Qinisekisa ngekhodi ukuze uyisebenzise kule foni futhi.</string>
+    <string name="relay_verify_action">Qinisekisa ngekhodi</string>
+    <string name="relay_code_label">Ikhodi enamadijithi angu-6 evela ocingweni</string>
+    <string name="relay_code_confirm">Qinisekisa</string>
+    <string name="relay_code_resend">Shayela futhi</string>
+    <string name="relay_code_resend_wait">Shayela futhi emva kwe-%1$d s</string>
+    <string name="relay_code_cancel">Khansela</string>
+    <string name="relay_try_again_in">Ungazama futhi emva kwe-%1$s.</string>
+    <string name="relay_notice_enter_phone">Faka inombolo yakho yocingo kuqala.</string>
+    <string name="relay_notice_code_sent">Siyayishayela le nombolo manje. Faka ikhodi enamadijithi angu-6 oyizwayo.</string>
+    <string name="relay_notice_wrong_code">Leyo khodi ayilungile. Hlola amadijithi uzame futhi.</string>
+    <string name="relay_notice_code_expired">Leyo khodi iphelelwe yisikhathi. Cela ucingo olusha.</string>
+    <string name="relay_notice_six_digits">Faka onke amadijithi angu-6.</string>
+    <string name="relay_notice_locked">Amakhodi amaningi kakhulu angalungile kule nombolo. Ivalelwe kuze kube yihora elilodwa. Zama futhi kamuva.</string>
+    <string name="relay_notice_locked_after">Amakhodi amaningi kakhulu angalungile kule nombolo. Zama futhi emva kwe-%1$s.</string>
+    <string name="relay_notice_rate_limited">Izingcingo zokuqinisekisa eziningi kakhulu kule nombolo. Zama futhi kamuva.</string>
+    <string name="relay_notice_rate_limited_after">Izingcingo zokuqinisekisa eziningi kakhulu kule nombolo. Zama futhi emva kwe-%1$s.</string>
+    <string name="relay_notice_invalid_phone">Lokho akubukeki njengenombolo yocingo evumelekile. Sebenzisa ifomethi yamazwe omhlaba, isibonelo +14155551234.</string>
+    <string name="relay_notice_destination">Izingcingo zokuqinisekisa kule nombolo azisekelwa.</string>
+    <string name="relay_notice_delivery_failed">Ucingo lokuqinisekisa alukwazanga ukwenziwa. Zama futhi emva kwemizuzu embalwa.</string>
+    <string name="relay_notice_network">Ayikwazanga ukuxhuma. Hlola uxhumano lwakho uzame futhi.</string>
+    <string name="relay_notice_conflict">Le nombolo ixhumene nenye ifakwa ye-InboxIQ. Qinisekisa ngekhodi ukuze uyithathe.</string>
+    <string name="relay_notice_disconnected_unreachable">Inqanyuliwe kule foni; iseva ayikwazanga ukufinyelelwa, ukufinyelela kuyaphela uma ithokheni iphelelwa yisikhathi.</string>
+    <string name="relay_notice_disconnected_no_revoke">Inqanyuliwe kule foni. Le nguqulo yerelay ayikwazi ukukhansela ukufinyelela ekude, ngakho ukhiye omdala usalungile kuseva kodwa le foni isiwususile.</string>
+    <string name="relay_foreground_only_note">Isebenza kuphela ngenkathi i-InboxIQ ivuliwe esikrinini sakho. Ukuvala uhlelo lokusebenza, ukushintshela kolunye noma ukuvala isikrini kuphelisa ukufinyelela emasekhondini ambalwa.</string>
+</resources>

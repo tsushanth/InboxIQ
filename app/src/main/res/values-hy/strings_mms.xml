@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Նկարը դեռ ներբեռնված չէ։ Հպեք՝ կրկին փորձելու համար։</string>
+    <string name="mms_picture_unavailable">Չհաջողվեց բեռնել այս նկարը։ Խնդրեք ուղարկողին նորից ուղարկել։</string>
+    <string name="mms_retry_action">Կրկին ներբեռնել</string>
+    <string name="mms_retry_started">Փորձում ենք նորից ներբեռնել նկարը</string>
+</resources>

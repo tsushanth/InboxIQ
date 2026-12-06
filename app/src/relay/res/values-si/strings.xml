@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">වර්ග කිරීම සිදුවන්නේ මෙම දුරකථනයේය. InboxIQ හි ගිණුම්, දැන්වීම් හෝ විශ්ලේෂණ නැත. පහත ඇති Claude වෙත සම්බන්ධ වන්න ක්‍රියාත්මක නොකරන්නේ නම් කිසිවක් දුරකථනයෙන් පිටතට නොයයි, ඉන්පසුත් InboxIQ විවෘතව ඇති විට පමණි.</string>
+    <string name="intro_relay_exception">සැකසුම් තුළ ඇති Claude වෙත සම්බන්ධ වන්න ඔබ ක්‍රියාත්මක කරන තෙක් අක්‍රියයි. පණිවිඩ අන්තර්ගතය දුරකථනයෙන් පිටතට යවන එකම විශේෂාංගය එයයි, එයද ඔබ එය සකසා පසුව පමණි. එය ක්‍රියා කරන්නේ InboxIQ ඔබේ තිරයේ විවෘතව ඇති විට පමණි.</string>
+    <string name="relay_section_blurb">විකල්පයකි. InboxIQ ඔබේ තිරයේ විවෘතව ඇති විට, Claude (ඔබේ ගිණුමට පිවිසි claude.ai හෝ Claude Desktop) ට ඔබේ කෙටි පණිවිඩ කියවා පිළිතුරු කෙටුම්පත් කළ හැක. යෙදුම වැසීමෙන් ප්‍රවේශය අවසන් වේ. ඔබ ක්‍රියාත්මක කරන තෙක් අක්‍රියයි.</string>
+    <string name="relay_consent_title">InboxIQ විවෘතව ඇති විට ඔබේ පණිවිඩ Claude සමඟ බෙදාගන්නද?</string>
+    <string name="relay_consent_body">ඔබ මෙය ක්‍රියාත්මක කළහොත්:\n\n- Claude ට ඔබේ පණිවිඩවලට ප්‍රවේශ විය හැක්කේ InboxIQ ඔබේ තිරයේ විවෘතව ඇති විට පමණි. ඔබ යෙදුම වසන විට, වෙනත් යෙදුමකට මාරු වන විට, හෝ තිරය අක්‍රිය කරන විට, සම්බන්ධතාවය තත්පර කිහිපයක් ඇතුළත අවසන් වන අතර පසුබිමේ කිසිවක් ක්‍රියාත්මක නොවේ. ඔබ නැවත InboxIQ විවෘත කරන තෙක් එය නැවත සම්බන්ධ නොවේ.\n- සම්බන්ධව ඇති විට, ඔබ Claude ගෙන් ඉල්ලන විට පමණක්, එයට ඔබේ සංවාද ලැයිස්තුගත කිරීමට, පණිවිඩ සෙවීමට සහ සම්පූර්ණ සංවාද කියවීමට හැක. බැංකු සහ වෙනත් සේවාවන්ගෙන් ලැබෙන පණිවිඩ ඇතුළුව, එය ඉල්ලන පණිවිඩවල පෙළ, යවන්නාගේ දුරකථන අංක, සම්බන්ධතා නම් සහ කාල මුද්‍රා එයට පෙනේ. එක් වරක් භාවිත කරන මුරකේත සඟවා ඇත.\n- එම දත්ත මෙම දුරකථනයෙන් InboxIQ රිලේ සේවාවට (mcp.kreativekoala.llc, Fly.io මත InboxIQ හි ප්‍රකාශකයා විසින් පවත්වාගෙන යයි) ද, එතැනින් ඔබේම Claude ගිණුමේ සම්බන්ධකය හරහා Claude වෙතද යයි. එය එම ගිණුමේ නියමයන් සහ රහස්‍යතා සැකසුම් යටතේ ඒවා හසුරුවයි. රිලේය පණිවිඩ හරහා යවන අතර ඒවා ගබඩා නොකරයි. රිලේයට මෙම දුරකථනය සොයාගත හැකි වන පරිදි ඔබේ දුරකථන අංකය ගබඩා කෙරේ. අංකය ඔබේම බව තහවුරු කිරීමට, රිලේය එයට ස්වයංක්‍රීය හඬ ඇමතුමක් ලබා දී 6-ඉලක්කම් කේතයක් කියවයි, එය ඔබ InboxIQ හි ටයිප් කරයි.\n- Claude ට කෙටුම්පත් කළ හැක්කේ කෙටි පණිවිඩ පමණි. ඔබ InboxIQ විවෘත කර සෑම කෙටුම්පතකම යවන්න ඔබන තුරු කිසිවක් නොයැවේ.\n- මෙය අක්‍රිය කිරීමෙන් වහාම සම්බන්ධතාවය විසන්ධි වේ, මෙම දුරකථනයේ රිලේ යතුර ඉවත දමා, එය සහ ඔබේ Claude සම්බන්ධක ප්‍රවේශය අවලංගු කරන ලෙස රිලේයෙන් ඉල්ලයි. සම්බන්ධකය ද ඉවත් කිරීමට, Claude හි සැකසුම්, සම්බන්ධක යටතේ InboxIQ මකන්න.\n\nඔබේ එන ලිපි වර්ග කිරීම කුමන ආකාරයෙන් වුවද මෙම දුරකථනයේම පවතී.</string>
+    <string name="relay_consent_accept">මගේ පණිවිඩ බෙදාගන්න</string>
+    <string name="relay_consent_decline">දැන් නොවේ</string>
+    <string name="relay_status_off">තත්ත්වය: අක්‍රියයි</string>
+    <string name="relay_status_connecting">තත්ත්වය: සම්බන්ධ වෙමින්</string>
+    <string name="relay_status_connected">තත්ත්වය: සම්බන්ධයි. මෙම තිරය විවෘතව ඇති විට Claude ට ඔබේ පණිවිඩවලට ප්‍රවේශ විය හැක.</string>
+    <string name="relay_status_offline">තත්ත්වය: මාර්ගගතව නැත. රිලේයට ළඟා විය නොහැක, InboxIQ විවෘතව ඇති විට නැවත උත්සාහ කරමින්.</string>
+    <string name="relay_status_paused">තත්ත්වය: විරාමයි (යෙදුම වසා ඇත). නැවත සම්බන්ධ වීමට InboxIQ නැවත විවෘත කරන්න.</string>
+    <string name="relay_status_reconnect_needed">නැවත සම්බන්ධ විය යුතුය. රිලේය තවදුරටත් මෙම දුරකථනයේ යතුර පිළිගන්නේ නැත, එබැවින් මෙම දුරකථනය නැවත සත්‍යාපනය කරන්න.</string>
+    <string name="relay_reconnect_action">නැවත සම්බන්ධ වන්න</string>
+    <string name="relay_status_replaced">නැවත සම්බන්ධ විය යුතුය. වෙනත් InboxIQ ස්ථාපනයක් මෙම අංකය භාරගෙන ඇත, නැතහොත් එය වෙනත් තැනක විසන්ධි කර ඇත. මෙම දුරකථනයේ නැවත භාවිත කිරීමට කේතයකින් සත්‍යාපනය කරන්න.</string>
+    <string name="relay_verify_action">කේතයකින් සත්‍යාපනය කරන්න</string>
+    <string name="relay_code_label">ඇමතුමෙන් ලැබෙන 6-ඉලක්කම් කේතය</string>
+    <string name="relay_code_confirm">තහවුරු කරන්න</string>
+    <string name="relay_code_resend">නැවත අමතන්න</string>
+    <string name="relay_code_resend_wait">තත්පර %1$d කින් නැවත අමතන්න</string>
+    <string name="relay_code_cancel">අවලංගු කරන්න</string>
+    <string name="relay_try_again_in">ඔබට %1$s කින් නැවත උත්සාහ කළ හැක.</string>
+    <string name="relay_notice_enter_phone">මුලින් ඔබේ දුරකථන අංකය ඇතුළත් කරන්න.</string>
+    <string name="relay_notice_code_sent">අපි දැන් මෙම අංකයට ඇමතුම් ගනිමින් සිටිමු. ඔබට ඇසෙන 6-ඉලක්කම් කේතය ඇතුළත් කරන්න.</string>
+    <string name="relay_notice_wrong_code">එම කේතය නිවැරදි නැත. ඉලක්කම් පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="relay_notice_code_expired">එම කේතය කල් ඉකුත් වී ඇත. නව ඇමතුමක් ඉල්ලන්න.</string>
+    <string name="relay_notice_six_digits">ඉලක්කම් 6 ම ඇතුළත් කරන්න.</string>
+    <string name="relay_notice_locked">මෙම අංකය සඳහා වැරදි කේත ඕනෑවට වඩා ඇතුළත් කර ඇත. එය පැයක් දක්වා අගුළු දමා ඇත. පසුව නැවත උත්සාහ කරන්න.</string>
+    <string name="relay_notice_locked_after">මෙම අංකය සඳහා වැරදි කේත ඕනෑවට වඩා ඇතුළත් කර ඇත. %1$s කින් නැවත උත්සාහ කරන්න.</string>
+    <string name="relay_notice_rate_limited">මෙම අංකයට සත්‍යාපන ඇමතුම් ඕනෑවට වඩා ගෙන ඇත. පසුව නැවත උත්සාහ කරන්න.</string>
+    <string name="relay_notice_rate_limited_after">මෙම අංකයට සත්‍යාපන ඇමතුම් ඕනෑවට වඩා ගෙන ඇත. %1$s කින් නැවත උත්සාහ කරන්න.</string>
+    <string name="relay_notice_invalid_phone">එය වලංගු දුරකථන අංකයක් ලෙස නොපෙනේ. අන්තර්ජාතික ආකෘතිය භාවිත කරන්න, උදාහරණයක් ලෙස +14155551234.</string>
+    <string name="relay_notice_destination">මෙම අංකයට සත්‍යාපන ඇමතුම් සහාය නොදක්වයි.</string>
+    <string name="relay_notice_delivery_failed">සත්‍යාපන ඇමතුම ගත නොහැකි විය. මිනිත්තු කිහිපයකින් නැවත උත්සාහ කරන්න.</string>
+    <string name="relay_notice_network">සම්බන්ධ විය නොහැකි විය. ඔබේ සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="relay_notice_conflict">මෙම අංකය වෙනත් InboxIQ ස්ථාපනයකට සම්බන්ධ කර ඇත. එය භාරගැනීමට කේතයකින් සත්‍යාපනය කරන්න.</string>
+    <string name="relay_notice_disconnected_unreachable">මෙම දුරකථනයේ විසන්ධි විය; සේවාදායකයට ළඟා විය නොහැකි විය, ටෝකනය කල් ඉකුත් වූ විට ප්‍රවේශය නතර වේ.</string>
+    <string name="relay_notice_disconnected_no_revoke">මෙම දුරකථනයේ විසන්ධි විය. මෙම රිලේ අනුවාදයට දුරස්ථව ප්‍රවේශය අවලංගු කළ නොහැක, එබැවින් පැරණි යතුර සේවාදායකයේ තවමත් වලංගුය, නමුත් මෙම දුරකථනය එය මකා දමා ඇත.</string>
+    <string name="relay_foreground_only_note">ක්‍රියා කරන්නේ InboxIQ ඔබේ තිරයේ විවෘතව ඇති විට පමණි. යෙදුම වැසීම, යෙදුම් මාරු කිරීම හෝ තිරය අක්‍රිය කිරීම තත්පර කිහිපයක් ඇතුළත ප්‍රවේශය අවසන් කරයි.</string>
+</resources>

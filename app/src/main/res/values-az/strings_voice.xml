@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Səsdən mətnə modulu endirilsin?</string>
+    <string name="voice_model_offer_body">Səsdən mətnə funksiyası Google Play-dən təxminən 75 MB birdəfəlik yükləmə tələb edir. Yalnız ingilis dilində işləyir. Səsiniz bu telefonda qalır.</string>
+    <string name="voice_model_download">Endir</string>
+    <string name="voice_model_progress_title">Səsdən mətnə modulu endirilir</string>
+    <string name="voice_model_waiting_play">Google Play gözlənilir</string>
+    <string name="voice_model_progress">%1$d%% / %2$s</string>
+    <string name="voice_model_stalled">Bu, adi haldan uzun çəkir. Onlayn olduğunuzu yoxlayın.</string>
+    <string name="voice_model_cancel">Endirməni ləğv et</string>
+    <string name="voice_model_hide">Gizlət</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi gözləyir. Gözləyə bilərsiniz, ya da mobil data ilə endirməyə icazə verə bilərsiniz.</string>
+    <string name="voice_model_use_mobile">Mobil datadan istifadə et</string>
+    <string name="voice_model_confirm">Google Play bu endirməni təsdiqləməyinizi tələb edir.</string>
+    <string name="voice_model_ready_title">Səsdən mətnə hazırdır</string>
+    <string name="voice_model_failed_title">Səsdən mətnə modulu endirilmədi</string>
+    <string name="voice_model_error_offline">Oflayn vəziyyətdəsiniz. İnternetə qoşulub yenidən cəhd edin.</string>
+    <string name="voice_model_error_space">Kifayət qədər boş yer yoxdur. Təxminən 200 MB boşaldıb yenidən cəhd edin.</string>
+    <string name="voice_model_error_not_play">InboxIQ-nin bu nüsxəsi Google Play-dən quraşdırılmayıb, buna görə nitq modelini endirmək mümkün deyil. Səsdən mətnə funksiyası Google Play versiyasını tələb edir.</string>
+    <string name="voice_model_error_other">Endirmə tamamlanmadı. Bağlantınızı yoxlayıb yenidən cəhd edin.</string>
+</resources>

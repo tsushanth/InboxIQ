@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">ទាញយកការបំប្លែងសំឡេងទៅអត្ថបទឬ?</string>
+    <string name="voice_model_offer_body">ការបំប្លែងសំឡេងទៅអត្ថបទត្រូវការទាញយកម្ដងប្រហែល 75 MB ពី Google Play។ វាដំណើរការជាភាសាអង់គ្លេសតែប៉ុណ្ណោះ។ សំឡេងរបស់អ្នកស្ថិតនៅលើទូរសព្ទនេះ។</string>
+    <string name="voice_model_download">ទាញយក</string>
+    <string name="voice_model_progress_title">កំពុងទាញយកការបំប្លែងសំឡេងទៅអត្ថបទ</string>
+    <string name="voice_model_waiting_play">កំពុងរង់ចាំ Google Play</string>
+    <string name="voice_model_progress">%1$d%% នៃ %2$s</string>
+    <string name="voice_model_stalled">វាចំណាយពេលយូរជាងធម្មតា។ សូមពិនិត្យថាអ្នកមានអ៊ីនធឺណិត។</string>
+    <string name="voice_model_cancel">បោះបង់ការទាញយក</string>
+    <string name="voice_model_hide">លាក់</string>
+    <string name="voice_model_wifi">Google Play កំពុងរង់ចាំ Wi-Fi។ អ្នកអាចរង់ចាំ ឬអនុញ្ញាតឱ្យទាញយកតាមទិន្នន័យចល័ត។</string>
+    <string name="voice_model_use_mobile">ប្រើទិន្នន័យចល័ត</string>
+    <string name="voice_model_confirm">Google Play ត្រូវការឱ្យអ្នកបញ្ជាក់ការទាញយកនេះ។</string>
+    <string name="voice_model_ready_title">ការបំប្លែងសំឡេងទៅអត្ថបទរួចរាល់ហើយ</string>
+    <string name="voice_model_failed_title">ការបំប្លែងសំឡេងទៅអត្ថបទមិនបានទាញយកទេ</string>
+    <string name="voice_model_error_offline">អ្នកគ្មានអ៊ីនធឺណិតទេ។ សូមភ្ជាប់អ៊ីនធឺណិត រួចព្យាយាមម្ដងទៀត។</string>
+    <string name="voice_model_error_space">ទំហំទំនេរមិនគ្រប់គ្រាន់ទេ។ សូមបង្កើតទំហំទំនេរប្រហែល 200 MB រួចព្យាយាមម្ដងទៀត។</string>
+    <string name="voice_model_error_not_play">ច្បាប់ចម្លង InboxIQ នេះមិនត្រូវបានដំឡើងពី Google Play ទេ ដូច្នេះមិនអាចទាញយកម៉ូដែលសំឡេងបានទេ។ ការបំប្លែងសំឡេងទៅអត្ថបទត្រូវការកំណែពី Google Play។</string>
+    <string name="voice_model_error_other">ការទាញយកមិនបានបញ្ចប់ទេ។ សូមពិនិត្យការតភ្ជាប់របស់អ្នក រួចព្យាយាមម្ដងទៀត។</string>
+</resources>

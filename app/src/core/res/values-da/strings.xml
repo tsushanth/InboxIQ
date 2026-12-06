@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Sorteringen sker på denne telefon. InboxIQ har ingen konti, annoncer eller analyser og har ingen internetadgang: dine beskeder kan ikke forlade telefonen.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Изтегляне на глас към текст?</string>
+    <string name="voice_model_offer_body">Гласът към текст изисква еднократно изтегляне на около 75 MB от Google Play. Работи само на английски. Аудиото ви остава на този телефон.</string>
+    <string name="voice_model_download">Изтегляне</string>
+    <string name="voice_model_progress_title">Изтегляне на глас към текст</string>
+    <string name="voice_model_waiting_play">Изчакване на Google Play</string>
+    <string name="voice_model_progress">%1$d%% от %2$s</string>
+    <string name="voice_model_stalled">Отнема повече време от обичайното. Проверете дали сте онлайн.</string>
+    <string name="voice_model_cancel">Отказ от изтеглянето</string>
+    <string name="voice_model_hide">Скриване</string>
+    <string name="voice_model_wifi">Google Play чака Wi-Fi. Можете да изчакате или да разрешите изтеглянето през мобилни данни.</string>
+    <string name="voice_model_use_mobile">Използване на мобилни данни</string>
+    <string name="voice_model_confirm">Google Play изисква да потвърдите това изтегляне.</string>
+    <string name="voice_model_ready_title">Гласът към текст е готов</string>
+    <string name="voice_model_failed_title">Гласът към текст не бе изтеглен</string>
+    <string name="voice_model_error_offline">Не сте онлайн. Свържете се с интернет и опитайте отново.</string>
+    <string name="voice_model_error_space">Няма достатъчно свободно място. Освободете около 200 MB и опитайте отново.</string>
+    <string name="voice_model_error_not_play">Това копие на InboxIQ не е инсталирано от Google Play, затова речниковият модел не може да бъде изтеглен. Гласът към текст изисква версията от Google Play.</string>
+    <string name="voice_model_error_other">Изтеглянето не завърши. Проверете връзката си и опитайте отново.</string>
+</resources>

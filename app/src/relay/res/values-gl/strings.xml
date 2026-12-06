@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">A clasificación faise neste teléfono. InboxIQ non ten contas, publicidade nin análises. Nada sae do teléfono a non ser que actives Conectar con Claude máis abaixo, e entón só mentres InboxIQ estea aberta.</string>
+    <string name="intro_relay_exception">Conectar con Claude, en Axustes, está desactivado ata que o actives. É a única función que envía o contido das mensaxes fóra do teléfono, e só despois de configuralo. Só funciona mentres InboxIQ está aberta na pantalla.</string>
+    <string name="relay_section_blurb">Opcional. Mentres InboxIQ está aberta na pantalla, Claude (claude.ai ou Claude Desktop, coa sesión iniciada na túa conta) pode ler as túas mensaxes de texto e redactar respostas. Ao pechar a app remata o acceso. Desactivado ata que o actives.</string>
+    <string name="relay_consent_title">Compartir as túas mensaxes con Claude mentres InboxIQ está aberta?</string>
+    <string name="relay_consent_body">Se activas isto:\n\n- Claude só pode acceder ás túas mensaxes mentres InboxIQ está aberta na pantalla. Cando pechas a app, cambias a outra app ou apagas a pantalla, a conexión remata en poucos segundos e nada se executa en segundo plano. Non se volve conectar ata que abras InboxIQ de novo.\n- Mentres está conectado, e só cando llo pidas a Claude, pode listar as túas conversas, buscar nos teus textos e ler fíos completos. Ve o texto das mensaxes, os números de teléfono dos remitentes, os nomes dos contactos e as marcas de tempo das mensaxes que solicita, incluídas as de bancos e outros servizos. Os códigos dun só uso están ocultos.\n- Eses datos van desde este teléfono ao servizo de relé de InboxIQ (mcp.kreativekoala.llc, xestionado pola editora de InboxIQ en Fly.io), e desde alí a Claude a través do conector da túa propia conta de Claude, que os trata segundo os termos e os axustes de privacidade desa conta. O relé só transmite as mensaxes e non as almacena. O teu número de teléfono gárdase para que o relé poida atopar este teléfono. Para confirmar que o número é teu, o relé fai unha chamada de voz automática a el que len un código de 6 díxitos, que escribes en InboxIQ.\n- Claude só pode redactar textos. Non se envía nada ata que abras InboxIQ e toques en Enviar en cada borrador.\n- Ao desactivalo, desconéctase de inmediato, descártase a clave de relé deste teléfono e solicítase ao relé que a revogue, xunto co acceso do teu conector de Claude. Para eliminar tamén o conector, elimina InboxIQ en Axustes, Conectores en Claude.\n\nA clasificación da túa caixa de entrada que fai InboxIQ queda neste teléfono en ambos os casos.</string>
+    <string name="relay_consent_accept">Compartir as miñas mensaxes</string>
+    <string name="relay_consent_decline">Agora non</string>
+    <string name="relay_status_off">Estado: desactivado</string>
+    <string name="relay_status_connecting">Estado: conectando</string>
+    <string name="relay_status_connected">Estado: conectado. Claude pode acceder ás túas mensaxes mentres esta pantalla estea aberta.</string>
+    <string name="relay_status_offline">Estado: sen conexión. Non se pode acceder ao relé; téntase de novo mentres InboxIQ estea aberta.</string>
+    <string name="relay_status_paused">Estado: en pausa (app pechada). Abre InboxIQ de novo para reconectar.</string>
+    <string name="relay_status_reconnect_needed">Hai que reconectar. O relé xa non acepta a clave deste teléfono, así que verifica o teléfono de novo.</string>
+    <string name="relay_reconnect_action">Reconectar</string>
+    <string name="relay_status_replaced">Hai que reconectar. Outra instalación de InboxIQ asumiu este número ou foi desconectado noutro lugar. Verifica cun código para usalo de novo neste teléfono.</string>
+    <string name="relay_verify_action">Verificar cun código</string>
+    <string name="relay_code_label">Código de 6 díxitos da chamada</string>
+    <string name="relay_code_confirm">Confirmar</string>
+    <string name="relay_code_resend">Chamar de novo</string>
+    <string name="relay_code_resend_wait">Chamar de novo en %1$d s</string>
+    <string name="relay_code_cancel">Cancelar</string>
+    <string name="relay_try_again_in">Podes tentalo de novo en %1$s.</string>
+    <string name="relay_notice_enter_phone">Primeiro introduce o teu número de teléfono.</string>
+    <string name="relay_notice_code_sent">Estamos chamando a este número agora. Introduce o código de 6 díxitos que escoites.</string>
+    <string name="relay_notice_wrong_code">Ese código non é correcto. Comproba os díxitos e téntao de novo.</string>
+    <string name="relay_notice_code_expired">Ese código caducou. Solicita unha nova chamada.</string>
+    <string name="relay_notice_six_digits">Introduce os 6 díxitos.</string>
+    <string name="relay_notice_locked">Demasiados códigos incorrectos para este número. Está bloqueado durante ata unha hora. Téntao de novo máis tarde.</string>
+    <string name="relay_notice_locked_after">Demasiados códigos incorrectos para este número. Téntao de novo en %1$s.</string>
+    <string name="relay_notice_rate_limited">Demasiadas chamadas de verificación para este número. Téntao de novo máis tarde.</string>
+    <string name="relay_notice_rate_limited_after">Demasiadas chamadas de verificación para este número. Téntao de novo en %1$s.</string>
+    <string name="relay_notice_invalid_phone">Iso non parece un número de teléfono válido. Usa o formato internacional, por exemplo +14155551234.</string>
+    <string name="relay_notice_destination">As chamadas de verificación a este número non son compatibles.</string>
+    <string name="relay_notice_delivery_failed">Non se puido facer a chamada de verificación. Téntao de novo dentro duns minutos.</string>
+    <string name="relay_notice_network">Non se puido conectar. Comproba a conexión e téntao de novo.</string>
+    <string name="relay_notice_conflict">Este número está vinculado a outra instalación de InboxIQ. Verifica cun código para asumilo.</string>
+    <string name="relay_notice_disconnected_unreachable">Desconectado neste teléfono; non se puido acceder ao servidor, o acceso remata cando caduque o token.</string>
+    <string name="relay_notice_disconnected_no_revoke">Desconectado neste teléfono. Esta versión do relé non pode revogar o acceso en remoto, así que a clave antiga segue sendo válida no servidor, pero este teléfono eliminouna.</string>
+    <string name="relay_foreground_only_note">Só funciona mentres InboxIQ está aberta na pantalla. Ao pechar a app, cambiar de app ou apagar a pantalla, o acceso remata en poucos segundos.</string>
+</resources>

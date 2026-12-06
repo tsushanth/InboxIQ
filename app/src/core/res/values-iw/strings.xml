@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">המיון מתבצע בטלפון הזה. ל-InboxIQ אין חשבונות, פרסומות או ניתוח נתונים, וגם אין לה גישה לאינטרנט: ההודעות שלך לא יכולות לצאת מהטלפון.</string>
+</resources>

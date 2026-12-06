@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">ምስሉ ገና አልወረደም። እንደገና ለመሞከር መታ ያድርጉ።</string>
+    <string name="mms_picture_unavailable">ይህን ምስል መጫን አልተቻለም። ላኪው እንደገና እንዲልከው ይጠይቁ።</string>
+    <string name="mms_retry_action">ማውረድን እንደገና ሞክር</string>
+    <string name="mms_retry_started">ምስሉን እንደገና ለማውረድ በመሞከር ላይ</string>
+</resources>

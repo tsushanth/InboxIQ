@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Layisha ukushintsha izwi libe umbhalo?</string>
+    <string name="voice_model_offer_body">Ukushintsha izwi libe umbhalo kudinga ukulayisha kanye okungaba ngu-75 MB kusuka ku-Google Play. Kusebenza ngesiNgisi kuphela. Umsindo wakho uhlala kule foni.</string>
+    <string name="voice_model_download">Layisha</string>
+    <string name="voice_model_progress_title">Iyalayisha ukushintsha izwi libe umbhalo</string>
+    <string name="voice_model_waiting_play">Kulindwe i-Google Play</string>
+    <string name="voice_model_progress">%1$d%% kwa-%2$s</string>
+    <string name="voice_model_stalled">Lokhu kuthatha isikhathi eside kunokujwayelekile. Qinisekisa ukuthi uxhumile ku-inthanethi.</string>
+    <string name="voice_model_cancel">Khansela ukulayisha</string>
+    <string name="voice_model_hide">Fihla</string>
+    <string name="voice_model_wifi">I-Google Play ilindele i-Wi-Fi. Ungalinda, noma uvumele ukulayisha ngedatha yeselula.</string>
+    <string name="voice_model_use_mobile">Sebenzisa idatha yeselula</string>
+    <string name="voice_model_confirm">I-Google Play idinga ukuthi uqinisekise lokhu kulayisha.</string>
+    <string name="voice_model_ready_title">Ukushintsha izwi libe umbhalo sekulungile</string>
+    <string name="voice_model_failed_title">Ukushintsha izwi libe umbhalo akulayishekanga</string>
+    <string name="voice_model_error_offline">Awuxhumile. Xhuma ku-inthanethi uzame futhi.</string>
+    <string name="voice_model_error_space">Isikhala esikhululekile asanele. Khulula cishe u-200 MB uzame futhi.</string>
+    <string name="voice_model_error_not_play">Le khophi ye-InboxIQ ayifakwanga kusuka ku-Google Play, ngakho imodeli yezwi ayikwazi ukulayishwa. Ukushintsha izwi libe umbhalo kudinga inguqulo ye-Google Play.</string>
+    <string name="voice_model_error_other">Ukulayisha akuphelelanga. Hlola uxhumano lwakho uzame futhi.</string>
+</resources>

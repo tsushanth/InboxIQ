@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Спампаваць галасавы ўвод тэксту?</string>
+    <string name="voice_model_offer_body">Для галасавога ўводу тэксту патрэбна аднаразовая спампоўка каля 75 MB з Google Play. Ён працуе толькі на англійскай мове. Ваша аўдыя застаецца на гэтым тэлефоне.</string>
+    <string name="voice_model_download">Спампаваць</string>
+    <string name="voice_model_progress_title">Спампоўка галасавога ўводу тэксту</string>
+    <string name="voice_model_waiting_play">Чаканне Google Play</string>
+    <string name="voice_model_progress">%1$d%% з %2$s</string>
+    <string name="voice_model_stalled">Гэта доўжыцца даўжэй, чым звычайна. Праверце, ці вы падключаныя да інтэрнэту.</string>
+    <string name="voice_model_cancel">Скасаваць спампоўку</string>
+    <string name="voice_model_hide">Схаваць</string>
+    <string name="voice_model_wifi">Google Play чакае Wi-Fi. Можна пачакаць або дазволіць спампоўку праз мабільную сетку.</string>
+    <string name="voice_model_use_mobile">Выкарыстаць мабільную сетку</string>
+    <string name="voice_model_confirm">Google Play просіць вас пацвердзіць гэтую спампоўку.</string>
+    <string name="voice_model_ready_title">Галасавы ўвод тэксту гатовы</string>
+    <string name="voice_model_failed_title">Галасавы ўвод тэксту не спампаваўся</string>
+    <string name="voice_model_error_offline">Вы па-за сеткай. Падключыцеся да інтэрнэту і паспрабуйце яшчэ раз.</string>
+    <string name="voice_model_error_space">Недастаткова вольнага месца. Вызвольце каля 200 MB і паспрабуйце яшчэ раз.</string>
+    <string name="voice_model_error_not_play">Гэта копія InboxIQ не была ўсталявана з Google Play, таму мадэль распазнавання маўлення нельга спампаваць. Для галасавога ўводу тэксту патрэбна версія з Google Play.</string>
+    <string name="voice_model_error_other">Спампоўка не завяршылася. Праверце злучэнне і паспрабуйце яшчэ раз.</string>
+</resources>

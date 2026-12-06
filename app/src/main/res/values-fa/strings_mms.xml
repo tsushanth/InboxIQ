@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">تصویر هنوز دانلود نشده است. برای تلاش مجدد ضربه بزنید.</string>
+    <string name="mms_picture_unavailable">بارگذاری این تصویر ممکن نشد. از فرستنده بخواهید دوباره آن را بفرستد.</string>
+    <string name="mms_retry_action">تلاش مجدد برای دانلود</string>
+    <string name="mms_retry_started">در حال تلاش دوباره برای دانلود تصویر</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Rūšiavimas vyksta šiame telefone. InboxIQ neturi paskyrų, reklamų ar analitikos ir neturi prieigos prie interneto: jūsų žinutės negali palikti telefono.</string>
+</resources>

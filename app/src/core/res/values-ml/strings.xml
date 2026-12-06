@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">തരംതിരിക്കൽ ഈ ഫോണിൽ തന്നെയാണ് നടക്കുന്നത്. InboxIQ-ൽ അക്കൗണ്ടുകളോ പരസ്യങ്ങളോ അനലിറ്റിക്സോ ഇല്ല, ഇന്റർനെറ്റ് ആക്സസും ഇല്ല: നിങ്ങളുടെ സന്ദേശങ്ങൾ ഫോണിന് പുറത്തുപോകില്ല.</string>
+</resources>

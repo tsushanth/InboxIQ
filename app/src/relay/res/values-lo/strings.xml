@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">ການຈັດລຽງເກີດຂຶ້ນໃນໂທລະສັບເຄື່ອງນີ້. InboxIQ ບໍ່ມີບັນຊີ, ໂຄສະນາ ຫຼື ການວິເຄາະ. ບໍ່ມີຫຍັງອອກຈາກໂທລະສັບ ເວັ້ນເສຍແຕ່ທ່ານເປີດ ເຊື່ອມຕໍ່ກັບ Claude ຂ້າງລຸ່ມ ແລະ ຈະເກີດຂຶ້ນສະເພາະເວລາ InboxIQ ເປີດຢູ່ເທົ່ານັ້ນ.</string>
+    <string name="intro_relay_exception">ເຊື່ອມຕໍ່ກັບ Claude ໃນການຕັ້ງຄ່າ ປິດຢູ່ຈົນກວ່າທ່ານຈະເປີດ. ມັນເປັນຄຸນສົມບັດດຽວທີ່ສົ່ງເນື້ອຫາຂໍ້ຄວາມອອກຈາກໂທລະສັບ ແລະ ສົ່ງໄດ້ຫຼັງຈາກທ່ານຕັ້ງຄ່າແລ້ວເທົ່ານັ້ນ. ໃຊ້ງານໄດ້ສະເພາະເວລາ InboxIQ ເປີດຢູ່ໜ້າຈໍຂອງທ່ານ.</string>
+    <string name="relay_section_blurb">ທາງເລືອກເສີມ. ໃນຂະນະທີ່ InboxIQ ເປີດຢູ່ໜ້າຈໍຂອງທ່ານ, Claude (claude.ai ຫຼື Claude Desktop ທີ່ເຂົ້າສູ່ລະບົບບັນຊີຂອງທ່ານ) ສາມາດອ່ານຂໍ້ຄວາມຂອງທ່ານ ແລະ ຮ່າງຂໍ້ຄວາມຕອບກັບໄດ້. ການປິດແອັບຈະສິ້ນສຸດການເຂົ້າເຖິງ. ປິດຢູ່ຈົນກວ່າທ່ານຈະເປີດ.</string>
+    <string name="relay_consent_title">ແບ່ງປັນຂໍ້ຄວາມຂອງທ່ານກັບ Claude ໃນຂະນະທີ່ InboxIQ ເປີດຢູ່ບໍ?</string>
+    <string name="relay_consent_body">ຖ້າທ່ານເປີດໃຊ້ສິ່ງນີ້:\n\n- Claude ສາມາດເຂົ້າເຖິງຂໍ້ຄວາມຂອງທ່ານໄດ້ສະເພາະເວລາ InboxIQ ເປີດຢູ່ໜ້າຈໍຂອງທ່ານເທົ່ານັ້ນ. ເມື່ອທ່ານປິດແອັບ, ສະຫຼັບໄປແອັບອື່ນ ຫຼື ປິດໜ້າຈໍ, ການເຊື່ອມຕໍ່ຈະສິ້ນສຸດພາຍໃນສອງສາມວິນາທີ ແລະ ບໍ່ມີຫຍັງເຮັດວຽກຢູ່ພື້ນຫຼັງ. ມັນຈະບໍ່ເຊື່ອມຕໍ່ໃໝ່ຈົນກວ່າທ່ານຈະເປີດ InboxIQ ອີກຄັ້ງ.\n- ໃນຂະນະທີ່ເຊື່ອມຕໍ່ຢູ່ ແລະ ສະເພາະເມື່ອທ່ານສັ່ງ Claude, ມັນສາມາດສະແດງລາຍການການສົນທະນາ, ຄົ້ນຫາຂໍ້ຄວາມຂອງທ່ານ ແລະ ອ່ານເທື່ອສົນທະນາທັງໝົດໄດ້. ມັນຈະເຫັນຂໍ້ຄວາມ, ເບີໂທລະສັບຜູ້ສົ່ງ, ຊື່ຜູ້ຕິດຕໍ່ ແລະ ເວລາຂອງຂໍ້ຄວາມທີ່ມັນຮ້ອງຂໍ, ລວມທັງຂໍ້ຄວາມຈາກທະນາຄານ ແລະ ບໍລິການອື່ນໆ. ລະຫັດຜ່ານແບບໃຊ້ຄັ້ງດຽວຖືກເຊື່ອງໄວ້.\n- ຂໍ້ມູນນັ້ນຈະຖືກສົ່ງຈາກໂທລະສັບເຄື່ອງນີ້ໄປຍັງບໍລິການ relay ຂອງ InboxIQ (mcp.kreativekoala.llc ດຳເນີນງານໂດຍຜູ້ເຜີຍແຜ່ InboxIQ ເທິງ Fly.io) ແລ້ວຈາກນັ້ນໄປຫາ Claude ຜ່ານຕົວເຊື່ອມຕໍ່ໃນບັນຊີ Claude ຂອງທ່ານເອງ ເຊິ່ງຈັດການຂໍ້ມູນຕາມເງື່ອນໄຂ ແລະ ການຕັ້ງຄ່າຄວາມເປັນສ່ວນຕົວຂອງບັນຊີນັ້ນ. relay ພຽງແຕ່ສົ່ງຜ່ານຂໍ້ຄວາມ ແລະ ບໍ່ເກັບຮັກສາໄວ້. ເບີໂທລະສັບຂອງທ່ານຖືກເກັບໄວ້ເພື່ອໃຫ້ relay ຄົ້ນຫາໂທລະສັບເຄື່ອງນີ້ໄດ້. ເພື່ອຢືນຢັນວ່າເບີເປັນຂອງທ່ານ, relay ຈະໂທອັດຕະໂນມັດດ້ວຍສຽງໄປຫາເບີນັ້ນ ແລະ ອ່ານລະຫັດ 6 ຫຼັກ ເຊິ່ງທ່ານຕ້ອງພິມໃສ່ InboxIQ.\n- Claude ສາມາດຮ່າງຂໍ້ຄວາມໄດ້ເທົ່ານັ້ນ. ຈະບໍ່ມີການສົ່ງຫຍັງຈົນກວ່າທ່ານຈະເປີດ InboxIQ ແລະ ແຕະ ສົ່ງ ໃນແຕ່ລະຮ່າງ.\n- ການປິດສິ່ງນີ້ຈະຕັດການເຊື່ອມຕໍ່ທັນທີ, ລຶບກະແຈ relay ຂອງໂທລະສັບເຄື່ອງນີ້ ແລະ ຂໍໃຫ້ relay ຖອນກະແຈນັ້ນ ພ້ອມທັງການເຂົ້າເຖິງຂອງຕົວເຊື່ອມຕໍ່ Claude ຂອງທ່ານ. ເພື່ອລຶບຕົວເຊື່ອມຕໍ່ນຳ, ໃຫ້ລຶບ InboxIQ ໃນ ການຕັ້ງຄ່າ, ຕົວເຊື່ອມຕໍ່ ໃນ Claude.\n\nການຈັດລຽງກ່ອງຂໍ້ຄວາມຂອງ InboxIQ ຍັງຢູ່ໃນໂທລະສັບເຄື່ອງນີ້ບໍ່ວ່າທ່ານຈະເລືອກແບບໃດ.</string>
+    <string name="relay_consent_accept">ແບ່ງປັນຂໍ້ຄວາມຂອງຂ້ອຍ</string>
+    <string name="relay_consent_decline">ຍັງບໍ່ຕອນນີ້</string>
+    <string name="relay_status_off">ສະຖານະ: ປິດ</string>
+    <string name="relay_status_connecting">ສະຖານະ: ກຳລັງເຊື່ອມຕໍ່</string>
+    <string name="relay_status_connected">ສະຖານະ: ເຊື່ອມຕໍ່ແລ້ວ. Claude ສາມາດເຂົ້າເຖິງຂໍ້ຄວາມຂອງທ່ານໄດ້ໃນຂະນະທີ່ໜ້າຈໍນີ້ເປີດຢູ່.</string>
+    <string name="relay_status_offline">ສະຖານະ: ອອບລາຍ. ເຂົ້າເຖິງ relay ບໍ່ໄດ້, ກຳລັງລອງໃໝ່ໃນຂະນະທີ່ InboxIQ ເປີດຢູ່.</string>
+    <string name="relay_status_paused">ສະຖານະ: ຢຸດຊົ່ວຄາວ (ປິດແອັບແລ້ວ). ເປີດ InboxIQ ອີກຄັ້ງເພື່ອເຊື່ອມຕໍ່ໃໝ່.</string>
+    <string name="relay_status_reconnect_needed">ຕ້ອງເຊື່ອມຕໍ່ໃໝ່. relay ບໍ່ຍອມຮັບກະແຈຂອງໂທລະສັບເຄື່ອງນີ້ອີກແລ້ວ, ດັ່ງນັ້ນໃຫ້ຢືນຢັນໂທລະສັບເຄື່ອງນີ້ອີກຄັ້ງ.</string>
+    <string name="relay_reconnect_action">ເຊື່ອມຕໍ່ໃໝ່</string>
+    <string name="relay_status_replaced">ຕ້ອງເຊື່ອມຕໍ່ໃໝ່. InboxIQ ທີ່ຕິດຕັ້ງໃນເຄື່ອງອື່ນໄດ້ຮັບເບີນີ້ໄປແລ້ວ ຫຼື ມັນຖືກຕັດການເຊື່ອມຕໍ່ຢູ່ບ່ອນອື່ນ. ຢືນຢັນດ້ວຍລະຫັດເພື່ອໃຊ້ໃນໂທລະສັບເຄື່ອງນີ້ອີກຄັ້ງ.</string>
+    <string name="relay_verify_action">ຢືນຢັນດ້ວຍລະຫັດ</string>
+    <string name="relay_code_label">ລະຫັດ 6 ຫຼັກຈາກສາຍໂທ</string>
+    <string name="relay_code_confirm">ຢືນຢັນ</string>
+    <string name="relay_code_resend">ໂທອີກຄັ້ງ</string>
+    <string name="relay_code_resend_wait">ໂທອີກຄັ້ງໃນ %1$d ວິ</string>
+    <string name="relay_code_cancel">ຍົກເລີກ</string>
+    <string name="relay_try_again_in">ທ່ານສາມາດລອງໃໝ່ໄດ້ໃນ %1$s.</string>
+    <string name="relay_notice_enter_phone">ກະລຸນາໃສ່ເບີໂທລະສັບຂອງທ່ານກ່ອນ.</string>
+    <string name="relay_notice_code_sent">ພວກເຮົາກຳລັງໂທຫາເບີນີ້. ໃສ່ລະຫັດ 6 ຫຼັກທີ່ທ່ານໄດ້ຍິນ.</string>
+    <string name="relay_notice_wrong_code">ລະຫັດບໍ່ຖືກຕ້ອງ. ກວດເບິ່ງຕົວເລກແລ້ວລອງໃໝ່.</string>
+    <string name="relay_notice_code_expired">ລະຫັດໝົດອາຍຸແລ້ວ. ຂໍສາຍໂທໃໝ່.</string>
+    <string name="relay_notice_six_digits">ໃສ່ໃຫ້ຄົບ 6 ຫຼັກ.</string>
+    <string name="relay_notice_locked">ໃສ່ລະຫັດຜິດຫຼາຍເກີນໄປສຳລັບເບີນີ້. ຖືກລັອກສູງສຸດເຖິງໜຶ່ງຊົ່ວໂມງ. ລອງໃໝ່ພາຍຫຼັງ.</string>
+    <string name="relay_notice_locked_after">ໃສ່ລະຫັດຜິດຫຼາຍເກີນໄປສຳລັບເບີນີ້. ລອງໃໝ່ໃນ %1$s.</string>
+    <string name="relay_notice_rate_limited">ມີການໂທຢືນຢັນຫຼາຍເກີນໄປສຳລັບເບີນີ້. ລອງໃໝ່ພາຍຫຼັງ.</string>
+    <string name="relay_notice_rate_limited_after">ມີການໂທຢືນຢັນຫຼາຍເກີນໄປສຳລັບເບີນີ້. ລອງໃໝ່ໃນ %1$s.</string>
+    <string name="relay_notice_invalid_phone">ນັ້ນບໍ່ເບິ່ງຄືເບີໂທລະສັບທີ່ຖືກຕ້ອງ. ໃຊ້ຮູບແບບສາກົນ, ຕົວຢ່າງ +14155551234.</string>
+    <string name="relay_notice_destination">ບໍ່ຮອງຮັບການໂທຢືນຢັນໄປຫາເບີນີ້.</string>
+    <string name="relay_notice_delivery_failed">ບໍ່ສາມາດໂທຢືນຢັນໄດ້. ລອງໃໝ່ໃນອີກສອງສາມນາທີ.</string>
+    <string name="relay_notice_network">ເຊື່ອມຕໍ່ບໍ່ໄດ້. ກວດການເຊື່ອມຕໍ່ຂອງທ່ານແລ້ວລອງໃໝ່.</string>
+    <string name="relay_notice_conflict">ເບີນີ້ຖືກເຊື່ອມໂຍງກັບ InboxIQ ທີ່ຕິດຕັ້ງໃນເຄື່ອງອື່ນ. ຢືນຢັນດ້ວຍລະຫັດເພື່ອຮັບເບີນີ້ມາໃຊ້.</string>
+    <string name="relay_notice_disconnected_unreachable">ຕັດການເຊື່ອມຕໍ່ໃນໂທລະສັບເຄື່ອງນີ້ແລ້ວ; ເຂົ້າເຖິງເຊີເວີບໍ່ໄດ້, ການເຂົ້າເຖິງຈະຢຸດເມື່ອໂທເຄັນໝົດອາຍຸ.</string>
+    <string name="relay_notice_disconnected_no_revoke">ຕັດການເຊື່ອມຕໍ່ໃນໂທລະສັບເຄື່ອງນີ້ແລ້ວ. relay ເວີຊັນນີ້ບໍ່ສາມາດຖອນການເຂົ້າເຖິງຈາກໄລຍະໄກໄດ້, ດັ່ງນັ້ນກະແຈເກົ່າຍັງໃຊ້ໄດ້ຢູ່ເທິງເຊີເວີ ແຕ່ໂທລະສັບເຄື່ອງນີ້ໄດ້ລຶບມັນແລ້ວ.</string>
+    <string name="relay_foreground_only_note">ໃຊ້ງານໄດ້ສະເພາະເວລາ InboxIQ ເປີດຢູ່ໜ້າຈໍຂອງທ່ານ. ການປິດແອັບ, ສະຫຼັບແອັບ ຫຼື ປິດໜ້າຈໍຈະສິ້ນສຸດການເຂົ້າເຖິງພາຍໃນສອງສາມວິນາທີ.</string>
+</resources>

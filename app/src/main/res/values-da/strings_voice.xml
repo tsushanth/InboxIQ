@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Download tale-til-tekst?</string>
+    <string name="voice_model_offer_body">Tale-til-tekst kræver en engangsdownload på cirka 75 MB fra Google Play. Det virker kun på engelsk. Din lyd bliver på denne telefon.</string>
+    <string name="voice_model_download">Download</string>
+    <string name="voice_model_progress_title">Downloader tale-til-tekst</string>
+    <string name="voice_model_waiting_play">Venter på Google Play</string>
+    <string name="voice_model_progress">%1$d%% af %2$s</string>
+    <string name="voice_model_stalled">Det tager længere tid end normalt. Tjek, at du er online.</string>
+    <string name="voice_model_cancel">Annuller download</string>
+    <string name="voice_model_hide">Skjul</string>
+    <string name="voice_model_wifi">Google Play venter på Wi-Fi. Du kan vente eller tillade download via mobildata.</string>
+    <string name="voice_model_use_mobile">Brug mobildata</string>
+    <string name="voice_model_confirm">Google Play kræver, at du bekræfter denne download.</string>
+    <string name="voice_model_ready_title">Tale-til-tekst er klar</string>
+    <string name="voice_model_failed_title">Tale-til-tekst blev ikke downloadet</string>
+    <string name="voice_model_error_offline">Du er offline. Opret forbindelse til internettet, og prøv igen.</string>
+    <string name="voice_model_error_space">Der er ikke nok ledig plads. Frigør cirka 200 MB, og prøv igen.</string>
+    <string name="voice_model_error_not_play">Denne kopi af InboxIQ er ikke installeret fra Google Play, så talemodellen kan ikke downloades. Tale-til-tekst kræver Google Play-versionen.</string>
+    <string name="voice_model_error_other">Downloaden blev ikke færdig. Tjek din forbindelse, og prøv igen.</string>
+</resources>

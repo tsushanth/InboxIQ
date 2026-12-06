@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Sækja tal í texta?</string>
+    <string name="voice_model_offer_body">Tal í texta krefst eins skiptis niðurhals á um 75 MB frá Google Play. Það virkar aðeins á ensku. Hljóðið helst í þessum síma.</string>
+    <string name="voice_model_download">Sækja</string>
+    <string name="voice_model_progress_title">Sæki tal í texta</string>
+    <string name="voice_model_waiting_play">Bíð eftir Google Play</string>
+    <string name="voice_model_progress">%1$d%% af %2$s</string>
+    <string name="voice_model_stalled">Þetta tekur lengri tíma en venjulega. Athugaðu hvort þú sért nettengd(ur).</string>
+    <string name="voice_model_cancel">Hætta við niðurhal</string>
+    <string name="voice_model_hide">Fela</string>
+    <string name="voice_model_wifi">Google Play bíður eftir Wi-Fi. Þú getur beðið eða leyft niðurhal um farsímagögn.</string>
+    <string name="voice_model_use_mobile">Nota farsímagögn</string>
+    <string name="voice_model_confirm">Google Play þarf að þú staðfestir þetta niðurhal.</string>
+    <string name="voice_model_ready_title">Tal í texta er tilbúið</string>
+    <string name="voice_model_failed_title">Tal í texta var ekki sótt</string>
+    <string name="voice_model_error_offline">Þú ert ekki nettengd(ur). Tengdu við netið og reyndu aftur.</string>
+    <string name="voice_model_error_space">Ekki er nóg laust pláss. Losaðu um 200 MB og reyndu aftur.</string>
+    <string name="voice_model_error_not_play">Þetta eintak af InboxIQ var ekki sett upp frá Google Play, svo ekki er hægt að sækja talmódelið. Tal í texta krefst útgáfunnar frá Google Play.</string>
+    <string name="voice_model_error_other">Niðurhalinu lauk ekki. Athugaðu tenginguna og reyndu aftur.</string>
+</resources>

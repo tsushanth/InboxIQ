@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">भ्वाइस-टु-टेक्स्ट डाउनलोड गर्ने?</string>
+    <string name="voice_model_offer_body">भ्वाइस-टु-टेक्स्टका लागि Google Play बाट करिब 75 MB एक पटक डाउनलोड गर्नुपर्छ। यो अंग्रेजीमा मात्र काम गर्छ। तपाईंको अडियो यही फोनमा रहन्छ।</string>
+    <string name="voice_model_download">डाउनलोड गर्नुहोस्</string>
+    <string name="voice_model_progress_title">भ्वाइस-टु-टेक्स्ट डाउनलोड हुँदैछ</string>
+    <string name="voice_model_waiting_play">Google Play को प्रतीक्षा गर्दै</string>
+    <string name="voice_model_progress">%2$s मध्ये %1$d%%</string>
+    <string name="voice_model_stalled">यसले सामान्यभन्दा बढी समय लिइरहेको छ। तपाईं अनलाइन हुनुहुन्छ कि जाँच गर्नुहोस्।</string>
+    <string name="voice_model_cancel">डाउनलोड रद्द गर्नुहोस्</string>
+    <string name="voice_model_hide">लुकाउनुहोस्</string>
+    <string name="voice_model_wifi">Google Play ले Wi-Fi को प्रतीक्षा गरिरहेको छ। तपाईं पर्खन सक्नुहुन्छ, वा मोबाइल डेटाबाट डाउनलोड गर्न अनुमति दिन सक्नुहुन्छ।</string>
+    <string name="voice_model_use_mobile">मोबाइल डेटा प्रयोग गर्नुहोस्</string>
+    <string name="voice_model_confirm">Google Play ले तपाईंले यो डाउनलोड पुष्टि गरेको चाहन्छ।</string>
+    <string name="voice_model_ready_title">भ्वाइस-टु-टेक्स्ट तयार छ</string>
+    <string name="voice_model_failed_title">भ्वाइस-टु-टेक्स्ट डाउनलोड भएन</string>
+    <string name="voice_model_error_offline">तपाईं अफलाइन हुनुहुन्छ। इन्टरनेटमा जोडिएर फेरि प्रयास गर्नुहोस्।</string>
+    <string name="voice_model_error_space">पर्याप्त खाली ठाउँ छैन। करिब 200 MB खाली गरेर फेरि प्रयास गर्नुहोस्।</string>
+    <string name="voice_model_error_not_play">InboxIQ को यो प्रति Google Play बाट इन्स्टल गरिएको होइन, त्यसैले स्पिच मोडेल डाउनलोड गर्न सकिँदैन। भ्वाइस-टु-टेक्स्टका लागि Google Play को संस्करण चाहिन्छ।</string>
+    <string name="voice_model_error_other">डाउनलोड पूरा भएन। आफ्नो कनेक्सन जाँचेर फेरि प्रयास गर्नुहोस्।</string>
+</resources>

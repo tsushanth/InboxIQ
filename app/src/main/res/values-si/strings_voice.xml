@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">හඬින් පෙළට බාගත කරන්නද?</string>
+    <string name="voice_model_offer_body">හඬින් පෙළට සඳහා Google Play වෙතින් ආසන්න වශයෙන් 75 MB ක එක් වරක් බාගැනීමක් අවශ්‍ය වේ. එය ක්‍රියා කරන්නේ ඉංග්‍රීසියෙන් පමණි. ඔබේ ශ්‍රව්‍ය මෙම දුරකථනයේම පවතී.</string>
+    <string name="voice_model_download">බාගන්න</string>
+    <string name="voice_model_progress_title">හඬින් පෙළට බාගනිමින්</string>
+    <string name="voice_model_waiting_play">Google Play එනතෙක් රැඳී සිටී</string>
+    <string name="voice_model_progress">%2$s න් %1$d%%</string>
+    <string name="voice_model_stalled">මෙයට සාමාන්‍යයට වඩා වැඩි කාලයක් ගත වේ. ඔබ මාර්ගගතව සිටින බව පරීක්ෂා කරන්න.</string>
+    <string name="voice_model_cancel">බාගැනීම අවලංගු කරන්න</string>
+    <string name="voice_model_hide">සඟවන්න</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi සඳහා රැඳී සිටී. ඔබට රැඳී සිටිය හැක, නැතහොත් ජංගම දත්ත හරහා බාගැනීමට ඉඩ දිය හැක.</string>
+    <string name="voice_model_use_mobile">ජංගම දත්ත භාවිත කරන්න</string>
+    <string name="voice_model_confirm">මෙම බාගැනීම තහවුරු කිරීමට Google Play හට ඔබ අවශ්‍ය වේ.</string>
+    <string name="voice_model_ready_title">හඬින් පෙළට සූදානම්</string>
+    <string name="voice_model_failed_title">හඬින් පෙළට බාගත නොවීය</string>
+    <string name="voice_model_error_offline">ඔබ මාර්ගගතව නැත. අන්තර්ජාලයට සම්බන්ධ වී නැවත උත්සාහ කරන්න.</string>
+    <string name="voice_model_error_space">ප්‍රමාණවත් නිදහස් ඉඩක් නැත. ආසන්න වශයෙන් 200 MB ක් නිදහස් කර නැවත උත්සාහ කරන්න.</string>
+    <string name="voice_model_error_not_play">InboxIQ හි මෙම පිටපත Google Play වෙතින් ස්ථාපනය කර නැති නිසා කථන ආකෘතිය බාගත නොහැක. හඬින් පෙළට සඳහා Google Play අනුවාදය අවශ්‍ය වේ.</string>
+    <string name="voice_model_error_other">බාගැනීම අවසන් නොවීය. ඔබේ සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+</resources>

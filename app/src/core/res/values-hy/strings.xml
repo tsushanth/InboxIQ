@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Տեսակավորումը կատարվում է այս հեռախոսում։ InboxIQ-ը չունի հաշիվներ, գովազդ կամ վերլուծություն և չունի ինտերնետ հասանելիություն․ ձեր հաղորդագրությունները չեն կարող դուրս գալ հեռախոսից։</string>
+</resources>

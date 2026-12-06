@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">ຍັງບໍ່ໄດ້ດາວໂຫຼດຮູບພາບ. ແຕະເພື່ອລອງໃໝ່.</string>
+    <string name="mms_picture_unavailable">ບໍ່ສາມາດໂຫຼດຮູບພາບນີ້ໄດ້. ກະລຸນາບອກຜູ້ສົ່ງໃຫ້ສົ່ງມາໃໝ່.</string>
+    <string name="mms_retry_action">ລອງດາວໂຫຼດໃໝ່</string>
+    <string name="mms_retry_started">ກຳລັງລອງດາວໂຫຼດຮູບພາບອີກຄັ້ງ</string>
+</resources>

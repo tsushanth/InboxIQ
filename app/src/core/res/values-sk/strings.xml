@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Triedenie prebieha v tomto telefóne. InboxIQ nemá účty, reklamy ani analytiku a nemá prístup na internet: vaše správy nemôžu opustiť telefón.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Picha haijapakuliwa bado. Gusa ujaribu tena.</string>
+    <string name="mms_picture_unavailable">Imeshindwa kupakia picha hii. Mwombe mtumaji aituma tena.</string>
+    <string name="mms_retry_action">Jaribu kupakua tena</string>
+    <string name="mms_retry_started">Inajaribu kupakua picha tena</string>
+</resources>
