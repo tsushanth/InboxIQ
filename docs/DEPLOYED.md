@@ -2,6 +2,17 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## 2026-12-06 Android 0.6.4 (18), core flavor: Google Play internal testing, then production at 20% replacing 0.6.3 (17)
+
+- Play tracks read back after each commit (Play Developer API): internal 0.6.4 (18) completed; production 0.6.4 (18) inProgress at userFraction 0.2, 0.6.2 (16) completed. Alpha and beta were left at 16. Before the change production held 0.6.3 (17) inProgress at 0.2 and 16 completed; 18 took the in-progress slot at the same fraction (nothing halted, the fraction was not raised). Devices that already received 17 keep it and are offered 18.
+- Built from commit `2d95f38`, `main` after #42 (squash; tag `play/0.6.4-18`), a clean detached checkout, `:app:bundleCoreRelease`, no minify, the gitignored sorting-model file copied in as for 17 (sha256 `757e9119...bd63`), the real `ratingkit` module.
+- AAB sha256 `a7605e3ceb005668a784a5f39fed8778f90df308688c1ec69c9b63bd61c57e73`, signed with the upload key (certificate SHA-256 `ED:D1:37:83:69:02:CD:88:8B:BF:97:4D:E4:BC:68:11:58:73:BC:A7:DB:F6:66:A3:CF:4D:86:AB:C8:75:52:F7`, same as 17). Manifest 0.6.4 (18). No `INTERNET` permission; the permission list is the same as 17. Both asset packs (`gemma_model_pack`, `voice_model_pack`) are in the bundle.
+- Release note (en-US): "More languages: the app now also supports 47 more languages."
+- Contents: #42. 47 more app languages in the main, core and relay source sets plus `locales_config.xml`; all machine translated, none reviewed by a native speaker. No code change otherwise; the speech model still comes from Google Play on first use as in 17.
+- Checks: `testCoreDebugUnitTest` 565 tests; `LocalizationParityTest` 5 of 5 pass. One test, `ClassificationBenchmarkTest` (a 10,000-message timing budget), failed on the first run while the machine was under heavy load (load average 13) and passed when run alone (not touched by this change). No lint or device run of this build.
+- NOT verified: delivery of the voice pack by Google Play to any device (unchanged from 17: the real-phone Download test is still owed), a device run of 18, the quality of the new translations.
+- Rollback: a fix or a revert ships as a higher versionCode; 0.6.2 (16) stays completed on production. The release-approvals engine has InboxIQ on HOLD, so it does not raise this rollout.
+
 ## 2026-12-04 Android 0.6.3 (17), core flavor: Google Play internal testing, then production at 20%
 
 - Play tracks read back after each commit (Play Developer API): internal 0.6.3 (17) completed; then production 0.6.3 (17) inProgress at userFraction 0.2, 0.6.2 (16) completed. Alpha and beta were left at 16.
