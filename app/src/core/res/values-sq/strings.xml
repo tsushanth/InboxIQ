@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Renditja bëhet në këtë telefon. InboxIQ nuk ka llogari, reklama apo analitikë dhe nuk ka qasje në internet: mesazhet e tua nuk mund ta lënë telefonin.</string>
+</resources>

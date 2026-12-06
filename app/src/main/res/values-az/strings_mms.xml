@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Şəkil hələ yüklənməyib. Yenidən cəhd etmək üçün toxunun.</string>
+    <string name="mms_picture_unavailable">Bu şəkli yükləmək alınmadı. Göndərəndən onu yenidən göndərməsini xahiş edin.</string>
+    <string name="mms_retry_action">Yükləməni təkrarla</string>
+    <string name="mms_retry_started">Şəkil yenidən yüklənməyə çalışılır</string>
+</resources>

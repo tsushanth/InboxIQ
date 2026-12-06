@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">გადმოიწეროს ხმოვანი აკრეფა?</string>
+    <string name="voice_model_offer_body">ხმოვანი აკრეფა საჭიროებს Google Play-დან ერთჯერად გადმოწერას, დაახლოებით 75 MB. ის მხოლოდ ინგლისურ ენაზე მუშაობს. თქვენი აუდიო რჩება ამ ტელეფონში.</string>
+    <string name="voice_model_download">გადმოწერა</string>
+    <string name="voice_model_progress_title">ხმოვანი აკრეფა იწერება</string>
+    <string name="voice_model_waiting_play">Google Play-ს ელოდება</string>
+    <string name="voice_model_progress">%1$d%% / %2$s</string>
+    <string name="voice_model_stalled">ჩვეულებრივზე მეტ დროს მოითხოვს. შეამოწმეთ, ხართ თუ არა ონლაინ.</string>
+    <string name="voice_model_cancel">გადმოწერის გაუქმება</string>
+    <string name="voice_model_hide">დამალვა</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi-ს ელოდება. შეგიძლიათ დაელოდოთ ან გადმოწერა მობილური ინტერნეტით დაუშვათ.</string>
+    <string name="voice_model_use_mobile">მობილური ინტერნეტის გამოყენება</string>
+    <string name="voice_model_confirm">Google Play-ს ამ გადმოწერის დადასტურება სჭირდება.</string>
+    <string name="voice_model_ready_title">ხმოვანი აკრეფა მზადაა</string>
+    <string name="voice_model_failed_title">ხმოვანი აკრეფა ვერ გადმოიწერა</string>
+    <string name="voice_model_error_offline">ხართ ოფლაინ. დაუკავშირდით ინტერნეტს და სცადეთ ხელახლა.</string>
+    <string name="voice_model_error_space">საკმარისი თავისუფალი ადგილი არ არის. გაათავისუფლეთ დაახლოებით 200 MB და სცადეთ ხელახლა.</string>
+    <string name="voice_model_error_not_play">InboxIQ-ის ეს ასლი Google Play-დან არ არის დაყენებული, ამიტომ მეტყველების მოდელის გადმოწერა შეუძლებელია. ხმოვან აკრეფას Google Play-ს ვერსია სჭირდება.</string>
+    <string name="voice_model_error_other">გადმოწერა არ დასრულდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.</string>
+</resources>

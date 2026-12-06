@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Çeşidləmə bu telefonda həyata keçirilir. InboxIQ-də hesab, reklam və analitika yoxdur. Aşağıdakı Claude ilə əlaqə seçimini aktiv etməsəniz, heç nə telefondan kənara çıxmır, aktiv etsəniz də yalnız InboxIQ açıq olarkən.</string>
+    <string name="intro_relay_exception">Parametrlərdəki Claude ilə əlaqə siz onu aktiv edənə qədər söndürülüb. Bu, mesaj məzmununu telefondan kənara göndərən yeganə funksiyadır və yalnız siz onu quraşdırdıqdan sonra işləyir. Yalnız InboxIQ ekranınızda açıq olarkən işləyir.</string>
+    <string name="relay_section_blurb">İstəyə bağlı. InboxIQ ekranınızda açıq olarkən Claude (hesabınıza daxil olmuş claude.ai və ya Claude Desktop) mətn mesajlarınızı oxuya və cavab layihələri hazırlaya bilər. Tətbiqi bağlamaq girişi dayandırır. Siz aktiv edənə qədər söndürülüb.</string>
+    <string name="relay_consent_title">InboxIQ açıq olarkən mesajlarınız Claude ilə paylaşılsın?</string>
+    <string name="relay_consent_body">Bunu aktiv etsəniz:\n\n- Claude mesajlarınıza yalnız InboxIQ ekranınızda açıq olarkən çata bilər. Tətbiqi bağladıqda, başqa tətbiqə keçdikdə və ya ekranı söndürdükdə bağlantı bir neçə saniyə ərzində kəsilir və arxa planda heç nə işləmir. InboxIQ-ni yenidən açana qədər yenidən qoşulmur.\n- Qoşulu olduğu müddətdə və yalnız siz Claude-dan xahiş etdikdə o, söhbətlərinizi siyahıya sala, mətnlərinizi axtara və tam yazışmaları oxuya bilər. O, istədiyi mesajların mətnini, göndərənlərin telefon nömrələrini, kontakt adlarını və vaxt işarələrini görür, buraya banklardan və digər xidmətlərdən gələn mesajlar da daxildir. Birdəfəlik şifrələr gizlədilir.\n- Bu məlumatlar bu telefondan InboxIQ relay xidmətinə (mcp.kreativekoala.llc, InboxIQ-nin nəşriyyatçısı tərəfindən Fly.io-da idarə olunur), oradan isə öz Claude hesabınızdakı konnektor vasitəsilə Claude-a ötürülür və Claude onu həmin hesabın şərtlərinə və məxfilik parametrlərinə uyğun emal edir. Relay mesajları yalnız ötürür və saxlamır. Telefon nömrəniz relay-in bu telefonu tapa bilməsi üçün saxlanılır. Nömrənin sizə məxsus olduğunu təsdiqləmək üçün relay ona 6 rəqəmli kodu səsləndirən avtomatik səsli zəng edir, siz də həmin kodu InboxIQ-də daxil edirsiniz.\n- Claude yalnız mətn layihələri hazırlaya bilər. InboxIQ-ni açıb hər layihədə Göndər düyməsinə toxunmayana qədər heç nə göndərilmir.\n- Bunu söndürmək bağlantını dərhal kəsir, bu telefonun relay açarını silir və relay-dən onu və Claude konnektoruna girişinizi ləğv etməyi xahiş edir. Konnektoru da silmək üçün Claude-da Parametrlər, Konnektorlar bölməsindən InboxIQ-ni silin.\n\nInboxIQ-nin gələn qutusunu çeşidləməsi hər iki halda bu telefonda qalır.</string>
+    <string name="relay_consent_accept">Mesajlarımı paylaş</string>
+    <string name="relay_consent_decline">İndi yox</string>
+    <string name="relay_status_off">Status: Söndürülüb</string>
+    <string name="relay_status_connecting">Status: Qoşulur</string>
+    <string name="relay_status_connected">Status: Qoşulub. Bu ekran açıq olarkən Claude mesajlarınıza çata bilər.</string>
+    <string name="relay_status_offline">Status: Oflayn. Relay-ə çatmaq mümkün deyil, InboxIQ açıq olarkən yenidən cəhd edilir.</string>
+    <string name="relay_status_paused">Status: Dayandırılıb (tətbiq bağlıdır). Yenidən qoşulmaq üçün InboxIQ-ni yenidən açın.</string>
+    <string name="relay_status_reconnect_needed">Yenidən qoşulmaq lazımdır. Relay artıq bu telefonun açarını qəbul etmir, buna görə bu telefonu yenidən təsdiqləyin.</string>
+    <string name="relay_reconnect_action">Yenidən qoş</string>
+    <string name="relay_status_replaced">Yenidən qoşulmaq lazımdır. Başqa InboxIQ quraşdırması bu nömrəni götürüb və ya o, başqa yerdən ayrılıb. Bu telefonda yenidən istifadə etmək üçün kodla təsdiqləyin.</string>
+    <string name="relay_verify_action">Kodla təsdiqlə</string>
+    <string name="relay_code_label">Zəngdən 6 rəqəmli kod</string>
+    <string name="relay_code_confirm">Təsdiqlə</string>
+    <string name="relay_code_resend">Yenidən zəng et</string>
+    <string name="relay_code_resend_wait">%1$d san sonra yenidən zəng edin</string>
+    <string name="relay_code_cancel">Ləğv et</string>
+    <string name="relay_try_again_in">%1$s sonra yenidən cəhd edə bilərsiniz.</string>
+    <string name="relay_notice_enter_phone">Əvvəlcə telefon nömrənizi daxil edin.</string>
+    <string name="relay_notice_code_sent">İndi bu nömrəyə zəng edirik. Eşitdiyiniz 6 rəqəmli kodu daxil edin.</string>
+    <string name="relay_notice_wrong_code">Kod düzgün deyil. Rəqəmləri yoxlayıb yenidən cəhd edin.</string>
+    <string name="relay_notice_code_expired">Kodun müddəti bitib. Yeni zəng sifariş edin.</string>
+    <string name="relay_notice_six_digits">Bütün 6 rəqəmi daxil edin.</string>
+    <string name="relay_notice_locked">Bu nömrə üçün çox sayda yanlış kod daxil edilib. Nömrə bir saata qədər bloklanıb. Daha sonra yenidən cəhd edin.</string>
+    <string name="relay_notice_locked_after">Bu nömrə üçün çox sayda yanlış kod daxil edilib. %1$s sonra yenidən cəhd edin.</string>
+    <string name="relay_notice_rate_limited">Bu nömrə üçün çox sayda təsdiq zəngi edilib. Daha sonra yenidən cəhd edin.</string>
+    <string name="relay_notice_rate_limited_after">Bu nömrə üçün çox sayda təsdiq zəngi edilib. %1$s sonra yenidən cəhd edin.</string>
+    <string name="relay_notice_invalid_phone">Bu, düzgün telefon nömrəsinə oxşamır. Beynəlxalq formatdan istifadə edin, məsələn, +14155551234.</string>
+    <string name="relay_notice_destination">Bu nömrəyə təsdiq zəngləri dəstəklənmir.</string>
+    <string name="relay_notice_delivery_failed">Təsdiq zəngi edilə bilmədi. Bir neçə dəqiqə sonra yenidən cəhd edin.</string>
+    <string name="relay_notice_network">Qoşulmaq mümkün olmadı. Bağlantınızı yoxlayıb yenidən cəhd edin.</string>
+    <string name="relay_notice_conflict">Bu nömrə başqa InboxIQ quraşdırması ilə əlaqələndirilib. Onu götürmək üçün kodla təsdiqləyin.</string>
+    <string name="relay_notice_disconnected_unreachable">Bu telefonda bağlantı kəsildi; serverə çatmaq mümkün olmadı, giriş token-in müddəti bitəndə dayanacaq.</string>
+    <string name="relay_notice_disconnected_no_revoke">Bu telefonda bağlantı kəsildi. Bu relay versiyası girişi uzaqdan ləğv edə bilmir, buna görə köhnə açar serverdə qüvvədə qalır, lakin bu telefon onu silib.</string>
+    <string name="relay_foreground_only_note">Yalnız InboxIQ ekranınızda açıq olarkən işləyir. Tətbiqi bağlamaq, başqa tətbiqə keçmək və ya ekranı söndürmək girişi bir neçə saniyə ərzində dayandırır.</string>
+</resources>

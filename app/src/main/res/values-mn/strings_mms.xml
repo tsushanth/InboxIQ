@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Зургийг хараахан татаагүй байна. Дахин оролдохын тулд товшино уу.</string>
+    <string name="mms_picture_unavailable">Энэ зургийг ачаалж чадсангүй. Илгээгчээс дахин илгээхийг хүснэ үү.</string>
+    <string name="mms_retry_action">Татлагыг дахин оролдох</string>
+    <string name="mms_retry_started">Зургийг дахин татахыг оролдож байна</string>
+</resources>

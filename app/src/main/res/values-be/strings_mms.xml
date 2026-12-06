@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Відарыс яшчэ не спампаваны. Націсніце, каб паўтарыць.</string>
+    <string name="mms_picture_unavailable">Не ўдалося загрузіць гэты відарыс. Папрасіце адпраўніка даслаць яго зноў.</string>
+    <string name="mms_retry_action">Паўтарыць спампоўванне</string>
+    <string name="mms_retry_started">Спрабуем спампаваць відарыс яшчэ раз</string>
+</resources>

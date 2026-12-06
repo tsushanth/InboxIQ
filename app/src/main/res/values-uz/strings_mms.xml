@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Rasm hali yuklab olinmagan. Qayta urinish uchun bosing.</string>
+    <string name="mms_picture_unavailable">Bu rasmni yuklab bo\'lmadi. Yuboruvchidan uni qayta yuborishini so\'rang.</string>
+    <string name="mms_retry_action">Yuklashni takrorlash</string>
+    <string name="mms_retry_started">Rasm qayta yuklab olinmoqda</string>
+</resources>

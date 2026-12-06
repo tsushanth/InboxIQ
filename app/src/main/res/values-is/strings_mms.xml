@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Myndin hefur ekki verið sótt enn. Ýttu til að reyna aftur.</string>
+    <string name="mms_picture_unavailable">Ekki tókst að hlaða þessari mynd. Biddu sendandann að senda hana aftur.</string>
+    <string name="mms_retry_action">Reyna niðurhal aftur</string>
+    <string name="mms_retry_started">Reyni að sækja myndina aftur</string>
+</resources>

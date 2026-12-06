@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">រូបភាពមិនទាន់ត្រូវបានទាញយកទេ។ ប៉ះដើម្បីព្យាយាមម្តងទៀត។</string>
+    <string name="mms_picture_unavailable">មិនអាចផ្ទុករូបភាពនេះបានទេ។ សូមស្នើឱ្យអ្នកផ្ញើផ្ញើម្តងទៀត។</string>
+    <string name="mms_retry_action">ព្យាយាមទាញយកម្តងទៀត</string>
+    <string name="mms_retry_started">កំពុងព្យាយាមទាញយករូបភាពម្តងទៀត</string>
+</resources>

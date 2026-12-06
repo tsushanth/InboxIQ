@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Irudia ez da deskargatu oraindik. Sakatu berriro saiatzeko.</string>
+    <string name="mms_picture_unavailable">Ezin izan da irudi hau kargatu. Eskatu igorleari berriro bidaltzeko.</string>
+    <string name="mms_retry_action">Saiatu berriro deskargatzen</string>
+    <string name="mms_retry_started">Irudia berriro deskargatzen saiatzen</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Снимката още не е изтеглена. Докоснете, за да опитате отново.</string>
+    <string name="mms_picture_unavailable">Тази снимка не можа да се зареди. Помолете подателя да я изпрати отново.</string>
+    <string name="mms_retry_action">Повторно изтегляне</string>
+    <string name="mms_retry_started">Опит за повторно изтегляне на снимката</string>
+</resources>

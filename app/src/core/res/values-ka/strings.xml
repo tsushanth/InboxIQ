@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">დახარისხება ამ ტელეფონზე ხდება. InboxIQ-ს არ აქვს ანგარიშები, რეკლამები და ანალიტიკა, არც ინტერნეტზე წვდომა: თქვენი შეტყობინებები ტელეფონს ვერ გასცდება.</string>
+</resources>

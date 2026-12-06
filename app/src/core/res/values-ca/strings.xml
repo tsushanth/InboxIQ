@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">La classificació es fa en aquest telèfon. InboxIQ no té comptes, anuncis ni analítiques, i no té accés a internet: els teus missatges no poden sortir del telèfon.</string>
+</resources>

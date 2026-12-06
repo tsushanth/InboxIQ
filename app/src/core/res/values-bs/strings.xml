@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Sortiranje se obavlja na ovom telefonu. InboxIQ nema račune, oglase ni analitiku, a nema ni pristup internetu: vaše poruke ne mogu napustiti telefon.</string>
+</resources>

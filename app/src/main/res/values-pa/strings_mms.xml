@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">ਤਸਵੀਰ ਅਜੇ ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋਈ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ।</string>
+    <string name="mms_picture_unavailable">ਇਹ ਤਸਵੀਰ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀ। ਭੇਜਣ ਵਾਲੇ ਨੂੰ ਇਹ ਦੁਬਾਰਾ ਭੇਜਣ ਲਈ ਕਹੋ।</string>
+    <string name="mms_retry_action">ਡਾਊਨਲੋਡ ਦੁਬਾਰਾ ਕਰੋ</string>
+    <string name="mms_retry_started">ਤਸਵੀਰ ਦੁਬਾਰਾ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਹੋ ਰਹੀ ਹੈ</string>
+</resources>

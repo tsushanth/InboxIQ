@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Да се преземе глас-во-текст?</string>
+    <string name="voice_model_offer_body">Глас-во-текст бара еднократно преземање од околу 75 MB од Google Play. Работи само на англиски. Вашиот звук останува на овој телефон.</string>
+    <string name="voice_model_download">Преземи</string>
+    <string name="voice_model_progress_title">Се презема глас-во-текст</string>
+    <string name="voice_model_waiting_play">Се чека Google Play</string>
+    <string name="voice_model_progress">%1$d%% од %2$s</string>
+    <string name="voice_model_stalled">Ова трае подолго од вообичаено. Проверете дали сте на интернет.</string>
+    <string name="voice_model_cancel">Откажи преземање</string>
+    <string name="voice_model_hide">Сокриј</string>
+    <string name="voice_model_wifi">Google Play чека Wi-Fi. Можете да почекате или да дозволите преземање преку мобилен интернет.</string>
+    <string name="voice_model_use_mobile">Користи мобилен интернет</string>
+    <string name="voice_model_confirm">Google Play бара да го потврдите ова преземање.</string>
+    <string name="voice_model_ready_title">Глас-во-текст е подготвен</string>
+    <string name="voice_model_failed_title">Глас-во-текст не се преземе</string>
+    <string name="voice_model_error_offline">Не сте на интернет. Поврзете се и обидете се повторно.</string>
+    <string name="voice_model_error_space">Нема доволно слободен простор. Ослободете околу 200 MB и обидете се повторно.</string>
+    <string name="voice_model_error_not_play">Оваа копија на InboxIQ не е инсталирана од Google Play, па говорниот модел не може да се преземе. Глас-во-текст бара верзија од Google Play.</string>
+    <string name="voice_model_error_other">Преземањето не заврши. Проверете ја врската и обидете се повторно.</string>
+</resources>

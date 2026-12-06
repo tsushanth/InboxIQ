@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Obrázok sa ešte nestiahol. Ťuknutím skúsite znova.</string>
+    <string name="mms_picture_unavailable">Tento obrázok sa nepodarilo načítať. Požiadajte odosielateľa, aby ho poslal znova.</string>
+    <string name="mms_retry_action">Skúsiť stiahnuť znova</string>
+    <string name="mms_retry_started">Pokúšam sa obrázok stiahnuť znova</string>
+</resources>

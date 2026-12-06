@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Paveikslėlis dar neatsisiųstas. Palieskite, kad bandytumėte dar kartą.</string>
+    <string name="mms_picture_unavailable">Nepavyko įkelti šio paveikslėlio. Paprašykite siuntėjo jį atsiųsti dar kartą.</string>
+    <string name="mms_retry_action">Bandyti atsisiųsti dar kartą</string>
+    <string name="mms_retry_started">Bandoma dar kartą atsisiųsti paveikslėlį</string>
+</resources>

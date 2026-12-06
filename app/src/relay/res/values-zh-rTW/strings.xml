@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">分類作業在這支手機上進行。InboxIQ 沒有帳號、廣告或分析功能。除非您開啟下方的「連接 Claude」，否則任何資料都不會離開手機，而且僅在 InboxIQ 開啟時才會傳送。</string>
+    <string name="intro_relay_exception">設定中的「連接 Claude」在您開啟之前都是關閉的。這是唯一會將訊息內容傳出手機的功能，而且必須由您設定後才會運作。它只會在 InboxIQ 顯示於螢幕上時運作。</string>
+    <string name="relay_section_blurb">選用功能。當 InboxIQ 顯示於螢幕上時，Claude（claude.ai 或 Claude Desktop，並已登入您的帳號）可以讀取您的簡訊並草擬回覆。關閉應用程式後即停止存取。開啟之前皆為關閉狀態。</string>
+    <string name="relay_consent_title">在 InboxIQ 開啟時與 Claude 分享您的訊息？</string>
+    <string name="relay_consent_body">若您開啟此功能：\n\n- 只有在 InboxIQ 顯示於螢幕上時，Claude 才能存取您的訊息。當您關閉應用程式、切換到其他應用程式或關閉螢幕時，連線會在幾秒內中斷，且不會有任何程式在背景執行。在您再次開啟 InboxIQ 之前不會重新連線。\n- 連線期間，只有在您向 Claude 提出要求時，它才能列出您的對話、搜尋您的簡訊並讀取完整的對話串。它會看到所要求訊息的內容、寄件者電話號碼、聯絡人名稱和時間戳記，包括銀行和其他服務傳來的訊息。一次性驗證碼會被隱藏。\n- 這些資料會從這支手機傳送到 InboxIQ 中繼服務（mcp.kreativekoala.llc，由 InboxIQ 發行者在 Fly.io 上營運），再透過您自己 Claude 帳號上的連接器傳送到 Claude，並依該帳號的條款與隱私設定處理。中繼服務只負責轉送訊息，不會儲存訊息。系統會儲存您的電話號碼，以便中繼服務找到這支手機。為了確認該號碼屬於您，中繼服務會對該號碼撥出自動語音電話，唸出 6 位數驗證碼，再由您輸入到 InboxIQ。\n- Claude 只能草擬簡訊。在您開啟 InboxIQ 並對每則草稿點選「傳送」之前，不會傳出任何內容。\n- 關閉此功能會立即中斷連線、捨棄這支手機的中繼金鑰，並要求中繼服務撤銷該金鑰以及您的 Claude 連接器存取權。若也要移除連接器，請在 Claude 的「設定」→「連接器」中刪除 InboxIQ。\n\n無論是否開啟，InboxIQ 對收件匣的分類都只會在這支手機上進行。</string>
+    <string name="relay_consent_accept">分享我的訊息</string>
+    <string name="relay_consent_decline">暫時不要</string>
+    <string name="relay_status_off">狀態：已關閉</string>
+    <string name="relay_status_connecting">狀態：連線中</string>
+    <string name="relay_status_connected">狀態：已連線。此畫面開啟期間，Claude 可以存取您的訊息。</string>
+    <string name="relay_status_offline">狀態：離線。無法連上中繼服務，InboxIQ 開啟期間會持續重試。</string>
+    <string name="relay_status_paused">狀態：已暫停（應用程式已關閉）。請重新開啟 InboxIQ 以重新連線。</string>
+    <string name="relay_status_reconnect_needed">需要重新連線。中繼服務不再接受這支手機的金鑰，請再次驗證這支手機。</string>
+    <string name="relay_reconnect_action">重新連線</string>
+    <string name="relay_status_replaced">需要重新連線。另一個 InboxIQ 安裝已接管此號碼，或此號碼已在其他地方中斷連線。請以驗證碼驗證，才能在這支手機上再次使用。</string>
+    <string name="relay_verify_action">以驗證碼驗證</string>
+    <string name="relay_code_label">來電中的 6 位數驗證碼</string>
+    <string name="relay_code_confirm">確認</string>
+    <string name="relay_code_resend">再次來電</string>
+    <string name="relay_code_resend_wait">%1$d 秒後可再次來電</string>
+    <string name="relay_code_cancel">取消</string>
+    <string name="relay_try_again_in">您可以在 %1$s後再試一次。</string>
+    <string name="relay_notice_enter_phone">請先輸入您的電話號碼。</string>
+    <string name="relay_notice_code_sent">我們正在撥打這個號碼。請輸入您聽到的 6 位數驗證碼。</string>
+    <string name="relay_notice_wrong_code">驗證碼不正確。請檢查數字後再試一次。</string>
+    <string name="relay_notice_code_expired">驗證碼已過期。請重新要求來電。</string>
+    <string name="relay_notice_six_digits">請輸入完整的 6 位數。</string>
+    <string name="relay_notice_locked">此號碼輸入錯誤驗證碼的次數過多，已鎖定最長一小時。請稍後再試。</string>
+    <string name="relay_notice_locked_after">此號碼輸入錯誤驗證碼的次數過多。請在 %1$s後再試一次。</string>
+    <string name="relay_notice_rate_limited">此號碼的驗證來電次數過多。請稍後再試。</string>
+    <string name="relay_notice_rate_limited_after">此號碼的驗證來電次數過多。請在 %1$s後再試一次。</string>
+    <string name="relay_notice_invalid_phone">這似乎不是有效的電話號碼。請使用國際格式，例如 +14155551234。</string>
+    <string name="relay_notice_destination">不支援對此號碼撥打驗證來電。</string>
+    <string name="relay_notice_delivery_failed">無法撥出驗證來電。請幾分鐘後再試一次。</string>
+    <string name="relay_notice_network">無法連線。請檢查網路連線後再試一次。</string>
+    <string name="relay_notice_conflict">此號碼已連結到另一個 InboxIQ 安裝。請以驗證碼驗證以接管此號碼。</string>
+    <string name="relay_notice_disconnected_unreachable">這支手機已中斷連線；無法連上伺服器，存取權將在權杖過期後停止。</string>
+    <string name="relay_notice_disconnected_no_revoke">這支手機已中斷連線。此版本的中繼服務無法遠端撤銷存取權，因此舊金鑰在伺服器上仍然有效，但這支手機已將其刪除。</string>
+    <string name="relay_foreground_only_note">僅在 InboxIQ 顯示於螢幕上時運作。關閉應用程式、切換應用程式或關閉螢幕後，存取會在幾秒內結束。</string>
+</resources>

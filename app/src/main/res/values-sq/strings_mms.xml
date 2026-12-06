@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Fotoja nuk është shkarkuar ende. Prek për të provuar sërish.</string>
+    <string name="mms_picture_unavailable">Kjo foto nuk u ngarkua. Kërkoji dërguesit ta dërgojë sërish.</string>
+    <string name="mms_retry_action">Provo shkarkimin sërish</string>
+    <string name="mms_retry_started">Po provohet të shkarkohet sërish fotoja</string>
+</resources>

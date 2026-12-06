@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Razvrščanje poteka v tem telefonu. InboxIQ nima računov, oglasov ali analitike. Nič ne zapusti telefona, razen če spodaj vklopite Povezavo s Claudom, in še takrat le, dokler je InboxIQ odprt.</string>
+    <string name="intro_relay_exception">Povezava s Claudom v nastavitvah je izklopljena, dokler je ne vklopite. To je edina funkcija, ki pošilja vsebino sporočil iz telefona, in to šele, ko jo nastavite. Deluje samo, dokler je InboxIQ odprt na vašem zaslonu.</string>
+    <string name="relay_section_blurb">Izbirno. Dokler je InboxIQ odprt na vašem zaslonu, lahko Claude (claude.ai ali Claude Desktop, prijavljen v vaš račun) bere vaša besedilna sporočila in pripravlja osnutke odgovorov. Ko aplikacijo zaprete, se dostop konča. Izklopljeno, dokler ne vklopite.</string>
+    <string name="relay_consent_title">Delim sporočila s Claudom, dokler je InboxIQ odprt?</string>
+    <string name="relay_consent_body">Če to vklopite:\n\n- Claude lahko dostopa do vaših sporočil samo, dokler je InboxIQ odprt na vašem zaslonu. Ko aplikacijo zaprete, preklopite v drugo aplikacijo ali izklopite zaslon, se povezava v nekaj sekundah prekine in nič ne teče v ozadju. Dokler znova ne odprete aplikacije InboxIQ, se ne poveže ponovno.\n- Med povezavo in samo ko Claude to zahtevate, lahko navede vaše pogovore, išče po vaših sporočilih in bere celotne niti. Za sporočila, ki jih zahteva, vidi besedilo sporočila, telefonske številke pošiljateljev, imena stikov in časovne žige, tudi pri sporočilih bank in drugih storitev. Enkratna gesla so skrita.\n- Ti podatki gredo iz tega telefona v posredniško storitev InboxIQ (mcp.kreativekoala.llc, ki jo upravlja izdajatelj aplikacije InboxIQ na Fly.io) in od tam do Clauda prek konektorja v vašem računu Claude, ki jih obdeluje v skladu s pogoji in nastavitvami zasebnosti tega računa. Posrednik sporočila le posreduje in jih ne shranjuje. Vaša telefonska številka se shrani, da posrednik lahko najde ta telefon. Za potrditev, da je številka vaša, posrednik nanjo opravi samodejni glasovni klic, ki prebere 6-mestno kodo, ki jo vnesete v InboxIQ.\n- Claude lahko pripravlja samo osnutke sporočil. Nič se ne pošlje, dokler ne odprete aplikacije InboxIQ in pri vsakem osnutku ne tapnete Pošlji.\n- Ob izklopu se povezava takoj prekine, ključ posrednika tega telefona se zavrže, posrednik pa se prosi, naj prekliče ta ključ in dostop vašega konektorja Claude. Če želite odstraniti tudi konektor, izbrišite InboxIQ v Nastavitve, Konektorji v Claudu.\n\nRazvrščanje vašega nabiralnika v InboxIQ ostaja v tem telefonu v obeh primerih.</string>
+    <string name="relay_consent_accept">Deli moja sporočila</string>
+    <string name="relay_consent_decline">Ne zdaj</string>
+    <string name="relay_status_off">Stanje: izklopljeno</string>
+    <string name="relay_status_connecting">Stanje: povezovanje</string>
+    <string name="relay_status_connected">Stanje: povezano. Claude lahko dostopa do vaših sporočil, dokler je ta zaslon odprt.</string>
+    <string name="relay_status_offline">Stanje: brez povezave. Posrednika ni mogoče doseči, ponovni poskusi potekajo, dokler je InboxIQ odprt.</string>
+    <string name="relay_status_paused">Stanje: začasno ustavljeno (aplikacija zaprta). Za ponovno povezavo znova odprite InboxIQ.</string>
+    <string name="relay_status_reconnect_needed">Potrebna je ponovna povezava. Posrednik ne sprejema več ključa tega telefona, zato ta telefon znova preverite.</string>
+    <string name="relay_reconnect_action">Poveži znova</string>
+    <string name="relay_status_replaced">Potrebna je ponovna povezava. To številko je prevzela druga namestitev aplikacije InboxIQ ali pa je bila drugje prekinjena. Preverite s kodo, če jo želite znova uporabljati v tem telefonu.</string>
+    <string name="relay_verify_action">Preveri s kodo</string>
+    <string name="relay_code_label">6-mestna koda iz klica</string>
+    <string name="relay_code_confirm">Potrdi</string>
+    <string name="relay_code_resend">Pokliči znova</string>
+    <string name="relay_code_resend_wait">Ponovni klic čez %1$d s</string>
+    <string name="relay_code_cancel">Prekliči</string>
+    <string name="relay_try_again_in">Poskusite lahko znova čez %1$s.</string>
+    <string name="relay_notice_enter_phone">Najprej vnesite svojo telefonsko številko.</string>
+    <string name="relay_notice_code_sent">To številko zdaj kličemo. Vnesite 6-mestno kodo, ki jo slišite.</string>
+    <string name="relay_notice_wrong_code">Koda ni pravilna. Preverite številke in poskusite znova.</string>
+    <string name="relay_notice_code_expired">Koda je potekla. Zahtevajte nov klic.</string>
+    <string name="relay_notice_six_digits">Vnesite vseh 6 števk.</string>
+    <string name="relay_notice_locked">Preveč napačnih kod za to številko. Zaklenjena je za največ eno uro. Poskusite znova pozneje.</string>
+    <string name="relay_notice_locked_after">Preveč napačnih kod za to številko. Poskusite znova čez %1$s.</string>
+    <string name="relay_notice_rate_limited">Preveč verifikacijskih klicev za to številko. Poskusite znova pozneje.</string>
+    <string name="relay_notice_rate_limited_after">Preveč verifikacijskih klicev za to številko. Poskusite znova čez %1$s.</string>
+    <string name="relay_notice_invalid_phone">To ne izgleda kot veljavna telefonska številka. Uporabite mednarodno obliko, na primer +14155551234.</string>
+    <string name="relay_notice_destination">Verifikacijski klici na to številko niso podprti.</string>
+    <string name="relay_notice_delivery_failed">Verifikacijskega klica ni bilo mogoče opraviti. Poskusite znova čez nekaj minut.</string>
+    <string name="relay_notice_network">Povezava ni uspela. Preverite povezavo in poskusite znova.</string>
+    <string name="relay_notice_conflict">Ta številka je povezana z drugo namestitvijo aplikacije InboxIQ. Preverite s kodo, če jo želite prevzeti.</string>
+    <string name="relay_notice_disconnected_unreachable">Prekinjeno v tem telefonu; strežnika ni bilo mogoče doseči, dostop se konča, ko žeton poteče.</string>
+    <string name="relay_notice_disconnected_no_revoke">Prekinjeno v tem telefonu. Ta različica posrednika ne more preklicati dostopa na daljavo, zato stari ključ na strežniku ostane veljaven, vendar ga je ta telefon izbrisal.</string>
+    <string name="relay_foreground_only_note">Deluje samo, dokler je InboxIQ odprt na vašem zaslonu. Če aplikacijo zaprete, preklopite v drugo aplikacijo ali izklopite zaslon, se dostop v nekaj sekundah konča.</string>
+</resources>

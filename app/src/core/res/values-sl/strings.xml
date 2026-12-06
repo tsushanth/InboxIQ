@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Razvrščanje poteka v tem telefonu. InboxIQ nima računov, oglasov ali analitike in nima dostopa do interneta: vaša sporočila ne morejo zapustiti telefona.</string>
+</resources>

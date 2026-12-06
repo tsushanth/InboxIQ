@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Дыбысты мәтінге айналдыру жүктелсін бе?</string>
+    <string name="voice_model_offer_body">Дыбысты мәтінге айналдыру үшін Google Play арқылы шамамен 75 MB бір реттік жүктеу қажет. Ол тек ағылшын тілінде жұмыс істейді. Дыбысыңыз осы телефонда қалады.</string>
+    <string name="voice_model_download">Жүктеу</string>
+    <string name="voice_model_progress_title">Дыбысты мәтінге айналдыру жүктелуде</string>
+    <string name="voice_model_waiting_play">Google Play күтілуде</string>
+    <string name="voice_model_progress">%2$s ішінен %1$d%%</string>
+    <string name="voice_model_stalled">Бұл әдеттегіден ұзаққа созылып жатыр. Интернетке қосылғаныңызды тексеріңіз.</string>
+    <string name="voice_model_cancel">Жүктеуді тоқтату</string>
+    <string name="voice_model_hide">Жасыру</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi желісін күтіп тұр. Күтуге немесе жүктеуге мобильді интернетті пайдалануға рұқсат беруге болады.</string>
+    <string name="voice_model_use_mobile">Мобильді интернетті пайдалану</string>
+    <string name="voice_model_confirm">Google Play осы жүктеуді растауыңызды сұрайды.</string>
+    <string name="voice_model_ready_title">Дыбысты мәтінге айналдыру дайын</string>
+    <string name="voice_model_failed_title">Дыбысты мәтінге айналдыру жүктелмеді</string>
+    <string name="voice_model_error_offline">Желіге қосылмағансыз. Интернетке қосылып, қайталап көріңіз.</string>
+    <string name="voice_model_error_space">Бос орын жеткіліксіз. Шамамен 200 MB босатып, қайталап көріңіз.</string>
+    <string name="voice_model_error_not_play">InboxIQ-тің бұл көшірмесі Google Play арқылы орнатылмаған, сондықтан сөйлеуді тану моделін жүктеу мүмкін емес. Дыбысты мәтінге айналдыру үшін Google Play нұсқасы қажет.</string>
+    <string name="voice_model_error_other">Жүктеу аяқталмады. Байланысты тексеріп, қайталап көріңіз.</string>
+</resources>

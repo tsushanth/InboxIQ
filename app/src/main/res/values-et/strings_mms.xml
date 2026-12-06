@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="mms_picture_pending">Pilti pole veel alla laaditud. Puudutage, et uuesti proovida.</string>
+    <string name="mms_picture_unavailable">Seda pilti ei õnnestunud laadida. Paluge saatjal see uuesti saata.</string>
+    <string name="mms_retry_action">Proovi allalaadimist uuesti</string>
+    <string name="mms_retry_started">Proovin pilti uuesti alla laadida</string>
+</resources>

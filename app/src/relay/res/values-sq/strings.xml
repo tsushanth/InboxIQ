@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Renditja bëhet në këtë telefon. InboxIQ nuk ka llogari, reklama apo analitikë. Asgjë nuk largohet nga telefoni, përveçse nëse aktivizoni Lidhu me Claude më poshtë, dhe atëherë vetëm kur InboxIQ është i hapur.</string>
+    <string name="intro_relay_exception">Lidhu me Claude, te Cilësimet, është joaktive derisa ta aktivizoni. Është e vetmja veçori që dërgon përmbajtjen e mesazheve jashtë telefonit, dhe vetëm pasi ta keni konfiguruar. Funksionon vetëm kur InboxIQ është i hapur në ekranin tuaj.</string>
+    <string name="relay_section_blurb">Opsionale. Kur InboxIQ është i hapur në ekranin tuaj, Claude (claude.ai ose Claude Desktop, i identifikuar në llogarinë tuaj) mund të lexojë mesazhet tuaja dhe të hartojë përgjigje. Mbyllja e aplikacionit ndërpret qasjen. Joaktive derisa ta aktivizoni.</string>
+    <string name="relay_consent_title">Të ndahen mesazhet tuaja me Claude ndërsa InboxIQ është i hapur?</string>
+    <string name="relay_consent_body">Nëse e aktivizoni:\n\n- Claude mund t\'i qaset mesazheve tuaja vetëm kur InboxIQ është i hapur në ekranin tuaj. Kur e mbyllni aplikacionin, kaloni te një aplikacion tjetër ose e fikni ekranin, lidhja përfundon brenda pak sekondash dhe asgjë nuk funksionon në sfond. Nuk rilidhet derisa ta hapni përsëri InboxIQ.\n- Gjatë lidhjes, dhe vetëm kur ia kërkoni Claude, ai mund të listojë bisedat tuaja, të kërkojë në mesazhet tuaja dhe të lexojë biseda të plota. Ai sheh tekstin e mesazheve, numrat e telefonit të dërguesve, emrat e kontakteve dhe kohën e mesazheve që kërkon, përfshirë mesazhet nga banka dhe shërbime të tjera. Kodet njëpërdorimshe fshihen.\n- Këto të dhëna shkojnë nga ky telefon te shërbimi i ndërmjetëm i InboxIQ (mcp.kreativekoala.llc, i drejtuar nga botuesi i InboxIQ në Fly.io), dhe prej andej te Claude përmes lidhësit në llogarinë tuaj Claude, e cila i trajton sipas kushteve dhe cilësimeve të privatësisë të asaj llogarie. Shërbimi i ndërmjetëm i kalon mesazhet dhe nuk i ruan. Numri juaj i telefonit ruhet që shërbimi ta gjejë këtë telefon. Për të konfirmuar që numri është i juaji, shërbimi bën një telefonatë zanore automatike në të, që lexon një kod 6-shifror, të cilin e shkruani te InboxIQ.\n- Claude mund të hartojë vetëm mesazhe. Asgjë nuk dërgohet derisa të hapni InboxIQ dhe të trokisni Dërgo për secilën skicë.\n- Çaktivizimi e shkëput lidhjen menjëherë, fshin çelësin e këtij telefoni dhe i kërkon shërbimit ta revokojë atë dhe qasjen e lidhësit tuaj Claude. Për ta hequr edhe lidhësin, fshini InboxIQ te Cilësimet, Lidhësit në Claude.\n\nRenditja e kutisë suaj nga InboxIQ mbetet në këtë telefon në çdo rast.</string>
+    <string name="relay_consent_accept">Ndaj mesazhet e mia</string>
+    <string name="relay_consent_decline">Jo tani</string>
+    <string name="relay_status_off">Statusi: Joaktiv</string>
+    <string name="relay_status_connecting">Statusi: Po lidhet</string>
+    <string name="relay_status_connected">Statusi: I lidhur. Claude mund t\'i qaset mesazheve tuaja ndërsa ky ekran është i hapur.</string>
+    <string name="relay_status_offline">Statusi: Jashtë linje. Shërbimi i ndërmjetëm nuk arrihet, po provohet përsëri ndërsa InboxIQ është i hapur.</string>
+    <string name="relay_status_paused">Statusi: Në pauzë (aplikacioni u mbyll). Hapni përsëri InboxIQ për t\'u rilidhur.</string>
+    <string name="relay_status_reconnect_needed">Duhet rilidhje. Shërbimi i ndërmjetëm nuk e pranon më çelësin e këtij telefoni, prandaj verifikoni përsëri këtë telefon.</string>
+    <string name="relay_reconnect_action">Rilidhu</string>
+    <string name="relay_status_replaced">Duhet rilidhje. Një instalim tjetër i InboxIQ e mori këtë numër, ose lidhja u shkëput diku tjetër. Verifikoni me një kod për ta përdorur përsëri në këtë telefon.</string>
+    <string name="relay_verify_action">Verifiko me kod</string>
+    <string name="relay_code_label">Kodi 6-shifror nga telefonata</string>
+    <string name="relay_code_confirm">Konfirmo</string>
+    <string name="relay_code_resend">Telefono përsëri</string>
+    <string name="relay_code_resend_wait">Telefono përsëri pas %1$d s</string>
+    <string name="relay_code_cancel">Anulo</string>
+    <string name="relay_try_again_in">Mund të provoni përsëri pas %1$s.</string>
+    <string name="relay_notice_enter_phone">Fillimisht shkruani numrin tuaj të telefonit.</string>
+    <string name="relay_notice_code_sent">Po e telefonojmë këtë numër tani. Shkruani kodin 6-shifror që dëgjoni.</string>
+    <string name="relay_notice_wrong_code">Ky kod nuk është i saktë. Kontrolloni shifrat dhe provoni përsëri.</string>
+    <string name="relay_notice_code_expired">Ky kod ka skaduar. Kërkoni një telefonatë të re.</string>
+    <string name="relay_notice_six_digits">Shkruani të 6 shifrat.</string>
+    <string name="relay_notice_locked">Shumë kode të gabuara për këtë numër. Është i kyçur për deri në një orë. Provoni përsëri më vonë.</string>
+    <string name="relay_notice_locked_after">Shumë kode të gabuara për këtë numër. Provoni përsëri pas %1$s.</string>
+    <string name="relay_notice_rate_limited">Shumë telefonata verifikimi për këtë numër. Provoni përsëri më vonë.</string>
+    <string name="relay_notice_rate_limited_after">Shumë telefonata verifikimi për këtë numër. Provoni përsëri pas %1$s.</string>
+    <string name="relay_notice_invalid_phone">Ky nuk duket si numër i vlefshëm telefoni. Përdorni formatin ndërkombëtar, për shembull +14155551234.</string>
+    <string name="relay_notice_destination">Telefonatat e verifikimit në këtë numër nuk mbështeten.</string>
+    <string name="relay_notice_delivery_failed">Telefonata e verifikimit nuk mund të bëhej. Provoni përsëri pas disa minutash.</string>
+    <string name="relay_notice_network">Nuk u lidh. Kontrolloni lidhjen dhe provoni përsëri.</string>
+    <string name="relay_notice_conflict">Ky numër është i lidhur me një instalim tjetër të InboxIQ. Verifikoni me një kod për ta marrë.</string>
+    <string name="relay_notice_disconnected_unreachable">U shkëput në këtë telefon; serveri nuk arrihej, qasja ndalon kur skadon token-i.</string>
+    <string name="relay_notice_disconnected_no_revoke">U shkëput në këtë telefon. Ky version i shërbimit të ndërmjetëm nuk mund ta revokojë qasjen në distancë, ndaj çelësi i vjetër mbetet i vlefshëm në server, por ky telefon e ka fshirë.</string>
+    <string name="relay_foreground_only_note">Funksionon vetëm kur InboxIQ është i hapur në ekranin tuaj. Mbyllja e aplikacionit, kalimi te aplikacione të tjera ose fikja e ekranit e ndërpret qasjen brenda pak sekondash.</string>
+</resources>

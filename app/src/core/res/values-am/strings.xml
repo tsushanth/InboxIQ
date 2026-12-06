@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">ምደባው የሚከናወነው በዚህ ስልክ ላይ ነው። InboxIQ መለያዎች፣ ማስታወቂያዎች ወይም ትንታኔዎች የሉትም፣ የበይነመረብ መዳረሻም የለውም፤ መልዕክቶችዎ ከስልኩ መውጣት አይችሉም።</string>
+</resources>

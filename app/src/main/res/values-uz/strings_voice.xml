@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Ovozdan matnga yuklab olinsinmi?</string>
+    <string name="voice_model_offer_body">Ovozdan matnga o\'tkazish uchun Google Play\'dan taxminan 75 MB bir martalik yuklab olish kerak. U faqat ingliz tilida ishlaydi. Audiongiz shu telefonda qoladi.</string>
+    <string name="voice_model_download">Yuklab olish</string>
+    <string name="voice_model_progress_title">Ovozdan matnga yuklab olinmoqda</string>
+    <string name="voice_model_waiting_play">Google Play kutilmoqda</string>
+    <string name="voice_model_progress">%2$s dan %1$d%%</string>
+    <string name="voice_model_stalled">Bu odatdagidan uzoq davom etmoqda. Internetga ulanganingizni tekshiring.</string>
+    <string name="voice_model_cancel">Yuklab olishni bekor qilish</string>
+    <string name="voice_model_hide">Yashirish</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi kutmoqda. Kutishingiz yoki mobil internet orqali yuklab olishga ruxsat berishingiz mumkin.</string>
+    <string name="voice_model_use_mobile">Mobil internetdan foydalanish</string>
+    <string name="voice_model_confirm">Google Play bu yuklab olishni tasdiqlashingizni so\'ramoqda.</string>
+    <string name="voice_model_ready_title">Ovozdan matnga tayyor</string>
+    <string name="voice_model_failed_title">Ovozdan matnga yuklab olinmadi</string>
+    <string name="voice_model_error_offline">Siz oflaynsiz. Internetga ulanib, qayta urinib ko\'ring.</string>
+    <string name="voice_model_error_space">Bo\'sh joy yetarli emas. Taxminan 200 MB joy bo\'shatib, qayta urinib ko\'ring.</string>
+    <string name="voice_model_error_not_play">InboxIQ\'ning bu nusxasi Google Play\'dan o\'rnatilmagan, shuning uchun nutq modelini yuklab olib bo\'lmaydi. Ovozdan matnga funksiyasi uchun Google Play versiyasi kerak.</string>
+    <string name="voice_model_error_other">Yuklab olish yakunlanmadi. Ulanishni tekshirib, qayta urinib ko\'ring.</string>
+</resources>

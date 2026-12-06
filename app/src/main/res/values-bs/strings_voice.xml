@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Preuzeti pretvaranje govora u tekst?</string>
+    <string name="voice_model_offer_body">Pretvaranje govora u tekst zahtijeva jednokratno preuzimanje od oko 75 MB s Google Play. Radi samo na engleskom jeziku. Vaš zvuk ostaje na ovom telefonu.</string>
+    <string name="voice_model_download">Preuzmi</string>
+    <string name="voice_model_progress_title">Preuzimanje pretvaranja govora u tekst</string>
+    <string name="voice_model_waiting_play">Čekanje na Google Play</string>
+    <string name="voice_model_progress">%1$d%% od %2$s</string>
+    <string name="voice_model_stalled">Ovo traje duže nego obično. Provjerite jeste li online.</string>
+    <string name="voice_model_cancel">Otkaži preuzimanje</string>
+    <string name="voice_model_hide">Sakrij</string>
+    <string name="voice_model_wifi">Google Play čeka Wi-Fi. Možete pričekati ili dozvoliti preuzimanje putem mobilnih podataka.</string>
+    <string name="voice_model_use_mobile">Koristi mobilne podatke</string>
+    <string name="voice_model_confirm">Google Play traži da potvrdite ovo preuzimanje.</string>
+    <string name="voice_model_ready_title">Pretvaranje govora u tekst je spremno</string>
+    <string name="voice_model_failed_title">Pretvaranje govora u tekst nije preuzeto</string>
+    <string name="voice_model_error_offline">Niste online. Povežite se na internet i pokušajte ponovo.</string>
+    <string name="voice_model_error_space">Nema dovoljno slobodnog prostora. Oslobodite oko 200 MB i pokušajte ponovo.</string>
+    <string name="voice_model_error_not_play">Ova kopija aplikacije InboxIQ nije instalirana s Google Play, pa se model govora ne može preuzeti. Pretvaranje govora u tekst zahtijeva verziju s Google Play.</string>
+    <string name="voice_model_error_other">Preuzimanje nije završeno. Provjerite vezu i pokušajte ponovo.</string>
+</resources>

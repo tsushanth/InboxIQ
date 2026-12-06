@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Преузети претварање говора у текст?</string>
+    <string name="voice_model_offer_body">Претварање говора у текст захтева једнократно преузимање од око 75 MB са услуге Google Play. Ради само на енглеском. Ваш звук остаје на овом телефону.</string>
+    <string name="voice_model_download">Преузми</string>
+    <string name="voice_model_progress_title">Преузимање претварања говора у текст</string>
+    <string name="voice_model_waiting_play">Чека се Google Play</string>
+    <string name="voice_model_progress">%1$d%% од %2$s</string>
+    <string name="voice_model_stalled">Ово траје дуже него обично. Проверите да ли сте на мрежи.</string>
+    <string name="voice_model_cancel">Откажи преузимање</string>
+    <string name="voice_model_hide">Сакриј</string>
+    <string name="voice_model_wifi">Google Play чека Wi-Fi. Можете да сачекате или да дозволите преузимање преко мобилних података.</string>
+    <string name="voice_model_use_mobile">Користи мобилне податке</string>
+    <string name="voice_model_confirm">Google Play захтева да потврдите ово преузимање.</string>
+    <string name="voice_model_ready_title">Претварање говора у текст је спремно</string>
+    <string name="voice_model_failed_title">Претварање говора у текст није преузето</string>
+    <string name="voice_model_error_offline">Нисте на мрежи. Повежите се на интернет и покушајте поново.</string>
+    <string name="voice_model_error_space">Нема довољно слободног простора. Ослободите око 200 MB и покушајте поново.</string>
+    <string name="voice_model_error_not_play">Ова копија апликације InboxIQ није инсталирана из услуге Google Play, па модел за говор не може да се преузме. За претварање говора у текст потребна је верзија са услуге Google Play.</string>
+    <string name="voice_model_error_other">Преузимање није завршено. Проверите везу и покушајте поново.</string>
+</resources>

@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Flokkun fer fram í þessum síma. InboxIQ er án reikninga, auglýsinga og greiningargagna. Ekkert fer úr símanum nema þú kveikir á Tengjast Claude hér fyrir neðan, og þá aðeins á meðan InboxIQ er opið.</string>
+    <string name="intro_relay_exception">Tengjast Claude, í stillingum, er slökkt þar til þú kveikir á því. Það er eini eiginleikinn sem sendir efni skilaboða úr símanum, og aðeins eftir að þú hefur sett það upp. Það virkar aðeins á meðan InboxIQ er opið á skjánum þínum.</string>
+    <string name="relay_section_blurb">Valfrjálst. Á meðan InboxIQ er opið á skjánum þínum getur Claude (claude.ai eða Claude Desktop, innskráð(ur) á reikninginn þinn) lesið textaskilaboðin þín og samið drög að svörum. Aðgangurinn endar þegar forritinu er lokað. Slökkt þar til þú kveikir á því.</string>
+    <string name="relay_consent_title">Deila skilaboðunum þínum með Claude á meðan InboxIQ er opið?</string>
+    <string name="relay_consent_body">Ef þú kveikir á þessu:\n\n- Claude hefur aðeins aðgang að skilaboðunum þínum á meðan InboxIQ er opið á skjánum þínum. Þegar þú lokar forritinu, skiptir yfir í annað forrit eða slekkur á skjánum lýkur tengingunni innan nokkurra sekúndna og ekkert keyrir í bakgrunni. Hún tengist ekki aftur fyrr en þú opnar InboxIQ á ný.\n- Á meðan tengingin er virk, og aðeins þegar þú biður Claude um það, getur það listað samtölin þín, leitað í textaskilaboðum og lesið heil samtöl. Það sér texta skilaboða, símanúmer sendenda, nöfn tengiliða og tímastimpla þeirra skilaboða sem það biður um, þar á meðal skilaboð frá bönkum og annarri þjónustu. Einnota lykilorð eru falin.\n- Þessi gögn fara úr þessum síma til milliþjóns InboxIQ (mcp.kreativekoala.llc, rekinn af útgefanda InboxIQ á Fly.io) og þaðan til Claude í gegnum tengið á þínum eigin Claude-reikningi, sem meðhöndlar þau samkvæmt skilmálum og persónuverndarstillingum þess reiknings. Milliþjónninn miðlar skilaboðunum áfram og geymir þau ekki. Símanúmerið þitt er geymt svo milliþjónninn geti fundið þennan síma. Til að staðfesta að númerið sé þitt hringir milliþjónninn sjálfvirkt símtal í það þar sem 6 stafa kóði er lesinn upp, sem þú slærð inn í InboxIQ.\n- Claude getur aðeins samið drög að textaskilaboðum. Ekkert er sent fyrr en þú opnar InboxIQ og ýtir á Senda á hverju drögum.\n- Þegar slökkt er á þessu rofnar tengingin strax, lykli þessa síma að milliþjóninum er eytt og milliþjónninn beðinn um að afturkalla hann og aðgang tengisins á Claude-reikningnum þínum. Til að fjarlægja tengið líka skaltu eyða InboxIQ undir Stillingar, Tengi í Claude.\n\nFlokkun InboxIQ á pósthólfinu þínu helst í þessum síma í báðum tilvikum.</string>
+    <string name="relay_consent_accept">Deila skilaboðunum mínum</string>
+    <string name="relay_consent_decline">Ekki núna</string>
+    <string name="relay_status_off">Staða: Slökkt</string>
+    <string name="relay_status_connecting">Staða: Tengist</string>
+    <string name="relay_status_connected">Staða: Tengt. Claude hefur aðgang að skilaboðunum þínum á meðan þessi skjár er opinn.</string>
+    <string name="relay_status_offline">Staða: Ekki tengt. Næ ekki sambandi við milliþjóninn, reyni aftur á meðan InboxIQ er opið.</string>
+    <string name="relay_status_paused">Staða: Í bið (forriti lokað). Opnaðu InboxIQ aftur til að tengjast á ný.</string>
+    <string name="relay_status_reconnect_needed">Endurtenging nauðsynleg. Milliþjónninn tekur ekki lengur við lykli þessa síma, svo staðfestu þennan síma aftur.</string>
+    <string name="relay_reconnect_action">Tengjast aftur</string>
+    <string name="relay_status_replaced">Endurtenging nauðsynleg. Önnur uppsetning InboxIQ tók yfir þetta númer, eða tengingin var rofin annars staðar. Staðfestu með kóða til að nota það aftur í þessum síma.</string>
+    <string name="relay_verify_action">Staðfesta með kóða</string>
+    <string name="relay_code_label">6 stafa kóði úr símtalinu</string>
+    <string name="relay_code_confirm">Staðfesta</string>
+    <string name="relay_code_resend">Hringja aftur</string>
+    <string name="relay_code_resend_wait">Hringja aftur eftir %1$d s</string>
+    <string name="relay_code_cancel">Hætta við</string>
+    <string name="relay_try_again_in">Þú getur reynt aftur eftir %1$s.</string>
+    <string name="relay_notice_enter_phone">Sláðu fyrst inn símanúmerið þitt.</string>
+    <string name="relay_notice_code_sent">Við erum að hringja í þetta númer núna. Sláðu inn 6 stafa kóðann sem þú heyrir.</string>
+    <string name="relay_notice_wrong_code">Kóðinn er ekki réttur. Athugaðu tölustafina og reyndu aftur.</string>
+    <string name="relay_notice_code_expired">Kóðinn er útrunninn. Biddu um nýtt símtal.</string>
+    <string name="relay_notice_six_digits">Sláðu inn alla 6 tölustafina.</string>
+    <string name="relay_notice_locked">Of margir rangir kóðar fyrir þetta númer. Það er læst í allt að klukkustund. Reyndu aftur síðar.</string>
+    <string name="relay_notice_locked_after">Of margir rangir kóðar fyrir þetta númer. Reyndu aftur eftir %1$s.</string>
+    <string name="relay_notice_rate_limited">Of mörg staðfestingarsímtöl fyrir þetta númer. Reyndu aftur síðar.</string>
+    <string name="relay_notice_rate_limited_after">Of mörg staðfestingarsímtöl fyrir þetta númer. Reyndu aftur eftir %1$s.</string>
+    <string name="relay_notice_invalid_phone">Þetta lítur ekki út eins og gilt símanúmer. Notaðu alþjóðlegt snið, til dæmis +14155551234.</string>
+    <string name="relay_notice_destination">Staðfestingarsímtöl í þetta númer eru ekki studd.</string>
+    <string name="relay_notice_delivery_failed">Ekki tókst að hringja staðfestingarsímtalið. Reyndu aftur eftir nokkrar mínútur.</string>
+    <string name="relay_notice_network">Ekki tókst að tengjast. Athugaðu tenginguna og reyndu aftur.</string>
+    <string name="relay_notice_conflict">Þetta númer er tengt við aðra uppsetningu InboxIQ. Staðfestu með kóða til að taka það yfir.</string>
+    <string name="relay_notice_disconnected_unreachable">Aftengt í þessum síma; ekki náðist samband við þjóninn, aðgangur stöðvast þegar lykillinn rennur út.</string>
+    <string name="relay_notice_disconnected_no_revoke">Aftengt í þessum síma. Þessi útgáfa milliþjónsins getur ekki afturkallað aðgang í fjarska, svo gamli lykillinn er áfram gildur á þjóninum en þessi sími hefur eytt honum.</string>
+    <string name="relay_foreground_only_note">Virkar aðeins á meðan InboxIQ er opið á skjánum þínum. Aðgangurinn endar innan nokkurra sekúndna ef forritinu er lokað, skipt er um forrit eða slökkt er á skjánum.</string>
+</resources>

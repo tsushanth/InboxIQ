@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">چھانٹی اسی فون پر ہوتی ہے۔ InboxIQ میں کوئی اکاؤنٹ، اشتہارات یا اینالیٹکس نہیں ہیں۔ فون سے کچھ بھی باہر نہیں جاتا جب تک آپ نیچے Claude سے کنیکٹ کریں آن نہ کریں، اور تب بھی صرف اس وقت جب InboxIQ کھلا ہو۔</string>
+    <string name="intro_relay_exception">سیٹنگز میں Claude سے کنیکٹ کریں اس وقت تک بند ہے جب تک آپ اسے آن نہ کریں۔ یہ واحد فیچر ہے جو پیغام کا مواد فون سے باہر بھیجتا ہے، اور وہ بھی سیٹ اپ کرنے کے بعد۔ یہ صرف اس وقت کام کرتا ہے جب InboxIQ آپ کی اسکرین پر کھلا ہو۔</string>
+    <string name="relay_section_blurb">اختیاری۔ جب InboxIQ آپ کی اسکرین پر کھلا ہو، Claude (claude.ai یا Claude Desktop، آپ کے اکاؤنٹ میں سائن اِن) آپ کے متنی پیغامات پڑھ سکتا ہے اور جوابات کے مسودے بنا سکتا ہے۔ ایپ بند کرنے سے رسائی ختم ہو جاتی ہے۔ جب تک آپ آن نہ کریں بند رہتا ہے۔</string>
+    <string name="relay_consent_title">InboxIQ کھلا ہونے پر اپنے پیغامات Claude کے ساتھ شیئر کریں؟</string>
+    <string name="relay_consent_body">اگر آپ اسے آن کرتے ہیں:\n\n- Claude آپ کے پیغامات تک صرف اس وقت پہنچ سکتا ہے جب InboxIQ آپ کی اسکرین پر کھلا ہو۔ جب آپ ایپ بند کرتے ہیں، کسی دوسری ایپ پر جاتے ہیں، یا اسکرین بند کرتے ہیں، تو کنکشن چند سیکنڈ میں ختم ہو جاتا ہے اور پس منظر میں کچھ نہیں چلتا۔ جب تک آپ دوبارہ InboxIQ نہ کھولیں یہ دوبارہ نہیں جڑتا۔\n- جڑے ہونے کے دوران، اور صرف جب آپ Claude سے کہیں، وہ آپ کی گفتگوؤں کی فہرست بنا سکتا ہے، آپ کے پیغامات میں تلاش کر سکتا ہے، اور مکمل تھریڈز پڑھ سکتا ہے۔ جن پیغامات کے بارے میں وہ پوچھے ان کا متن، بھیجنے والوں کے فون نمبر، رابطوں کے نام اور ٹائم اسٹیمپ اسے نظر آتے ہیں، بشمول بینکوں اور دیگر سروسز کے پیغامات۔ ایک بار استعمال ہونے والے پاس کوڈ چھپے ہوتے ہیں۔\n- یہ ڈیٹا اس فون سے InboxIQ ریلے سروس (mcp.kreativekoala.llc، جسے InboxIQ کا پبلشر Fly.io پر چلاتا ہے) تک جاتا ہے، اور وہاں سے آپ کے اپنے Claude اکاؤنٹ کے کنیکٹر کے ذریعے Claude تک پہنچتا ہے، جو اسے اس اکاؤنٹ کی شرائط اور پرائیویسی سیٹنگز کے مطابق سنبھالتا ہے۔ ریلے پیغامات کو صرف آگے پہنچاتا ہے اور محفوظ نہیں کرتا۔ آپ کا فون نمبر محفوظ کیا جاتا ہے تاکہ ریلے اس فون کو تلاش کر سکے۔ یہ تصدیق کرنے کے لیے کہ نمبر آپ کا ہے، ریلے اس پر ایک خودکار صوتی کال کرتا ہے جو 6 ہندسوں کا کوڈ پڑھ کر سناتی ہے، جو آپ InboxIQ میں درج کرتے ہیں۔\n- Claude صرف پیغامات کے مسودے بنا سکتا ہے۔ جب تک آپ InboxIQ نہ کھولیں اور ہر مسودے پر بھیجیں پر ٹیپ نہ کریں، کچھ نہیں بھیجا جاتا۔\n- اسے بند کرنے سے کنکشن فوراً ختم ہو جاتا ہے، اس فون کی ریلے کی حذف ہو جاتی ہے اور ریلے سے کہا جاتا ہے کہ اسے اور آپ کے Claude کنیکٹر کی رسائی کو منسوخ کر دے۔ کنیکٹر کو بھی ہٹانے کے لیے، Claude میں سیٹنگز، کنیکٹرز کے تحت InboxIQ کو حذف کریں۔\n\nآپ کے ان باکس کی InboxIQ کی چھانٹی دونوں صورتوں میں اسی فون پر رہتی ہے۔</string>
+    <string name="relay_consent_accept">میرے پیغامات شیئر کریں</string>
+    <string name="relay_consent_decline">ابھی نہیں</string>
+    <string name="relay_status_off">حالت: بند</string>
+    <string name="relay_status_connecting">حالت: کنیکٹ ہو رہا ہے</string>
+    <string name="relay_status_connected">حالت: کنیکٹ ہے۔ جب تک یہ اسکرین کھلی ہے Claude آپ کے پیغامات تک پہنچ سکتا ہے۔</string>
+    <string name="relay_status_offline">حالت: آف لائن۔ ریلے تک رسائی نہیں ہو رہی، InboxIQ کھلا ہونے تک دوبارہ کوشش جاری ہے۔</string>
+    <string name="relay_status_paused">حالت: موقوف (ایپ بند ہے)۔ دوبارہ جڑنے کے لیے InboxIQ دوبارہ کھولیں۔</string>
+    <string name="relay_status_reconnect_needed">دوبارہ کنیکٹ کرنا ضروری ہے۔ ریلے اب اس فون کی کلید قبول نہیں کرتا، اس لیے اس فون کی دوبارہ تصدیق کریں۔</string>
+    <string name="relay_reconnect_action">دوبارہ کنیکٹ کریں</string>
+    <string name="relay_status_replaced">دوبارہ کنیکٹ کرنا ضروری ہے۔ InboxIQ کی کسی اور انسٹالیشن نے یہ نمبر لے لیا ہے، یا اسے کہیں اور سے منقطع کر دیا گیا۔ اسے دوبارہ اس فون پر استعمال کرنے کے لیے کوڈ سے تصدیق کریں۔</string>
+    <string name="relay_verify_action">کوڈ سے تصدیق کریں</string>
+    <string name="relay_code_label">کال سے 6 ہندسوں کا کوڈ</string>
+    <string name="relay_code_confirm">تصدیق کریں</string>
+    <string name="relay_code_resend">دوبارہ کال کریں</string>
+    <string name="relay_code_resend_wait">%1$d سیکنڈ میں دوبارہ کال کریں</string>
+    <string name="relay_code_cancel">منسوخ کریں</string>
+    <string name="relay_try_again_in">آپ %1$s میں دوبارہ کوشش کر سکتے ہیں۔</string>
+    <string name="relay_notice_enter_phone">پہلے اپنا فون نمبر درج کریں۔</string>
+    <string name="relay_notice_code_sent">ہم ابھی اس نمبر پر کال کر رہے ہیں۔ جو 6 ہندسوں کا کوڈ سنائی دے وہ درج کریں۔</string>
+    <string name="relay_notice_wrong_code">یہ کوڈ درست نہیں ہے۔ ہندسے چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="relay_notice_code_expired">یہ کوڈ ختم ہو گیا ہے۔ نئی کال کی درخواست کریں۔</string>
+    <string name="relay_notice_six_digits">تمام 6 ہندسے درج کریں۔</string>
+    <string name="relay_notice_locked">اس نمبر کے لیے بہت زیادہ غلط کوڈ درج کیے گئے۔ یہ ایک گھنٹے تک کے لیے مقفل ہے۔ بعد میں دوبارہ کوشش کریں۔</string>
+    <string name="relay_notice_locked_after">اس نمبر کے لیے بہت زیادہ غلط کوڈ درج کیے گئے۔ %1$s میں دوبارہ کوشش کریں۔</string>
+    <string name="relay_notice_rate_limited">اس نمبر پر بہت زیادہ تصدیقی کالز کی گئیں۔ بعد میں دوبارہ کوشش کریں۔</string>
+    <string name="relay_notice_rate_limited_after">اس نمبر پر بہت زیادہ تصدیقی کالز کی گئیں۔ %1$s میں دوبارہ کوشش کریں۔</string>
+    <string name="relay_notice_invalid_phone">یہ درست فون نمبر معلوم نہیں ہوتا۔ بین الاقوامی فارمیٹ استعمال کریں، مثلاً +14155551234۔</string>
+    <string name="relay_notice_destination">اس نمبر پر تصدیقی کالز معاون نہیں ہیں۔</string>
+    <string name="relay_notice_delivery_failed">تصدیقی کال نہیں کی جا سکی۔ چند منٹ بعد دوبارہ کوشش کریں۔</string>
+    <string name="relay_notice_network">کنیکٹ نہیں ہو سکا۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="relay_notice_conflict">یہ نمبر InboxIQ کی کسی اور انسٹالیشن سے منسلک ہے۔ اسے اپنے نام کرنے کے لیے کوڈ سے تصدیق کریں۔</string>
+    <string name="relay_notice_disconnected_unreachable">اس فون پر منقطع کر دیا گیا؛ سرور تک رسائی نہیں ہو سکی، ٹوکن کی میعاد ختم ہونے پر رسائی بند ہو جائے گی۔</string>
+    <string name="relay_notice_disconnected_no_revoke">اس فون پر منقطع کر دیا گیا۔ ریلے کا یہ ورژن رسائی کو دور سے منسوخ نہیں کر سکتا، اس لیے پرانی کلید سرور پر درست رہتی ہے لیکن اس فون نے اسے حذف کر دیا ہے۔</string>
+    <string name="relay_foreground_only_note">صرف اس وقت کام کرتا ہے جب InboxIQ آپ کی اسکرین پر کھلا ہو۔ ایپ بند کرنے، ایپس بدلنے یا اسکرین بند کرنے سے رسائی چند سیکنڈ میں ختم ہو جاتی ہے۔</string>
+</resources>

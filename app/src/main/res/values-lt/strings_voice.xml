@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Atsisiųsti balso į tekstą funkciją?</string>
+    <string name="voice_model_offer_body">Balso į tekstą funkcijai reikia vienkartinio maždaug 75 MB atsisiuntimo iš Google Play. Ji veikia tik anglų kalba. Jūsų garso įrašai lieka šiame telefone.</string>
+    <string name="voice_model_download">Atsisiųsti</string>
+    <string name="voice_model_progress_title">Atsisiunčiama balso į tekstą funkcija</string>
+    <string name="voice_model_waiting_play">Laukiama Google Play</string>
+    <string name="voice_model_progress">%1$d%% iš %2$s</string>
+    <string name="voice_model_stalled">Tai trunka ilgiau nei įprastai. Patikrinkite, ar esate prisijungę prie interneto.</string>
+    <string name="voice_model_cancel">Atšaukti atsisiuntimą</string>
+    <string name="voice_model_hide">Slėpti</string>
+    <string name="voice_model_wifi">Google Play laukia Wi-Fi. Galite palaukti arba leisti atsisiųsti per mobiliojo ryšio duomenis.</string>
+    <string name="voice_model_use_mobile">Naudoti mobiliojo ryšio duomenis</string>
+    <string name="voice_model_confirm">Google Play prašo patvirtinti šį atsisiuntimą.</string>
+    <string name="voice_model_ready_title">Balso į tekstą funkcija paruošta</string>
+    <string name="voice_model_failed_title">Balso į tekstą funkcijos atsisiųsti nepavyko</string>
+    <string name="voice_model_error_offline">Esate neprisijungę. Prisijunkite prie interneto ir bandykite dar kartą.</string>
+    <string name="voice_model_error_space">Nepakanka laisvos vietos. Atlaisvinkite maždaug 200 MB ir bandykite dar kartą.</string>
+    <string name="voice_model_error_not_play">Ši InboxIQ kopija nebuvo įdiegta iš Google Play, todėl kalbos modelio atsisiųsti negalima. Balso į tekstą funkcijai reikalinga Google Play versija.</string>
+    <string name="voice_model_error_other">Atsisiuntimas nebaigtas. Patikrinkite ryšį ir bandykite dar kartą.</string>
+</resources>

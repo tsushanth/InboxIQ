@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">सर्टिङ यही फोनमा हुन्छ। InboxIQ मा खाता, विज्ञापन वा एनालिटिक्स छैन। तल रहेको Claude सँग जोड्नुहोस् खुला नगरेसम्म केही पनि फोनबाट बाहिर जाँदैन, र खुला गरेपछि पनि InboxIQ खुला हुँदा मात्र जान्छ।</string>
+    <string name="intro_relay_exception">सेटिङमा रहेको Claude सँग जोड्नुहोस् तपाईंले खुला नगरेसम्म बन्द रहन्छ। यही एक मात्र सुविधा हो जसले सन्देशको सामग्री फोनबाट बाहिर पठाउँछ, र त्यो पनि तपाईंले सेटअप गरेपछि मात्र। यो InboxIQ तपाईंको स्क्रिनमा खुला हुँदा मात्र काम गर्छ।</string>
+    <string name="relay_section_blurb">ऐच्छिक। InboxIQ तपाईंको स्क्रिनमा खुला हुँदा, Claude (claude.ai वा Claude Desktop, तपाईंको खातामा साइन इन गरिएको) ले तपाईंका पाठ सन्देशहरू पढ्न र जवाफको मस्यौदा बनाउन सक्छ। एप बन्द गरेपछि पहुँच समाप्त हुन्छ। तपाईंले खुला नगरेसम्म बन्द रहन्छ।</string>
+    <string name="relay_consent_title">InboxIQ खुला हुँदा आफ्ना सन्देशहरू Claude सँग सेयर गर्ने?</string>
+    <string name="relay_consent_body">यो खुला गर्नुभयो भने:\n\n- Claude ले तपाईंका सन्देशहरू InboxIQ तपाईंको स्क्रिनमा खुला हुँदा मात्र हेर्न सक्छ। तपाईंले एप बन्द गर्दा, अर्को एपमा जाँदा वा स्क्रिन बन्द गर्दा, कनेक्सन केही सेकेन्डमै समाप्त हुन्छ र पृष्ठभूमिमा केही पनि चल्दैन। तपाईंले फेरि InboxIQ खोल्नुअघि यो पुन: जोडिँदैन।\n- जोडिएको बेला, र तपाईंले Claude लाई अनुरोध गर्दा मात्र, यसले तपाईंका कुराकानीहरू सूचीबद्ध गर्न, पाठहरू खोज्न र पूरा थ्रेडहरू पढ्न सक्छ। यसले मागेका सन्देशहरूको पाठ, पठाउनेको फोन नम्बर, सम्पर्क नाम र समय देख्छ, बैंक र अन्य सेवाका सन्देशहरू समेत। एक पटकका पासकोडहरू लुकाइन्छन्।\n- त्यो डेटा यो फोनबाट InboxIQ रिले सेवा (mcp.kreativekoala.llc, Fly.io मा InboxIQ का प्रकाशकद्वारा सञ्चालित) मा जान्छ, र त्यहाँबाट तपाईंको आफ्नै Claude खातामा रहेको कनेक्टर मार्फत Claude मा जान्छ, जसले त्यसलाई उक्त खाताका सर्त र गोपनीयता सेटिङ अनुसार सम्हाल्छ। रिलेले सन्देशहरू पास मात्र गर्छ, भण्डारण गर्दैन। रिलेले यो फोन पहिचान गर्न सकोस् भनेर तपाईंको फोन नम्बर भण्डारण गरिन्छ। नम्बर तपाईंकै हो भनी पुष्टि गर्न, रिलेले त्यस नम्बरमा 6 अंकको कोड पढेर सुनाउने स्वचालित भ्वाइस कल गर्छ, जुन तपाईंले InboxIQ मा टाइप गर्नुहुन्छ।\n- Claude ले पाठहरूको मस्यौदा मात्र बनाउन सक्छ। तपाईंले InboxIQ खोलेर हरेक मस्यौदामा पठाउनुहोस् थिच्नुअघि केही पनि पठाइँदैन।\n- यो बन्द गर्दा तुरुन्तै जडान विच्छेद हुन्छ, यो फोनको रिले कुञ्जी हटाइन्छ र रिलेलाई त्यसलाई र तपाईंको Claude कनेक्टर पहुँचलाई रद्द गर्न अनुरोध गरिन्छ। कनेक्टर पनि हटाउन, Claude मा सेटिङ, कनेक्टरहरू अन्तर्गत InboxIQ मेटाउनुहोस्।\n\nतपाईंको इनबक्सको InboxIQ सर्टिङ जुनसुकै अवस्थामा पनि यही फोनमा रहन्छ।</string>
+    <string name="relay_consent_accept">मेरा सन्देशहरू सेयर गर्नुहोस्</string>
+    <string name="relay_consent_decline">अहिले होइन</string>
+    <string name="relay_status_off">स्थिति: बन्द</string>
+    <string name="relay_status_connecting">स्थिति: जोडिँदै</string>
+    <string name="relay_status_connected">स्थिति: जोडिएको। यो स्क्रिन खुला हुँदा Claude ले तपाईंका सन्देशहरू हेर्न सक्छ।</string>
+    <string name="relay_status_offline">स्थिति: अफलाइन। रिलेमा पुग्न सकिएन, InboxIQ खुला हुँदा फेरि प्रयास गरिँदै छ।</string>
+    <string name="relay_status_paused">स्थिति: रोकिएको (एप बन्द)। पुन: जोड्न InboxIQ फेरि खोल्नुहोस्।</string>
+    <string name="relay_status_reconnect_needed">पुन: जोड्नुपर्छ। रिलेले अब यो फोनको कुञ्जी स्वीकार गर्दैन, त्यसैले यो फोन फेरि प्रमाणित गर्नुहोस्।</string>
+    <string name="relay_reconnect_action">पुन: जोड्नुहोस्</string>
+    <string name="relay_status_replaced">पुन: जोड्नुपर्छ। अर्को InboxIQ इन्स्टलले यो नम्बर लियो, वा यो अन्यत्रबाट विच्छेद गरियो। यो फोनमा फेरि प्रयोग गर्न कोडबाट प्रमाणित गर्नुहोस्।</string>
+    <string name="relay_verify_action">कोडबाट प्रमाणित गर्नुहोस्</string>
+    <string name="relay_code_label">कलमा आएको 6 अंकको कोड</string>
+    <string name="relay_code_confirm">पुष्टि गर्नुहोस्</string>
+    <string name="relay_code_resend">फेरि कल गर्नुहोस्</string>
+    <string name="relay_code_resend_wait">%1$d सेकेन्डमा फेरि कल गर्नुहोस्</string>
+    <string name="relay_code_cancel">रद्द गर्नुहोस्</string>
+    <string name="relay_try_again_in">तपाईं %1$s पछि फेरि प्रयास गर्न सक्नुहुन्छ।</string>
+    <string name="relay_notice_enter_phone">पहिले आफ्नो फोन नम्बर हाल्नुहोस्।</string>
+    <string name="relay_notice_code_sent">हामी अहिले यो नम्बरमा कल गर्दैछौँ। सुनेको 6 अंकको कोड हाल्नुहोस्।</string>
+    <string name="relay_notice_wrong_code">त्यो कोड सही छैन। अंकहरू जाँचेर फेरि प्रयास गर्नुहोस्।</string>
+    <string name="relay_notice_code_expired">त्यो कोडको म्याद सकियो। नयाँ कल अनुरोध गर्नुहोस्।</string>
+    <string name="relay_notice_six_digits">सबै 6 अंक हाल्नुहोस्।</string>
+    <string name="relay_notice_locked">यो नम्बरका लागि धेरै गलत कोड हालियो। यो एक घण्टासम्म लक रहन्छ। पछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="relay_notice_locked_after">यो नम्बरका लागि धेरै गलत कोड हालियो। %1$s पछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="relay_notice_rate_limited">यो नम्बरमा धेरै प्रमाणीकरण कल गरियो। पछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="relay_notice_rate_limited_after">यो नम्बरमा धेरै प्रमाणीकरण कल गरियो। %1$s पछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="relay_notice_invalid_phone">यो मान्य फोन नम्बर जस्तो देखिँदैन। अन्तर्राष्ट्रिय ढाँचा प्रयोग गर्नुहोस्, जस्तै +14155551234।</string>
+    <string name="relay_notice_destination">यो नम्बरमा प्रमाणीकरण कल समर्थित छैन।</string>
+    <string name="relay_notice_delivery_failed">प्रमाणीकरण कल गर्न सकिएन। केही मिनेटपछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="relay_notice_network">जोड्न सकिएन। आफ्नो कनेक्सन जाँचेर फेरि प्रयास गर्नुहोस्।</string>
+    <string name="relay_notice_conflict">यो नम्बर अर्को InboxIQ इन्स्टलसँग जोडिएको छ। यसलाई लिन कोडबाट प्रमाणित गर्नुहोस्।</string>
+    <string name="relay_notice_disconnected_unreachable">यो फोनमा विच्छेद गरियो; सर्भरमा पुग्न सकिएन, टोकनको म्याद सकिएपछि पहुँच बन्द हुन्छ।</string>
+    <string name="relay_notice_disconnected_no_revoke">यो फोनमा विच्छेद गरियो। यो रिले संस्करणले टाढाबाट पहुँच रद्द गर्न सक्दैन, त्यसैले पुरानो कुञ्जी सर्भरमा मान्य रहन्छ तर यो फोनले त्यसलाई मेटिसकेको छ।</string>
+    <string name="relay_foreground_only_note">InboxIQ तपाईंको स्क्रिनमा खुला हुँदा मात्र काम गर्छ। एप बन्द गर्दा, एप बदल्दा वा स्क्रिन बन्द गर्दा केही सेकेन्डमै पहुँच समाप्त हुन्छ।</string>
+</resources>

@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">המיון מתבצע בטלפון הזה. ל-InboxIQ אין חשבונות, פרסומות או ניתוח נתונים. שום דבר לא יוצא מהטלפון אלא אם תפעילו את \"התחברות ל-Claude\" למטה, וגם אז רק בזמן ש-InboxIQ פתוח.</string>
+    <string name="intro_relay_exception">האפשרות \"התחברות ל-Claude\" בהגדרות כבויה עד שתפעילו אותה. זה התכונה היחידה ששולחת תוכן הודעות אל מחוץ לטלפון, ורק לאחר שהגדרתם אותה. היא פועלת רק בזמן ש-InboxIQ פתוח על המסך.</string>
+    <string name="relay_section_blurb">אופציונלי. בזמן ש-InboxIQ פתוח על המסך, Claude (claude.ai או Claude Desktop, מחוברים לחשבון שלכם) יכול לקרוא את הודעות הטקסט שלכם ולנסח תשובות. סגירת האפליקציה מסיימת את הגישה. כבוי עד שתפעילו.</string>
+    <string name="relay_consent_title">לשתף את ההודעות שלכם עם Claude בזמן ש-InboxIQ פתוח?</string>
+    <string name="relay_consent_body">אם תפעילו את זה:\n\n- Claude יכול לגשת להודעות שלכם רק בזמן ש-InboxIQ פתוח על המסך. כשאתם סוגרים את האפליקציה, עוברים לאפליקציה אחרת או מכבים את המסך, החיבור מסתיים תוך כמה שניות ושום דבר לא פועל ברקע. החיבור לא מתחדש עד שתפתחו שוב את InboxIQ.\n- בזמן החיבור, ורק כשאתם מבקשים מ-Claude, הוא יכול להציג רשימה של השיחות שלכם, לחפש בהודעות ולקרוא שיחות שלמות. הוא רואה את טקסט ההודעות, מספרי הטלפון של השולחים, שמות אנשי הקשר וחותמות הזמן של ההודעות שהוא מבקש, כולל הודעות מבנקים ומשירותים אחרים. קודים חד-פעמיים מוסתרים.\n- הנתונים האלה עוברים מהטלפון הזה אל שירות הממסר של InboxIQ (mcp.kreativekoala.llc, מופעל על ידי מפרסם InboxIQ ב-Fly.io), ומשם אל Claude דרך המחבר בחשבון Claude שלכם, שמטפל בהם לפי התנאים והגדרות הפרטיות של אותו חשבון. הממסר מעביר הודעות ואינו שומר אותן. מספר הטלפון שלכם נשמר כדי שהממסר יוכל למצוא את הטלפון הזה. כדי לאמת שהמספר שלכם, הממסר מבצע אליו שיחה קולית אוטומטית שמקריאה קוד בן 6 ספרות, ואותו אתם מקלידים ב-InboxIQ.\n- Claude יכול לנסח הודעות בלבד. שום דבר לא נשלח עד שתפתחו את InboxIQ ותקישו על שליחה בכל טיוטה.\n- כיבוי האפשרות מנתק מיד, מוחק את מפתח הממסר של הטלפון הזה ומבקש מהממסר לבטל אותו ואת גישת המחבר שלכם ל-Claude. כדי להסיר גם את המחבר, מחקו את InboxIQ תחת הגדרות, מחברים ב-Claude.\n\nמיון תיבת הדואר שלכם ב-InboxIQ נשאר בטלפון הזה בכל מקרה.</string>
+    <string name="relay_consent_accept">שיתוף ההודעות שלי</string>
+    <string name="relay_consent_decline">לא עכשיו</string>
+    <string name="relay_status_off">מצב: כבוי</string>
+    <string name="relay_status_connecting">מצב: מתחבר</string>
+    <string name="relay_status_connected">מצב: מחובר. Claude יכול לגשת להודעות שלכם בזמן שהמסך הזה פתוח.</string>
+    <string name="relay_status_offline">מצב: לא מקוון. אין גישה לממסר, מנסה שוב בזמן ש-InboxIQ פתוח.</string>
+    <string name="relay_status_paused">מצב: מושהה (האפליקציה נסגרה). פתחו שוב את InboxIQ כדי להתחבר מחדש.</string>
+    <string name="relay_status_reconnect_needed">נדרש חיבור מחדש. הממסר כבר לא מקבל את המפתח של הטלפון הזה, ולכן יש לאמת את הטלפון שוב.</string>
+    <string name="relay_reconnect_action">חיבור מחדש</string>
+    <string name="relay_status_replaced">נדרש חיבור מחדש. התקנה אחרת של InboxIQ השתלטה על המספר הזה, או שהחיבור נותק במקום אחר. אמתו באמצעות קוד כדי להשתמש בו שוב בטלפון הזה.</string>
+    <string name="relay_verify_action">אימות באמצעות קוד</string>
+    <string name="relay_code_label">קוד בן 6 ספרות מהשיחה</string>
+    <string name="relay_code_confirm">אישור</string>
+    <string name="relay_code_resend">התקשרו שוב</string>
+    <string name="relay_code_resend_wait">התקשרו שוב בעוד %1$d שניות</string>
+    <string name="relay_code_cancel">ביטול</string>
+    <string name="relay_try_again_in">אפשר לנסות שוב בעוד %1$s.</string>
+    <string name="relay_notice_enter_phone">קודם הזינו את מספר הטלפון שלכם.</string>
+    <string name="relay_notice_code_sent">אנחנו מתקשרים למספר הזה עכשיו. הזינו את הקוד בן 6 הספרות ששמעתם.</string>
+    <string name="relay_notice_wrong_code">הקוד שגוי. בדקו את הספרות ונסו שוב.</string>
+    <string name="relay_notice_code_expired">תוקף הקוד פג. בקשו שיחה חדשה.</string>
+    <string name="relay_notice_six_digits">הזינו את כל 6 הספרות.</string>
+    <string name="relay_notice_locked">יותר מדי קודים שגויים למספר הזה. הוא נעול לעד שעה. נסו שוב מאוחר יותר.</string>
+    <string name="relay_notice_locked_after">יותר מדי קודים שגויים למספר הזה. נסו שוב בעוד %1$s.</string>
+    <string name="relay_notice_rate_limited">יותר מדי שיחות אימות למספר הזה. נסו שוב מאוחר יותר.</string>
+    <string name="relay_notice_rate_limited_after">יותר מדי שיחות אימות למספר הזה. נסו שוב בעוד %1$s.</string>
+    <string name="relay_notice_invalid_phone">זה לא נראה כמו מספר טלפון תקין. השתמשו בפורמט בינלאומי, לדוגמה +14155551234.</string>
+    <string name="relay_notice_destination">שיחות אימות למספר הזה אינן נתמכות.</string>
+    <string name="relay_notice_delivery_failed">לא ניתן היה לבצע את שיחת האימות. נסו שוב בעוד כמה דקות.</string>
+    <string name="relay_notice_network">לא ניתן להתחבר. בדקו את החיבור ונסו שוב.</string>
+    <string name="relay_notice_conflict">המספר הזה מקושר להתקנה אחרת של InboxIQ. אמתו באמצעות קוד כדי להשתלט עליו.</string>
+    <string name="relay_notice_disconnected_unreachable">הנתק בוצע בטלפון הזה; אין גישה לשרת, והגישה תיפסק כשהאסימון יפוג.</string>
+    <string name="relay_notice_disconnected_no_revoke">הנתק בוצע בטלפון הזה. גרסת הממסר הזו לא יכולה לבטל גישה מרחוק, ולכן המפתח הישן נשאר תקף בשרת, אבל הטלפון הזה מחק אותו.</string>
+    <string name="relay_foreground_only_note">פועל רק בזמן ש-InboxIQ פתוח על המסך. סגירת האפליקציה, מעבר בין אפליקציות או כיבוי המסך מסיימים את הגישה תוך כמה שניות.</string>
+</resources>

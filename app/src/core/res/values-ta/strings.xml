@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">வரிசைப்படுத்துதல் இந்த ஃபோனிலேயே நடக்கிறது. InboxIQ-இல் கணக்குகள், விளம்பரங்கள், பகுப்பாய்வுகள் எதுவும் இல்லை, இணைய அணுகலும் இல்லை: உங்கள் செய்திகள் ஃபோனை விட்டு வெளியேற முடியாது.</string>
+</resources>

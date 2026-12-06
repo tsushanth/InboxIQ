@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Pakua sauti-kwa-maandishi?</string>
+    <string name="voice_model_offer_body">Sauti-kwa-maandishi inahitaji upakuaji wa mara moja wa takriban MB 75 kutoka Google Play. Inafanya kazi kwa Kiingereza pekee. Sauti yako inabaki kwenye simu hii.</string>
+    <string name="voice_model_download">Pakua</string>
+    <string name="voice_model_progress_title">Inapakua sauti-kwa-maandishi</string>
+    <string name="voice_model_waiting_play">Inasubiri Google Play</string>
+    <string name="voice_model_progress">%1$d%% ya %2$s</string>
+    <string name="voice_model_stalled">Hii inachukua muda mrefu kuliko kawaida. Hakikisha uko mtandaoni.</string>
+    <string name="voice_model_cancel">Ghairi upakuaji</string>
+    <string name="voice_model_hide">Ficha</string>
+    <string name="voice_model_wifi">Google Play inasubiri Wi-Fi. Unaweza kusubiri, au kuruhusu upakuaji kupitia data ya simu.</string>
+    <string name="voice_model_use_mobile">Tumia data ya simu</string>
+    <string name="voice_model_confirm">Google Play inakuhitaji uthibitishe upakuaji huu.</string>
+    <string name="voice_model_ready_title">Sauti-kwa-maandishi iko tayari</string>
+    <string name="voice_model_failed_title">Sauti-kwa-maandishi haikupakuliwa</string>
+    <string name="voice_model_error_offline">Uko nje ya mtandao. Unganisha kwenye intaneti kisha ujaribu tena.</string>
+    <string name="voice_model_error_space">Nafasi haitoshi. Futa takriban MB 200 kisha ujaribu tena.</string>
+    <string name="voice_model_error_not_play">Nakala hii ya InboxIQ haikusakinishwa kutoka Google Play, kwa hivyo modeli ya usemi haiwezi kupakuliwa. Sauti-kwa-maandishi inahitaji toleo la Google Play.</string>
+    <string name="voice_model_error_other">Upakuaji haukukamilika. Angalia muunganisho wako kisha ujaribu tena.</string>
+</resources>

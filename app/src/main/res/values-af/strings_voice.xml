@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Laai stem-na-teks af?</string>
+    <string name="voice_model_offer_body">Stem-na-teks benodig \'n eenmalige aflaai van ongeveer 75 MB vanaf Google Play. Dit werk net in Engels. Jou oudio bly op hierdie foon.</string>
+    <string name="voice_model_download">Laai af</string>
+    <string name="voice_model_progress_title">Laai tans stem-na-teks af</string>
+    <string name="voice_model_waiting_play">Wag tans vir Google Play</string>
+    <string name="voice_model_progress">%1$d%% van %2$s</string>
+    <string name="voice_model_stalled">Dit neem langer as gewoonlik. Maak seker jy is aanlyn.</string>
+    <string name="voice_model_cancel">Kanselleer aflaai</string>
+    <string name="voice_model_hide">Versteek</string>
+    <string name="voice_model_wifi">Google Play wag vir Wi-Fi. Jy kan wag, of die aflaai oor mobiele data toelaat.</string>
+    <string name="voice_model_use_mobile">Gebruik mobiele data</string>
+    <string name="voice_model_confirm">Google Play vereis dat jy hierdie aflaai bevestig.</string>
+    <string name="voice_model_ready_title">Stem-na-teks is gereed</string>
+    <string name="voice_model_failed_title">Stem-na-teks kon nie aflaai nie</string>
+    <string name="voice_model_error_offline">Jy is vanlyn. Koppel aan die internet en probeer weer.</string>
+    <string name="voice_model_error_space">Daar is nie genoeg vrye spasie nie. Maak ongeveer 200 MB vry en probeer weer.</string>
+    <string name="voice_model_error_not_play">Hierdie kopie van InboxIQ is nie vanaf Google Play geïnstalleer nie, so die spraakmodel kan nie afgelaai word nie. Stem-na-teks benodig die Google Play-weergawe.</string>
+    <string name="voice_model_error_other">Die aflaai het nie voltooi nie. Kontroleer jou verbinding en probeer weer.</string>
+</resources>

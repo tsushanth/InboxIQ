@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">વૉઇસ-ટુ-ટેક્સ્ટ ડાઉનલોડ કરવું છે?</string>
+    <string name="voice_model_offer_body">વૉઇસ-ટુ-ટેક્સ્ટ માટે Google Play પરથી લગભગ 75 MB નું એક વખતનું ડાઉનલોડ જરૂરી છે. તે ફક્ત અંગ્રેજીમાં કામ કરે છે. તમારો ઑડિયો આ ફોન પર જ રહે છે.</string>
+    <string name="voice_model_download">ડાઉનલોડ કરો</string>
+    <string name="voice_model_progress_title">વૉઇસ-ટુ-ટેક્સ્ટ ડાઉનલોડ થઈ રહ્યું છે</string>
+    <string name="voice_model_waiting_play">Google Play ની રાહ જોઈ રહ્યા છીએ</string>
+    <string name="voice_model_progress">%2$s માંથી %1$d%%</string>
+    <string name="voice_model_stalled">આમાં સામાન્ય કરતાં વધુ સમય લાગી રહ્યો છે. તમે ઑનલાઇન છો તે તપાસો.</string>
+    <string name="voice_model_cancel">ડાઉનલોડ રદ કરો</string>
+    <string name="voice_model_hide">છુપાવો</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi ની રાહ જોઈ રહ્યું છે. તમે રાહ જોઈ શકો છો, અથવા મોબાઇલ ડેટા પર ડાઉનલોડ કરવાની મંજૂરી આપી શકો છો.</string>
+    <string name="voice_model_use_mobile">મોબાઇલ ડેટા વાપરો</string>
+    <string name="voice_model_confirm">Google Play ને તમારે આ ડાઉનલોડની પુષ્ટિ કરવી જરૂરી છે.</string>
+    <string name="voice_model_ready_title">વૉઇસ-ટુ-ટેક્સ્ટ તૈયાર છે</string>
+    <string name="voice_model_failed_title">વૉઇસ-ટુ-ટેક્સ્ટ ડાઉનલોડ થયું નથી</string>
+    <string name="voice_model_error_offline">તમે ઑફલાઇન છો. ઇન્ટરનેટ સાથે કનેક્ટ કરો અને ફરી પ્રયાસ કરો.</string>
+    <string name="voice_model_error_space">પૂરતી ખાલી જગ્યા નથી. લગભગ 200 MB ખાલી કરો અને ફરી પ્રયાસ કરો.</string>
+    <string name="voice_model_error_not_play">InboxIQ ની આ કૉપી Google Play પરથી ઇન્સ્ટૉલ કરેલી નથી, તેથી સ્પીચ મૉડલ ડાઉનલોડ થઈ શકતું નથી. વૉઇસ-ટુ-ટેક્સ્ટ માટે Google Play વર્ઝન જરૂરી છે.</string>
+    <string name="voice_model_error_other">ડાઉનલોડ પૂર્ણ થયું નથી. તમારું કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
+</resources>

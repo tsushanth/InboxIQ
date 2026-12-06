@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">ດາວໂຫຼດການປ່ຽນສຽງເປັນຂໍ້ຄວາມບໍ?</string>
+    <string name="voice_model_offer_body">ການປ່ຽນສຽງເປັນຂໍ້ຄວາມຕ້ອງດາວໂຫຼດຄັ້ງດຽວປະມານ 75 MB ຈາກ Google Play. ໃຊ້ໄດ້ສະເພາະພາສາອັງກິດ. ສຽງຂອງທ່ານຢູ່ໃນໂທລະສັບເຄື່ອງນີ້ເທົ່ານັ້ນ.</string>
+    <string name="voice_model_download">ດາວໂຫຼດ</string>
+    <string name="voice_model_progress_title">ກຳລັງດາວໂຫຼດການປ່ຽນສຽງເປັນຂໍ້ຄວາມ</string>
+    <string name="voice_model_waiting_play">ກຳລັງລໍຖ້າ Google Play</string>
+    <string name="voice_model_progress">%1$d%% ຈາກ %2$s</string>
+    <string name="voice_model_stalled">ໃຊ້ເວລາດົນກວ່າປົກກະຕິ. ກວດເບິ່ງວ່າທ່ານອອນລາຍຢູ່.</string>
+    <string name="voice_model_cancel">ຍົກເລີກການດາວໂຫຼດ</string>
+    <string name="voice_model_hide">ເຊື່ອງ</string>
+    <string name="voice_model_wifi">Google Play ກຳລັງລໍຖ້າ Wi-Fi. ທ່ານສາມາດລໍຖ້າ ຫຼື ອະນຸຍາດໃຫ້ດາວໂຫຼດຜ່ານອິນເຕີເນັດມືຖື.</string>
+    <string name="voice_model_use_mobile">ໃຊ້ອິນເຕີເນັດມືຖື</string>
+    <string name="voice_model_confirm">Google Play ຕ້ອງການໃຫ້ທ່ານຢືນຢັນການດາວໂຫຼດນີ້.</string>
+    <string name="voice_model_ready_title">ການປ່ຽນສຽງເປັນຂໍ້ຄວາມພ້ອມແລ້ວ</string>
+    <string name="voice_model_failed_title">ດາວໂຫຼດການປ່ຽນສຽງເປັນຂໍ້ຄວາມບໍ່ສຳເລັດ</string>
+    <string name="voice_model_error_offline">ທ່ານອອບລາຍຢູ່. ເຊື່ອມຕໍ່ອິນເຕີເນັດແລ້ວລອງໃໝ່.</string>
+    <string name="voice_model_error_space">ພື້ນທີ່ຫວ່າງບໍ່ພໍ. ເຮັດພື້ນທີ່ວ່າງປະມານ 200 MB ແລ້ວລອງໃໝ່.</string>
+    <string name="voice_model_error_not_play">InboxIQ ສຳເນົານີ້ບໍ່ໄດ້ຕິດຕັ້ງຈາກ Google Play ຈຶ່ງດາວໂຫຼດໂມເດວການຮັບຮູ້ສຽງບໍ່ໄດ້. ການປ່ຽນສຽງເປັນຂໍ້ຄວາມຕ້ອງໃຊ້ເວີຊັນຈາກ Google Play.</string>
+    <string name="voice_model_error_other">ການດາວໂຫຼດບໍ່ສຳເລັດ. ກວດການເຊື່ອມຕໍ່ຂອງທ່ານແລ້ວລອງໃໝ່.</string>
+</resources>

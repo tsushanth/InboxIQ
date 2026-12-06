@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">مرتب‌سازی روی همین گوشی انجام می‌شود. InboxIQ حساب کاربری، تبلیغات یا تحلیل داده ندارد. هیچ چیز از گوشی خارج نمی‌شود، مگر اینکه «اتصال به Claude» را در پایین روشن کنید، و آن‌هم فقط تا زمانی که InboxIQ باز است.</string>
+    <string name="intro_relay_exception">«اتصال به Claude» در تنظیمات تا وقتی روشنش نکنید خاموش است. این تنها قابلیتی است که محتوای پیام‌ها را از گوشی خارج می‌کند، آن‌هم فقط پس از راه‌اندازی توسط شما. فقط تا زمانی کار می‌کند که InboxIQ روی صفحه شما باز باشد.</string>
+    <string name="relay_section_blurb">اختیاری. تا زمانی که InboxIQ روی صفحه شما باز است، Claude (claude.ai یا Claude Desktop، با ورود به حساب شما) می‌تواند پیامک‌های شما را بخواند و پیش‌نویس پاسخ بنویسد. با بستن برنامه، دسترسی پایان می‌یابد. تا زمانی که روشن نکنید خاموش است.</string>
+    <string name="relay_consent_title">پیام‌های شما تا زمانی که InboxIQ باز است با Claude به اشتراک گذاشته شود؟</string>
+    <string name="relay_consent_body">اگر این گزینه را روشن کنید:\n\n- Claude فقط تا زمانی به پیام‌های شما دسترسی دارد که InboxIQ روی صفحه شما باز باشد. وقتی برنامه را ببندید، به برنامه دیگری بروید یا صفحه را خاموش کنید، اتصال طی چند ثانیه قطع می‌شود و هیچ چیز در پس‌زمینه اجرا نمی‌شود. تا زمانی که دوباره InboxIQ را باز نکنید، اتصال برقرار نمی‌شود.\n- در زمان اتصال، و فقط وقتی از Claude بخواهید، می‌تواند گفتگوهای شما را فهرست کند، در پیامک‌ها جستجو کند و رشته پیام‌ها را کامل بخواند. Claude متن پیام، شماره تلفن فرستنده، نام مخاطبان و زمان پیام‌هایی را که درخواست می‌کند می‌بیند، از جمله پیام‌های بانک‌ها و سرویس‌های دیگر. گذرواژه‌های یک‌بارمصرف پنهان می‌شوند.\n- این داده‌ها از این گوشی به سرویس رله InboxIQ (mcp.kreativekoala.llc، که ناشر InboxIQ روی Fly.io اجرا می‌کند) و از آنجا از طریق کانکتور حساب Claude خودتان به Claude می‌رسد، که طبق شرایط و تنظیمات حریم خصوصی آن حساب با آن‌ها رفتار می‌کند. رله پیام‌ها را فقط عبور می‌دهد و ذخیره نمی‌کند. شماره تلفن شما ذخیره می‌شود تا رله بتواند این گوشی را پیدا کند. برای تأیید اینکه شماره مال شماست، رله یک تماس صوتی خودکار با آن برقرار می‌کند که یک کد 6 رقمی را می‌خواند و شما آن را در InboxIQ وارد می‌کنید.\n- Claude فقط می‌تواند پیش‌نویس پیامک بنویسد. تا زمانی که InboxIQ را باز نکنید و روی هر پیش‌نویس «ارسال» را نزنید، هیچ چیز ارسال نمی‌شود.\n- با خاموش کردن این گزینه، اتصال بلافاصله قطع می‌شود، کلید رله این گوشی حذف می‌شود و از رله خواسته می‌شود آن را همراه با دسترسی کانکتور Claude شما لغو کند. برای حذف کانکتور هم، InboxIQ را در Claude از بخش تنظیمات، کانکتورها حذف کنید.\n\nمرتب‌سازی صندوق پیام شما توسط InboxIQ در هر دو حالت روی همین گوشی می‌ماند.</string>
+    <string name="relay_consent_accept">هم‌رسانی پیام‌هایم</string>
+    <string name="relay_consent_decline">فعلاً نه</string>
+    <string name="relay_status_off">وضعیت: خاموش</string>
+    <string name="relay_status_connecting">وضعیت: در حال اتصال</string>
+    <string name="relay_status_connected">وضعیت: متصل. تا زمانی که این صفحه باز است، Claude به پیام‌های شما دسترسی دارد.</string>
+    <string name="relay_status_offline">وضعیت: آفلاین. به رله دسترسی نیست، تا زمانی که InboxIQ باز است دوباره تلاش می‌شود.</string>
+    <string name="relay_status_paused">وضعیت: متوقف (برنامه بسته شد). برای اتصال دوباره، InboxIQ را باز کنید.</string>
+    <string name="relay_status_reconnect_needed">اتصال دوباره لازم است. رله دیگر کلید این گوشی را نمی‌پذیرد، بنابراین این گوشی را دوباره تأیید کنید.</string>
+    <string name="relay_reconnect_action">اتصال دوباره</string>
+    <string name="relay_status_replaced">اتصال دوباره لازم است. نصب دیگری از InboxIQ این شماره را در اختیار گرفته یا اتصال در جای دیگری قطع شده است. برای استفاده دوباره در این گوشی، با کد تأیید کنید.</string>
+    <string name="relay_verify_action">تأیید با کد</string>
+    <string name="relay_code_label">کد 6 رقمی تماس</string>
+    <string name="relay_code_confirm">تأیید</string>
+    <string name="relay_code_resend">تماس دوباره</string>
+    <string name="relay_code_resend_wait">تماس دوباره تا %1$d ثانیه دیگر</string>
+    <string name="relay_code_cancel">لغو</string>
+    <string name="relay_try_again_in">می‌توانید %1$s دیگر دوباره تلاش کنید.</string>
+    <string name="relay_notice_enter_phone">ابتدا شماره تلفن خود را وارد کنید.</string>
+    <string name="relay_notice_code_sent">اکنون با این شماره تماس می‌گیریم. کد 6 رقمی را که می‌شنوید وارد کنید.</string>
+    <string name="relay_notice_wrong_code">این کد درست نیست. ارقام را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="relay_notice_code_expired">این کد منقضی شده است. تماس جدیدی درخواست کنید.</string>
+    <string name="relay_notice_six_digits">هر 6 رقم را وارد کنید.</string>
+    <string name="relay_notice_locked">تعداد کدهای اشتباه برای این شماره بیش از حد است. این شماره تا یک ساعت قفل است. بعداً دوباره تلاش کنید.</string>
+    <string name="relay_notice_locked_after">تعداد کدهای اشتباه برای این شماره بیش از حد است. %1$s دیگر دوباره تلاش کنید.</string>
+    <string name="relay_notice_rate_limited">تعداد تماس‌های تأیید برای این شماره بیش از حد است. بعداً دوباره تلاش کنید.</string>
+    <string name="relay_notice_rate_limited_after">تعداد تماس‌های تأیید برای این شماره بیش از حد است. %1$s دیگر دوباره تلاش کنید.</string>
+    <string name="relay_notice_invalid_phone">این شماره تلفن معتبر به نظر نمی‌رسد. از قالب بین‌المللی استفاده کنید، مثلاً +14155551234.</string>
+    <string name="relay_notice_destination">تماس تأیید با این شماره پشتیبانی نمی‌شود.</string>
+    <string name="relay_notice_delivery_failed">تماس تأیید برقرار نشد. چند دقیقه دیگر دوباره تلاش کنید.</string>
+    <string name="relay_notice_network">اتصال برقرار نشد. اتصال خود را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="relay_notice_conflict">این شماره به نصب دیگری از InboxIQ پیوند شده است. برای در اختیار گرفتن آن، با کد تأیید کنید.</string>
+    <string name="relay_notice_disconnected_unreachable">اتصال روی این گوشی قطع شد؛ به سرور دسترسی نبود و دسترسی با منقضی شدن توکن متوقف می‌شود.</string>
+    <string name="relay_notice_disconnected_no_revoke">اتصال روی این گوشی قطع شد. این نسخه رله نمی‌تواند دسترسی را از راه دور لغو کند، بنابراین کلید قدیمی روی سرور معتبر می‌ماند، اما این گوشی آن را حذف کرده است.</string>
+    <string name="relay_foreground_only_note">فقط تا زمانی کار می‌کند که InboxIQ روی صفحه شما باز باشد. با بستن برنامه، رفتن به برنامه دیگر یا خاموش کردن صفحه، دسترسی طی چند ثانیه پایان می‌یابد.</string>
+</resources>

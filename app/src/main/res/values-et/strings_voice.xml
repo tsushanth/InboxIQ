@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Kas laadida alla kõnest tekstiks?</string>
+    <string name="voice_model_offer_body">Kõnest tekstiks vajab ühekordset umbes 75 MB allalaadimist Google Playst. See töötab ainult inglise keeles. Sinu heli jääb sellesse telefoni.</string>
+    <string name="voice_model_download">Laadi alla</string>
+    <string name="voice_model_progress_title">Kõnest tekstiks allalaadimine</string>
+    <string name="voice_model_waiting_play">Ootan Google Playd</string>
+    <string name="voice_model_progress">%1$d%% mahust %2$s</string>
+    <string name="voice_model_stalled">See võtab tavalisest kauem aega. Kontrolli, et oled võrgus.</string>
+    <string name="voice_model_cancel">Tühista allalaadimine</string>
+    <string name="voice_model_hide">Peida</string>
+    <string name="voice_model_wifi">Google Play ootab Wi-Fi-ühendust. Võid oodata või lubada allalaadimise mobiilsides.</string>
+    <string name="voice_model_use_mobile">Kasuta mobiilset andmesidet</string>
+    <string name="voice_model_confirm">Google Play vajab sinu kinnitust selle allalaadimise jaoks.</string>
+    <string name="voice_model_ready_title">Kõnest tekstiks on valmis</string>
+    <string name="voice_model_failed_title">Kõnest teksti allalaadimine ebaõnnestus</string>
+    <string name="voice_model_error_offline">Oled ühenduseta. Ühendu internetti ja proovi uuesti.</string>
+    <string name="voice_model_error_space">Vaba ruumi ei ole piisavalt. Vabasta umbes 200 MB ja proovi uuesti.</string>
+    <string name="voice_model_error_not_play">Seda InboxIQ koopiat ei installitud Google Playst, seega kõnemudelit ei saa alla laadida. Kõnest tekstiks vajab Google Play versiooni.</string>
+    <string name="voice_model_error_other">Allalaadimine ei lõppenud. Kontrolli ühendust ja proovi uuesti.</string>
+</resources>

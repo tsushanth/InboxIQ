@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Rūšiavimas vyksta šiame telefone. InboxIQ neturi paskyrų, reklamų ar analitikos. Niekas nepalieka telefono, nebent įjungiate toliau esantį nustatymą „Prisijungti prie Claude“, ir tik kol InboxIQ yra atidaryta.</string>
+    <string name="intro_relay_exception">Nustatymuose esantis „Prisijungti prie Claude“ išjungtas, kol jo neįjungiate. Tai vienintelė funkcija, siunčianti žinučių turinį iš telefono, ir tik po to, kai ją nustatote. Ji veikia tik kol InboxIQ atidaryta jūsų ekrane.</string>
+    <string name="relay_section_blurb">Neprivaloma. Kol InboxIQ atidaryta jūsų ekrane, Claude (claude.ai arba Claude Desktop, prisijungęs prie jūsų paskyros) gali skaityti jūsų SMS ir rengti atsakymų juodraščius. Uždarius programą prieiga nutrūksta. Išjungta, kol neįjungiate.</string>
+    <string name="relay_consent_title">Bendrinti žinutes su Claude, kol InboxIQ atidaryta?</string>
+    <string name="relay_consent_body">Jei tai įjungsite:\n\n- Claude gali pasiekti jūsų žinutes tik tol, kol InboxIQ atidaryta jūsų ekrane. Kai uždarote programą, perjungiate į kitą programą arba išjungiate ekraną, ryšys nutrūksta per kelias sekundes ir fone nieko nevyksta. Ryšys neatsikuria, kol vėl neatidarote InboxIQ.\n- Kol prisijungta ir tik jums paprašius Claude, jis gali rodyti jūsų pokalbių sąrašą, ieškoti SMS ir skaityti visas jų gijas. Jis mato žinučių tekstą, siuntėjų telefono numerius, kontaktų vardus ir laiko žymes tų žinučių, kurių paprašo, įskaitant bankų ir kitų paslaugų žinutes. Vienkartiniai kodai paslėpti.\n- Šie duomenys iš šio telefono keliauja į InboxIQ perdavimo paslaugą (mcp.kreativekoala.llc, kurią valdo InboxIQ leidėjas per Fly.io), o iš ten į Claude per jūsų Claude paskyros jungtį, kuri juos tvarko pagal tos paskyros sąlygas ir privatumo nustatymus. Perdavimo paslauga tik perduoda žinutes ir jų nesaugo. Jūsų telefono numeris saugomas, kad perdavimo paslauga galėtų rasti šį telefoną. Kad patvirtintų, jog numeris jūsų, perdavimo paslauga automatiškai paskambina jam balsu ir perskaito 6 skaitmenų kodą, kurį įvedate į InboxIQ.\n- Claude gali tik rengti SMS juodraščius. Niekas nesiunčiama, kol neatidarote InboxIQ ir nepaliečiate Siųsti prie kiekvieno juodraščio.\n- Išjungus, ryšys nutraukiamas iš karto, šio telefono perdavimo raktas panaikinamas, o perdavimo paslaugos prašoma atšaukti jį ir jūsų Claude jungties prieigą. Norėdami pašalinti ir jungtį, ištrinkite InboxIQ Claude skiltyje Nustatymai, Jungtys.\n\nInboxIQ atliekamas jūsų gautųjų rūšiavimas abiem atvejais lieka šiame telefone.</string>
+    <string name="relay_consent_accept">Bendrinti mano žinutes</string>
+    <string name="relay_consent_decline">Ne dabar</string>
+    <string name="relay_status_off">Būsena: išjungta</string>
+    <string name="relay_status_connecting">Būsena: jungiamasi</string>
+    <string name="relay_status_connected">Būsena: prisijungta. Claude gali pasiekti jūsų žinutes, kol šis ekranas atidarytas.</string>
+    <string name="relay_status_offline">Būsena: neprisijungta. Nepavyksta pasiekti perdavimo paslaugos, bandoma iš naujo, kol InboxIQ atidaryta.</string>
+    <string name="relay_status_paused">Būsena: pristabdyta (programa uždaryta). Norėdami vėl prisijungti, iš naujo atidarykite InboxIQ.</string>
+    <string name="relay_status_reconnect_needed">Reikia prisijungti iš naujo. Perdavimo paslauga nebepriima šio telefono rakto, todėl patvirtinkite šį telefoną dar kartą.</string>
+    <string name="relay_reconnect_action">Prisijungti iš naujo</string>
+    <string name="relay_status_replaced">Reikia prisijungti iš naujo. Kitas InboxIQ diegimas perėmė šį numerį arba jis buvo atjungtas kitur. Patvirtinkite kodu, kad vėl naudotumėte jį šiame telefone.</string>
+    <string name="relay_verify_action">Patvirtinti kodu</string>
+    <string name="relay_code_label">6 skaitmenų kodas iš skambučio</string>
+    <string name="relay_code_confirm">Patvirtinti</string>
+    <string name="relay_code_resend">Skambinti dar kartą</string>
+    <string name="relay_code_resend_wait">Skambinti dar kartą po %1$d s</string>
+    <string name="relay_code_cancel">Atšaukti</string>
+    <string name="relay_try_again_in">Bandyti dar kartą galėsite po %1$s.</string>
+    <string name="relay_notice_enter_phone">Pirmiausia įveskite savo telefono numerį.</string>
+    <string name="relay_notice_code_sent">Dabar skambiname šiuo numeriu. Įveskite išgirstą 6 skaitmenų kodą.</string>
+    <string name="relay_notice_wrong_code">Kodas neteisingas. Patikrinkite skaitmenis ir bandykite dar kartą.</string>
+    <string name="relay_notice_code_expired">Kodo galiojimas baigėsi. Paprašykite naujo skambučio.</string>
+    <string name="relay_notice_six_digits">Įveskite visus 6 skaitmenis.</string>
+    <string name="relay_notice_locked">Per daug neteisingų kodų šiam numeriui. Jis užrakintas iki valandos. Bandykite vėliau.</string>
+    <string name="relay_notice_locked_after">Per daug neteisingų kodų šiam numeriui. Bandykite dar kartą po %1$s.</string>
+    <string name="relay_notice_rate_limited">Per daug patvirtinimo skambučių šiam numeriui. Bandykite vėliau.</string>
+    <string name="relay_notice_rate_limited_after">Per daug patvirtinimo skambučių šiam numeriui. Bandykite dar kartą po %1$s.</string>
+    <string name="relay_notice_invalid_phone">Tai nepanašu į tinkamą telefono numerį. Naudokite tarptautinį formatą, pavyzdžiui, +14155551234.</string>
+    <string name="relay_notice_destination">Patvirtinimo skambučiai šiuo numeriu nepalaikomi.</string>
+    <string name="relay_notice_delivery_failed">Patvirtinimo skambučio nepavyko atlikti. Bandykite dar kartą po kelių minučių.</string>
+    <string name="relay_notice_network">Nepavyko prisijungti. Patikrinkite ryšį ir bandykite dar kartą.</string>
+    <string name="relay_notice_conflict">Šis numeris susietas su kitu InboxIQ diegimu. Patvirtinkite kodu, kad jį perimtumėte.</string>
+    <string name="relay_notice_disconnected_unreachable">Šiame telefone atjungta; serverio pasiekti nepavyko, prieiga nutrūks, kai baigsis rakto galiojimas.</string>
+    <string name="relay_notice_disconnected_no_revoke">Šiame telefone atjungta. Ši perdavimo paslaugos versija negali nuotoliniu būdu atšaukti prieigos, todėl senas raktas serveryje lieka galioti, bet šis telefonas jį ištrynė.</string>
+    <string name="relay_foreground_only_note">Veikia tik kol InboxIQ atidaryta jūsų ekrane. Uždarius programą, perjungus programas ar išjungus ekraną prieiga nutrūksta per kelias sekundes.</string>
+</resources>

@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">La classificació es fa en aquest telèfon. InboxIQ no té comptes, anuncis ni analítiques. No surt res del telèfon tret que activis Connecta amb Claude més avall, i només mentre InboxIQ és obert.</string>
+    <string name="intro_relay_exception">Connecta amb Claude, a Configuració, està desactivat fins que l\'activis. És l\'única funció que envia el contingut dels missatges fora del telèfon, i només després de configurar-la. Només funciona mentre InboxIQ és obert a la pantalla.</string>
+    <string name="relay_section_blurb">Opcional. Mentre InboxIQ és obert a la pantalla, Claude (claude.ai o Claude Desktop, amb la sessió iniciada al teu compte) pot llegir els teus missatges de text i redactar respostes. Si tanques l\'aplicació, s\'acaba l\'accés. Desactivat fins que l\'activis.</string>
+    <string name="relay_consent_title">Vols compartir els teus missatges amb Claude mentre InboxIQ és obert?</string>
+    <string name="relay_consent_body">Si ho actives:\n\n- Claude només pot accedir als teus missatges mentre InboxIQ és obert a la pantalla. Quan tanques l\'aplicació, canvies a una altra aplicació o apagues la pantalla, la connexió s\'acaba en pocs segons i no s\'executa res en segon pla. No es torna a connectar fins que tornis a obrir InboxIQ.\n- Mentre està connectat, i només quan li ho demanis a Claude, pot llistar les teves converses, cercar als teus textos i llegir fils complets. Veu el text dels missatges, els números de telèfon dels remitents, els noms dels contactes i les marques de temps dels missatges que sol·licita, inclosos els missatges de bancs i d\'altres serveis. Les contrasenyes d\'un sol ús estan amagades.\n- Aquestes dades van d\'aquest telèfon al servei de relé d\'InboxIQ (mcp.kreativekoala.llc, gestionat per l\'editor d\'InboxIQ a Fly.io), i des d\'allà a Claude mitjançant el connector del teu propi compte de Claude, que les tracta segons les condicions i la configuració de privadesa d\'aquest compte. El relé fa passar els missatges i no els desa. El teu número de telèfon es desa perquè el relé pugui trobar aquest telèfon. Per confirmar que el número és teu, el relé hi fa una trucada de veu automàtica que llegeix un codi de 6 dígits, que has d\'escriure a InboxIQ.\n- Claude només pot redactar textos. No s\'envia res fins que obres InboxIQ i toques Envia a cada esborrany.\n- Si ho desactives, es desconnecta immediatament, se suprimeix la clau de relé d\'aquest telèfon i se sol·licita al relé que la revoqui, així com l\'accés del teu connector de Claude. Per eliminar també el connector, suprimeix InboxIQ a Configuració, Connectors de Claude.\n\nLa classificació de la safata d\'entrada d\'InboxIQ es fa en aquest telèfon en qualsevol cas.</string>
+    <string name="relay_consent_accept">Comparteix els meus missatges</string>
+    <string name="relay_consent_decline">Ara no</string>
+    <string name="relay_status_off">Estat: desactivat</string>
+    <string name="relay_status_connecting">Estat: connectant</string>
+    <string name="relay_status_connected">Estat: connectat. Claude pot accedir als teus missatges mentre aquesta pantalla és oberta.</string>
+    <string name="relay_status_offline">Estat: sense connexió. No es pot arribar al relé; es torna a provar mentre InboxIQ és obert.</string>
+    <string name="relay_status_paused">Estat: en pausa (aplicació tancada). Torna a obrir InboxIQ per reconnectar.</string>
+    <string name="relay_status_reconnect_needed">Cal reconnectar. El relé ja no accepta la clau d\'aquest telèfon, així que verifica el telèfon de nou.</string>
+    <string name="relay_reconnect_action">Reconnecta</string>
+    <string name="relay_status_replaced">Cal reconnectar. Una altra instal·lació d\'InboxIQ ha pres aquest número, o s\'ha desconnectat des d\'un altre lloc. Verifica amb un codi per tornar-lo a usar en aquest telèfon.</string>
+    <string name="relay_verify_action">Verifica amb un codi</string>
+    <string name="relay_code_label">Codi de 6 dígits de la trucada</string>
+    <string name="relay_code_confirm">Confirma</string>
+    <string name="relay_code_resend">Torna a trucar</string>
+    <string name="relay_code_resend_wait">Torna a trucar d\'aquí a %1$d s</string>
+    <string name="relay_code_cancel">Cancel·la</string>
+    <string name="relay_try_again_in">Ho podràs tornar a provar d\'aquí a %1$s.</string>
+    <string name="relay_notice_enter_phone">Introdueix primer el teu número de telèfon.</string>
+    <string name="relay_notice_code_sent">Ara estem trucant a aquest número. Introdueix el codi de 6 dígits que sentis.</string>
+    <string name="relay_notice_wrong_code">Aquest codi no és correcte. Comprova els dígits i torna-ho a provar.</string>
+    <string name="relay_notice_code_expired">Aquest codi ha caducat. Demana una trucada nova.</string>
+    <string name="relay_notice_six_digits">Introdueix els 6 dígits.</string>
+    <string name="relay_notice_locked">Massa codis incorrectes per a aquest número. Està bloquejat fins a una hora. Torna-ho a provar més tard.</string>
+    <string name="relay_notice_locked_after">Massa codis incorrectes per a aquest número. Torna-ho a provar d\'aquí a %1$s.</string>
+    <string name="relay_notice_rate_limited">Massa trucades de verificació per a aquest número. Torna-ho a provar més tard.</string>
+    <string name="relay_notice_rate_limited_after">Massa trucades de verificació per a aquest número. Torna-ho a provar d\'aquí a %1$s.</string>
+    <string name="relay_notice_invalid_phone">Això no sembla un número de telèfon vàlid. Usa el format internacional, per exemple +14155551234.</string>
+    <string name="relay_notice_destination">No es admeten trucades de verificació a aquest número.</string>
+    <string name="relay_notice_delivery_failed">No s\'ha pogut fer la trucada de verificació. Torna-ho a provar d\'aquí a uns minuts.</string>
+    <string name="relay_notice_network">No s\'ha pogut connectar. Comprova la connexió i torna-ho a provar.</string>
+    <string name="relay_notice_conflict">Aquest número està vinculat a una altra instal·lació d\'InboxIQ. Verifica amb un codi per prendre\'l.</string>
+    <string name="relay_notice_disconnected_unreachable">Desconnectat en aquest telèfon; no s\'ha pogut arribar al servidor, l\'accés s\'acaba quan caduqui el testimoni.</string>
+    <string name="relay_notice_disconnected_no_revoke">Desconnectat en aquest telèfon. Aquesta versió del relé no pot revocar l\'accés de manera remota, així que la clau antiga continua sent vàlida al servidor, però aquest telèfon l\'ha suprimit.</string>
+    <string name="relay_foreground_only_note">Només funciona mentre InboxIQ és obert a la pantalla. Si tanques l\'aplicació, canvies d\'aplicació o apagues la pantalla, l\'accés s\'acaba en pocs segons.</string>
+</resources>

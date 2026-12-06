@@ -60,7 +60,7 @@ class LocalizationParityTest {
     private fun tag(dirName: String): String {
         val q = dirName.removePrefix("values-")
         val t = q.replace("-r", "-")
-        return if (t == "in") "id" else t
+        return when (t) { "in" -> "id"; "iw" -> "he"; else -> t }
     }
 
     private val specifier = Regex("%(?:(\\d+)\\$)?[-#+0,(]*\\d*(?:\\.\\d+)?([a-zA-Z%])")
@@ -90,7 +90,8 @@ class LocalizationParityTest {
         "it" to setOf("one", "many", "other"),
         "pt-BR" to setOf("one", "many", "other"), "pt" to setOf("one", "many", "other"), "cs" to setOf("one", "few", "many", "other"),
         "ja" to setOf("other"), "ko" to setOf("other"), "zh-CN" to setOf("other"),
-        "th" to setOf("other"), "vi" to setOf("other"), "id" to setOf("other"), "ms" to setOf("other")
+        "th" to setOf("other"), "vi" to setOf("other"), "id" to setOf("other"), "ms" to setOf("other"),
+        "km" to setOf("other"), "lo" to setOf("other"), "my" to setOf("other"), "zh-TW" to setOf("other"), "zh-HK" to setOf("other")
     )
 
     @Test fun localesConfigListsExactlyTheShippedLanguages() {

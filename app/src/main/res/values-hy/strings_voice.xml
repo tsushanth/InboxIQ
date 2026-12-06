@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Ներբեռնե՞լ ձայնից տեքստի գործառույթը</string>
+    <string name="voice_model_offer_body">Ձայնից տեքստի գործառույթը պահանջում է Google Play-ից մեկանգամյա ներբեռնում՝ մոտ 75 MB։ Այն աշխատում է միայն անգլերենով։ Ձեր ձայնագրությունը մնում է այս հեռախոսում։</string>
+    <string name="voice_model_download">Ներբեռնել</string>
+    <string name="voice_model_progress_title">Ձայնից տեքստի ներբեռնում</string>
+    <string name="voice_model_waiting_play">Սպասում ենք Google Play-ին</string>
+    <string name="voice_model_progress">%1$d%% %2$s-ից</string>
+    <string name="voice_model_stalled">Սա սովորականից երկար է տևում։ Համոզվեք, որ առցանց եք։</string>
+    <string name="voice_model_cancel">Չեղարկել ներբեռնումը</string>
+    <string name="voice_model_hide">Թաքցնել</string>
+    <string name="voice_model_wifi">Google Play-ը սպասում է Wi-Fi-ի։ Կարող եք սպասել կամ թույլատրել ներբեռնումը բջջային ինտերնետով։</string>
+    <string name="voice_model_use_mobile">Օգտագործել բջջային ինտերնետ</string>
+    <string name="voice_model_confirm">Google Play-ը պահանջում է հաստատել այս ներբեռնումը։</string>
+    <string name="voice_model_ready_title">Ձայնից տեքստը պատրաստ է</string>
+    <string name="voice_model_failed_title">Ձայնից տեքստը չի ներբեռնվել</string>
+    <string name="voice_model_error_offline">Դուք անցանց եք։ Միացեք ինտերնետին և կրկին փորձեք։</string>
+    <string name="voice_model_error_space">Ազատ տեղը բավարար չէ։ Ազատեք մոտ 200 MB և կրկին փորձեք։</string>
+    <string name="voice_model_error_not_play">InboxIQ-ի այս օրինակը տեղադրված չէ Google Play-ից, ուստի խոսքի մոդելը հնարավոր չէ ներբեռնել։ Ձայնից տեքստի համար անհրաժեշտ է Google Play-ի տարբերակը։</string>
+    <string name="voice_model_error_other">Ներբեռնումը չավարտվեց։ Ստուգեք կապը և կրկին փորձեք։</string>
+</resources>

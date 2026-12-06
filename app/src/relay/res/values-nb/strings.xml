@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Sortering skjer på denne telefonen. InboxIQ har ingen kontoer, annonser eller analyse. Ingenting forlater telefonen med mindre du slår på Koble til Claude nedenfor, og da bare mens InboxIQ er åpen.</string>
+    <string name="intro_relay_exception">Koble til Claude, under Innstillinger, er av helt til du slår det på. Det er den eneste funksjonen som sender meldingsinnhold fra telefonen, og bare etter at du har satt den opp. Den fungerer bare mens InboxIQ er åpen på skjermen din.</string>
+    <string name="relay_section_blurb">Valgfritt. Mens InboxIQ er åpen på skjermen din, kan Claude (claude.ai eller Claude Desktop, logget inn på kontoen din) lese tekstmeldingene dine og skrive utkast til svar. Når du lukker appen, avsluttes tilgangen. Av helt til du slår det på.</string>
+    <string name="relay_consent_title">Dele meldingene dine med Claude mens InboxIQ er åpen?</string>
+    <string name="relay_consent_body">Hvis du slår dette på:\n\n- Claude får bare tilgang til meldingene dine mens InboxIQ er åpen på skjermen din. Når du lukker appen, bytter til en annen app eller slår av skjermen, avsluttes tilkoblingen i løpet av noen sekunder, og ingenting kjører i bakgrunnen. Den kobler ikke til igjen før du åpner InboxIQ på nytt.\n- Mens du er tilkoblet, og bare når du ber Claude om det, kan den liste samtalene dine, søke i tekstmeldingene dine og lese hele samtaletråder. Den ser meldingstekst, avsenders telefonnumre, kontaktnavn og tidspunkter for meldingene den ber om, inkludert meldinger fra banker og andre tjenester. Engangskoder er skjult.\n- Disse dataene går fra denne telefonen til InboxIQ-relétjenesten (mcp.kreativekoala.llc, drevet av InboxIQs utgiver på Fly.io), og derfra til Claude via koblingen på din egen Claude-konto, som behandler dem i henhold til vilkårene og personverninnstillingene for den kontoen. Reléet videresender meldinger og lagrer dem ikke. Telefonnummeret ditt lagres slik at reléet kan finne denne telefonen. For å bekrefte at nummeret er ditt, ringer reléet et automatisk talesamtale til det som leser opp en kode på 6 sifre, som du skriver inn i InboxIQ.\n- Claude kan bare skrive utkast til tekstmeldinger. Ingenting sendes før du åpner InboxIQ og trykker på Send for hvert utkast.\n- Hvis du slår dette av, kobles du fra umiddelbart, telefonens relénøkkel slettes, og reléet bes om å tilbakekalle den og Claude-koblingstilgangen din. For også å fjerne koblingen, slett InboxIQ under Innstillinger, Koblinger i Claude.\n\nInboxIQs sortering av innboksen din skjer uansett på denne telefonen.</string>
+    <string name="relay_consent_accept">Del meldingene mine</string>
+    <string name="relay_consent_decline">Ikke nå</string>
+    <string name="relay_status_off">Status: Av</string>
+    <string name="relay_status_connecting">Status: Kobler til</string>
+    <string name="relay_status_connected">Status: Tilkoblet. Claude får tilgang til meldingene dine mens denne skjermen er åpen.</string>
+    <string name="relay_status_offline">Status: Frakoblet. Får ikke kontakt med reléet, prøver igjen mens InboxIQ er åpen.</string>
+    <string name="relay_status_paused">Status: Satt på pause (appen er lukket). Åpne InboxIQ på nytt for å koble til igjen.</string>
+    <string name="relay_status_reconnect_needed">Du må koble til på nytt. Reléet godtar ikke lenger denne telefonens nøkkel, så bekreft denne telefonen på nytt.</string>
+    <string name="relay_reconnect_action">Koble til igjen</string>
+    <string name="relay_status_replaced">Du må koble til på nytt. En annen InboxIQ-installasjon overtok dette nummeret, eller det ble koblet fra et annet sted. Bekreft med en kode for å bruke det på denne telefonen igjen.</string>
+    <string name="relay_verify_action">Bekreft med en kode</string>
+    <string name="relay_code_label">Kode på 6 sifre fra samtalen</string>
+    <string name="relay_code_confirm">Bekreft</string>
+    <string name="relay_code_resend">Ring igjen</string>
+    <string name="relay_code_resend_wait">Ring igjen om %1$d s</string>
+    <string name="relay_code_cancel">Avbryt</string>
+    <string name="relay_try_again_in">Du kan prøve igjen om %1$s.</string>
+    <string name="relay_notice_enter_phone">Skriv inn telefonnummeret ditt først.</string>
+    <string name="relay_notice_code_sent">Vi ringer dette nummeret nå. Skriv inn koden på 6 sifre du hører.</string>
+    <string name="relay_notice_wrong_code">Koden er ikke riktig. Sjekk sifrene og prøv igjen.</string>
+    <string name="relay_notice_code_expired">Koden har utløpt. Be om en ny samtale.</string>
+    <string name="relay_notice_six_digits">Skriv inn alle 6 sifrene.</string>
+    <string name="relay_notice_locked">For mange feil koder for dette nummeret. Det er låst i opptil en time. Prøv igjen senere.</string>
+    <string name="relay_notice_locked_after">For mange feil koder for dette nummeret. Prøv igjen om %1$s.</string>
+    <string name="relay_notice_rate_limited">For mange bekreftelsessamtaler til dette nummeret. Prøv igjen senere.</string>
+    <string name="relay_notice_rate_limited_after">For mange bekreftelsessamtaler til dette nummeret. Prøv igjen om %1$s.</string>
+    <string name="relay_notice_invalid_phone">Dette ser ikke ut som et gyldig telefonnummer. Bruk internasjonalt format, for eksempel +14155551234.</string>
+    <string name="relay_notice_destination">Bekreftelsessamtaler til dette nummeret støttes ikke.</string>
+    <string name="relay_notice_delivery_failed">Bekreftelsessamtalen kunne ikke utføres. Prøv igjen om noen minutter.</string>
+    <string name="relay_notice_network">Kunne ikke koble til. Sjekk tilkoblingen og prøv igjen.</string>
+    <string name="relay_notice_conflict">Dette nummeret er knyttet til en annen InboxIQ-installasjon. Bekreft med en kode for å overta det.</string>
+    <string name="relay_notice_disconnected_unreachable">Frakoblet på denne telefonen. Serveren kunne ikke nås, og tilgangen opphører når tokenet utløper.</string>
+    <string name="relay_notice_disconnected_no_revoke">Frakoblet på denne telefonen. Denne relé-versjonen kan ikke tilbakekalle tilgang eksternt, så den gamle nøkkelen forblir gyldig på serveren, men denne telefonen har slettet den.</string>
+    <string name="relay_foreground_only_note">Fungerer bare mens InboxIQ er åpen på skjermen din. Hvis du lukker appen, bytter app eller slår av skjermen, avsluttes tilgangen i løpet av noen sekunder.</string>
+</resources>

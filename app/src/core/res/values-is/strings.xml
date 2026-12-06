@@ -1,0 +1,4 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Flokkunin fer fram í þessum síma. InboxIQ er án reikninga, auglýsinga og greiningar og hefur engan netaðgang: skilaboðin þín geta ekki farið úr símanum.</string>
+</resources>

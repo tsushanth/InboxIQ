@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">Lejupielādēt balss pārveidošanu tekstā?</string>
+    <string name="voice_model_offer_body">Balss pārveidošanai tekstā nepieciešama vienreizēja aptuveni 75 MB lejupielāde no Google Play. Tā darbojas tikai angļu valodā. Jūsu audio paliek šajā tālrunī.</string>
+    <string name="voice_model_download">Lejupielādēt</string>
+    <string name="voice_model_progress_title">Notiek balss pārveidošanas tekstā lejupielāde</string>
+    <string name="voice_model_waiting_play">Gaida Google Play</string>
+    <string name="voice_model_progress">%1$d%% no %2$s</string>
+    <string name="voice_model_stalled">Tas aizņem ilgāk nekā parasti. Pārbaudiet, vai esat tiešsaistē.</string>
+    <string name="voice_model_cancel">Atcelt lejupielādi</string>
+    <string name="voice_model_hide">Paslēpt</string>
+    <string name="voice_model_wifi">Google Play gaida Wi-Fi savienojumu. Varat pagaidīt vai atļaut lejupielādi, izmantojot mobilos datus.</string>
+    <string name="voice_model_use_mobile">Izmantot mobilos datus</string>
+    <string name="voice_model_confirm">Google Play nepieciešams, lai apstiprinātu šo lejupielādi.</string>
+    <string name="voice_model_ready_title">Balss pārveidošana tekstā ir gatava</string>
+    <string name="voice_model_failed_title">Balss pārveidošanu tekstā neizdevās lejupielādēt</string>
+    <string name="voice_model_error_offline">Jūs esat bezsaistē. Izveidojiet interneta savienojumu un mēģiniet vēlreiz.</string>
+    <string name="voice_model_error_space">Nav pietiekami daudz brīvas vietas. Atbrīvojiet aptuveni 200 MB un mēģiniet vēlreiz.</string>
+    <string name="voice_model_error_not_play">Šī InboxIQ kopija nav instalēta no Google Play, tāpēc runas modeli nevar lejupielādēt. Balss pārveidošanai tekstā nepieciešama Google Play versija.</string>
+    <string name="voice_model_error_other">Lejupielāde netika pabeigta. Pārbaudiet savienojumu un mēģiniet vēlreiz.</string>
+</resources>

@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Saralash shu telefonda amalga oshadi. InboxIQ\'da akkauntlar, reklama va analitika yo\'q. Quyidagi \"Claude bilan ulanish\" funksiyasini yoqmasangiz, hech narsa telefondan chiqmaydi, yoqsangiz ham faqat InboxIQ ochiq turganda.</string>
+    <string name="intro_relay_exception">Sozlamalardagi \"Claude bilan ulanish\" funksiyasi siz yoqmaguningizcha o\'chiq turadi. Bu xabar mazmunini telefondan tashqariga yuboradigan yagona funksiya bo\'lib, uni sozlaganingizdan keyingina ishlaydi. U faqat InboxIQ ekraningizda ochiq turganda ishlaydi.</string>
+    <string name="relay_section_blurb">Ixtiyoriy. InboxIQ ekraningizda ochiq turganda Claude (akkauntingizga kirilgan claude.ai yoki Claude Desktop) matnli xabarlaringizni o\'qiy oladi va javob qoralamalarini yoza oladi. Ilovani yopsangiz, kirish tugaydi. Siz yoqmaguningizcha o\'chiq turadi.</string>
+    <string name="relay_consent_title">InboxIQ ochiq turganda xabarlaringiz Claude bilan ulashilsinmi?</string>
+    <string name="relay_consent_body">Buni yoqsangiz:\n\n- Claude xabarlaringizga faqat InboxIQ ekraningizda ochiq turganda kira oladi. Ilovani yopsangiz, boshqa ilovaga o\'tsangiz yoki ekranni o\'chirsangiz, ulanish bir necha soniyada uziladi va fonda hech narsa ishlamaydi. InboxIQ\'ni qayta ochmaguningizcha qayta ulanmaydi.\n- Ulanib turganda va faqat siz Claude\'dan so\'raganingizda u suhbatlaringiz ro\'yxatini ko\'rishi, matnlaringizdan qidirishi va to\'liq yozishmalarni o\'qishi mumkin. U o\'zi so\'ragan xabarlarning matnini, jo\'natuvchi telefon raqamlarini, kontakt nomlarini va vaqt belgilarini ko\'radi, jumladan banklar va boshqa xizmatlardan kelgan xabarlarni ham. Bir martalik parollar yashiriladi.\n- Bu ma\'lumotlar shu telefondan InboxIQ relay xizmatiga (mcp.kreativekoala.llc, InboxIQ nashriyotchisi tomonidan Fly.io\'da ishga tushirilgan), u yerdan esa o\'z Claude akkauntingizdagi konnektor orqali Claude\'ga yuboriladi. Claude ularni o\'sha akkauntning shartlari va maxfiylik sozlamalariga muvofiq qayta ishlaydi. Relay xabarlarni shunchaki uzatadi va saqlamaydi. Relay shu telefonni topa olishi uchun telefon raqamingiz saqlanadi. Raqam sizniki ekanini tasdiqlash uchun relay unga 6 xonali kodni o\'qib beruvchi avtomatik ovozli qo\'ng\'iroq qiladi, siz bu kodni InboxIQ\'ga kiritasiz.\n- Claude faqat xabar qoralamalarini yoza oladi. Siz InboxIQ\'ni ochib, har bir qoralamada Yuborish tugmasini bosmaguningizcha hech narsa yuborilmaydi.\n- Buni o\'chirsangiz, ulanish darhol uziladi, shu telefonning relay kaliti o\'chiriladi va relaydan uni hamda Claude konnektoriga kirishni bekor qilish so\'raladi. Konnektorni ham olib tashlash uchun Claude\'dagi Sozlamalar, Konnektorlar bo\'limidan InboxIQ\'ni o\'chiring.\n\nInboxIQ\'ning kirish qutingizni saralashi har qanday holatda ham shu telefonda qoladi.</string>
+    <string name="relay_consent_accept">Xabarlarimni ulashish</string>
+    <string name="relay_consent_decline">Hozir emas</string>
+    <string name="relay_status_off">Holat: O\'chiq</string>
+    <string name="relay_status_connecting">Holat: Ulanmoqda</string>
+    <string name="relay_status_connected">Holat: Ulangan. Bu ekran ochiq turganda Claude xabarlaringizga kira oladi.</string>
+    <string name="relay_status_offline">Holat: Oflayn. Relayga ulanib bo\'lmayapti, InboxIQ ochiq turganda qayta uriniladi.</string>
+    <string name="relay_status_paused">Holat: To\'xtatilgan (ilova yopilgan). Qayta ulanish uchun InboxIQ\'ni qayta oching.</string>
+    <string name="relay_status_reconnect_needed">Qayta ulanish kerak. Relay endi bu telefonning kalitini qabul qilmaydi, shuning uchun bu telefonni qaytadan tasdiqlang.</string>
+    <string name="relay_reconnect_action">Qayta ulanish</string>
+    <string name="relay_status_replaced">Qayta ulanish kerak. Bu raqamni boshqa InboxIQ o\'rnatmasi egalladi yoki u boshqa joyda uzildi. Uni shu telefonda yana ishlatish uchun kod bilan tasdiqlang.</string>
+    <string name="relay_verify_action">Kod bilan tasdiqlash</string>
+    <string name="relay_code_label">Qo\'ng\'iroqdagi 6 xonali kod</string>
+    <string name="relay_code_confirm">Tasdiqlash</string>
+    <string name="relay_code_resend">Qayta qo\'ng\'iroq qilish</string>
+    <string name="relay_code_resend_wait">Qayta qo\'ng\'iroq: %1$d s</string>
+    <string name="relay_code_cancel">Bekor qilish</string>
+    <string name="relay_try_again_in">%1$s dan keyin qayta urinib ko\'rishingiz mumkin.</string>
+    <string name="relay_notice_enter_phone">Avval telefon raqamingizni kiriting.</string>
+    <string name="relay_notice_code_sent">Hozir shu raqamga qo\'ng\'iroq qilyapmiz. Eshitgan 6 xonali kodingizni kiriting.</string>
+    <string name="relay_notice_wrong_code">Kod noto\'g\'ri. Raqamlarni tekshirib, qayta urinib ko\'ring.</string>
+    <string name="relay_notice_code_expired">Kodning muddati tugadi. Yangi qo\'ng\'iroq so\'rang.</string>
+    <string name="relay_notice_six_digits">Barcha 6 ta raqamni kiriting.</string>
+    <string name="relay_notice_locked">Bu raqam uchun juda ko\'p noto\'g\'ri kod kiritildi. U bir soatgacha bloklangan. Keyinroq qayta urinib ko\'ring.</string>
+    <string name="relay_notice_locked_after">Bu raqam uchun juda ko\'p noto\'g\'ri kod kiritildi. %1$s dan keyin qayta urinib ko\'ring.</string>
+    <string name="relay_notice_rate_limited">Bu raqamga juda ko\'p tasdiqlash qo\'ng\'irog\'i qilindi. Keyinroq qayta urinib ko\'ring.</string>
+    <string name="relay_notice_rate_limited_after">Bu raqamga juda ko\'p tasdiqlash qo\'ng\'irog\'i qilindi. %1$s dan keyin qayta urinib ko\'ring.</string>
+    <string name="relay_notice_invalid_phone">Bu yaroqli telefon raqamiga o\'xshamaydi. Xalqaro formatdan foydalaning, masalan: +14155551234.</string>
+    <string name="relay_notice_destination">Bu raqamga tasdiqlash qo\'ng\'iroqlari qo\'llab-quvvatlanmaydi.</string>
+    <string name="relay_notice_delivery_failed">Tasdiqlash qo\'ng\'irog\'ini amalga oshirib bo\'lmadi. Bir necha daqiqadan keyin qayta urinib ko\'ring.</string>
+    <string name="relay_notice_network">Ulanib bo\'lmadi. Ulanishni tekshirib, qayta urinib ko\'ring.</string>
+    <string name="relay_notice_conflict">Bu raqam boshqa InboxIQ o\'rnatmasiga bog\'langan. Uni egallash uchun kod bilan tasdiqlang.</string>
+    <string name="relay_notice_disconnected_unreachable">Bu telefonda uzildi; serverga ulanib bo\'lmadi, token muddati tugaganda kirish to\'xtaydi.</string>
+    <string name="relay_notice_disconnected_no_revoke">Bu telefonda uzildi. Relayning bu versiyasi kirishni masofadan bekor qila olmaydi, shuning uchun eski kalit serverda amal qilishda qoladi, lekin bu telefon uni o\'chirib tashladi.</string>
+    <string name="relay_foreground_only_note">Faqat InboxIQ ekraningizda ochiq turganda ishlaydi. Ilovani yopish, boshqa ilovaga o\'tish yoki ekranni o\'chirish kirishni bir necha soniyada tugatadi.</string>
+</resources>

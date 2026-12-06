@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="voice_model_offer_title">ಧ್ವನಿಯಿಂದ ಪಠ್ಯ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕೇ?</string>
+    <string name="voice_model_offer_body">ಧ್ವನಿಯಿಂದ ಪಠ್ಯಕ್ಕೆ Google Play ನಿಂದ ಸುಮಾರು 75 MB ಒಮ್ಮೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕಾಗುತ್ತದೆ. ಇದು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ನಿಮ್ಮ ಆಡಿಯೊ ಈ ಫೋನ್‌ನಲ್ಲೇ ಇರುತ್ತದೆ.</string>
+    <string name="voice_model_download">ಡೌನ್‌ಲೋಡ್</string>
+    <string name="voice_model_progress_title">ಧ್ವನಿಯಿಂದ ಪಠ್ಯ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ</string>
+    <string name="voice_model_waiting_play">Google Play ಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ</string>
+    <string name="voice_model_progress">%2$s ರಲ್ಲಿ %1$d%%</string>
+    <string name="voice_model_stalled">ಇದು ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ. ನೀವು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಇದ್ದೀರಿ ಎಂದು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="voice_model_cancel">ಡೌನ್‌ಲೋಡ್ ರದ್ದುಮಾಡಿ</string>
+    <string name="voice_model_hide">ಮರೆಮಾಡಿ</string>
+    <string name="voice_model_wifi">Google Play Wi-Fi ಗಾಗಿ ಕಾಯುತ್ತಿದೆ. ನೀವು ಕಾಯಬಹುದು, ಅಥವಾ ಮೊಬೈಲ್ ಡೇಟಾದಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಅನುಮತಿಸಬಹುದು.</string>
+    <string name="voice_model_use_mobile">ಮೊಬೈಲ್ ಡೇಟಾ ಬಳಸಿ</string>
+    <string name="voice_model_confirm">ಈ ಡೌನ್‌ಲೋಡ್ ಅನ್ನು ನೀವು ದೃಢೀಕರಿಸಬೇಕೆಂದು Google Play ಬಯಸುತ್ತದೆ.</string>
+    <string name="voice_model_ready_title">ಧ್ವನಿಯಿಂದ ಪಠ್ಯ ಸಿದ್ಧವಾಗಿದೆ</string>
+    <string name="voice_model_failed_title">ಧ್ವನಿಯಿಂದ ಪಠ್ಯ ಡೌನ್‌ಲೋಡ್ ಆಗಲಿಲ್ಲ</string>
+    <string name="voice_model_error_offline">ನೀವು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಇದ್ದೀರಿ. ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="voice_model_error_space">ಸಾಕಷ್ಟು ಖಾಲಿ ಸ್ಥಳವಿಲ್ಲ. ಸುಮಾರು 200 MB ಖಾಲಿ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="voice_model_error_not_play">InboxIQ ನ ಈ ಪ್ರತಿಯನ್ನು Google Play ನಿಂದ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗಿಲ್ಲ, ಆದ್ದರಿಂದ ಭಾಷಣ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಧ್ವನಿಯಿಂದ ಪಠ್ಯಕ್ಕೆ Google Play ಆವೃತ್ತಿ ಬೇಕು.</string>
+    <string name="voice_model_error_other">ಡೌನ್‌ಲೋಡ್ ಪೂರ್ಣಗೊಳ್ಳಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+</resources>

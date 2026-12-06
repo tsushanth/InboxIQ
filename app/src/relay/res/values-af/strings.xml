@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Sortering vind op hierdie foon plaas. InboxIQ het geen rekeninge, advertensies of analise nie. Niks verlaat die foon nie, tensy jy hieronder Koppel aan Claude aanskakel, en dan net terwyl InboxIQ oop is.</string>
+    <string name="intro_relay_exception">Koppel aan Claude, in Instellings, is af totdat jy dit aanskakel. Dit is die enigste funksie wat boodskapinhoud van die foon af stuur, en eers nadat jy dit opgestel het. Dit werk net terwyl InboxIQ op jou skerm oop is.</string>
+    <string name="relay_section_blurb">Opsioneel. Terwyl InboxIQ op jou skerm oop is, kan Claude (claude.ai of Claude Desktop, aangemeld by jou rekening) jou teksboodskappe lees en antwoorde opstel. As jy die program toemaak, eindig toegang. Af totdat jy dit aanskakel.</string>
+    <string name="relay_consent_title">Deel jou boodskappe met Claude terwyl InboxIQ oop is?</string>
+    <string name="relay_consent_body">As jy dit aanskakel:\n\n- Claude kan jou boodskappe net bereik terwyl InboxIQ op jou skerm oop is. Wanneer jy die program toemaak, na \'n ander program wissel of die skerm afskakel, eindig die verbinding binne \'n paar sekondes en loop niks op die agtergrond nie. Dit koppel nie weer voordat jy InboxIQ weer oopmaak nie.\n- Terwyl dit gekoppel is, en net wanneer jy vir Claude vra, kan dit jou gesprekke lys, deur jou teksboodskappe soek en volledige gesprekke lees. Dit sien die boodskapteks, die sender se foonnommers, kontaknaam en tydstempels van die boodskappe waarvoor dit vra, insluitend boodskappe van banke en ander dienste. Eenmalige wagkodes word versteek.\n- Daardie data gaan van hierdie foon na die InboxIQ-relay-diens (mcp.kreativekoala.llc, bedryf deur InboxIQ se uitgewer op Fly.io), en van daar na Claude deur die koppeling op jou eie Claude-rekening, wat dit hanteer volgens daardie rekening se bepalings en privaatheidsinstellings. Die relay gee boodskappe net deur en stoor dit nie. Jou foonnommer word gestoor sodat die relay hierdie foon kan vind. Om te bevestig dat die nommer joune is, maak die relay \'n outomatiese stemoproep na dit wat \'n 6-syfer-kode voorlees, wat jy in InboxIQ intik.\n- Claude kan net teksboodskappe opstel. Niks word gestuur voordat jy InboxIQ oopmaak en by elke konsep op Stuur tik nie.\n- As jy dit afskakel, word die verbinding dadelik verbreek, hierdie foon se relay-sleutel weggedoen en die relay gevra om dit en jou Claude-koppelingstoegang te herroep. Om ook die koppeling te verwyder, vee InboxIQ uit onder Instellings, Koppelings in Claude.\n\nInboxIQ se sortering van jou inkassie bly in elk geval op hierdie foon.</string>
+    <string name="relay_consent_accept">Deel my boodskappe</string>
+    <string name="relay_consent_decline">Nie nou nie</string>
+    <string name="relay_status_off">Status: Af</string>
+    <string name="relay_status_connecting">Status: Koppel tans</string>
+    <string name="relay_status_connected">Status: Gekoppel. Claude kan jou boodskappe bereik terwyl hierdie skerm oop is.</string>
+    <string name="relay_status_offline">Status: Vanlyn. Kan nie die relay bereik nie, probeer weer terwyl InboxIQ oop is.</string>
+    <string name="relay_status_paused">Status: Onderbreek (program toe). Maak InboxIQ weer oop om weer te koppel.</string>
+    <string name="relay_status_reconnect_needed">Herkoppeling nodig. Die relay aanvaar nie meer hierdie foon se sleutel nie, so verifieer hierdie foon weer.</string>
+    <string name="relay_reconnect_action">Koppel weer</string>
+    <string name="relay_status_replaced">Herkoppeling nodig. \'n Ander InboxIQ-installasie het hierdie nommer oorgeneem, of dit is elders ontkoppel. Verifieer met \'n kode om dit weer op hierdie foon te gebruik.</string>
+    <string name="relay_verify_action">Verifieer met \'n kode</string>
+    <string name="relay_code_label">6-syfer-kode van die oproep</string>
+    <string name="relay_code_confirm">Bevestig</string>
+    <string name="relay_code_resend">Bel weer</string>
+    <string name="relay_code_resend_wait">Bel weer oor %1$d s</string>
+    <string name="relay_code_cancel">Kanselleer</string>
+    <string name="relay_try_again_in">Jy kan oor %1$s weer probeer.</string>
+    <string name="relay_notice_enter_phone">Voer eers jou foonnommer in.</string>
+    <string name="relay_notice_code_sent">Ons bel nou hierdie nommer. Voer die 6-syfer-kode in wat jy hoor.</string>
+    <string name="relay_notice_wrong_code">Daardie kode is nie reg nie. Kontroleer die syfers en probeer weer.</string>
+    <string name="relay_notice_code_expired">Daardie kode het verval. Versoek \'n nuwe oproep.</string>
+    <string name="relay_notice_six_digits">Voer al 6 syfers in.</string>
+    <string name="relay_notice_locked">Te veel verkeerde kodes vir hierdie nommer. Dit is vir tot \'n uur gesluit. Probeer later weer.</string>
+    <string name="relay_notice_locked_after">Te veel verkeerde kodes vir hierdie nommer. Probeer oor %1$s weer.</string>
+    <string name="relay_notice_rate_limited">Te veel verifikasie-oproepe vir hierdie nommer. Probeer later weer.</string>
+    <string name="relay_notice_rate_limited_after">Te veel verifikasie-oproepe vir hierdie nommer. Probeer oor %1$s weer.</string>
+    <string name="relay_notice_invalid_phone">Dit lyk nie soos \'n geldige foonnommer nie. Gebruik die internasionale formaat, byvoorbeeld +14155551234.</string>
+    <string name="relay_notice_destination">Verifikasie-oproepe na hierdie nommer word nie ondersteun nie.</string>
+    <string name="relay_notice_delivery_failed">Die verifikasie-oproep kon nie gemaak word nie. Probeer oor \'n paar minute weer.</string>
+    <string name="relay_notice_network">Kon nie koppel nie. Kontroleer jou verbinding en probeer weer.</string>
+    <string name="relay_notice_conflict">Hierdie nommer is aan \'n ander InboxIQ-installasie gekoppel. Verifieer met \'n kode om dit oor te neem.</string>
+    <string name="relay_notice_disconnected_unreachable">Op hierdie foon ontkoppel; die bediener kon nie bereik word nie, toegang hou op wanneer die teken verval.</string>
+    <string name="relay_notice_disconnected_no_revoke">Op hierdie foon ontkoppel. Hierdie relay-weergawe kan nie toegang van ver af herroep nie, so die ou sleutel bly geldig op die bediener, maar hierdie foon het dit uitgevee.</string>
+    <string name="relay_foreground_only_note">Werk net terwyl InboxIQ op jou skerm oop is. As jy die program toemaak, na ander programme wissel of die skerm afskakel, eindig toegang binne \'n paar sekondes.</string>
+</resources>

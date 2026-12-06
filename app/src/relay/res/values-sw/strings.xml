@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">Upangaji hufanyika kwenye simu hii. InboxIQ haina akaunti, matangazo wala uchanganuzi. Hakuna kinachotoka kwenye simu isipokuwa uwashe Unganisha na Claude hapa chini, na hata hivyo ni wakati InboxIQ iko wazi tu.</string>
+    <string name="intro_relay_exception">Unganisha na Claude, ndani ya Mipangilio, imezimwa hadi uiwashe. Ni kipengele pekee kinachotuma maudhui ya ujumbe nje ya simu, na ni baada ya kuisanidi tu. Hufanya kazi tu wakati InboxIQ iko wazi kwenye skrini yako.</string>
+    <string name="relay_section_blurb">Hiari. Wakati InboxIQ iko wazi kwenye skrini yako, Claude (claude.ai au Claude Desktop, ukiwa umeingia kwenye akaunti yako) anaweza kusoma ujumbe wako wa maandishi na kuandaa majibu. Kufunga programu kunamaliza ufikiaji. Imezimwa hadi uiwashe.</string>
+    <string name="relay_consent_title">Shiriki ujumbe wako na Claude wakati InboxIQ iko wazi?</string>
+    <string name="relay_consent_body">Ukiwasha hii:\n\n- Claude anaweza kufikia ujumbe wako tu wakati InboxIQ iko wazi kwenye skrini yako. Ukifunga programu, ukibadilisha kwenda programu nyingine, au ukizima skrini, muunganisho unaisha ndani ya sekunde chache na hakuna kinachoendeshwa chinichini. Haiunganishi tena hadi ufungue InboxIQ tena.\n- Ukiwa umeunganishwa, na tu unapomwomba Claude, anaweza kuorodhesha mazungumzo yako, kutafuta ujumbe wako, na kusoma mazungumzo kamili. Anaona maandishi ya ujumbe, nambari za simu za watumaji, majina ya anwani na muda wa ujumbe anaouomba, ikiwemo ujumbe kutoka benki na huduma nyingine. Nambari za siri za mara moja zimefichwa.\n- Data hiyo hutoka kwenye simu hii kwenda kwenye huduma ya relay ya InboxIQ (mcp.kreativekoala.llc, inayoendeshwa na mchapishaji wa InboxIQ kwenye Fly.io), na kutoka hapo kwenda kwa Claude kupitia kiunganishi kwenye akaunti yako ya Claude, ambayo huishughulikia kulingana na masharti na mipangilio ya faragha ya akaunti hiyo. Relay hupitisha ujumbe na haihifadhi. Nambari yako ya simu huhifadhiwa ili relay iweze kuipata simu hii. Ili kuthibitisha kuwa nambari ni yako, relay hupiga simu ya sauti ya kiotomatiki kwenda kwake inayosoma msimbo wa tarakimu 6, ambao unauandika kwenye InboxIQ.\n- Claude anaweza kuandaa rasimu za ujumbe tu. Hakuna kinachotumwa hadi ufungue InboxIQ na ugonge Tuma kwenye kila rasimu.\n- Kuzima hii kunakata muunganisho mara moja, kunafuta ufunguo wa relay wa simu hii na kuomba relay ibatilishe ufunguo huo pamoja na ufikiaji wa kiunganishi chako cha Claude. Ili pia kuondoa kiunganishi, futa InboxIQ chini ya Mipangilio, Viunganishi katika Claude.\n\nUpangaji wa kikasha chako na InboxIQ unabaki kwenye simu hii kwa vyovyote vile.</string>
+    <string name="relay_consent_accept">Shiriki ujumbe wangu</string>
+    <string name="relay_consent_decline">Si sasa</string>
+    <string name="relay_status_off">Hali: Imezimwa</string>
+    <string name="relay_status_connecting">Hali: Inaunganisha</string>
+    <string name="relay_status_connected">Hali: Imeunganishwa. Claude anaweza kufikia ujumbe wako wakati skrini hii iko wazi.</string>
+    <string name="relay_status_offline">Hali: Nje ya mtandao. Haiwezi kufikia relay, inajaribu tena wakati InboxIQ iko wazi.</string>
+    <string name="relay_status_paused">Hali: Imesitishwa (programu imefungwa). Fungua InboxIQ tena ili kuunganisha upya.</string>
+    <string name="relay_status_reconnect_needed">Inahitaji kuunganishwa upya. Relay haikubali tena ufunguo wa simu hii, kwa hivyo thibitisha simu hii tena.</string>
+    <string name="relay_reconnect_action">Unganisha upya</string>
+    <string name="relay_status_replaced">Inahitaji kuunganishwa upya. Usakinishaji mwingine wa InboxIQ ulichukua nambari hii, au iliondolewa mahali pengine. Thibitisha kwa msimbo ili kuitumia kwenye simu hii tena.</string>
+    <string name="relay_verify_action">Thibitisha kwa msimbo</string>
+    <string name="relay_code_label">Msimbo wa tarakimu 6 kutoka kwenye simu</string>
+    <string name="relay_code_confirm">Thibitisha</string>
+    <string name="relay_code_resend">Piga tena</string>
+    <string name="relay_code_resend_wait">Piga tena baada ya sekunde %1$d</string>
+    <string name="relay_code_cancel">Ghairi</string>
+    <string name="relay_try_again_in">Unaweza kujaribu tena baada ya %1$s.</string>
+    <string name="relay_notice_enter_phone">Weka nambari yako ya simu kwanza.</string>
+    <string name="relay_notice_code_sent">Tunapiga nambari hii sasa. Weka msimbo wa tarakimu 6 unaousikia.</string>
+    <string name="relay_notice_wrong_code">Msimbo huo si sahihi. Angalia tarakimu kisha ujaribu tena.</string>
+    <string name="relay_notice_code_expired">Msimbo huo umeisha muda. Omba simu mpya.</string>
+    <string name="relay_notice_six_digits">Weka tarakimu zote 6.</string>
+    <string name="relay_notice_locked">Misimbo mingi isiyo sahihi kwa nambari hii. Imefungwa kwa hadi saa moja. Jaribu tena baadaye.</string>
+    <string name="relay_notice_locked_after">Misimbo mingi isiyo sahihi kwa nambari hii. Jaribu tena baada ya %1$s.</string>
+    <string name="relay_notice_rate_limited">Simu nyingi mno za uthibitisho kwa nambari hii. Jaribu tena baadaye.</string>
+    <string name="relay_notice_rate_limited_after">Simu nyingi mno za uthibitisho kwa nambari hii. Jaribu tena baada ya %1$s.</string>
+    <string name="relay_notice_invalid_phone">Hiyo haionekani kuwa nambari halali ya simu. Tumia muundo wa kimataifa, kwa mfano +14155551234.</string>
+    <string name="relay_notice_destination">Simu za uthibitisho kwa nambari hii hazitumiki.</string>
+    <string name="relay_notice_delivery_failed">Simu ya uthibitisho haikuweza kupigwa. Jaribu tena baada ya dakika chache.</string>
+    <string name="relay_notice_network">Imeshindwa kuunganisha. Angalia muunganisho wako kisha ujaribu tena.</string>
+    <string name="relay_notice_conflict">Nambari hii imeunganishwa na usakinishaji mwingine wa InboxIQ. Thibitisha kwa msimbo ili kuichukua.</string>
+    <string name="relay_notice_disconnected_unreachable">Imekatwa kwenye simu hii; seva haikuweza kufikiwa, ufikiaji utaisha tokeni itakapokwisha muda.</string>
+    <string name="relay_notice_disconnected_no_revoke">Imekatwa kwenye simu hii. Toleo hili la relay haliwezi kubatilisha ufikiaji kwa mbali, kwa hivyo ufunguo wa zamani unabaki halali kwenye seva lakini simu hii imeufuta.</string>
+    <string name="relay_foreground_only_note">Hufanya kazi tu wakati InboxIQ iko wazi kwenye skrini yako. Kufunga programu, kubadilisha programu au kuzima skrini kunamaliza ufikiaji ndani ya sekunde chache.</string>
+</resources>

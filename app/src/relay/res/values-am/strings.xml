@@ -1,0 +1,42 @@
+<resources>
+    <!-- i18n-1206: machine-translated, needs native review -->
+    <string name="settings_privacy_note">ምደባው የሚከናወነው በዚህ ስልክ ላይ ነው። InboxIQ መለያዎች፣ ማስታወቂያዎች ወይም ትንታኔዎች የሉትም። ከታች ያለውን ከClaude ጋር ተገናኝ እስካላበሩ ድረስ ምንም ነገር ከስልኩ አይወጣም፣ ሲበራም InboxIQ ክፍት በሆነበት ጊዜ ብቻ ነው።</string>
+    <string name="intro_relay_exception">በቅንብሮች ውስጥ ያለው ከClaude ጋር ተገናኝ እስካላበሩት ድረስ ጠፍቶ ይቆያል። የመልዕክት ይዘትን ከስልኩ የሚልክ ብቸኛው ባህሪ ነው፣ እሱም ካዋቀሩት በኋላ ብቻ ነው። የሚሰራው InboxIQ በስክሪንዎ ላይ ክፍት በሆነበት ጊዜ ብቻ ነው።</string>
+    <string name="relay_section_blurb">አማራጭ። InboxIQ በስክሪንዎ ላይ ክፍት ሆኖ ሳለ Claude (claude.ai ወይም Claude Desktop፣ በመለያዎ የገቡ) የጽሑፍ መልዕክቶችዎን ማንበብና የምላሽ ረቂቆችን ማዘጋጀት ይችላል። መተግበሪያውን ሲዘጉ መዳረሻው ይቋረጣል። እስካላበሩት ድረስ ጠፍቷል።</string>
+    <string name="relay_consent_title">InboxIQ ክፍት ሆኖ ሳለ መልዕክቶችዎን ለClaude ያጋራሉ?</string>
+    <string name="relay_consent_body">ይህን ካበሩት፦\n\n- Claude መልዕክቶችዎን ማግኘት የሚችለው InboxIQ በስክሪንዎ ላይ ክፍት ሆኖ ሳለ ብቻ ነው። መተግበሪያውን ሲዘጉ፣ ወደ ሌላ መተግበሪያ ሲቀይሩ ወይም ስክሪኑን ሲያጠፉ ግንኙነቱ በጥቂት ሰከንዶች ውስጥ ያበቃል፤ ምንም ነገር በጀርባ አይሰራም። InboxIQን እንደገና እስኪከፍቱ ድረስ እንደገና አይገናኝም።\n- ግንኙነቱ ሲኖር፣ እና እርስዎ Claudeን ሲጠይቁ ብቻ፣ ውይይቶችዎን ዘርዝሮ፣ ጽሑፎችዎን ፈልጎ እና ሙሉ ክሮችን አንብቦ ማየት ይችላል። ከባንኮችና ከሌሎች አገልግሎቶች የመጡትን ጨምሮ ለሚጠይቃቸው መልዕክቶች የመልዕክቱን ጽሑፍ፣ የላኪ ስልክ ቁጥሮችን፣ የእውቂያ ስሞችንና የጊዜ ማህተሞችን ያያል። የአንድ ጊዜ የይለፍ ቁጥሮች ይደበቃሉ።\n- ያ ውሂብ ከዚህ ስልክ ወደ InboxIQ የሪሌይ አገልግሎት (mcp.kreativekoala.llc፣ በInboxIQ አሳታሚ በFly.io ላይ የሚተዳደር) ይሄዳል፣ ከዚያም በራስዎ የClaude መለያ ላይ ባለው አገናኝ በኩል ወደ Claude ይደርሳል፤ እሱም በዚያ መለያ ውሎችና የግላዊነት ቅንብሮች መሠረት ይይዘዋል። ሪሌይው መልዕክቶችን ያሳልፋል እንጂ አያከማችም። ሪሌይው ይህን ስልክ እንዲያገኘው ስልክ ቁጥርዎ ይቀመጣል። ቁጥሩ የእርስዎ መሆኑን ለማረጋገጥ ሪሌይው ባለ6 አሃዝ ኮድ የሚያነብ አውቶማቲክ የድምጽ ጥሪ ወደ እሱ ያደርጋል፣ እርስዎም ወደ InboxIQ ይተይቡታል።\n- Claude ረቂቅ ጽሑፎችን ብቻ ማዘጋጀት ይችላል። InboxIQን ከፍተው በእያንዳንዱ ረቂቅ ላይ ላክን እስኪነኩ ድረስ ምንም አይላክም።\n- ይህን ማጥፋት ወዲያውኑ ግንኙነቱን ያቋርጣል፣ የዚህን ስልክ የሪሌይ ቁልፍ ያጠፋል፣ እና ሪሌዩ እሱንና የClaude አገናኝ መዳረሻዎን እንዲሽር ይጠይቃል። አገናኙንም ለማስወገድ በClaude ውስጥ በSettings, Connectors ስር InboxIQን ይሰርዙ።\n\nየInboxIQ የገቢ መልዕክት ሳጥንዎ ምደባ በሁለቱም መንገድ በዚህ ስልክ ላይ ይቆያል።</string>
+    <string name="relay_consent_accept">መልዕክቶቼን አጋራ</string>
+    <string name="relay_consent_decline">አሁን አይደለም</string>
+    <string name="relay_status_off">ሁኔታ፦ ጠፍቷል</string>
+    <string name="relay_status_connecting">ሁኔታ፦ በመገናኘት ላይ</string>
+    <string name="relay_status_connected">ሁኔታ፦ ተገናኝቷል። ይህ ስክሪን ክፍት ሆኖ ሳለ Claude መልዕክቶችዎን ማግኘት ይችላል።</string>
+    <string name="relay_status_offline">ሁኔታ፦ ከመስመር ውጭ። ሪሌዩን ማግኘት አልተቻለም፣ InboxIQ ክፍት ሆኖ ሳለ እንደገና በመሞከር ላይ።</string>
+    <string name="relay_status_paused">ሁኔታ፦ ቆሟል (መተግበሪያው ተዘግቷል)። እንደገና ለመገናኘት InboxIQን እንደገና ይክፈቱ።</string>
+    <string name="relay_status_reconnect_needed">እንደገና መገናኘት ያስፈልጋል። ሪሌዩ የዚህን ስልክ ቁልፍ አይቀበልም፣ ስለዚህ ይህን ስልክ እንደገና ያረጋግጡ።</string>
+    <string name="relay_reconnect_action">እንደገና ተገናኝ</string>
+    <string name="relay_status_replaced">እንደገና መገናኘት ያስፈልጋል። ሌላ የInboxIQ ጭነት ይህን ቁጥር ወስዷል፣ ወይም ሌላ ቦታ ተቋርጧል። በዚህ ስልክ እንደገና ለመጠቀም በኮድ ያረጋግጡ።</string>
+    <string name="relay_verify_action">በኮድ ያረጋግጡ</string>
+    <string name="relay_code_label">ከጥሪው ባለ6 አሃዝ ኮድ</string>
+    <string name="relay_code_confirm">አረጋግጥ</string>
+    <string name="relay_code_resend">እንደገና ደውል</string>
+    <string name="relay_code_resend_wait">በ%1$d ሰከንድ ውስጥ እንደገና ደውል</string>
+    <string name="relay_code_cancel">ሰርዝ</string>
+    <string name="relay_try_again_in">በ%1$s ውስጥ እንደገና መሞከር ይችላሉ።</string>
+    <string name="relay_notice_enter_phone">መጀመሪያ ስልክ ቁጥርዎን ያስገቡ።</string>
+    <string name="relay_notice_code_sent">አሁን ወደዚህ ቁጥር እየደወልን ነው። የሚሰሙትን ባለ6 አሃዝ ኮድ ያስገቡ።</string>
+    <string name="relay_notice_wrong_code">ያ ኮድ ትክክል አይደለም። አሃዞቹን ያረጋግጡና እንደገና ይሞክሩ።</string>
+    <string name="relay_notice_code_expired">ያ ኮድ ጊዜው አልፎበታል። አዲስ ጥሪ ይጠይቁ።</string>
+    <string name="relay_notice_six_digits">ሁሉንም 6 አሃዞች ያስገቡ።</string>
+    <string name="relay_notice_locked">ለዚህ ቁጥር በጣም ብዙ የተሳሳቱ ኮዶች ገብተዋል። እስከ አንድ ሰዓት ድረስ ተቆልፏል። በኋላ እንደገና ይሞክሩ።</string>
+    <string name="relay_notice_locked_after">ለዚህ ቁጥር በጣም ብዙ የተሳሳቱ ኮዶች ገብተዋል። በ%1$s ውስጥ እንደገና ይሞክሩ።</string>
+    <string name="relay_notice_rate_limited">ለዚህ ቁጥር በጣም ብዙ የማረጋገጫ ጥሪዎች ተደርገዋል። በኋላ እንደገና ይሞክሩ።</string>
+    <string name="relay_notice_rate_limited_after">ለዚህ ቁጥር በጣም ብዙ የማረጋገጫ ጥሪዎች ተደርገዋል። በ%1$s ውስጥ እንደገና ይሞክሩ።</string>
+    <string name="relay_notice_invalid_phone">ይህ ትክክለኛ ስልክ ቁጥር አይመስልም። ዓለም አቀፍ ቅርጸቱን ይጠቀሙ፣ ለምሳሌ +14155551234።</string>
+    <string name="relay_notice_destination">ወደዚህ ቁጥር የማረጋገጫ ጥሪዎች አይደገፉም።</string>
+    <string name="relay_notice_delivery_failed">የማረጋገጫ ጥሪው ሊደረግ አልቻለም። ከጥቂት ደቂቃዎች በኋላ እንደገና ይሞክሩ።</string>
+    <string name="relay_notice_network">መገናኘት አልተቻለም። ግንኙነትዎን ያረጋግጡና እንደገና ይሞክሩ።</string>
+    <string name="relay_notice_conflict">ይህ ቁጥር ከሌላ የInboxIQ ጭነት ጋር ተያይዟል። ለመረከብ በኮድ ያረጋግጡ።</string>
+    <string name="relay_notice_disconnected_unreachable">በዚህ ስልክ ላይ ተቋርጧል፤ አገልጋዩን ማግኘት አልተቻለም፣ ቶከኑ ሲያልቅ መዳረሻው ይቆማል።</string>
+    <string name="relay_notice_disconnected_no_revoke">በዚህ ስልክ ላይ ተቋርጧል። ይህ የሪሌይ ስሪት መዳረሻን በርቀት መሻር አይችልም፣ ስለዚህ አሮጌው ቁልፍ በአገልጋዩ ላይ ልክ ሆኖ ይቆያል፣ ነገር ግን ይህ ስልክ ሰርዞታል።</string>
+    <string name="relay_foreground_only_note">የሚሰራው InboxIQ በስክሪንዎ ላይ ክፍት ሆኖ ሳለ ብቻ ነው። መተግበሪያውን መዝጋት፣ መተግበሪያዎችን መቀየር ወይም ስክሪኑን ማጥፋት መዳረሻውን በጥቂት ሰከንዶች ውስጥ ያቋርጣል።</string>
+</resources>
