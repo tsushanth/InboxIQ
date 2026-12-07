@@ -40,6 +40,13 @@ class InboxLogicTest {
         assertEquals(listOf("+15550104", "+15550102", "+15550103", "+15550101", "+15550107"), addrs)
     }
 
+    @Test fun `select all on a tab adds only that tab's unselected rows and is empty once all are selected`() {
+        val promos = rows + row("+15550108", MessageLabel.PROMO, 700)
+        val shown = InboxLogic.visible(promos, InboxTab.PROMO)
+        assertEquals(listOf("+15550108"), InboxLogic.unselected(shown, listOf("+15550103")))
+        assertTrue(InboxLogic.unselected(shown, listOf("+15550103", "+15550108", "+15550101")).isEmpty())
+    }
+
     @Test fun `junk tab holds both spam and scam`() {
         assertEquals(listOf("+15550106", "+15550105"), InboxLogic.visible(rows, InboxTab.JUNK).map { it.address })
     }

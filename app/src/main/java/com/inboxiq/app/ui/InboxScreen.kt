@@ -43,6 +43,7 @@ import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.PushPin
 import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.SelectAll
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Unarchive
 import androidx.compose.material.icons.filled.SearchOff
@@ -186,6 +187,7 @@ fun InboxScreen(
 
     val inSelection = selected.isNotEmpty()
     val selectedRows = all.filter { it.address in selected }
+    val toSelect = InboxLogic.unselected(shown, selected)
 
     Box(modifier = modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         Column(modifier = Modifier.fillMaxSize().statusBarsPadding()) {
@@ -196,6 +198,7 @@ fun InboxScreen(
                     now = now,
                     inArchive = showArchived,
                     onClear = { selected.clear() },
+                    onSelectAll = if (toSelect.isEmpty()) null else ({ selected.addAll(toSelect) }),
                     onPin = { pin -> callbacks.onPin(selected.toSet(), pin); selected.clear() },
                     onArchive = { callbacks.onArchive(selected.toSet(), !showArchived); selected.clear() },
                     onMute = { muteTargets = selected.toSet() },
@@ -707,6 +710,7 @@ private fun SelectionBar(
     now: Long,
     inArchive: Boolean,
     onClear: () -> Unit,
+    onSelectAll: (() -> Unit)?,
     onPin: (Boolean) -> Unit,
     onArchive: () -> Unit,
     onMute: () -> Unit,
@@ -731,6 +735,10 @@ private fun SelectionBar(
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.weight(1f),
             )
+            // Platform string: already translated into every language the app ships.
+            if (onSelectAll != null) {
+                IconButton(onClick = onSelectAll) { Icon(Icons.Filled.SelectAll, contentDescription = stringResource(android.R.string.selectAll)) }
+            }
             IconButton(onClick = { onPin(!allPinned) }) {
                 Icon(Icons.Filled.PushPin, contentDescription = stringResource(if (allPinned) R.string.action_unpin else R.string.action_pin))
             }
