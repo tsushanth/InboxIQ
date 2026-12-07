@@ -122,7 +122,8 @@ object MessageNotifier {
         receivedAt: Long = System.currentTimeMillis(),
         muted: Boolean = false,
     ) {
-        val plan = NotificationPolicy.plan(label, body, receivedAt, System.currentTimeMillis(), muted)
+        val now = System.currentTimeMillis()
+        val plan = NotificationPolicy.plan(label, body, receivedAt, now, muted)
         if (!plan.notify) return
         ensureChannel(context)
         ensureMessageChannels(context)
@@ -153,6 +154,8 @@ object MessageNotifier {
 
         plan.code?.let { code ->
             builder.addAction(NotificationCompat.Action.Builder(0, context.getString(R.string.msgnotif_copy_code), action(context, ACTION_COPY_CODE, address, EXTRA_CODE to code)).build())
+            // Remove the notification once the code stops working; the message stays in the Codes tab.
+            plan.timeoutAfter(now)?.let { builder.setTimeoutAfter(it) }
         }
         if (plan.canReply) {
             val remote = RemoteInput.Builder(KEY_REPLY).setLabel(context.getString(R.string.msgnotif_reply)).build()

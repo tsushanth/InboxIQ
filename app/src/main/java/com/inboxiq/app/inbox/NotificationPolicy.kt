@@ -24,7 +24,16 @@ data class NotificationPlan(
     val canReply: Boolean,
     /** A still-valid one-time code to offer a Copy action for, or null. */
     val code: String?,
-)
+    /** When [code] stops working (epoch ms), or null when there is no live code. */
+    val codeExpiresAt: Long? = null,
+) {
+    /** How long a code notification should stay in the shade, or null to keep it until dismissed. */
+    fun timeoutAfter(now: Long): Long? = codeExpiresAt?.let { maxOf(it - now, MIN_CODE_TIMEOUT_MS) }
+
+    companion object {
+        const val MIN_CODE_TIMEOUT_MS = 30_000L
+    }
+}
 
 object NotificationPolicy {
     fun channelFor(label: MessageLabel): MessageChannel = when (label) {
@@ -40,13 +49,15 @@ object NotificationPolicy {
     fun plan(label: MessageLabel, body: String, receivedAt: Long, now: Long, muted: Boolean): NotificationPlan {
         val channel = channelFor(label)
         val otp = if (label == MessageLabel.OTP_2FA || label == MessageLabel.UNLABELED) OtpExtractor.extract(body, receivedAt) else null
-        val liveCode = otp?.takeIf { !it.isExpired(now) }?.code
+        val live = otp?.takeIf { !it.isExpired(now) }
+        val liveCode = live?.code
         return NotificationPlan(
             notify = !muted,
             channel = if (liveCode != null && label == MessageLabel.UNLABELED) MessageChannel.CODES else channel,
             // Never offer inline reply to a code sender, promo or junk: replying to those is pointless or risky.
             canReply = QuickReplySuggester.needsResponse(true, label),
             code = liveCode,
+            codeExpiresAt = live?.expiresAt,
         )
     }
 }

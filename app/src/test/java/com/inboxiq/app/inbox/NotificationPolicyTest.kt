@@ -40,6 +40,16 @@ class NotificationPolicyTest {
         assertNull(stale.code)
     }
 
+    @Test fun `code notification times out when the code expires`() {
+        val p = NotificationPolicy.plan(MessageLabel.OTP_2FA, "Your code is 482913, valid for 5 minutes", t, t + 60_000, false)
+        assertEquals(t + 5 * 60_000, p.codeExpiresAt)
+        assertEquals(4 * 60_000L, p.timeoutAfter(t + 60_000))
+        assertEquals("never shorter than the minimum", NotificationPlan.MIN_CODE_TIMEOUT_MS, p.timeoutAfter(t + 5 * 60_000 - 1))
+        val personal = NotificationPolicy.plan(MessageLabel.PERSONAL, "lunch?", t, t, false)
+        assertNull(personal.codeExpiresAt); assertNull(personal.timeoutAfter(t))
+        assertNull(NotificationPolicy.plan(MessageLabel.OTP_2FA, "Your code is 482913", t, t + 11 * 60_000, false).codeExpiresAt)
+    }
+
     @Test fun `an unsorted message that is clearly a code still gets the codes treatment`() {
         val p = NotificationPolicy.plan(MessageLabel.UNLABELED, "Your verification code is 482913", t, t, false)
         assertEquals(MessageChannel.CODES, p.channel); assertEquals("482913", p.code)
