@@ -2,6 +2,14 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## 2026-12-11 Android 0.6.4 (18), core flavor: raised from 20% to 100% on Google Play production
+
+- Raised by hand on the owner's instruction on 2026-12-11 ("promote. no users .. test id done. no need to hold"). Not raised by the release-approvals engine's ladder: InboxIQ is manual-only there. The owner's stated reason: no users, and the test id was done.
+- Play read-back on 2026-12-11 (read-only edit, closed without a commit): production 0.6.4 (18) completed, the only release on production (the owner's read-back after the raise showed 0.6.2 (16) superseded; 16 is no longer listed on production). Internal 0.6.4 (18) completed. Alpha and beta are still 0.6.2 (16) completed. This supersedes the 2026-12-06 entry below, whose "production at 20%" is no longer true. Same AAB and tag `play/0.6.4-18` (`main` `2d95f38`) as that entry.
+- Release-engine hold: removed the same day (`unhold InboxIQ`), so the engine no longer blocks anything on this app. The "InboxIQ on HOLD" sentence in the 2026-12-06 rollback line is out of date.
+- NOT verified, and this release is now on every device that gets it: the voice-pack download delivered by Google Play has never been tested on a real phone. The S22's Play account could not reach the internal-testing opt-in, so no Play-delivered install was made. A debug-key 0.6.3 (17) install on that phone showed the Download offer with no progress after about 2 minutes; that was a debug-key install, not a Play-delivered one, so it says nothing for or against Play delivery. Version 18 also added 47 machine-translated languages (#42) that have had no run on a device and no native review.
+- Rollback: a fix or a revert ships as a higher versionCode. 0.6.2 (16) is still on alpha and beta.
+
 ## 2026-12-06 Android 0.6.4 (18), core flavor: Google Play internal testing, then production at 20% replacing 0.6.3 (17)
 
 - Play tracks read back after each commit (Play Developer API): internal 0.6.4 (18) completed; production 0.6.4 (18) inProgress at userFraction 0.2, 0.6.2 (16) completed. Alpha and beta were left at 16. Before the change production held 0.6.3 (17) inProgress at 0.2 and 16 completed; 18 took the in-progress slot at the same fraction (nothing halted, the fraction was not raised). Devices that already received 17 keep it and are offered 18.
