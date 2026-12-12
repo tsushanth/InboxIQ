@@ -53,6 +53,10 @@ object InboxLogic {
     fun archived(rows: List<ThreadRow>): List<ThreadRow> =
         rows.filter { it.archived }.sortedByDescending { it.lastTimestamp }
 
+    /** Addresses in [shown] that "Select all" would add; empty when every shown row is already selected. */
+    fun unselected(shown: List<ThreadRow>, selected: Collection<String>): List<String> =
+        shown.map { it.address }.filter { it !in selected }
+
     private val order = compareByDescending<ThreadRow> { it.state?.pinnedAt ?: Long.MIN_VALUE }
         .thenByDescending { it.lastTimestamp }
 
