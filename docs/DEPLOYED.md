@@ -2,6 +2,9 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## Android 0.6.5 (19) 2026-12-15: production inProgress 20% (staged by hand through the Play API on the owner's instruction of 2026-12-14, after the release-approvals engine's checks were run read-only; 0.6.4 / 18 stays completed)
+- Source: origin/main `1645e68`, tag `play/0.6.5-19`. AAB sha256 `5933583ddd05fd7163b8b18c57ed54416b13ff7cc53e7c5b8ed5447d121123ae`. [ra-staged play/0.6.5-19]
+- Engine checks on 2026-12-15: every check passed. Play read back after the commit: production 0.6.5 (19) inProgress at 0.2, 0.6.4 (18) completed; internal unchanged. Raises are by hand too. The earlier entry for this versionCode below records the internal upload and its checks.
 ## 2026-12-14 Android 0.6.5 (19), core flavor: Google Play internal testing only
 
 - Internal track only; production was not touched. Play tracks read back after the commit (Play Developer API): internal 0.6.5 (19) completed, the only release there; production 0.6.4 (18) completed, unchanged. Alpha and beta were not read or written. A validate-only run of the same edit (deleted without a commit) passed first. No store listing text, images or metadata were changed.
