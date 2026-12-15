@@ -2,6 +2,18 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## 2026-12-14 Android 0.6.5 (19), core flavor: Google Play internal testing only
+
+- Internal track only; production was not touched. Play tracks read back after the commit (Play Developer API): internal 0.6.5 (19) completed, the only release there; production 0.6.4 (18) completed, unchanged. Alpha and beta were not read or written. A validate-only run of the same edit (deleted without a commit) passed first. No store listing text, images or metadata were changed.
+- Built from commit `1645e6884575088370ec06a44715d63942608dd4`, `main` after #56 (squash; tag `play/0.6.5-19`). Built in a fresh clone at the bump branch commit `69ab8b1`, whose whole tree (`dfaa4018`) and Android tree (`app`, `b9baacda24ecc0f6beed8ca26e0e91fe739d486f`) are identical to that `main` commit. Gradle tasks, `--no-daemon --no-build-cache`: `:app:testCoreDebugUnitTest`, then `:app:bundleCoreRelease`. No minify, the gitignored sorting-model file copied in as for 18 (sha256 `757e9119...dd63`), the real `ratingkit` module.
+- AAB sha256 `5933583ddd05fd7163b8b18c57ed54416b13ff7cc53e7c5b8ed5447d121123ae` (Play reported the same sha256 for the uploaded bundle). `jarsigner -verify`: jar verified. Signed with the upload key, certificate SHA-256 `ED:D1:37:83:69:02:CD:88:8B:BF:97:4D:E4:BC:68:11:58:73:BC:A7:DB:F6:66:A3:CF:4D:86:AB:C8:75:52:F7`, same as 18. Manifest 0.6.5 (19). Both asset packs (`gemma_model_pack`, `voice_model_pack`) are in the bundle.
+- Permissions added: none. No `INTERNET` permission. The bundle manifest lists 14 permissions; nothing since `play/0.6.4-18` changes a manifest, a dependency or the `ratingkit` module (the 18 AAB itself was not at hand for a file-to-file comparison).
+- Release note (en-US): "New: Select all. After you long-press a conversation to start selecting, tap Select all in the top bar to select every conversation in the tab you are viewing, then pin, archive, mute or delete them together."
+- Contents: #53. A Select all button in the inbox selection bar: selects every conversation shown in the current tab that is not yet selected; hidden once all are selected. #56. Version lines only (18 to 19, 0.6.4 to 0.6.5).
+- Checks: `testCoreDebugUnitTest` 566 tests, 0 failures. `testRelayDebugUnitTest` and lint were not run.
+- NOT verified: no device or emulator run of this build was done, so the Select all button has not been seen on a screen. Delivery of the voice pack by Google Play to a device is still untested, as for 18.
+- Rollback: a fix or a revert ships as a higher versionCode. Production still serves 0.6.4 (18); to take 19 off internal testing, upload a higher build there.
+
 ## 2026-12-11 Android 0.6.4 (18), core flavor: raised from 20% to 100% on Google Play production
 
 - Raised by hand on the owner's instruction on 2026-12-11 ("promote. no users .. test id done. no need to hold"). Not raised by the release-approvals engine's ladder: InboxIQ is manual-only there. The owner's stated reason: no users, and the test id was done.
