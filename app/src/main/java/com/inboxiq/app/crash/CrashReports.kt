@@ -25,8 +25,12 @@ import java.util.TimeZone
  * discard it there.
  */
 object CrashReports {
-    /** The contact address on InboxIQ's Google Play listing (Play Console contact details and listing text). */
-    const val SUPPORT_EMAIL = "puzzleverseai@gmail.com"
+    /**
+     * Where crash reports go: the ScribeAI support address (owner decision 2026-12-18), the address the
+     * kreativekoala.llc InboxIQ privacy paragraph names. Mail to it is routed by Cloudflare Email Routing.
+     * This is not the Play listing contact address, which is unchanged.
+     */
+    const val SUPPORT_EMAIL = "support@scribeai.online"
 
     private const val DIR = "crash_reports"
     private const val LOG_FILE = "crash_log.txt"
