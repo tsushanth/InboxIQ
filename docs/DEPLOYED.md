@@ -2,6 +2,18 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## Android 0.6.6 (20) 2026-12-18: production completed 100% (uploaded straight to 100% by hand on the owner's rule; not through the release-approvals ladder)
+- Source: origin/main `d7df519` (#60, squash), tag `play/0.6.6-20`. Built in a clean detached worktree of that commit, `--no-daemon --no-build-cache :app:bundleCoreRelease`, no minify, the gitignored sorting-model file copied in (sha256 `757e9119...dd63`, as for 19), the real `ratingkit` module (no change there since 2026-12-10). Upload key signed: `jarsigner -verify` jar verified, certificate SHA-256 `ED:D1:37:83:...:52:F7`, same as 19.
+- AAB sha256 `2a961181dab0cd2cdede3640e3c80c78e5a1b3372e244faf14e8a769449884e9`. Manifest 0.6.6 (20). Uploaded with `fastlane deploy` (production, `release_status: completed`, listing text and images skipped).
+- Play read-back after the commit (Play Developer API, read-only edit deleted): production 0.6.6 (20) completed, the only release there; internal still 0.6.5 (19) completed.
+- Permissions: the bundle manifest lists the same 14 as 19; no `INTERNET`. Since `play/0.6.5-19` no manifest, dependency or settings file changed (only the version lines in `app/build.gradle.kts`).
+- Data safety: unchanged, "No data collected" (the crash report is an email the user sends from their own email app; see DATA_SAFETY.md).
+- Release note (en-US): "New: if InboxIQ closes unexpectedly, it offers to send a crash report from your own email app. You see and can edit the report first, phone numbers, email addresses, links and quoted text are removed, and nothing is sent automatically."
+- Contents: #60. Redacted on-device crash log (last 5 crashes, 40 kB), one-time prompt after a crash, Settings > Crash reports (Send crash report, Clear crash log), email via ACTION_SENDTO to the Play listing contact address with the report in the editable body. Unredacted `crash_log.txt` files from earlier versions are deleted on start. 14 new strings in all 74 languages, machine-translated, not natively reviewed.
+- Checks: `testCoreDebugUnitTest` 586 tests and `testRelayDebugUnitTest` 651 tests, 0 failures (the classification timing benchmark failed once each under machine load, then passed alone). `lintVitalRelease` clean. API 34 Play-image emulator on the Mac mini, core debug build of the same code: debug crash, relaunch, prompt, Send, Gmail answered the intent (no Google account on the emulator, so Gmail stopped at its welcome screen); a stand-in compose app showed the exact recipient, subject and body, with none of the test email, phone, quote, code or link left; Keep/Clear and the Settings section checked.
+- NOT verified: Gmail's compose screen with the report (needs a signed-in Google account); a crash in a release build; the translations on screen.
+- Rollback: a fix or a revert ships as a higher versionCode.
+
 ## Android 0.6.5 (19) 2026-12-15: production completed 100% (raised by the release-approvals engine on its normal 48 h ladder)
 - Source: origin/main `1645e68`, tag `play/0.6.5-19`. AAB sha256 `5933583ddd05fd7163b8b18c57ed54416b13ff7cc53e7c5b8ed5447d121123ae`. [ra-completed play/0.6.5-19]
 - Every step of the rollout (time at each fraction, gate results, who changed it) is in the release-approvals ledger on the Mac mini; the earlier entry for this versionCode below records the internal upload and its checks.
