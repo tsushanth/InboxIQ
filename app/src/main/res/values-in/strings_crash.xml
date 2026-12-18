@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Laporan crash</string>
+    <string name="crash_settings_body">InboxIQ baru-baru ini tertutup secara tak terduga. Detail beberapa crash terakhir disimpan di ponsel ini, dengan nomor telepon, alamat email, tautan, dan teks kutipan dihapus. Mengirim laporan akan membuka aplikasi email Anda sehingga Anda dapat membaca dan mengubahnya terlebih dahulu; tidak ada yang dikirim secara otomatis.</string>
+    <string name="crash_send">Kirim laporan crash</string>
+    <string name="crash_clear">Hapus log crash</string>
+    <string name="crash_cleared">Log crash dihapus</string>
+    <string name="crash_prompt_title">InboxIQ tertutup secara tak terduga</string>
+    <string name="crash_prompt_body">Kirim laporan? Aplikasi email Anda akan terbuka; tidak ada yang dikirim secara otomatis.</string>
+    <string name="crash_prompt_send">Kirim</string>
+    <string name="crash_prompt_not_now">Nanti saja</string>
+    <string name="crash_after_send_title">Hapus log crash?</string>
+    <string name="crash_after_send_body">Jika Anda sudah mengirim laporan, Anda dapat menghapus detail crash yang tersimpan dari ponsel ini sekarang.</string>
+    <string name="crash_keep">Simpan</string>
+    <string name="crash_no_email_app">Aplikasi email tidak ditemukan. Anda dapat menulis ke %1$s.</string>
+    <string name="crash_email_intro">Apa yang sedang Anda lakukan saat InboxIQ tertutup? (opsional)\n\n\nDetail crash ada di bawah. Anda dapat mengubah atau menghapus apa pun sebelum mengirim.</string>
+</resources>

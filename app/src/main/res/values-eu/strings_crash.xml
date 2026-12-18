@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Huts egiteen txostenak</string>
+    <string name="crash_settings_body">InboxIQ ustekabean itxi da duela gutxi. Azken huts egiteen xehetasunak telefono honetan gordetzen dira, telefono-zenbakirik, helbide elektronikorik, estekarik eta aipatutako testurik gabe. Txosten bat bidaltzean, zure posta-aplikazioa irekitzen da, aurretik irakurri eta aldatu ahal izateko; ez da ezer automatikoki bidaltzen.</string>
+    <string name="crash_send">Bidali huts egiteen txostena</string>
+    <string name="crash_clear">Garbitu huts egiteen erregistroa</string>
+    <string name="crash_cleared">Huts egiteen erregistroa garbitu da</string>
+    <string name="crash_prompt_title">InboxIQ ustekabean itxi da</string>
+    <string name="crash_prompt_body">Txostena bidali nahi duzu? Zure posta-aplikazioa irekitzen da; ez da ezer automatikoki bidaltzen.</string>
+    <string name="crash_prompt_send">Bidali</string>
+    <string name="crash_prompt_not_now">Orain ez</string>
+    <string name="crash_after_send_title">Huts egiteen erregistroa garbitu?</string>
+    <string name="crash_after_send_body">Txostena bidali baduzu, gordetako huts egiteen xehetasunak telefono honetatik ezabatu ditzakezu orain.</string>
+    <string name="crash_keep">Mantendu</string>
+    <string name="crash_no_email_app">Ez da posta-aplikaziorik aurkitu. %1$s helbidera idatzi dezakezu.</string>
+    <string name="crash_email_intro">Zer egiten ari zinen InboxIQ itxi zenean? (aukerakoa)\n\n\nHuts egitearen xehetasunak behean daude. Bidali aurretik edozer alda edo ezaba dezakezu.</string>
+</resources>

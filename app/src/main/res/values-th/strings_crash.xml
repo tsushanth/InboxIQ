@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">รายงานข้อขัดข้อง</string>
+    <string name="crash_settings_body">InboxIQ ปิดตัวลงโดยไม่คาดคิดเมื่อไม่นานมานี้ รายละเอียดของข้อขัดข้องล่าสุดสองสามครั้งถูกบันทึกไว้บนโทรศัพท์เครื่องนี้ โดยลบหมายเลขโทรศัพท์ ที่อยู่อีเมล ลิงก์ และข้อความที่ยกมาออกแล้ว การส่งรายงานจะเปิดแอปอีเมลของคุณ เพื่อให้คุณอ่านและแก้ไขก่อนได้ ระบบจะไม่ส่งอะไรโดยอัตโนมัติ</string>
+    <string name="crash_send">ส่งรายงานข้อขัดข้อง</string>
+    <string name="crash_clear">ล้างบันทึกข้อขัดข้อง</string>
+    <string name="crash_cleared">ล้างบันทึกข้อขัดข้องแล้ว</string>
+    <string name="crash_prompt_title">InboxIQ ปิดตัวลงโดยไม่คาดคิด</string>
+    <string name="crash_prompt_body">ส่งรายงานหรือไม่ การส่งจะเปิดแอปอีเมลของคุณ ระบบจะไม่ส่งอะไรโดยอัตโนมัติ</string>
+    <string name="crash_prompt_send">ส่ง</string>
+    <string name="crash_prompt_not_now">ไว้ทีหลัง</string>
+    <string name="crash_after_send_title">ล้างบันทึกข้อขัดข้องหรือไม่</string>
+    <string name="crash_after_send_body">หากคุณส่งรายงานแล้ว ตอนนี้คุณลบรายละเอียดข้อขัดข้องที่บันทึกไว้ออกจากโทรศัพท์เครื่องนี้ได้</string>
+    <string name="crash_keep">เก็บไว้</string>
+    <string name="crash_no_email_app">ไม่พบแอปอีเมล คุณเขียนอีเมลถึง %1$s ได้</string>
+    <string name="crash_email_intro">คุณกำลังทำอะไรอยู่ตอนที่ InboxIQ ปิดตัวลง (ไม่บังคับ)\n\n\nรายละเอียดข้อขัดข้องอยู่ด้านล่าง คุณแก้ไขหรือลบอะไรก็ได้ก่อนส่ง</string>
+</resources>

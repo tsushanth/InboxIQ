@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">کریش رپورٹس</string>
+    <string name="crash_settings_body">InboxIQ حال ہی میں غیر متوقع طور پر بند ہو گئی۔ آخری چند کریشز کی تفصیلات اس فون پر محفوظ ہیں، جن سے فون نمبرز، ای میل ایڈریس، لنکس اور اقتباس شدہ متن ہٹا دیا گیا ہے۔ رپورٹ بھیجنے پر آپ کی ای میل ایپ کھلتی ہے تاکہ آپ پہلے اسے پڑھ اور بدل سکیں؛ کچھ بھی خودکار طور پر نہیں بھیجا جاتا۔</string>
+    <string name="crash_send">کریش رپورٹ بھیجیں</string>
+    <string name="crash_clear">کریش لاگ صاف کریں</string>
+    <string name="crash_cleared">کریش لاگ صاف ہو گیا</string>
+    <string name="crash_prompt_title">InboxIQ غیر متوقع طور پر بند ہو گئی</string>
+    <string name="crash_prompt_body">رپورٹ بھیجیں؟ اس سے آپ کی ای میل ایپ کھلتی ہے؛ کچھ بھی خودکار طور پر نہیں بھیجا جاتا۔</string>
+    <string name="crash_prompt_send">بھیجیں</string>
+    <string name="crash_prompt_not_now">ابھی نہیں</string>
+    <string name="crash_after_send_title">کریش لاگ صاف کریں؟</string>
+    <string name="crash_after_send_body">اگر آپ نے رپورٹ بھیج دی ہے تو اب آپ اس فون سے محفوظ شدہ کریش کی تفصیلات حذف کر سکتے ہیں۔</string>
+    <string name="crash_keep">رہنے دیں</string>
+    <string name="crash_no_email_app">کوئی ای میل ایپ نہیں ملی۔ آپ %1$s پر لکھ سکتے ہیں۔</string>
+    <string name="crash_email_intro">جب InboxIQ بند ہوئی تو آپ کیا کر رہے تھے؟ (اختیاری)\n\n\nکریش کی تفصیلات نیچے ہیں۔ بھیجنے سے پہلے آپ کچھ بھی بدل یا حذف کر سکتے ہیں۔</string>
+</resources>

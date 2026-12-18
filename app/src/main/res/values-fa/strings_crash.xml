@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">گزارش‌های خرابی</string>
+    <string name="crash_settings_body">InboxIQ اخیراً به‌طور غیرمنتظره بسته شده است. جزئیات چند خرابی آخر روی همین گوشی ذخیره شده است و شماره تلفن‌ها، نشانی‌های ایمیل، پیوندها و متن نقل‌قول‌شده از آن حذف شده‌اند. ارسال گزارش، برنامه ایمیل شما را باز می‌کند تا ابتدا آن را بخوانید و تغییر دهید؛ هیچ چیز به‌طور خودکار ارسال نمی‌شود.</string>
+    <string name="crash_send">ارسال گزارش خرابی</string>
+    <string name="crash_clear">پاک کردن گزارش خرابی</string>
+    <string name="crash_cleared">گزارش خرابی پاک شد</string>
+    <string name="crash_prompt_title">InboxIQ به‌طور غیرمنتظره بسته شد</string>
+    <string name="crash_prompt_body">گزارشی ارسال شود؟ برنامه ایمیل شما باز می‌شود؛ هیچ چیز به‌طور خودکار ارسال نمی‌شود.</string>
+    <string name="crash_prompt_send">ارسال</string>
+    <string name="crash_prompt_not_now">حالا نه</string>
+    <string name="crash_after_send_title">گزارش خرابی پاک شود؟</string>
+    <string name="crash_after_send_body">اگر گزارش را ارسال کرده‌اید، می‌توانید اکنون جزئیات ذخیره‌شده خرابی را از این گوشی حذف کنید.</string>
+    <string name="crash_keep">نگه داشتن</string>
+    <string name="crash_no_email_app">برنامه ایمیلی پیدا نشد. می‌توانید به %1$s ایمیل بنویسید.</string>
+    <string name="crash_email_intro">هنگامی که InboxIQ بسته شد، مشغول چه کاری بودید؟ (اختیاری)\n\n\nجزئیات خرابی در ادامه آمده است. می‌توانید پیش از ارسال هر چیزی را تغییر دهید یا حذف کنید.</string>
+</resources>

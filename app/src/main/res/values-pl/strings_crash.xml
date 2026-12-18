@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Raporty o awariach</string>
+    <string name="crash_settings_body">InboxIQ niedawno nieoczekiwanie się zamknął. Szczegóły kilku ostatnich awarii są zapisane na tym telefonie, bez numerów telefonów, adresów e-mail, linków i cytowanego tekstu. Wysłanie raportu otwiera Twoją aplikację poczty, żeby można było go najpierw przeczytać i zmienić; nic nie jest wysyłane automatycznie.</string>
+    <string name="crash_send">Wyślij raport o awarii</string>
+    <string name="crash_clear">Wyczyść dziennik awarii</string>
+    <string name="crash_cleared">Dziennik awarii wyczyszczony</string>
+    <string name="crash_prompt_title">InboxIQ nieoczekiwanie się zamknął</string>
+    <string name="crash_prompt_body">Wysłać raport? Otworzy się Twoja aplikacja poczty; nic nie jest wysyłane automatycznie.</string>
+    <string name="crash_prompt_send">Wyślij</string>
+    <string name="crash_prompt_not_now">Nie teraz</string>
+    <string name="crash_after_send_title">Wyczyścić dziennik awarii?</string>
+    <string name="crash_after_send_body">Jeśli raport został wysłany, możesz teraz usunąć zapisane szczegóły awarii z tego telefonu.</string>
+    <string name="crash_keep">Zachowaj</string>
+    <string name="crash_no_email_app">Nie znaleziono aplikacji poczty. Możesz napisać na adres %1$s.</string>
+    <string name="crash_email_intro">Co się działo, gdy InboxIQ się zamknął? (opcjonalnie)\n\n\nSzczegóły awarii znajdują się poniżej. Przed wysłaniem możesz zmienić lub usunąć wszystko.</string>
+</resources>

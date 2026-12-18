@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">செயலிழப்பு அறிக்கைகள்</string>
+    <string name="crash_settings_body">InboxIQ சமீபத்தில் எதிர்பாராமல் மூடப்பட்டது. கடைசி சில செயலிழப்புகளின் விவரங்கள் இந்தத் தொலைபேசியில் சேமிக்கப்பட்டுள்ளன; தொலைபேசி எண்கள், மின்னஞ்சல் முகவரிகள், இணைப்புகள், மேற்கோள் காட்டிய உரை ஆகியவை நீக்கப்பட்டுள்ளன. அறிக்கையை அனுப்பும்போது உங்கள் மின்னஞ்சல் ஆப்ஸ் திறக்கும், அதனால் முதலில் அதைப் படித்து மாற்றலாம்; எதுவும் தானாக அனுப்பப்படாது.</string>
+    <string name="crash_send">செயலிழப்பு அறிக்கையை அனுப்பு</string>
+    <string name="crash_clear">செயலிழப்புப் பதிவை அழி</string>
+    <string name="crash_cleared">செயலிழப்புப் பதிவு அழிக்கப்பட்டது</string>
+    <string name="crash_prompt_title">InboxIQ எதிர்பாராமல் மூடப்பட்டது</string>
+    <string name="crash_prompt_body">அறிக்கையை அனுப்பவா? இது உங்கள் மின்னஞ்சல் ஆப்ஸைத் திறக்கும்; எதுவும் தானாக அனுப்பப்படாது.</string>
+    <string name="crash_prompt_send">அனுப்பு</string>
+    <string name="crash_prompt_not_now">இப்போது வேண்டாம்</string>
+    <string name="crash_after_send_title">செயலிழப்புப் பதிவை அழிக்கவா?</string>
+    <string name="crash_after_send_body">நீங்கள் அறிக்கையை அனுப்பியிருந்தால், சேமிக்கப்பட்ட செயலிழப்பு விவரங்களை இப்போது இந்தத் தொலைபேசியிலிருந்து நீக்கலாம்.</string>
+    <string name="crash_keep">வைத்திரு</string>
+    <string name="crash_no_email_app">மின்னஞ்சல் ஆப்ஸ் எதுவும் கிடைக்கவில்லை. நீங்கள் %1$s முகவரிக்கு எழுதலாம்.</string>
+    <string name="crash_email_intro">InboxIQ மூடப்பட்டபோது நீங்கள் என்ன செய்துகொண்டிருந்தீர்கள்? (விருப்பத்திற்குரியது)\n\n\nசெயலிழப்பு விவரங்கள் கீழே உள்ளன. அனுப்புவதற்கு முன் எதையும் மாற்றலாம் அல்லது நீக்கலாம்.</string>
+</resources>

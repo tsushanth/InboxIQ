@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">ਕਰੈਸ਼ ਰਿਪੋਰਟਾਂ</string>
+    <string name="crash_settings_body">InboxIQ ਹਾਲ ਹੀ ਵਿੱਚ ਅਚਾਨਕ ਬੰਦ ਹੋ ਗਿਆ। ਪਿਛਲੇ ਕੁਝ ਕਰੈਸ਼ਾਂ ਦੇ ਵੇਰਵੇ ਇਸ ਫ਼ੋਨ ਉੱਤੇ ਸੰਭਾਲੇ ਹੋਏ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਫ਼ੋਨ ਨੰਬਰ, ਈਮੇਲ ਪਤੇ, ਲਿੰਕ ਅਤੇ ਹਵਾਲਾ ਦਿੱਤਾ ਟੈਕਸਟ ਹਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਰਿਪੋਰਟ ਭੇਜਣ ਨਾਲ ਤੁਹਾਡੀ ਈਮੇਲ ਐਪ ਖੁੱਲ੍ਹਦੀ ਹੈ ਤਾਂ ਜੋ ਤੁਸੀਂ ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਪੜ੍ਹ ਅਤੇ ਬਦਲ ਸਕੋ; ਕੁਝ ਵੀ ਆਪਣੇ-ਆਪ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।</string>
+    <string name="crash_send">ਕਰੈਸ਼ ਰਿਪੋਰਟ ਭੇਜੋ</string>
+    <string name="crash_clear">ਕਰੈਸ਼ ਲੌਗ ਮਿਟਾਓ</string>
+    <string name="crash_cleared">ਕਰੈਸ਼ ਲੌਗ ਮਿਟਾਇਆ ਗਿਆ</string>
+    <string name="crash_prompt_title">InboxIQ ਅਚਾਨਕ ਬੰਦ ਹੋ ਗਿਆ</string>
+    <string name="crash_prompt_body">ਰਿਪੋਰਟ ਭੇਜਣੀ ਹੈ? ਇਹ ਤੁਹਾਡੀ ਈਮੇਲ ਐਪ ਖੋਲ੍ਹਦਾ ਹੈ; ਕੁਝ ਵੀ ਆਪਣੇ-ਆਪ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।</string>
+    <string name="crash_prompt_send">ਭੇਜੋ</string>
+    <string name="crash_prompt_not_now">ਹੁਣੇ ਨਹੀਂ</string>
+    <string name="crash_after_send_title">ਕਰੈਸ਼ ਲੌਗ ਮਿਟਾਉਣਾ ਹੈ?</string>
+    <string name="crash_after_send_body">ਜੇ ਤੁਸੀਂ ਰਿਪੋਰਟ ਭੇਜ ਦਿੱਤੀ ਹੈ, ਤਾਂ ਤੁਸੀਂ ਹੁਣ ਇਸ ਫ਼ੋਨ ਤੋਂ ਸੰਭਾਲੇ ਹੋਏ ਕਰੈਸ਼ ਵੇਰਵੇ ਮਿਟਾ ਸਕਦੇ ਹੋ।</string>
+    <string name="crash_keep">ਰੱਖੋ</string>
+    <string name="crash_no_email_app">ਕੋਈ ਈਮੇਲ ਐਪ ਨਹੀਂ ਮਿਲੀ। ਤੁਸੀਂ %1$s ਨੂੰ ਲਿਖ ਸਕਦੇ ਹੋ।</string>
+    <string name="crash_email_intro">InboxIQ ਬੰਦ ਹੋਣ ਵੇਲੇ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਸੀ? (ਵਿਕਲਪਿਕ)\n\n\nਕਰੈਸ਼ ਦੇ ਵੇਰਵੇ ਹੇਠਾਂ ਹਨ। ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਕੁਝ ਵੀ ਬਦਲ ਜਾਂ ਮਿਟਾ ਸਕਦੇ ਹੋ।</string>
+</resources>

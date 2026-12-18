@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Triedenie prebieha v tomto telefóne. InboxIQ nemá účty, reklamy ani analytiku. Nič neopustí telefón, pokiaľ nezapnete Pripojenie ku Claude nižšie, a to len počas otvoreného InboxIQ.</string>
+    <string name="settings_privacy_note">Triedenie prebieha v tomto telefóne. InboxIQ nemá účty, reklamy ani analytiku. Nič neopustí telefón, pokiaľ nezapnete Pripojenie ku Claude nižšie (a to len počas otvoreného InboxIQ) alebo sa nerozhodnete poslať nám hlásenie o zlyhaní e-mailom.</string>
     <string name="intro_relay_exception">Pripojenie ku Claude v Nastaveniach je vypnuté, kým ho nezapnete. Je to jediná funkcia, ktorá odosiela obsah správ z telefónu, a to až po jej nastavení. Funguje iba vtedy, keď je InboxIQ otvorený na obrazovke.</string>
     <string name="relay_section_blurb">Voliteľné. Kým je InboxIQ otvorený na obrazovke, Claude (claude.ai alebo Claude Desktop, prihlásený do vášho účtu) môže čítať vaše textové správy a navrhovať odpovede. Zavretím aplikácie sa prístup skončí. Vypnuté, kým ho nezapnete.</string>
     <string name="relay_consent_title">Zdieľať vaše správy s Claude, kým je InboxIQ otvorený?</string>

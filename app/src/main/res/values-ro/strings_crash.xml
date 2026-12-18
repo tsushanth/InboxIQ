@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Rapoarte de blocare</string>
+    <string name="crash_settings_body">InboxIQ s-a închis neașteptat recent. Detaliile ultimelor blocări sunt salvate pe acest telefon, fără numere de telefon, adrese de e-mail, linkuri și text citat. Trimiterea unui raport deschide aplicația ta de e-mail, ca să îl poți citi și modifica mai întâi; nu se trimite nimic automat.</string>
+    <string name="crash_send">Trimite raportul de blocare</string>
+    <string name="crash_clear">Șterge jurnalul de blocări</string>
+    <string name="crash_cleared">Jurnalul de blocări a fost șters</string>
+    <string name="crash_prompt_title">InboxIQ s-a închis neașteptat</string>
+    <string name="crash_prompt_body">Trimiți un raport? Se deschide aplicația ta de e-mail; nu se trimite nimic automat.</string>
+    <string name="crash_prompt_send">Trimite</string>
+    <string name="crash_prompt_not_now">Nu acum</string>
+    <string name="crash_after_send_title">Ștergi jurnalul de blocări?</string>
+    <string name="crash_after_send_body">Dacă ai trimis raportul, acum poți șterge de pe acest telefon detaliile salvate ale blocărilor.</string>
+    <string name="crash_keep">Păstrează</string>
+    <string name="crash_no_email_app">Nu s-a găsit nicio aplicație de e-mail. Poți scrie la %1$s.</string>
+    <string name="crash_email_intro">Ce făceai când s-a închis InboxIQ? (opțional)\n\n\nDetaliile blocării sunt mai jos. Poți modifica sau șterge orice înainte de a trimite.</string>
+</resources>

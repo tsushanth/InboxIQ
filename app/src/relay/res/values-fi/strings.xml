@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Lajittelu tapahtuu tässä puhelimessa. InboxIQillä ei ole tilejä, mainoksia tai analytiikkaa. Mikään ei poistu puhelimesta, ellet ota alla käyttöön Yhdistä Claudeen -toimintoa, ja silloinkin vain InboxIQin ollessa auki.</string>
+    <string name="settings_privacy_note">Lajittelu tapahtuu tässä puhelimessa. InboxIQillä ei ole tilejä, mainoksia tai analytiikkaa. Mikään ei poistu puhelimesta, ellet ota alla käyttöön Yhdistä Claudeen -toimintoa (ja silloinkin vain InboxIQin ollessa auki) tai valitse lähettää meille kaatumisraporttia sähköpostitse.</string>
     <string name="intro_relay_exception">Yhdistä Claudeen -toiminto Asetuksissa on pois päältä, kunnes otat sen käyttöön. Se on ainoa ominaisuus, joka lähettää viestien sisältöä pois puhelimesta, ja vasta kun olet määrittänyt sen. Se toimii vain InboxIQin ollessa auki näytölläsi.</string>
     <string name="relay_section_blurb">Valinnainen. InboxIQin ollessa auki näytölläsi Claude (claude.ai tai Claude Desktop, kirjautuneena tilillesi) voi lukea tekstiviestisi ja laatia vastausluonnoksia. Sovelluksen sulkeminen päättää pääsyn. Pois päältä, kunnes otat sen käyttöön.</string>
     <string name="relay_consent_title">Jaetaanko viestisi Claudelle InboxIQin ollessa auki?</string>

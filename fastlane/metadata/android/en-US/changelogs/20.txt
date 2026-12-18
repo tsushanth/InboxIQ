@@ -1,0 +1,1 @@
+New: if InboxIQ closes unexpectedly, it offers to send a crash report from your own email app. You see and can edit the report first, phone numbers, email addresses, links and quoted text are removed, and nothing is sent automatically.

@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Upangaji hufanyika kwenye simu hii. InboxIQ haina akaunti, matangazo wala uchanganuzi. Hakuna kinachotoka kwenye simu isipokuwa uwashe Unganisha na Claude hapa chini, na hata hivyo ni wakati InboxIQ iko wazi tu.</string>
+    <string name="settings_privacy_note">Upangaji hufanyika kwenye simu hii. InboxIQ haina akaunti, matangazo wala uchanganuzi. Hakuna kinachotoka kwenye simu isipokuwa uwashe Unganisha na Claude hapa chini (na hata hivyo ni wakati InboxIQ iko wazi tu) au uchague kututumia ripoti ya hitilafu kwa barua pepe.</string>
     <string name="intro_relay_exception">Unganisha na Claude, ndani ya Mipangilio, imezimwa hadi uiwashe. Ni kipengele pekee kinachotuma maudhui ya ujumbe nje ya simu, na ni baada ya kuisanidi tu. Hufanya kazi tu wakati InboxIQ iko wazi kwenye skrini yako.</string>
     <string name="relay_section_blurb">Hiari. Wakati InboxIQ iko wazi kwenye skrini yako, Claude (claude.ai au Claude Desktop, ukiwa umeingia kwenye akaunti yako) anaweza kusoma ujumbe wako wa maandishi na kuandaa majibu. Kufunga programu kunamaliza ufikiaji. Imezimwa hadi uiwashe.</string>
     <string name="relay_consent_title">Shiriki ujumbe wako na Claude wakati InboxIQ iko wazi?</string>

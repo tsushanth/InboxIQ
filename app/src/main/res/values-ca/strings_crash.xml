@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Informes d\'error</string>
+    <string name="crash_settings_body">InboxIQ s\'ha tancat inesperadament fa poc. Els detalls dels últims errors es desen en aquest telèfon, sense números de telèfon, adreces electròniques, enllaços ni text citat. Si envies un informe, s\'obre l\'aplicació de correu perquè el puguis llegir i modificar abans; no s\'envia res automàticament.</string>
+    <string name="crash_send">Envia l\'informe d\'error</string>
+    <string name="crash_clear">Esborra el registre d\'errors</string>
+    <string name="crash_cleared">Registre d\'errors esborrat</string>
+    <string name="crash_prompt_title">InboxIQ s\'ha tancat inesperadament</string>
+    <string name="crash_prompt_body">Vols enviar un informe? S\'obre l\'aplicació de correu; no s\'envia res automàticament.</string>
+    <string name="crash_prompt_send">Envia</string>
+    <string name="crash_prompt_not_now">Ara no</string>
+    <string name="crash_after_send_title">Vols esborrar el registre d\'errors?</string>
+    <string name="crash_after_send_body">Si has enviat l\'informe, ja pots eliminar d\'aquest telèfon els detalls de l\'error desats.</string>
+    <string name="crash_keep">Conserva</string>
+    <string name="crash_no_email_app">No s\'ha trobat cap aplicació de correu. Pots escriure a %1$s.</string>
+    <string name="crash_email_intro">Què feies quan s\'ha tancat InboxIQ? (opcional)\n\n\nA sota hi ha els detalls de l\'error. Pots canviar o eliminar qualsevol cosa abans d\'enviar-lo.</string>
+</resources>

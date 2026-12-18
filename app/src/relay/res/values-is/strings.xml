@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Flokkun fer fram í þessum síma. InboxIQ er án reikninga, auglýsinga og greiningargagna. Ekkert fer úr símanum nema þú kveikir á Tengjast Claude hér fyrir neðan, og þá aðeins á meðan InboxIQ er opið.</string>
+    <string name="settings_privacy_note">Flokkun fer fram í þessum síma. InboxIQ er án reikninga, auglýsinga og greiningargagna. Ekkert fer úr símanum nema þú kveikir á Tengjast Claude hér fyrir neðan (og þá aðeins á meðan InboxIQ er opið) eða þú ákveðir að senda okkur hrunskýrslu í tölvupósti.</string>
     <string name="intro_relay_exception">Tengjast Claude, í stillingum, er slökkt þar til þú kveikir á því. Það er eini eiginleikinn sem sendir efni skilaboða úr símanum, og aðeins eftir að þú hefur sett það upp. Það virkar aðeins á meðan InboxIQ er opið á skjánum þínum.</string>
     <string name="relay_section_blurb">Valfrjálst. Á meðan InboxIQ er opið á skjánum þínum getur Claude (claude.ai eða Claude Desktop, innskráð(ur) á reikninginn þinn) lesið textaskilaboðin þín og samið drög að svörum. Aðgangurinn endar þegar forritinu er lokað. Slökkt þar til þú kveikir á því.</string>
     <string name="relay_consent_title">Deila skilaboðunum þínum með Claude á meðan InboxIQ er opið?</string>

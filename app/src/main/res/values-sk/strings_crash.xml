@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Hlásenia o zlyhaniach</string>
+    <string name="crash_settings_body">InboxIQ sa nedávno neočakávane zatvoril. Podrobnosti o posledných zlyhaniach sú uložené v tomto telefóne, bez telefónnych čísel, e-mailových adries, odkazov a citovaného textu. Odoslaním hlásenia sa otvorí vaša e-mailová aplikácia, aby ste si ho mohli najprv prečítať a upraviť; nič sa neodosiela automaticky.</string>
+    <string name="crash_send">Odoslať hlásenie o zlyhaní</string>
+    <string name="crash_clear">Vymazať záznam zlyhaní</string>
+    <string name="crash_cleared">Záznam zlyhaní bol vymazaný</string>
+    <string name="crash_prompt_title">InboxIQ sa neočakávane zatvoril</string>
+    <string name="crash_prompt_body">Odoslať hlásenie? Otvorí sa vaša e-mailová aplikácia; nič sa neodosiela automaticky.</string>
+    <string name="crash_prompt_send">Odoslať</string>
+    <string name="crash_prompt_not_now">Teraz nie</string>
+    <string name="crash_after_send_title">Vymazať záznam zlyhaní?</string>
+    <string name="crash_after_send_body">Ak ste hlásenie odoslali, uložené podrobnosti o zlyhaniach môžete teraz z tohto telefónu odstrániť.</string>
+    <string name="crash_keep">Ponechať</string>
+    <string name="crash_no_email_app">Nenašla sa žiadna e-mailová aplikácia. Môžete napísať na %1$s.</string>
+    <string name="crash_email_intro">Čo ste robili, keď sa InboxIQ zatvoril? (voliteľné)\n\n\nPodrobnosti o zlyhaní sú nižšie. Pred odoslaním môžete čokoľvek zmeniť alebo odstrániť.</string>
+</resources>

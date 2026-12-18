@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Crash reports (CrashReports.kt): saved on the phone, sent only if the user emails them from their own email app. -->
+    <string name="crash_section">Crash reports</string>
+    <string name="crash_settings_body">InboxIQ closed unexpectedly recently. Details of the last few crashes are saved on this phone, with phone numbers, email addresses, links and quoted text removed. Sending a report opens your email app so you can read and change it first; nothing is sent automatically.</string>
+    <string name="crash_send">Send crash report</string>
+    <string name="crash_clear">Clear crash log</string>
+    <string name="crash_cleared">Crash log cleared</string>
+    <string name="crash_prompt_title">InboxIQ closed unexpectedly</string>
+    <string name="crash_prompt_body">Send a report? It opens your email app; nothing is sent automatically.</string>
+    <string name="crash_prompt_send">Send</string>
+    <string name="crash_prompt_not_now">Not now</string>
+    <string name="crash_after_send_title">Clear the crash log?</string>
+    <string name="crash_after_send_body">If you sent the report, you can delete the saved crash details from this phone now.</string>
+    <string name="crash_keep">Keep</string>
+    <string name="crash_no_email_app">No email app found. You can write to %1$s.</string>
+    <string name="crash_email_intro">What were you doing when InboxIQ closed? (optional)\n\n\nCrash details are below. You can change or delete anything before you send.</string>
+</resources>

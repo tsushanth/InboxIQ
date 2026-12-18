@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Kaatumisraportit</string>
+    <string name="crash_settings_body">InboxIQ sulkeutui äskettäin odottamatta. Viimeisimpien kaatumisten tiedot on tallennettu tähän puhelimeen, ja niistä on poistettu puhelinnumerot, sähköpostiosoitteet, linkit ja lainattu teksti. Raportin lähettäminen avaa sähköpostisovelluksesi, jotta voit lukea ja muokata sitä ensin; mitään ei lähetetä automaattisesti.</string>
+    <string name="crash_send">Lähetä kaatumisraportti</string>
+    <string name="crash_clear">Tyhjennä kaatumisloki</string>
+    <string name="crash_cleared">Kaatumisloki tyhjennetty</string>
+    <string name="crash_prompt_title">InboxIQ sulkeutui odottamatta</string>
+    <string name="crash_prompt_body">Lähetetäänkö raportti? Se avaa sähköpostisovelluksesi; mitään ei lähetetä automaattisesti.</string>
+    <string name="crash_prompt_send">Lähetä</string>
+    <string name="crash_prompt_not_now">Ei nyt</string>
+    <string name="crash_after_send_title">Tyhjennetäänkö kaatumisloki?</string>
+    <string name="crash_after_send_body">Jos lähetit raportin, voit nyt poistaa tallennetut kaatumistiedot tästä puhelimesta.</string>
+    <string name="crash_keep">Säilytä</string>
+    <string name="crash_no_email_app">Sähköpostisovellusta ei löytynyt. Voit kirjoittaa osoitteeseen %1$s.</string>
+    <string name="crash_email_intro">Mitä olit tekemässä, kun InboxIQ sulkeutui? (valinnainen)\n\n\nKaatumistiedot ovat alla. Voit muuttaa tai poistaa mitä tahansa ennen lähettämistä.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Hrunskýrslur</string>
+    <string name="crash_settings_body">InboxIQ lokaðist óvænt nýlega. Upplýsingar um síðustu hrunin eru vistaðar í þessum síma, án símanúmera, netfanga, tengla og tilvitnaðs texta. Þegar þú sendir skýrslu opnast tölvupóstforritið þitt svo þú getir lesið hana og breytt henni fyrst; ekkert er sent sjálfkrafa.</string>
+    <string name="crash_send">Senda hrunskýrslu</string>
+    <string name="crash_clear">Hreinsa hrunskrá</string>
+    <string name="crash_cleared">Hrunskrá hreinsuð</string>
+    <string name="crash_prompt_title">InboxIQ lokaðist óvænt</string>
+    <string name="crash_prompt_body">Senda skýrslu? Tölvupóstforritið þitt opnast; ekkert er sent sjálfkrafa.</string>
+    <string name="crash_prompt_send">Senda</string>
+    <string name="crash_prompt_not_now">Ekki núna</string>
+    <string name="crash_after_send_title">Hreinsa hrunskrána?</string>
+    <string name="crash_after_send_body">Ef þú sendir skýrsluna geturðu eytt vistuðum hrunupplýsingum úr þessum síma núna.</string>
+    <string name="crash_keep">Halda</string>
+    <string name="crash_no_email_app">Ekkert tölvupóstforrit fannst. Þú getur skrifað á %1$s.</string>
+    <string name="crash_email_intro">Hvað varstu að gera þegar InboxIQ lokaðist? (valfrjálst)\n\n\nUpplýsingar um hrunið eru hér fyrir neðan. Þú getur breytt eða eytt hverju sem er áður en þú sendir.</string>
+</resources>

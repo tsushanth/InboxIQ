@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">క్రాష్ నివేదికలు</string>
+    <string name="crash_settings_body">InboxIQ ఇటీవల అనుకోకుండా మూసుకుపోయింది. ఇటీవలి కొన్ని క్రాష్‌ల వివరాలు ఈ ఫోన్‌లో సేవ్ చేయబడతాయి; ఫోన్ నంబర్లు, ఇమెయిల్ చిరునామాలు, లింక్‌లు, కోట్ చేసిన టెక్స్ట్ తీసివేయబడతాయి. నివేదికను పంపితే మీ ఇమెయిల్ యాప్ తెరుచుకుంటుంది, కాబట్టి ముందుగా మీరు దాన్ని చదివి మార్చవచ్చు; ఏదీ ఆటోమేటిక్‌గా పంపబడదు.</string>
+    <string name="crash_send">క్రాష్ నివేదికను పంపు</string>
+    <string name="crash_clear">క్రాష్ లాగ్‌ను తొలగించు</string>
+    <string name="crash_cleared">క్రాష్ లాగ్ తొలగించబడింది</string>
+    <string name="crash_prompt_title">InboxIQ అనుకోకుండా మూసుకుపోయింది</string>
+    <string name="crash_prompt_body">నివేదికను పంపాలా? ఇది మీ ఇమెయిల్ యాప్‌ను తెరుస్తుంది; ఏదీ ఆటోమేటిక్‌గా పంపబడదు.</string>
+    <string name="crash_prompt_send">పంపు</string>
+    <string name="crash_prompt_not_now">ఇప్పుడు కాదు</string>
+    <string name="crash_after_send_title">క్రాష్ లాగ్‌ను తొలగించాలా?</string>
+    <string name="crash_after_send_body">మీరు నివేదికను పంపినట్లయితే, సేవ్ చేసిన క్రాష్ వివరాలను ఇప్పుడు ఈ ఫోన్ నుండి తొలగించవచ్చు.</string>
+    <string name="crash_keep">ఉంచు</string>
+    <string name="crash_no_email_app">ఇమెయిల్ యాప్ ఏదీ కనుగొనబడలేదు. మీరు %1$s కు వ్రాయవచ్చు.</string>
+    <string name="crash_email_intro">InboxIQ మూసుకుపోయినప్పుడు మీరు ఏమి చేస్తున్నారు? (ఐచ్ఛికం)\n\n\nక్రాష్ వివరాలు క్రింద ఉన్నాయి. పంపే ముందు మీరు దేన్నైనా మార్చవచ్చు లేదా తొలగించవచ్చు.</string>
+</resources>

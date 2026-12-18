@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sortowanie odbywa się na tym telefonie. InboxIQ nie ma kont, reklam ani analityki. Nic nie opuszcza telefonu, chyba że poniżej włączysz Połącz z Claude, i to tylko wtedy, gdy InboxIQ jest otwarty.</string>
+    <string name="settings_privacy_note">Sortowanie odbywa się na tym telefonie. InboxIQ nie ma kont, reklam ani analityki. Nic nie opuszcza telefonu, chyba że poniżej włączysz Połącz z Claude (i to tylko wtedy, gdy InboxIQ jest otwarty) albo zdecydujesz się wysłać nam e-mailem raport o awarii.</string>
     <string name="intro_relay_exception">Połącz z Claude, w Ustawieniach, jest wyłączone, dopóki go nie włączysz. To jedyna funkcja, która wysyła treść wiadomości poza telefon, i to dopiero po jej skonfigurowaniu. Działa tylko wtedy, gdy InboxIQ jest otwarty na ekranie.</string>
     <string name="relay_section_blurb">Opcjonalne. Gdy InboxIQ jest otwarty na ekranie, Claude (claude.ai lub Claude Desktop, zalogowany na Twoje konto) może czytać Twoje SMS-y i przygotowywać szkice odpowiedzi. Zamknięcie aplikacji kończy dostęp. Wyłączone, dopóki go nie włączysz.</string>
     <string name="relay_consent_title">Udostępnić Twoje wiadomości Claude, gdy InboxIQ jest otwarty?</string>

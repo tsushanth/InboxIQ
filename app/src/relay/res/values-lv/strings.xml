@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Šķirošana notiek šajā tālrunī. InboxIQ nav kontu, reklāmu vai analītikas. Nekas neatstāj tālruni, ja vien zemāk neieslēdzat Savienot ar Claude, un arī tad tikai tad, kad InboxIQ ir atvērts.</string>
+    <string name="settings_privacy_note">Šķirošana notiek šajā tālrunī. InboxIQ nav kontu, reklāmu vai analītikas. Nekas neatstāj tālruni, ja vien zemāk neieslēdzat Savienot ar Claude (un arī tad tikai tad, kad InboxIQ ir atvērts) vai neizvēlaties mums nosūtīt avārijas pārskatu pa e-pastu.</string>
     <string name="intro_relay_exception">Savienot ar Claude iestatījumos ir izslēgts, līdz to ieslēdzat. Tā ir vienīgā funkcija, kas sūta ziņu saturu ārpus tālruņa, un tikai pēc tās iestatīšanas. Tā darbojas tikai tad, kad InboxIQ ir atvērts jūsu ekrānā.</string>
     <string name="relay_section_blurb">Pēc izvēles. Kamēr InboxIQ ir atvērts jūsu ekrānā, Claude (claude.ai vai Claude Desktop, pierakstījies jūsu kontā) var lasīt jūsu īsziņas un sagatavot atbilžu melnrakstus. Aizverot lietotni, piekļuve beidzas. Izslēgts, līdz to ieslēdzat.</string>
     <string name="relay_consent_title">Kopīgot jūsu ziņas ar Claude, kamēr InboxIQ ir atvērts?</string>

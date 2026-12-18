@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Crashrapporten</string>
+    <string name="crash_settings_body">InboxIQ is onlangs onverwacht gesloten. Details van de laatste crashes zijn op deze telefoon opgeslagen, waarbij telefoonnummers, e-mailadressen, links en geciteerde tekst zijn verwijderd. Als je een rapport verstuurt, wordt je e-mailapp geopend zodat je het eerst kunt lezen en aanpassen; er wordt niets automatisch verzonden.</string>
+    <string name="crash_send">Crashrapport versturen</string>
+    <string name="crash_clear">Crashlog wissen</string>
+    <string name="crash_cleared">Crashlog gewist</string>
+    <string name="crash_prompt_title">InboxIQ is onverwacht gesloten</string>
+    <string name="crash_prompt_body">Rapport versturen? Je e-mailapp wordt geopend; er wordt niets automatisch verzonden.</string>
+    <string name="crash_prompt_send">Versturen</string>
+    <string name="crash_prompt_not_now">Niet nu</string>
+    <string name="crash_after_send_title">Crashlog wissen?</string>
+    <string name="crash_after_send_body">Als je het rapport hebt verstuurd, kun je de opgeslagen crashdetails nu van deze telefoon verwijderen.</string>
+    <string name="crash_keep">Bewaren</string>
+    <string name="crash_no_email_app">Geen e-mailapp gevonden. Je kunt schrijven naar %1$s.</string>
+    <string name="crash_email_intro">Wat deed je toen InboxIQ sloot? (optioneel)\n\n\nHieronder staan de crashdetails. Je kunt alles aanpassen of verwijderen voordat je verstuurt.</string>
+</resources>

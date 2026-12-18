@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Mga ulat ng pag-crash</string>
+    <string name="crash_settings_body">Kamakailan ay hindi inaasahang nagsara ang InboxIQ. Ang mga detalye ng huling ilang crash ay naka-save sa phone na ito, na inalis na ang mga numero ng telepono, email address, link at sinipi na teksto. Kapag nagpadala ng ulat, bubuksan nito ang email app mo para mabasa at mabago mo muna ito; walang awtomatikong ipinapadala.</string>
+    <string name="crash_send">Magpadala ng ulat ng pag-crash</string>
+    <string name="crash_clear">I-clear ang crash log</string>
+    <string name="crash_cleared">Na-clear ang crash log</string>
+    <string name="crash_prompt_title">Hindi inaasahang nagsara ang InboxIQ</string>
+    <string name="crash_prompt_body">Magpadala ng ulat? Bubuksan nito ang email app mo; walang awtomatikong ipinapadala.</string>
+    <string name="crash_prompt_send">Ipadala</string>
+    <string name="crash_prompt_not_now">Huwag muna</string>
+    <string name="crash_after_send_title">I-clear ang crash log?</string>
+    <string name="crash_after_send_body">Kung naipadala mo na ang ulat, puwede mo nang i-delete ang naka-save na detalye ng crash sa phone na ito.</string>
+    <string name="crash_keep">Panatilihin</string>
+    <string name="crash_no_email_app">Walang nakitang email app. Puwede kang sumulat sa %1$s.</string>
+    <string name="crash_email_intro">Ano ang ginagawa mo noong nagsara ang InboxIQ? (opsyonal)\n\n\nNasa ibaba ang mga detalye ng crash. Puwede mong baguhin o burahin ang anumang bahagi bago ka magpadala.</string>
+</resources>

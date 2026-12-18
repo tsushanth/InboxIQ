@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Վթարների հաշվետվություններ</string>
+    <string name="crash_settings_body">InboxIQ-ը վերջերս անսպասելիորեն փակվել է։ Վերջին մի քանի վթարների մանրամասները պահված են այս հեռախոսում. հեռախոսահամարները, էլ. փոստի հասցեները, հղումները և մեջբերված տեքստը հեռացված են։ Հաշվետվություն ուղարկելիս բացվում է ձեր էլ. փոստի հավելվածը, որպեսզի նախ կարդաք և փոփոխեք այն. ոչինչ ավտոմատ չի ուղարկվում։</string>
+    <string name="crash_send">Ուղարկել վթարի հաշվետվություն</string>
+    <string name="crash_clear">Մաքրել վթարների մատյանը</string>
+    <string name="crash_cleared">Վթարների մատյանը մաքրվեց</string>
+    <string name="crash_prompt_title">InboxIQ-ը անսպասելիորեն փակվեց</string>
+    <string name="crash_prompt_body">Ուղարկե՞լ հաշվետվություն։ Կբացվի ձեր էլ. փոստի հավելվածը. ոչինչ ավտոմատ չի ուղարկվում։</string>
+    <string name="crash_prompt_send">Ուղարկել</string>
+    <string name="crash_prompt_not_now">Հիմա ոչ</string>
+    <string name="crash_after_send_title">Մաքրե՞լ վթարների մատյանը</string>
+    <string name="crash_after_send_body">Եթե հաշվետվությունն ուղարկել եք, այժմ կարող եք ջնջել այս հեռախոսում պահված վթարի մանրամասները։</string>
+    <string name="crash_keep">Թողնել</string>
+    <string name="crash_no_email_app">Էլ. փոստի հավելված չի գտնվել։ Կարող եք գրել %1$s հասցեով։</string>
+    <string name="crash_email_intro">Ի՞նչ էիք անում, երբ InboxIQ-ը փակվեց։ (ըստ ցանկության)\n\n\nՎթարի մանրամասները ստորև են։ Ուղարկելուց առաջ կարող եք ցանկացած բան փոփոխել կամ ջնջել։</string>
+</resources>

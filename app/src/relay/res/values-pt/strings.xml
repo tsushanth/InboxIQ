@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">A classificação acontece neste telefone. O InboxIQ não tem contas, anúncios nem análises. Nada sai do telefone, a menos que você ative Conectar ao Claude abaixo, e mesmo assim somente enquanto o InboxIQ estiver aberto.</string>
+    <string name="settings_privacy_note">A classificação acontece neste telefone. O InboxIQ não tem contas, anúncios nem análises. Nada sai do telefone, a menos que você ative Conectar ao Claude abaixo (e mesmo assim somente enquanto o InboxIQ estiver aberto) ou escolha nos enviar um relatório de falha por e-mail.</string>
     <string name="intro_relay_exception">Conectar ao Claude, nas Configurações, fica desativado até você ativá-lo. É o único recurso que envia o conteúdo das mensagens para fora do telefone, e somente depois que você o configura. Funciona apenas enquanto o InboxIQ está aberto na sua tela.</string>
     <string name="relay_section_blurb">Opcional. Enquanto o InboxIQ está aberto na sua tela, o Claude (claude.ai ou Claude Desktop, conectado à sua conta) pode ler suas mensagens de texto e redigir respostas. Fechar o app encerra o acesso. Desativado até você ativá-lo.</string>
     <string name="relay_consent_title">Compartilhar suas mensagens com o Claude enquanto o InboxIQ estiver aberto?</string>

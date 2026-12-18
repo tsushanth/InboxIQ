@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Çeşidləmə bu telefonda həyata keçirilir. InboxIQ-də hesab, reklam və analitika yoxdur. Aşağıdakı Claude ilə əlaqə seçimini aktiv etməsəniz, heç nə telefondan kənara çıxmır, aktiv etsəniz də yalnız InboxIQ açıq olarkən.</string>
+    <string name="settings_privacy_note">Çeşidləmə bu telefonda həyata keçirilir. InboxIQ-də hesab, reklam və analitika yoxdur. Aşağıdakı Claude ilə əlaqə seçimini aktiv etməsəniz (aktiv etsəniz də yalnız InboxIQ açıq olarkən) və ya bizə e-poçtla çökmə hesabatı göndərməyi seçməsəniz, heç nə telefondan kənara çıxmır.</string>
     <string name="intro_relay_exception">Parametrlərdəki Claude ilə əlaqə siz onu aktiv edənə qədər söndürülüb. Bu, mesaj məzmununu telefondan kənara göndərən yeganə funksiyadır və yalnız siz onu quraşdırdıqdan sonra işləyir. Yalnız InboxIQ ekranınızda açıq olarkən işləyir.</string>
     <string name="relay_section_blurb">İstəyə bağlı. InboxIQ ekranınızda açıq olarkən Claude (hesabınıza daxil olmuş claude.ai və ya Claude Desktop) mətn mesajlarınızı oxuya və cavab layihələri hazırlaya bilər. Tətbiqi bağlamaq girişi dayandırır. Siz aktiv edənə qədər söndürülüb.</string>
     <string name="relay_consent_title">InboxIQ açıq olarkən mesajlarınız Claude ilə paylaşılsın?</string>

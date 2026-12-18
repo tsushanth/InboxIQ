@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Izvješća o rušenju</string>
+    <string name="crash_settings_body">InboxIQ se nedavno neočekivano zatvorio. Pojedinosti o posljednjim rušenjima spremljene su na ovom telefonu, bez telefonskih brojeva, adresa e-pošte, poveznica i citiranog teksta. Slanjem izvješća otvara se vaša aplikacija za e-poštu kako biste ga prvo mogli pročitati i izmijeniti; ništa se ne šalje automatski.</string>
+    <string name="crash_send">Pošalji izvješće o rušenju</string>
+    <string name="crash_clear">Očisti zapisnik rušenja</string>
+    <string name="crash_cleared">Zapisnik rušenja očišćen</string>
+    <string name="crash_prompt_title">InboxIQ se neočekivano zatvorio</string>
+    <string name="crash_prompt_body">Poslati izvješće? Otvara se vaša aplikacija za e-poštu; ništa se ne šalje automatski.</string>
+    <string name="crash_prompt_send">Pošalji</string>
+    <string name="crash_prompt_not_now">Ne sada</string>
+    <string name="crash_after_send_title">Očistiti zapisnik rušenja?</string>
+    <string name="crash_after_send_body">Ako ste poslali izvješće, sada možete izbrisati spremljene pojedinosti o rušenju s ovog telefona.</string>
+    <string name="crash_keep">Zadrži</string>
+    <string name="crash_no_email_app">Aplikacija za e-poštu nije pronađena. Možete pisati na %1$s.</string>
+    <string name="crash_email_intro">Što ste radili kad se InboxIQ zatvorio? (neobavezno)\n\n\nPojedinosti o rušenju nalaze se u nastavku. Prije slanja možete promijeniti ili izbrisati bilo što.</string>
+</resources>

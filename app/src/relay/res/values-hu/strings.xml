@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">A rendezés ezen a telefonon történik. Az InboxIQ-nak nincsenek fiókjai, hirdetései vagy analitikája. Semmi sem hagyja el a telefont, hacsak nem kapcsolod be lent a Csatlakozás a Claude-hoz funkciót, és akkor is csak amíg az InboxIQ nyitva van.</string>
+    <string name="settings_privacy_note">A rendezés ezen a telefonon történik. Az InboxIQ-nak nincsenek fiókjai, hirdetései vagy analitikája. Semmi sem hagyja el a telefont, hacsak nem kapcsolod be lent a Csatlakozás a Claude-hoz funkciót (és akkor is csak amíg az InboxIQ nyitva van), vagy nem döntesz úgy, hogy e-mailben elküldesz nekünk egy összeomlási jelentést.</string>
     <string name="intro_relay_exception">A Beállításokban található Csatlakozás a Claude-hoz funkció ki van kapcsolva, amíg be nem kapcsolod. Ez az egyetlen funkció, amely üzenettartalmat küld le a telefonról, és csak a beállítása után. Csak akkor működik, amíg az InboxIQ nyitva van a képernyődön.</string>
     <string name="relay_section_blurb">Opcionális. Amíg az InboxIQ nyitva van a képernyődön, a Claude (a claude.ai vagy a Claude Desktop, a fiókodba bejelentkezve) elolvashatja az SMS-eidet, és válaszokat fogalmazhat. Az app bezárásával a hozzáférés megszűnik. Addig ki van kapcsolva, amíg be nem kapcsolod.</string>
     <string name="relay_consent_title">Megosztod az üzeneteidet a Claude-dal, amíg az InboxIQ nyitva van?</string>

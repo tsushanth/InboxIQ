@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Nedbrudsrapporter</string>
+    <string name="crash_settings_body">InboxIQ lukkede uventet for nylig. Oplysninger om de seneste nedbrud gemmes på denne telefon, uden telefonnumre, e-mailadresser, links og citeret tekst. Når du sender en rapport, åbnes din mail-app, så du kan læse og ændre den først; intet sendes automatisk.</string>
+    <string name="crash_send">Send nedbrudsrapport</string>
+    <string name="crash_clear">Ryd nedbrudslog</string>
+    <string name="crash_cleared">Nedbrudslog ryddet</string>
+    <string name="crash_prompt_title">InboxIQ lukkede uventet</string>
+    <string name="crash_prompt_body">Vil du sende en rapport? Din mail-app åbnes; intet sendes automatisk.</string>
+    <string name="crash_prompt_send">Send</string>
+    <string name="crash_prompt_not_now">Ikke nu</string>
+    <string name="crash_after_send_title">Vil du rydde nedbrudslogen?</string>
+    <string name="crash_after_send_body">Hvis du har sendt rapporten, kan du nu slette de gemte nedbrudsoplysninger fra denne telefon.</string>
+    <string name="crash_keep">Behold</string>
+    <string name="crash_no_email_app">Ingen mail-app fundet. Du kan skrive til %1$s.</string>
+    <string name="crash_email_intro">Hvad lavede du, da InboxIQ lukkede? (valgfrit)\n\n\nOplysninger om nedbruddet står nedenfor. Du kan ændre eller slette alt, før du sender.</string>
+</resources>

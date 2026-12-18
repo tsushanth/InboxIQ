@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Renditja bëhet në këtë telefon. InboxIQ nuk ka llogari, reklama apo analitikë. Asgjë nuk largohet nga telefoni, përveçse nëse aktivizoni Lidhu me Claude më poshtë, dhe atëherë vetëm kur InboxIQ është i hapur.</string>
+    <string name="settings_privacy_note">Renditja bëhet në këtë telefon. InboxIQ nuk ka llogari, reklama apo analitikë. Asgjë nuk largohet nga telefoni, përveçse nëse aktivizoni Lidhu me Claude më poshtë (dhe atëherë vetëm kur InboxIQ është i hapur) ose zgjidhni të na dërgoni një raport ndërprerjeje me email.</string>
     <string name="intro_relay_exception">Lidhu me Claude, te Cilësimet, është joaktive derisa ta aktivizoni. Është e vetmja veçori që dërgon përmbajtjen e mesazheve jashtë telefonit, dhe vetëm pasi ta keni konfiguruar. Funksionon vetëm kur InboxIQ është i hapur në ekranin tuaj.</string>
     <string name="relay_section_blurb">Opsionale. Kur InboxIQ është i hapur në ekranin tuaj, Claude (claude.ai ose Claude Desktop, i identifikuar në llogarinë tuaj) mund të lexojë mesazhet tuaja dhe të hartojë përgjigje. Mbyllja e aplikacionit ndërpret qasjen. Joaktive derisa ta aktivizoni.</string>
     <string name="relay_consent_title">Të ndahen mesazhet tuaja me Claude ndërsa InboxIQ është i hapur?</string>

@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Rūšiavimas vyksta šiame telefone. InboxIQ neturi paskyrų, reklamų ar analitikos. Niekas nepalieka telefono, nebent įjungiate toliau esantį nustatymą „Prisijungti prie Claude“, ir tik kol InboxIQ yra atidaryta.</string>
+    <string name="settings_privacy_note">Rūšiavimas vyksta šiame telefone. InboxIQ neturi paskyrų, reklamų ar analitikos. Niekas nepalieka telefono, nebent įjungiate toliau esantį nustatymą „Prisijungti prie Claude“ (ir tik kol InboxIQ yra atidaryta) arba pasirenkate el. paštu atsiųsti mums strigties ataskaitą.</string>
     <string name="intro_relay_exception">Nustatymuose esantis „Prisijungti prie Claude“ išjungtas, kol jo neįjungiate. Tai vienintelė funkcija, siunčianti žinučių turinį iš telefono, ir tik po to, kai ją nustatote. Ji veikia tik kol InboxIQ atidaryta jūsų ekrane.</string>
     <string name="relay_section_blurb">Neprivaloma. Kol InboxIQ atidaryta jūsų ekrane, Claude (claude.ai arba Claude Desktop, prisijungęs prie jūsų paskyros) gali skaityti jūsų SMS ir rengti atsakymų juodraščius. Uždarius programą prieiga nutrūksta. Išjungta, kol neįjungiate.</string>
     <string name="relay_consent_title">Bendrinti žinutes su Claude, kol InboxIQ atidaryta?</string>

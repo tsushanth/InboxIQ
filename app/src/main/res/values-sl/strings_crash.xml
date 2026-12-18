@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Poročila o zrušitvah</string>
+    <string name="crash_settings_body">InboxIQ se je pred kratkim nepričakovano zaprl. Podrobnosti zadnjih nekaj zrušitev so shranjene v tem telefonu, pri čemer so telefonske številke, e-poštni naslovi, povezave in citirano besedilo odstranjeni. Pošiljanje poročila odpre vašo e-poštno aplikacijo, da ga lahko najprej preberete in spremenite; nič se ne pošlje samodejno.</string>
+    <string name="crash_send">Pošlji poročilo o zrušitvi</string>
+    <string name="crash_clear">Počisti dnevnik zrušitev</string>
+    <string name="crash_cleared">Dnevnik zrušitev je počiščen</string>
+    <string name="crash_prompt_title">InboxIQ se je nepričakovano zaprl</string>
+    <string name="crash_prompt_body">Želite poslati poročilo? Odpre se vaša e-poštna aplikacija; nič se ne pošlje samodejno.</string>
+    <string name="crash_prompt_send">Pošlji</string>
+    <string name="crash_prompt_not_now">Ne zdaj</string>
+    <string name="crash_after_send_title">Želite počistiti dnevnik zrušitev?</string>
+    <string name="crash_after_send_body">Če ste poročilo poslali, lahko zdaj iz tega telefona izbrišete shranjene podrobnosti o zrušitvi.</string>
+    <string name="crash_keep">Obdrži</string>
+    <string name="crash_no_email_app">E-poštne aplikacije ni mogoče najti. Pišete lahko na %1$s.</string>
+    <string name="crash_email_intro">Kaj ste počeli, ko se je InboxIQ zaprl? (neobvezno)\n\n\nPodrobnosti o zrušitvi so spodaj. Pred pošiljanjem lahko karkoli spremenite ali izbrišete.</string>
+</resources>

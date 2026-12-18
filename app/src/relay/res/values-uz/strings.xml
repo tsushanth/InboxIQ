@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Saralash shu telefonda amalga oshadi. InboxIQ\'da akkauntlar, reklama va analitika yo\'q. Quyidagi \"Claude bilan ulanish\" funksiyasini yoqmasangiz, hech narsa telefondan chiqmaydi, yoqsangiz ham faqat InboxIQ ochiq turganda.</string>
+    <string name="settings_privacy_note">Saralash shu telefonda amalga oshadi. InboxIQ\'da akkauntlar, reklama va analitika yo\'q. Quyidagi \"Claude bilan ulanish\" funksiyasini yoqmasangiz (yoqsangiz ham faqat InboxIQ ochiq turganda) yoki nosozlik hisobotini bizga email orqali yuborishni tanlamasangiz, hech narsa telefondan chiqmaydi.</string>
     <string name="intro_relay_exception">Sozlamalardagi \"Claude bilan ulanish\" funksiyasi siz yoqmaguningizcha o\'chiq turadi. Bu xabar mazmunini telefondan tashqariga yuboradigan yagona funksiya bo\'lib, uni sozlaganingizdan keyingina ishlaydi. U faqat InboxIQ ekraningizda ochiq turganda ishlaydi.</string>
     <string name="relay_section_blurb">Ixtiyoriy. InboxIQ ekraningizda ochiq turganda Claude (akkauntingizga kirilgan claude.ai yoki Claude Desktop) matnli xabarlaringizni o\'qiy oladi va javob qoralamalarini yoza oladi. Ilovani yopsangiz, kirish tugaydi. Siz yoqmaguningizcha o\'chiq turadi.</string>
     <string name="relay_consent_title">InboxIQ ochiq turganda xabarlaringiz Claude bilan ulashilsinmi?</string>

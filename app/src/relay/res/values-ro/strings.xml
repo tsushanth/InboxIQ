@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sortarea are loc pe acest telefon. InboxIQ nu are conturi, reclame sau analiză de utilizare. Nimic nu părăsește telefonul decât dacă activezi mai jos Conectare la Claude și, chiar și atunci, doar cât timp InboxIQ este deschis.</string>
+    <string name="settings_privacy_note">Sortarea are loc pe acest telefon. InboxIQ nu are conturi, reclame sau analiză de utilizare. Nimic nu părăsește telefonul decât dacă activezi mai jos Conectare la Claude (și, chiar și atunci, doar cât timp InboxIQ este deschis) sau alegi să ne trimiți un raport de blocare prin e-mail.</string>
     <string name="intro_relay_exception">Conectare la Claude, din Setări, este dezactivată până o activezi. Este singura funcție care trimite conținutul mesajelor în afara telefonului, și doar după ce o configurezi. Funcționează doar cât timp InboxIQ este deschis pe ecranul tău.</string>
     <string name="relay_section_blurb">Opțional. Cât timp InboxIQ este deschis pe ecranul tău, Claude (claude.ai sau Claude Desktop, autentificat în contul tău) îți poate citi SMS-urile și poate redacta răspunsuri. Închiderea aplicației pune capăt accesului. Dezactivat până îl activezi.</string>
     <string name="relay_consent_title">Partajezi mesajele tale cu Claude cât timp InboxIQ este deschis?</string>

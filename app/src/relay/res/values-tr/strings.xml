@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sıralama bu telefonda yapılır. InboxIQ\'da hesap, reklam veya analiz yoktur. Aşağıdaki Claude\'a Bağlan\'ı açmadıkça hiçbir şey telefondan çıkmaz; açsan bile yalnızca InboxIQ açıkken çıkar.</string>
+    <string name="settings_privacy_note">Sıralama bu telefonda yapılır. InboxIQ\'da hesap, reklam veya analiz yoktur. Aşağıdaki Claude\'a Bağlan\'ı açmadıkça (açsan bile yalnızca InboxIQ açıkken) ya da bize çökme raporu e-postası göndermeyi seçmedikçe hiçbir şey telefondan çıkmaz.</string>
     <string name="intro_relay_exception">Ayarlar\'daki Claude\'a Bağlan, sen açana kadar kapalıdır. Mesaj içeriğini telefondan dışarı gönderen tek özelliktir ve yalnızca sen kurduktan sonra çalışır. Yalnızca InboxIQ ekranında açıkken çalışır.</string>
     <string name="relay_section_blurb">İsteğe bağlı. InboxIQ ekranında açıkken Claude (hesabında oturum açmış claude.ai veya Claude Desktop) kısa mesajlarını okuyabilir ve yanıt taslakları hazırlayabilir. Uygulamayı kapatmak erişimi sonlandırır. Sen açana kadar kapalıdır.</string>
     <string name="relay_consent_title">InboxIQ açıkken mesajların Claude ile paylaşılsın mı?</string>

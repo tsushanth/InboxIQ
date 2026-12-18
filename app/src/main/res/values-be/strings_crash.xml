@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Справаздачы пра збоі</string>
+    <string name="crash_settings_body">InboxIQ нядаўна нечакана закрыўся. Звесткі пра некалькі апошніх збояў захоўваюцца на гэтым тэлефоне, з выдаленымі нумарамі тэлефонаў, адрасамі электроннай пошты, спасылкамі і цытаваным тэкстам. Пры адпраўцы справаздачы адкрываецца ваша праграма электроннай пошты, каб вы маглі спачатку прачытаць і змяніць яе; нічога не адпраўляецца аўтаматычна.</string>
+    <string name="crash_send">Адправіць справаздачу пра збой</string>
+    <string name="crash_clear">Ачысціць журнал збояў</string>
+    <string name="crash_cleared">Журнал збояў ачышчаны</string>
+    <string name="crash_prompt_title">InboxIQ нечакана закрыўся</string>
+    <string name="crash_prompt_body">Адправіць справаздачу? Адкрыецца ваша праграма электроннай пошты; нічога не адпраўляецца аўтаматычна.</string>
+    <string name="crash_prompt_send">Адправіць</string>
+    <string name="crash_prompt_not_now">Не зараз</string>
+    <string name="crash_after_send_title">Ачысціць журнал збояў?</string>
+    <string name="crash_after_send_body">Калі вы адправілі справаздачу, цяпер можна выдаліць захаваныя звесткі пра збой з гэтага тэлефона.</string>
+    <string name="crash_keep">Пакінуць</string>
+    <string name="crash_no_email_app">Праграму электроннай пошты не знойдзена. Вы можаце напісаць на %1$s.</string>
+    <string name="crash_email_intro">Што вы рабілі, калі InboxIQ закрыўся? (неабавязкова)\n\n\nНіжэй прыведзены звесткі пра збой. Перад адпраўкай вы можаце змяніць або выдаліць што заўгодна.</string>
+</resources>

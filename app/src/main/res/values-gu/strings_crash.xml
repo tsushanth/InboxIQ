@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">ક્રેશ રિપોર્ટ</string>
+    <string name="crash_settings_body">InboxIQ તાજેતરમાં અણધારી રીતે બંધ થઈ ગયું. છેલ્લા કેટલાક ક્રેશની વિગતો આ ફોન પર સાચવવામાં આવે છે, જેમાંથી ફોન નંબર, ઇમેઇલ ઍડ્રેસ, લિંક અને અવતરિત ટેક્સ્ટ દૂર કરેલા હોય છે. રિપોર્ટ મોકલવાથી તમારી ઇમેઇલ ઍપ ખુલે છે જેથી તમે પહેલાં તેને વાંચી અને બદલી શકો; કશું આપમેળે મોકલાતું નથી.</string>
+    <string name="crash_send">ક્રેશ રિપોર્ટ મોકલો</string>
+    <string name="crash_clear">ક્રેશ લૉગ સાફ કરો</string>
+    <string name="crash_cleared">ક્રેશ લૉગ સાફ થયો</string>
+    <string name="crash_prompt_title">InboxIQ અણધારી રીતે બંધ થયું</string>
+    <string name="crash_prompt_body">રિપોર્ટ મોકલવો છે? તે તમારી ઇમેઇલ ઍપ ખોલે છે; કશું આપમેળે મોકલાતું નથી.</string>
+    <string name="crash_prompt_send">મોકલો</string>
+    <string name="crash_prompt_not_now">હમણાં નહીં</string>
+    <string name="crash_after_send_title">ક્રેશ લૉગ સાફ કરવો છે?</string>
+    <string name="crash_after_send_body">જો તમે રિપોર્ટ મોકલ્યો હોય, તો હવે તમે આ ફોન પરથી સાચવેલી ક્રેશ વિગતો કાઢી શકો છો.</string>
+    <string name="crash_keep">રાખો</string>
+    <string name="crash_no_email_app">કોઈ ઇમેઇલ ઍપ મળી નથી. તમે %1$s પર લખી શકો છો.</string>
+    <string name="crash_email_intro">InboxIQ બંધ થયું ત્યારે તમે શું કરી રહ્યા હતા? (વૈકલ્પિક)\n\n\nક્રેશની વિગતો નીચે છે. મોકલતા પહેલાં તમે કંઈ પણ બદલી અથવા કાઢી શકો છો.</string>
+</resources>

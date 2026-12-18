@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Raporte ndërprerjesh</string>
+    <string name="crash_settings_body">InboxIQ u mbyll papritur së fundmi. Detajet e disa ndërprerjeve të fundit ruhen në këtë telefon, pa numrat e telefonit, adresat e email-it, lidhjet dhe tekstin e cituar. Dërgimi i një raporti hap aplikacionin tuaj të email-it që ta lexoni dhe ta ndryshoni më parë; asgjë nuk dërgohet automatikisht.</string>
+    <string name="crash_send">Dërgo raportin e ndërprerjes</string>
+    <string name="crash_clear">Pastro regjistrin e ndërprerjeve</string>
+    <string name="crash_cleared">Regjistri i ndërprerjeve u pastrua</string>
+    <string name="crash_prompt_title">InboxIQ u mbyll papritur</string>
+    <string name="crash_prompt_body">Të dërgohet një raport? Hap aplikacionin tuaj të email-it; asgjë nuk dërgohet automatikisht.</string>
+    <string name="crash_prompt_send">Dërgo</string>
+    <string name="crash_prompt_not_now">Jo tani</string>
+    <string name="crash_after_send_title">Të pastrohet regjistri i ndërprerjeve?</string>
+    <string name="crash_after_send_body">Nëse e keni dërguar raportin, tani mund t\'i fshini nga ky telefon detajet e ruajtura të ndërprerjes.</string>
+    <string name="crash_keep">Mbaji</string>
+    <string name="crash_no_email_app">Nuk u gjet asnjë aplikacion email-i. Mund t\'i shkruani %1$s.</string>
+    <string name="crash_email_intro">Çfarë po bënit kur u mbyll InboxIQ? (opsionale)\n\n\nDetajet e ndërprerjes janë më poshtë. Mund të ndryshoni ose fshini çdo gjë përpara se ta dërgoni.</string>
+</resources>

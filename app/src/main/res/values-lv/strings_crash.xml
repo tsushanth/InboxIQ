@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Avāriju pārskati</string>
+    <string name="crash_settings_body">InboxIQ nesen negaidīti aizvērās. Pēdējo avāriju dati ir saglabāti šajā tālrunī, noņemot tālruņa numurus, e-pasta adreses, saites un citētu tekstu. Nosūtot pārskatu, tiek atvērta jūsu e-pasta lietotne, lai jūs varētu to izlasīt un mainīt; nekas netiek nosūtīts automātiski.</string>
+    <string name="crash_send">Sūtīt avārijas pārskatu</string>
+    <string name="crash_clear">Notīrīt avāriju žurnālu</string>
+    <string name="crash_cleared">Avāriju žurnāls notīrīts</string>
+    <string name="crash_prompt_title">InboxIQ negaidīti aizvērās</string>
+    <string name="crash_prompt_body">Vai sūtīt pārskatu? Tiks atvērta jūsu e-pasta lietotne; nekas netiek nosūtīts automātiski.</string>
+    <string name="crash_prompt_send">Sūtīt</string>
+    <string name="crash_prompt_not_now">Vēlāk</string>
+    <string name="crash_after_send_title">Vai notīrīt avāriju žurnālu?</string>
+    <string name="crash_after_send_body">Ja pārskatu nosūtījāt, saglabātos avārijas datus tagad varat dzēst no šī tālruņa.</string>
+    <string name="crash_keep">Paturēt</string>
+    <string name="crash_no_email_app">Nav atrasta e-pasta lietotne. Varat rakstīt uz %1$s.</string>
+    <string name="crash_email_intro">Ko jūs darījāt, kad InboxIQ aizvērās? (neobligāti)\n\n\nAvārijas dati ir zemāk. Pirms sūtīšanas varat jebko mainīt vai dzēst.</string>
+</resources>

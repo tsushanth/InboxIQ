@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Laporan ranap</string>
+    <string name="crash_settings_body">InboxIQ tertutup secara tidak dijangka baru-baru ini. Butiran beberapa ranap terakhir disimpan pada telefon ini, dengan nombor telefon, alamat e-mel, pautan dan teks petikan telah dibuang. Menghantar laporan akan membuka aplikasi e-mel anda supaya anda boleh membaca dan mengubahnya dahulu; tiada apa yang dihantar secara automatik.</string>
+    <string name="crash_send">Hantar laporan ranap</string>
+    <string name="crash_clear">Kosongkan log ranap</string>
+    <string name="crash_cleared">Log ranap dikosongkan</string>
+    <string name="crash_prompt_title">InboxIQ tertutup secara tidak dijangka</string>
+    <string name="crash_prompt_body">Hantar laporan? Ia membuka aplikasi e-mel anda; tiada apa yang dihantar secara automatik.</string>
+    <string name="crash_prompt_send">Hantar</string>
+    <string name="crash_prompt_not_now">Bukan sekarang</string>
+    <string name="crash_after_send_title">Kosongkan log ranap?</string>
+    <string name="crash_after_send_body">Jika anda sudah menghantar laporan, anda boleh memadamkan butiran ranap yang disimpan daripada telefon ini sekarang.</string>
+    <string name="crash_keep">Kekalkan</string>
+    <string name="crash_no_email_app">Tiada aplikasi e-mel ditemui. Anda boleh menulis kepada %1$s.</string>
+    <string name="crash_email_intro">Apakah yang anda sedang lakukan semasa InboxIQ tertutup? (pilihan)\n\n\nButiran ranap berada di bawah. Anda boleh mengubah atau memadam apa-apa sahaja sebelum menghantar.</string>
+</resources>

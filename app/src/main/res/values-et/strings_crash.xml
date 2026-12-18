@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Kokkujooksmise aruanded</string>
+    <string name="crash_settings_body">InboxIQ sulgus hiljuti ootamatult. Viimaste kokkujooksmiste üksikasjad salvestatakse sellesse telefoni, ilma telefoninumbrite, e-posti aadresside, linkide ja tsiteeritud tekstita. Aruande saatmisel avaneb teie e-posti rakendus, et saaksite selle enne läbi lugeda ja muuta; midagi ei saadeta automaatselt.</string>
+    <string name="crash_send">Saada kokkujooksmise aruanne</string>
+    <string name="crash_clear">Tühjenda kokkujooksmiste logi</string>
+    <string name="crash_cleared">Kokkujooksmiste logi tühjendatud</string>
+    <string name="crash_prompt_title">InboxIQ sulgus ootamatult</string>
+    <string name="crash_prompt_body">Kas saata aruanne? See avab teie e-posti rakenduse; midagi ei saadeta automaatselt.</string>
+    <string name="crash_prompt_send">Saada</string>
+    <string name="crash_prompt_not_now">Mitte praegu</string>
+    <string name="crash_after_send_title">Kas tühjendada kokkujooksmiste logi?</string>
+    <string name="crash_after_send_body">Kui saatsite aruande, võite salvestatud kokkujooksmise andmed nüüd sellest telefonist kustutada.</string>
+    <string name="crash_keep">Jäta alles</string>
+    <string name="crash_no_email_app">E-posti rakendust ei leitud. Võite kirjutada aadressile %1$s.</string>
+    <string name="crash_email_intro">Mida te tegite, kui InboxIQ sulgus? (valikuline)\n\n\nKokkujooksmise üksikasjad on allpool. Enne saatmist võite kõike muuta või kustutada.</string>
+</resources>

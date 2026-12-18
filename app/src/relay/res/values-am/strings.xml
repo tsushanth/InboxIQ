@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">ምደባው የሚከናወነው በዚህ ስልክ ላይ ነው። InboxIQ መለያዎች፣ ማስታወቂያዎች ወይም ትንታኔዎች የሉትም። ከታች ያለውን ከClaude ጋር ተገናኝ እስካላበሩ ድረስ ምንም ነገር ከስልኩ አይወጣም፣ ሲበራም InboxIQ ክፍት በሆነበት ጊዜ ብቻ ነው።</string>
+    <string name="settings_privacy_note">ምደባው የሚከናወነው በዚህ ስልክ ላይ ነው። InboxIQ መለያዎች፣ ማስታወቂያዎች ወይም ትንታኔዎች የሉትም። ከታች ያለውን ከClaude ጋር ተገናኝ እስካላበሩ ድረስ (ሲበራም InboxIQ ክፍት በሆነበት ጊዜ ብቻ) ወይም የብልሽት ሪፖርት በኢሜይል ለመላክ እስካልመረጡ ድረስ ምንም ነገር ከስልኩ አይወጣም።</string>
     <string name="intro_relay_exception">በቅንብሮች ውስጥ ያለው ከClaude ጋር ተገናኝ እስካላበሩት ድረስ ጠፍቶ ይቆያል። የመልዕክት ይዘትን ከስልኩ የሚልክ ብቸኛው ባህሪ ነው፣ እሱም ካዋቀሩት በኋላ ብቻ ነው። የሚሰራው InboxIQ በስክሪንዎ ላይ ክፍት በሆነበት ጊዜ ብቻ ነው።</string>
     <string name="relay_section_blurb">አማራጭ። InboxIQ በስክሪንዎ ላይ ክፍት ሆኖ ሳለ Claude (claude.ai ወይም Claude Desktop፣ በመለያዎ የገቡ) የጽሑፍ መልዕክቶችዎን ማንበብና የምላሽ ረቂቆችን ማዘጋጀት ይችላል። መተግበሪያውን ሲዘጉ መዳረሻው ይቋረጣል። እስካላበሩት ድረስ ጠፍቷል።</string>
     <string name="relay_consent_title">InboxIQ ክፍት ሆኖ ሳለ መልዕክቶችዎን ለClaude ያጋራሉ?</string>

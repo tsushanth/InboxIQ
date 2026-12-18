@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sa phone na ito nagaganap ang pag-aayos. Walang account, ad o analytics ang InboxIQ. Walang lalabas sa phone maliban kung i-on mo ang Kumonekta sa Claude sa ibaba, at kahit noon, habang nakabukas lang ang InboxIQ.</string>
+    <string name="settings_privacy_note">Sa phone na ito nagaganap ang pag-aayos. Walang account, ad o analytics ang InboxIQ. Walang lalabas sa phone maliban kung i-on mo ang Kumonekta sa Claude sa ibaba (at kahit noon, habang nakabukas lang ang InboxIQ) o piliin mong i-email sa amin ang ulat ng pag-crash.</string>
     <string name="intro_relay_exception">Naka-off ang Kumonekta sa Claude, sa Mga Setting, hanggang i-on mo. Ito lang ang feature na nagpapadala ng nilalaman ng mensahe palabas ng phone, at pagkatapos mo lang itong i-set up. Gumagana lang ito habang nakabukas ang InboxIQ sa screen mo.</string>
     <string name="relay_section_blurb">Opsyonal. Habang nakabukas ang InboxIQ sa screen mo, mababasa ng Claude (claude.ai o Claude Desktop, naka-sign in sa account mo) ang mga text message mo at makakagawa ng mga draft ng sagot. Natatapos ang access kapag isinara ang app. Naka-off hanggang i-on mo.</string>
     <string name="relay_consent_title">Ibahagi ang mga mensahe mo sa Claude habang nakabukas ang InboxIQ?</string>

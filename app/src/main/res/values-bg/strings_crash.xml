@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Отчети за сривове</string>
+    <string name="crash_settings_body">InboxIQ неочаквано се затвори неотдавна. Подробности за последните няколко срива се запазват на този телефон, като телефонните номера, имейл адресите, връзките и цитираният текст са премахнати. Изпращането на отчет отваря вашето приложение за имейл, за да можете първо да го прочетете и промените; нищо не се изпраща автоматично.</string>
+    <string name="crash_send">Изпрати отчет за срив</string>
+    <string name="crash_clear">Изчисти дневника на сривовете</string>
+    <string name="crash_cleared">Дневникът на сривовете е изчистен</string>
+    <string name="crash_prompt_title">InboxIQ неочаквано се затвори</string>
+    <string name="crash_prompt_body">Да се изпрати ли отчет? Отваря се вашето приложение за имейл; нищо не се изпраща автоматично.</string>
+    <string name="crash_prompt_send">Изпрати</string>
+    <string name="crash_prompt_not_now">Не сега</string>
+    <string name="crash_after_send_title">Да се изчисти ли дневникът на сривовете?</string>
+    <string name="crash_after_send_body">Ако сте изпратили отчета, вече можете да изтриете запазените подробности за срива от този телефон.</string>
+    <string name="crash_keep">Запази</string>
+    <string name="crash_no_email_app">Не е намерено приложение за имейл. Можете да пишете на %1$s.</string>
+    <string name="crash_email_intro">Какво правехте, когато InboxIQ се затвори? (по избор)\n\n\nПодробностите за срива са по-долу. Можете да промените или изтриете всичко, преди да изпратите.</string>
+</resources>

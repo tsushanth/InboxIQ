@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Zprávy o pádech</string>
+    <string name="crash_settings_body">InboxIQ se nedávno neočekávaně zavřel. Podrobnosti o několika posledních pádech jsou uloženy v tomto telefonu, bez telefonních čísel, e-mailových adres, odkazů a citovaného textu. Odeslání zprávy otevře tvou e-mailovou aplikaci, takže si ji můžeš přečíst a upravit; nic se neodesílá automaticky.</string>
+    <string name="crash_send">Odeslat zprávu o pádu</string>
+    <string name="crash_clear">Vymazat protokol pádů</string>
+    <string name="crash_cleared">Protokol pádů vymazán</string>
+    <string name="crash_prompt_title">InboxIQ se neočekávaně zavřel</string>
+    <string name="crash_prompt_body">Odeslat zprávu? Otevře se tvá e-mailová aplikace; nic se neodesílá automaticky.</string>
+    <string name="crash_prompt_send">Odeslat</string>
+    <string name="crash_prompt_not_now">Teď ne</string>
+    <string name="crash_after_send_title">Vymazat protokol pádů?</string>
+    <string name="crash_after_send_body">Pokud jsi zprávu odeslal, můžeš teď z telefonu smazat uložené podrobnosti o pádech.</string>
+    <string name="crash_keep">Ponechat</string>
+    <string name="crash_no_email_app">Nebyla nalezena žádná e-mailová aplikace. Můžeš napsat na %1$s.</string>
+    <string name="crash_email_intro">Co jsi dělal, když se InboxIQ zavřel? (volitelné)\n\n\nPodrobnosti o pádu jsou níže. Před odesláním můžeš cokoli změnit nebo smazat.</string>
+</resources>

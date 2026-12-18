@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Krasjrapporter</string>
+    <string name="crash_settings_body">InboxIQ har nylig lukket seg uventet. Detaljer om de siste krasjene er lagret på denne telefonen, med telefonnumre, e-postadresser, lenker og sitert tekst fjernet. Når du sender en rapport, åpnes e-postappen din, slik at du kan lese og endre den først. Ingenting sendes automatisk.</string>
+    <string name="crash_send">Send krasjrapport</string>
+    <string name="crash_clear">Tøm krasjloggen</string>
+    <string name="crash_cleared">Krasjloggen er tømt</string>
+    <string name="crash_prompt_title">InboxIQ lukket seg uventet</string>
+    <string name="crash_prompt_body">Vil du sende en rapport? Den åpner e-postappen din. Ingenting sendes automatisk.</string>
+    <string name="crash_prompt_send">Send</string>
+    <string name="crash_prompt_not_now">Ikke nå</string>
+    <string name="crash_after_send_title">Tømme krasjloggen?</string>
+    <string name="crash_after_send_body">Hvis du har sendt rapporten, kan du nå slette de lagrede krasjdetaljene fra denne telefonen.</string>
+    <string name="crash_keep">Behold</string>
+    <string name="crash_no_email_app">Fant ingen e-postapp. Du kan skrive til %1$s.</string>
+    <string name="crash_email_intro">Hva gjorde du da InboxIQ lukket seg? (valgfritt)\n\n\nKrasjdetaljer står nedenfor. Du kan endre eller slette alt før du sender.</string>
+</resources>

@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sortering vind op hierdie foon plaas. InboxIQ het geen rekeninge, advertensies of analise nie. Niks verlaat die foon nie, tensy jy hieronder Koppel aan Claude aanskakel, en dan net terwyl InboxIQ oop is.</string>
+    <string name="settings_privacy_note">Sortering vind op hierdie foon plaas. InboxIQ het geen rekeninge, advertensies of analise nie. Niks verlaat die foon nie, tensy jy hieronder Koppel aan Claude aanskakel (en dan net terwyl InboxIQ oop is) of jy kies om vir ons \'n ineenstortingsverslag te e-pos.</string>
     <string name="intro_relay_exception">Koppel aan Claude, in Instellings, is af totdat jy dit aanskakel. Dit is die enigste funksie wat boodskapinhoud van die foon af stuur, en eers nadat jy dit opgestel het. Dit werk net terwyl InboxIQ op jou skerm oop is.</string>
     <string name="relay_section_blurb">Opsioneel. Terwyl InboxIQ op jou skerm oop is, kan Claude (claude.ai of Claude Desktop, aangemeld by jou rekening) jou teksboodskappe lees en antwoorde opstel. As jy die program toemaak, eindig toegang. Af totdat jy dit aanskakel.</string>
     <string name="relay_consent_title">Deel jou boodskappe met Claude terwyl InboxIQ oop is?</string>

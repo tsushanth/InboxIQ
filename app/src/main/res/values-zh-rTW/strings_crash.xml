@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">當機報告</string>
+    <string name="crash_settings_body">InboxIQ 最近曾意外關閉。最近幾次當機的詳細資料已儲存在這支手機上，其中的電話號碼、電子郵件地址、連結和引用文字皆已移除。傳送報告時會開啟您的電子郵件應用程式，讓您先閱讀及修改內容；系統不會自動傳送任何資料。</string>
+    <string name="crash_send">傳送當機報告</string>
+    <string name="crash_clear">清除當機記錄</string>
+    <string name="crash_cleared">已清除當機記錄</string>
+    <string name="crash_prompt_title">InboxIQ 意外關閉</string>
+    <string name="crash_prompt_body">要傳送報告嗎？這會開啟您的電子郵件應用程式；系統不會自動傳送任何資料。</string>
+    <string name="crash_prompt_send">傳送</string>
+    <string name="crash_prompt_not_now">暫時不要</string>
+    <string name="crash_after_send_title">要清除當機記錄嗎？</string>
+    <string name="crash_after_send_body">如果您已傳送報告，現在可以從這支手機刪除已儲存的當機詳細資料。</string>
+    <string name="crash_keep">保留</string>
+    <string name="crash_no_email_app">找不到電子郵件應用程式。您可以寫信至 %1$s。</string>
+    <string name="crash_email_intro">InboxIQ 關閉時，您正在做什麼？（選填）\n\n\n當機詳細資料如下。傳送前，您可以修改或刪除任何內容。</string>
+</resources>

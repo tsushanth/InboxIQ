@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Relatórios de falhas</string>
+    <string name="crash_settings_body">O InboxIQ foi fechado inesperadamente há pouco tempo. Os detalhes das últimas falhas ficam salvos neste telefone, sem números de telefone, endereços de e-mail, links e texto citado. Enviar um relatório abre seu app de e-mail para que você possa lê-lo e alterá-lo antes; nada é enviado automaticamente.</string>
+    <string name="crash_send">Enviar relatório de falha</string>
+    <string name="crash_clear">Limpar registro de falhas</string>
+    <string name="crash_cleared">Registro de falhas limpo</string>
+    <string name="crash_prompt_title">O InboxIQ foi fechado inesperadamente</string>
+    <string name="crash_prompt_body">Enviar um relatório? Ele abre seu app de e-mail; nada é enviado automaticamente.</string>
+    <string name="crash_prompt_send">Enviar</string>
+    <string name="crash_prompt_not_now">Agora não</string>
+    <string name="crash_after_send_title">Limpar o registro de falhas?</string>
+    <string name="crash_after_send_body">Se você enviou o relatório, pode excluir agora os detalhes da falha salvos neste telefone.</string>
+    <string name="crash_keep">Manter</string>
+    <string name="crash_no_email_app">Nenhum app de e-mail encontrado. Você pode escrever para %1$s.</string>
+    <string name="crash_email_intro">O que você estava fazendo quando o InboxIQ foi fechado? (opcional)\n\n\nOs detalhes da falha estão abaixo. Você pode alterar ou excluir qualquer coisa antes de enviar.</string>
+</resources>

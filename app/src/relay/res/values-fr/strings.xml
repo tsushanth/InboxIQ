@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Le tri se fait sur ce téléphone. InboxIQ n’a ni compte, ni publicité, ni outil d’analyse. Rien ne quitte le téléphone sauf si tu actives Connecter à Claude ci-dessous, et alors uniquement tant qu’InboxIQ est ouverte.</string>
+    <string name="settings_privacy_note">Le tri se fait sur ce téléphone. InboxIQ n’a ni compte, ni publicité, ni outil d’analyse. Rien ne quitte le téléphone sauf si tu actives Connecter à Claude ci-dessous (et alors uniquement tant qu’InboxIQ est ouverte) ou si tu choisis de nous envoyer un rapport de plantage par e-mail.</string>
     <string name="intro_relay_exception">Connecter à Claude, dans les Paramètres, est désactivé tant que tu ne l’actives pas. C’est la seule fonction qui envoie le contenu des messages hors du téléphone, et seulement après que tu l’as configurée. Elle ne fonctionne que tant qu’InboxIQ est ouverte sur ton écran.</string>
     <string name="relay_section_blurb">Facultatif. Tant qu’InboxIQ est ouverte sur ton écran, Claude (claude.ai ou Claude Desktop, connecté à ton compte) peut lire tes SMS et rédiger des brouillons de réponses. Fermer l’application met fin à l’accès. Désactivé tant que tu ne l’actives pas.</string>
     <string name="relay_consent_title">Partager tes messages avec Claude pendant qu’InboxIQ est ouverte ?</string>

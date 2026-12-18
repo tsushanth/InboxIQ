@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sorteringen sker på den här telefonen. InboxIQ har inga konton, ingen reklam och ingen analys. Inget lämnar telefonen om du inte slår på Anslut till Claude nedan, och då bara medan InboxIQ är öppen.</string>
+    <string name="settings_privacy_note">Sorteringen sker på den här telefonen. InboxIQ har inga konton, ingen reklam och ingen analys. Inget lämnar telefonen om du inte slår på Anslut till Claude nedan (och då bara medan InboxIQ är öppen) eller väljer att mejla en kraschrapport till oss.</string>
     <string name="intro_relay_exception">Anslut till Claude, i Inställningar, är avstängt tills du slår på det. Det är den enda funktionen som skickar meddelandeinnehåll från telefonen, och bara efter att du har ställt in den. Den fungerar bara medan InboxIQ är öppen på din skärm.</string>
     <string name="relay_section_blurb">Valfritt. Medan InboxIQ är öppen på din skärm kan Claude (claude.ai eller Claude Desktop, inloggad på ditt konto) läsa dina sms och skriva utkast till svar. När du stänger appen upphör åtkomsten. Avstängt tills du slår på det.</string>
     <string name="relay_consent_title">Dela dina meddelanden med Claude medan InboxIQ är öppen?</string>
