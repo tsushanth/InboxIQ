@@ -82,6 +82,8 @@ class CrashReportsTest {
         val i = CrashReports.emailIntent(context, "INTRO")
         assertEquals(Intent.ACTION_SENDTO, i.action)
         assertEquals("mailto", i.data?.scheme)
+        // The ScribeAI support address, the one the kreativekoala.llc privacy paragraph names (owner decision 2026-12-18).
+        assertEquals("support@scribeai.online", CrashReports.SUPPORT_EMAIL)
         assertArrayEquals(arrayOf(CrashReports.SUPPORT_EMAIL), i.getStringArrayExtra(Intent.EXTRA_EMAIL))
         assertTrue(i.getStringExtra(Intent.EXTRA_SUBJECT)!!.startsWith("InboxIQ crash report, "))
         val body = i.getStringExtra(Intent.EXTRA_TEXT)!!
