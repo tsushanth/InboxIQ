@@ -28,6 +28,10 @@ spam, suspected scam) using a model that runs on your phone.
 - Voice memos use the microphone only while you hold the button and are transcribed on the device.
 - An optional larger on-device model can be downloaded; Google Play performs that download, and it contains no data
   from your phone. Google's handling of Play downloads is covered by Google's own policies.
+- If InboxIQ crashes, it keeps a short crash log on the phone (app version, Android version, phone model, time and
+  the technical error trace, with phone numbers, email addresses, links and quoted text removed). It is never sent
+  automatically. Settings offers "Send crash report", which opens your own email app with the report in the message,
+  where you can read, edit or discard it before sending. If you send it, we use it only to fix the crash.
 - Uninstalling InboxIQ deletes its local data. We do not receive, sell, or share your data, and do not use it to
   train AI models.
 - Permissions: SMS/MMS (send, receive, read: required for a default SMS app), Contacts (show names), Notifications,

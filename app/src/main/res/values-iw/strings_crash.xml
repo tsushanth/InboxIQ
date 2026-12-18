@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">דוחות קריסה</string>
+    <string name="crash_settings_body">InboxIQ נסגרה באופן בלתי צפוי לאחרונה. הפרטים של הקריסות האחרונות נשמרים בטלפון הזה, לאחר הסרת מספרי טלפון, כתובות אימייל, קישורים וטקסט מצוטט. שליחת דוח פותחת את אפליקציית האימייל שלכם כדי שתוכלו לקרוא ולשנות אותו קודם; שום דבר לא נשלח אוטומטית.</string>
+    <string name="crash_send">שליחת דוח קריסה</string>
+    <string name="crash_clear">מחיקת יומן הקריסות</string>
+    <string name="crash_cleared">יומן הקריסות נמחק</string>
+    <string name="crash_prompt_title">InboxIQ נסגרה באופן בלתי צפוי</string>
+    <string name="crash_prompt_body">לשלוח דוח? תיפתח אפליקציית האימייל שלכם; שום דבר לא נשלח אוטומטית.</string>
+    <string name="crash_prompt_send">שליחה</string>
+    <string name="crash_prompt_not_now">לא עכשיו</string>
+    <string name="crash_after_send_title">למחוק את יומן הקריסות?</string>
+    <string name="crash_after_send_body">אם שלחתם את הדוח, אפשר למחוק עכשיו מהטלפון הזה את פרטי הקריסה השמורים.</string>
+    <string name="crash_keep">השארה</string>
+    <string name="crash_no_email_app">לא נמצאה אפליקציית אימייל. אפשר לכתוב אל %1$s.</string>
+    <string name="crash_email_intro">מה עשיתם כש-InboxIQ נסגרה? (לא חובה)\n\n\nפרטי הקריסה מופיעים למטה. אפשר לשנות או למחוק כל דבר לפני השליחה.</string>
+</resources>

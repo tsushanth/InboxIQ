@@ -2,7 +2,7 @@
     <!-- Optional "Connect to Claude" relay: disclosure text. Keep in sync with
          docs/DATA_SAFETY.md and the privacy policy. Changing what is shared => bump
          RelayConfig.CONSENT_VERSION. -->
-    <string name="settings_privacy_note">Sorting happens on this phone. InboxIQ has no accounts, ads or analytics. Nothing leaves the phone unless you turn on Connect to Claude below, and then only while InboxIQ is open.</string>
+    <string name="settings_privacy_note">Sorting happens on this phone. InboxIQ has no accounts, ads or analytics. Nothing leaves the phone unless you turn on Connect to Claude below (and then only while InboxIQ is open) or you choose to email us a crash report.</string>
     <string name="intro_relay_exception">Connect to Claude, in Settings, is off until you turn it on. It is the only feature that sends message content off the phone, and only after you set it up. It works only while InboxIQ is open on your screen.</string>
 
     <!-- Optional "Connect to Claude" relay: disclosure text. Keep in sync with

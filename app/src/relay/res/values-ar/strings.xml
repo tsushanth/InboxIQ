@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">يتم الفرز على هذا الهاتف. لا يوجد في InboxIQ حسابات أو إعلانات أو تحليلات. لا يغادر أي شيء الهاتف ما لم تفعّل «الاتصال بـ Claude» أدناه، وحتى حينها فقط أثناء فتح InboxIQ.</string>
+    <string name="settings_privacy_note">يتم الفرز على هذا الهاتف. لا يوجد في InboxIQ حسابات أو إعلانات أو تحليلات. لا يغادر أي شيء الهاتف ما لم تفعّل «الاتصال بـ Claude» أدناه (وحتى حينها فقط أثناء فتح InboxIQ) أو تختار إرسال تقرير أعطال إلينا بالبريد الإلكتروني.</string>
     <string name="intro_relay_exception">يظل «الاتصال بـ Claude» في الإعدادات متوقفًا إلى أن تفعّله. وهو الميزة الوحيدة التي ترسل محتوى الرسائل خارج الهاتف، ولا يحدث ذلك إلا بعد إعدادها. ولا تعمل إلا أثناء فتح InboxIQ على شاشتك.</string>
     <string name="relay_section_blurb">اختياري. أثناء فتح InboxIQ على شاشتك، يمكن لـ Claude (على claude.ai أو Claude Desktop، بعد تسجيل الدخول إلى حسابك) قراءة رسائلك النصية وصياغة مسودات الردود. يؤدي إغلاق التطبيق إلى إنهاء الوصول. متوقف إلى أن تفعّله.</string>
     <string name="relay_consent_title">هل تريد مشاركة رسائلك مع Claude أثناء فتح InboxIQ؟</string>

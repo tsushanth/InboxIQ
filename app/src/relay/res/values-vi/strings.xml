@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Việc sắp xếp diễn ra trên điện thoại này. InboxIQ không có tài khoản, quảng cáo hay phân tích. Không có gì rời khỏi điện thoại trừ khi bạn bật Kết nối với Claude bên dưới, và khi đó cũng chỉ trong lúc InboxIQ đang mở.</string>
+    <string name="settings_privacy_note">Việc sắp xếp diễn ra trên điện thoại này. InboxIQ không có tài khoản, quảng cáo hay phân tích. Không có gì rời khỏi điện thoại trừ khi bạn bật Kết nối với Claude bên dưới (và khi đó cũng chỉ trong lúc InboxIQ đang mở) hoặc bạn chọn gửi email báo cáo sự cố cho chúng tôi.</string>
     <string name="intro_relay_exception">Kết nối với Claude, trong Cài đặt, ở trạng thái tắt cho đến khi bạn bật. Đây là tính năng duy nhất gửi nội dung tin nhắn ra khỏi điện thoại, và chỉ sau khi bạn thiết lập. Tính năng chỉ hoạt động khi InboxIQ đang mở trên màn hình của bạn.</string>
     <string name="relay_section_blurb">Tùy chọn. Khi InboxIQ đang mở trên màn hình của bạn, Claude (claude.ai hoặc Claude Desktop, đã đăng nhập vào tài khoản của bạn) có thể đọc tin nhắn SMS và soạn nháp trả lời. Đóng ứng dụng sẽ chấm dứt quyền truy cập. Tắt cho đến khi bạn bật.</string>
     <string name="relay_consent_title">Chia sẻ tin nhắn của bạn với Claude khi InboxIQ đang mở?</string>

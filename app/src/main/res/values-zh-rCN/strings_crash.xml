@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">崩溃报告</string>
+    <string name="crash_settings_body">InboxIQ 最近意外关闭。最近几次崩溃的详细信息已保存在这部手机上，其中的电话号码、电子邮件地址、链接和引用文字均已移除。发送报告会打开您的电子邮件应用，以便您先阅读和修改；不会自动发送任何内容。</string>
+    <string name="crash_send">发送崩溃报告</string>
+    <string name="crash_clear">清除崩溃日志</string>
+    <string name="crash_cleared">崩溃日志已清除</string>
+    <string name="crash_prompt_title">InboxIQ 意外关闭</string>
+    <string name="crash_prompt_body">要发送报告吗？这会打开您的电子邮件应用；不会自动发送任何内容。</string>
+    <string name="crash_prompt_send">发送</string>
+    <string name="crash_prompt_not_now">以后再说</string>
+    <string name="crash_after_send_title">要清除崩溃日志吗？</string>
+    <string name="crash_after_send_body">如果您已发送报告，现在可以从这部手机中删除已保存的崩溃详细信息。</string>
+    <string name="crash_keep">保留</string>
+    <string name="crash_no_email_app">未找到电子邮件应用。您可以写信至 %1$s。</string>
+    <string name="crash_email_intro">InboxIQ 关闭时您正在做什么？（可选）\n\n\n崩溃详细信息见下方。发送前您可以更改或删除任何内容。</string>
+</resources>

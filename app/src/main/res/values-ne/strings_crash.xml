@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">क्र्यास रिपोर्टहरू</string>
+    <string name="crash_settings_body">InboxIQ हालै अप्रत्याशित रूपमा बन्द भयो। पछिल्ला केही क्र्यासका विवरण यही फोनमा सुरक्षित गरिएका छन्, जसमा फोन नम्बर, इमेल ठेगाना, लिङ्क र उद्धृत टेक्स्ट हटाइएको छ। रिपोर्ट पठाउँदा तपाईंको इमेल एप खुल्छ, ताकि तपाईंले पहिले पढेर परिवर्तन गर्न सक्नुहुन्छ; केही पनि स्वतः पठाइँदैन।</string>
+    <string name="crash_send">क्र्यास रिपोर्ट पठाउनुहोस्</string>
+    <string name="crash_clear">क्र्यास लग खाली गर्नुहोस्</string>
+    <string name="crash_cleared">क्र्यास लग खाली गरियो</string>
+    <string name="crash_prompt_title">InboxIQ अप्रत्याशित रूपमा बन्द भयो</string>
+    <string name="crash_prompt_body">रिपोर्ट पठाउने? यसले तपाईंको इमेल एप खोल्छ; केही पनि स्वतः पठाइँदैन।</string>
+    <string name="crash_prompt_send">पठाउनुहोस्</string>
+    <string name="crash_prompt_not_now">अहिले होइन</string>
+    <string name="crash_after_send_title">क्र्यास लग खाली गर्ने?</string>
+    <string name="crash_after_send_body">तपाईंले रिपोर्ट पठाइसक्नुभएको छ भने, सुरक्षित गरिएका क्र्यास विवरण अब यो फोनबाट मेटाउन सक्नुहुन्छ।</string>
+    <string name="crash_keep">राख्नुहोस्</string>
+    <string name="crash_no_email_app">कुनै इमेल एप फेला परेन। तपाईं %1$s मा लेख्न सक्नुहुन्छ।</string>
+    <string name="crash_email_intro">InboxIQ बन्द हुँदा तपाईं के गर्दै हुनुहुन्थ्यो? (ऐच्छिक)\n\n\nक्र्यासका विवरण तल छन्। पठाउनुअघि तपाईं जुनसुकै कुरा परिवर्तन वा मेटाउन सक्नुहुन्छ।</string>
+</resources>

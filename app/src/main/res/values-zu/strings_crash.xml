@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Imibiko yokuphahlazeka</string>
+    <string name="crash_settings_body">I-InboxIQ ivaleke ngokungalindelekile muva nje. Imininingwane yokuphahlazeka kwamuva ilondolozwe kule foni, kususwe izinombolo zefoni, amakheli e-imeyili, izixhumanisi nombhalo okhishiwe. Ukuthumela umbiko kuvula i-app yakho ye-imeyili ukuze uyifunde futhi uyishintshe kuqala; akukho okuthunyelwa ngokuzenzakalelayo.</string>
+    <string name="crash_send">Thumela umbiko wokuphahlazeka</string>
+    <string name="crash_clear">Sula irekhodi lokuphahlazeka</string>
+    <string name="crash_cleared">Irekhodi lokuphahlazeka lisusiwe</string>
+    <string name="crash_prompt_title">I-InboxIQ ivaleke ngokungalindelekile</string>
+    <string name="crash_prompt_body">Thumela umbiko? Uvula i-app yakho ye-imeyili; akukho okuthunyelwa ngokuzenzakalelayo.</string>
+    <string name="crash_prompt_send">Thumela</string>
+    <string name="crash_prompt_not_now">Hhayi manje</string>
+    <string name="crash_after_send_title">Sula irekhodi lokuphahlazeka?</string>
+    <string name="crash_after_send_body">Uma uthumele umbiko, ungasusa manje imininingwane yokuphahlazeka elondoloziwe kule foni.</string>
+    <string name="crash_keep">Gcina</string>
+    <string name="crash_no_email_app">Ayikho i-app ye-imeyili etholakele. Ungabhalela ku-%1$s.</string>
+    <string name="crash_email_intro">Bewenzani lapho i-InboxIQ ivaleka? (ngokuzikhethela)\n\n\nImininingwane yokuphahlazeka iphansi. Ungashintsha noma wesule noma yini ngaphambi kokuthumela.</string>
+</resources>

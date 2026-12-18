@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Pemilahan terjadi di ponsel ini. InboxIQ tidak memiliki akun, iklan, atau analitik. Tidak ada yang keluar dari ponsel kecuali Anda mengaktifkan Hubungkan ke Claude di bawah, dan itu pun hanya saat InboxIQ terbuka.</string>
+    <string name="settings_privacy_note">Pemilahan terjadi di ponsel ini. InboxIQ tidak memiliki akun, iklan, atau analitik. Tidak ada yang keluar dari ponsel kecuali Anda mengaktifkan Hubungkan ke Claude di bawah (dan itu pun hanya saat InboxIQ terbuka) atau Anda memilih untuk mengirim laporan crash kepada kami lewat email.</string>
     <string name="intro_relay_exception">Hubungkan ke Claude, di Setelan, nonaktif sampai Anda mengaktifkannya. Ini satu-satunya fitur yang mengirim isi pesan keluar dari ponsel, dan hanya setelah Anda menyiapkannya. Fitur ini hanya berfungsi saat InboxIQ terbuka di layar Anda.</string>
     <string name="relay_section_blurb">Opsional. Saat InboxIQ terbuka di layar Anda, Claude (claude.ai atau Claude Desktop, yang masuk ke akun Anda) dapat membaca SMS Anda dan menyusun draf balasan. Menutup aplikasi mengakhiri akses. Nonaktif sampai Anda mengaktifkannya.</string>
     <string name="relay_consent_title">Bagikan pesan Anda dengan Claude saat InboxIQ terbuka?</string>

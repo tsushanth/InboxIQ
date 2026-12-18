@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sortiranje se odvija na ovom telefonu. InboxIQ nema račune, oglase ni analitiku. Ništa ne napušta telefon osim ako ispod ne uključite Poveži s Claudeom, i to samo dok je InboxIQ otvoren.</string>
+    <string name="settings_privacy_note">Sortiranje se odvija na ovom telefonu. InboxIQ nema račune, oglase ni analitiku. Ništa ne napušta telefon osim ako ispod ne uključite Poveži s Claudeom (i to samo dok je InboxIQ otvoren) ili ne odlučite da nam e-poštom pošaljete izvještaj o rušenju.</string>
     <string name="intro_relay_exception">Poveži s Claudeom, u Postavkama, isključeno je dok ga ne uključite. To je jedina funkcija koja šalje sadržaj poruka s telefona, i to tek nakon što je postavite. Radi samo dok je InboxIQ otvoren na vašem ekranu.</string>
     <string name="relay_section_blurb">Opcionalno. Dok je InboxIQ otvoren na vašem ekranu, Claude (claude.ai ili Claude Desktop, prijavljen na vaš račun) može čitati vaše tekstualne poruke i pisati nacrte odgovora. Zatvaranjem aplikacije pristup se prekida. Isključeno dok ga ne uključite.</string>
     <string name="relay_consent_title">Podijeliti vaše poruke s Claudeom dok je InboxIQ otvoren?</string>

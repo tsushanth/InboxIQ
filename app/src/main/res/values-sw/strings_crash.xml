@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Ripoti za hitilafu</string>
+    <string name="crash_settings_body">InboxIQ ilifungwa ghafla hivi karibuni. Maelezo ya hitilafu chache za mwisho yamehifadhiwa kwenye simu hii, huku nambari za simu, anwani za barua pepe, viungo na maandishi yaliyonukuliwa yakiondolewa. Kutuma ripoti hufungua programu yako ya barua pepe ili uisome na kuibadilisha kwanza; hakuna kinachotumwa kiotomatiki.</string>
+    <string name="crash_send">Tuma ripoti ya hitilafu</string>
+    <string name="crash_clear">Futa kumbukumbu ya hitilafu</string>
+    <string name="crash_cleared">Kumbukumbu ya hitilafu imefutwa</string>
+    <string name="crash_prompt_title">InboxIQ ilifungwa ghafla</string>
+    <string name="crash_prompt_body">Tuma ripoti? Hufungua programu yako ya barua pepe; hakuna kinachotumwa kiotomatiki.</string>
+    <string name="crash_prompt_send">Tuma</string>
+    <string name="crash_prompt_not_now">Si sasa</string>
+    <string name="crash_after_send_title">Ufute kumbukumbu ya hitilafu?</string>
+    <string name="crash_after_send_body">Ikiwa umetuma ripoti, sasa unaweza kufuta maelezo ya hitilafu yaliyohifadhiwa kwenye simu hii.</string>
+    <string name="crash_keep">Weka</string>
+    <string name="crash_no_email_app">Hakuna programu ya barua pepe iliyopatikana. Unaweza kuandika kwa %1$s.</string>
+    <string name="crash_email_intro">Ulikuwa unafanya nini InboxIQ ilipofungwa? (si lazima)\n\n\nMaelezo ya hitilafu yako hapa chini. Unaweza kubadilisha au kufuta chochote kabla ya kutuma.</string>
+</resources>

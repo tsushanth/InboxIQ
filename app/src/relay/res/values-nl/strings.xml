@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Het sorteren gebeurt op deze telefoon. InboxIQ heeft geen accounts, advertenties of analyses. Er verlaat niets de telefoon, tenzij je hieronder Verbinden met Claude aanzet, en dan alleen zolang InboxIQ open is.</string>
+    <string name="settings_privacy_note">Het sorteren gebeurt op deze telefoon. InboxIQ heeft geen accounts, advertenties of analyses. Er verlaat niets de telefoon, tenzij je hieronder Verbinden met Claude aanzet (en dan alleen zolang InboxIQ open is) of ervoor kiest ons een crashrapport te e-mailen.</string>
     <string name="intro_relay_exception">Verbinden met Claude, in Instellingen, staat uit totdat je het aanzet. Het is de enige functie die berichtinhoud van de telefoon verstuurt, en pas nadat je het hebt ingesteld. Het werkt alleen zolang InboxIQ open is op je scherm.</string>
     <string name="relay_section_blurb">Optioneel. Zolang InboxIQ open is op je scherm, kan Claude (claude.ai of Claude Desktop, ingelogd op je account) je sms-berichten lezen en antwoorden opstellen. Als je de app sluit, stopt de toegang. Staat uit totdat je het aanzet.</string>
     <string name="relay_consent_title">Je berichten met Claude delen zolang InboxIQ open is?</string>

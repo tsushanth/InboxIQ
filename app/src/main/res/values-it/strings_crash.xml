@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Rapporti sugli arresti anomali</string>
+    <string name="crash_settings_body">InboxIQ si è chiusa in modo imprevisto di recente. I dettagli degli ultimi arresti anomali sono salvati su questo telefono, senza numeri di telefono, indirizzi email, link e testo citato. L\'invio di un rapporto apre la tua app email così puoi leggerlo e modificarlo prima; nulla viene inviato automaticamente.</string>
+    <string name="crash_send">Invia rapporto sull\'arresto anomalo</string>
+    <string name="crash_clear">Cancella registro arresti anomali</string>
+    <string name="crash_cleared">Registro arresti anomali cancellato</string>
+    <string name="crash_prompt_title">InboxIQ si è chiusa in modo imprevisto</string>
+    <string name="crash_prompt_body">Inviare un rapporto? Si apre la tua app email; nulla viene inviato automaticamente.</string>
+    <string name="crash_prompt_send">Invia</string>
+    <string name="crash_prompt_not_now">Non ora</string>
+    <string name="crash_after_send_title">Cancellare il registro degli arresti anomali?</string>
+    <string name="crash_after_send_body">Se hai inviato il rapporto, ora puoi eliminare da questo telefono i dettagli salvati degli arresti anomali.</string>
+    <string name="crash_keep">Mantieni</string>
+    <string name="crash_no_email_app">Nessuna app email trovata. Puoi scrivere a %1$s.</string>
+    <string name="crash_email_intro">Cosa stavi facendo quando InboxIQ si è chiusa? (facoltativo)\n\n\nI dettagli dell\'arresto anomalo sono qui sotto. Puoi modificare o eliminare qualsiasi cosa prima di inviare.</string>
+</resources>

@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Ukuhlela kwenzeka kule foni. I-InboxIQ ayinawo ama-akhawunti, ukukhangisa noma ukuhlaziya. Akukho okushiya efonini ngaphandle uma ukhanyisa u-Xhuma ku-Claude ngezansi, bese kuphela ngenkathi i-InboxIQ ivuliwe.</string>
+    <string name="settings_privacy_note">Ukuhlela kwenzeka kule foni. I-InboxIQ ayinawo ama-akhawunti, ukukhangisa noma ukuhlaziya. Akukho okushiya efonini ngaphandle uma ukhanyisa u-Xhuma ku-Claude ngezansi (bese kuphela ngenkathi i-InboxIQ ivuliwe) noma uthatha isinqumo sokusithumelela umbiko wokuphahlazeka nge-imeyili.</string>
     <string name="intro_relay_exception">U-Xhuma ku-Claude, ezilungiselelweni, uvaliwe kuze kube ukhanyisa. Yisona kuphela isici esithumela okuqukethwe imilayezo ngaphandle kwefoni, futhi kuphela ngemva kokusilungisa. Sisebenza kuphela ngenkathi i-InboxIQ ivuliwe esikrinini sakho.</string>
     <string name="relay_section_blurb">Okungakhethwa. Ngenkathi i-InboxIQ ivuliwe esikrinini sakho, i-Claude (claude.ai noma i-Claude Desktop, ingene ku-akhawunti yakho) ingafunda imilayezo yakho yombhalo futhi iqambe amadrafti eziphendulo. Ukuvala uhlelo lokusebenza kuphelisa ukufinyelela. Kuvaliwe kuze kube ukhanyisa.</string>
     <string name="relay_consent_title">Yabelana ngemilayezo yakho ne-Claude ngenkathi i-InboxIQ ivuliwe?</string>

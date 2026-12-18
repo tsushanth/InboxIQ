@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">ລາຍງານແອັບຂັດຂ້ອງ</string>
+    <string name="crash_settings_body">InboxIQ ປິດລົງແບບບໍ່ຄາດຄິດເມື່ອບໍ່ດົນມານີ້. ລາຍລະອຽດຂອງການຂັດຂ້ອງຄັ້ງຫຼ້າສຸດຈຳນວນໜຶ່ງຖືກບັນທຶກໄວ້ໃນໂທລະສັບເຄື່ອງນີ້ ໂດຍລຶບເບີໂທລະສັບ, ທີ່ຢູ່ອີເມລ, ລິ້ງ ແລະ ຂໍ້ຄວາມທີ່ອ້າງອີງອອກແລ້ວ. ການສົ່ງລາຍງານຈະເປີດແອັບອີເມລຂອງທ່ານ ເພື່ອໃຫ້ທ່ານອ່ານ ແລະ ແກ້ໄຂໄດ້ກ່ອນ; ບໍ່ມີຫຍັງຖືກສົ່ງອັດຕະໂນມັດ.</string>
+    <string name="crash_send">ສົ່ງລາຍງານການຂັດຂ້ອງ</string>
+    <string name="crash_clear">ລຶບບັນທຶກການຂັດຂ້ອງ</string>
+    <string name="crash_cleared">ລຶບບັນທຶກການຂັດຂ້ອງແລ້ວ</string>
+    <string name="crash_prompt_title">InboxIQ ປິດລົງແບບບໍ່ຄາດຄິດ</string>
+    <string name="crash_prompt_body">ສົ່ງລາຍງານບໍ? ມັນຈະເປີດແອັບອີເມລຂອງທ່ານ; ບໍ່ມີຫຍັງຖືກສົ່ງອັດຕະໂນມັດ.</string>
+    <string name="crash_prompt_send">ສົ່ງ</string>
+    <string name="crash_prompt_not_now">ຍັງກ່ອນ</string>
+    <string name="crash_after_send_title">ລຶບບັນທຶກການຂັດຂ້ອງບໍ?</string>
+    <string name="crash_after_send_body">ຖ້າທ່ານສົ່ງລາຍງານແລ້ວ ທ່ານສາມາດລຶບລາຍລະອຽດການຂັດຂ້ອງທີ່ບັນທຶກໄວ້ອອກຈາກໂທລະສັບເຄື່ອງນີ້ໄດ້ດຽວນີ້.</string>
+    <string name="crash_keep">ເກັບໄວ້</string>
+    <string name="crash_no_email_app">ບໍ່ພົບແອັບອີເມລ. ທ່ານສາມາດຂຽນຫາ %1$s ໄດ້.</string>
+    <string name="crash_email_intro">ທ່ານກຳລັງເຮັດຫຍັງຢູ່ຕອນ InboxIQ ປິດລົງ? (ບໍ່ບັງຄັບ)\n\n\nລາຍລະອຽດການຂັດຂ້ອງຢູ່ດ້ານລຸ່ມ. ທ່ານສາມາດແກ້ໄຂ ຫຼື ລຶບຫຍັງກໍໄດ້ກ່ອນສົ່ງ.</string>
+</resources>

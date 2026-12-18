@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Отчёты о сбоях</string>
+    <string name="crash_settings_body">InboxIQ недавно неожиданно закрылся. Сведения о нескольких последних сбоях сохранены на этом телефоне; номера телефонов, адреса электронной почты, ссылки и цитируемый текст из них удалены. При отправке отчёта открывается ваше почтовое приложение, чтобы вы могли сначала прочитать и изменить его; ничего не отправляется автоматически.</string>
+    <string name="crash_send">Отправить отчёт о сбое</string>
+    <string name="crash_clear">Очистить журнал сбоев</string>
+    <string name="crash_cleared">Журнал сбоев очищен</string>
+    <string name="crash_prompt_title">InboxIQ неожиданно закрылся</string>
+    <string name="crash_prompt_body">Отправить отчёт? Откроется ваше почтовое приложение; ничего не отправляется автоматически.</string>
+    <string name="crash_prompt_send">Отправить</string>
+    <string name="crash_prompt_not_now">Не сейчас</string>
+    <string name="crash_after_send_title">Очистить журнал сбоев?</string>
+    <string name="crash_after_send_body">Если вы отправили отчёт, теперь можно удалить сохранённые сведения о сбоях с этого телефона.</string>
+    <string name="crash_keep">Оставить</string>
+    <string name="crash_no_email_app">Почтовое приложение не найдено. Вы можете написать на %1$s.</string>
+    <string name="crash_email_intro">Что вы делали, когда InboxIQ закрылся? (необязательно)\n\n\nСведения о сбое приведены ниже. Перед отправкой вы можете изменить или удалить что угодно.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Nosozlik hisobotlari</string>
+    <string name="crash_settings_body">InboxIQ yaqinda kutilmaganda yopilib qoldi. Oxirgi bir nechta nosozlik tafsilotlari shu telefonda saqlanadi, bunda telefon raqamlari, email manzillar, havolalar va iqtibos qilingan matn olib tashlanadi. Hisobotni yuborish email ilovangizni ochadi, shunda uni avval o\'qib, o\'zgartirishingiz mumkin; hech narsa avtomatik yuborilmaydi.</string>
+    <string name="crash_send">Nosozlik hisobotini yuborish</string>
+    <string name="crash_clear">Nosozliklar jurnalini tozalash</string>
+    <string name="crash_cleared">Nosozliklar jurnali tozalandi</string>
+    <string name="crash_prompt_title">InboxIQ kutilmaganda yopildi</string>
+    <string name="crash_prompt_body">Hisobot yuborilsinmi? U email ilovangizni ochadi; hech narsa avtomatik yuborilmaydi.</string>
+    <string name="crash_prompt_send">Yuborish</string>
+    <string name="crash_prompt_not_now">Hozir emas</string>
+    <string name="crash_after_send_title">Nosozliklar jurnali tozalansinmi?</string>
+    <string name="crash_after_send_body">Hisobotni yuborgan bo\'lsangiz, saqlangan nosozlik tafsilotlarini endi shu telefondan o\'chirishingiz mumkin.</string>
+    <string name="crash_keep">Qoldirish</string>
+    <string name="crash_no_email_app">Email ilovasi topilmadi. %1$s manziliga yozishingiz mumkin.</string>
+    <string name="crash_email_intro">InboxIQ yopilganda nima qilayotgan edingiz? (ixtiyoriy)\n\n\nNosozlik tafsilotlari quyida. Yuborishdan oldin istalgan narsani o\'zgartirishingiz yoki o\'chirishingiz mumkin.</string>
+</resources>

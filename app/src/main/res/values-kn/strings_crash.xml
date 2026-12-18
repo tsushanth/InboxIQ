@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">ಕ್ರ್ಯಾಶ್ ವರದಿಗಳು</string>
+    <string name="crash_settings_body">InboxIQ ಇತ್ತೀಚೆಗೆ ಅನಿರೀಕ್ಷಿತವಾಗಿ ಮುಚ್ಚಿಹೋಯಿತು. ಕೊನೆಯ ಕೆಲವು ಕ್ರ್ಯಾಶ್‌ಗಳ ವಿವರಗಳನ್ನು ಈ ಫೋನ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ; ಫೋನ್ ಸಂಖ್ಯೆಗಳು, ಇಮೇಲ್ ವಿಳಾಸಗಳು, ಲಿಂಕ್‌ಗಳು ಮತ್ತು ಉಲ್ಲೇಖಿತ ಪಠ್ಯವನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ. ವರದಿಯನ್ನು ಕಳುಹಿಸಿದರೆ ನಿಮ್ಮ ಇಮೇಲ್ ಆ್ಯಪ್ ತೆರೆಯುತ್ತದೆ, ಆಗ ನೀವು ಮೊದಲು ಅದನ್ನು ಓದಿ ಬದಲಾಯಿಸಬಹುದು; ಏನನ್ನೂ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="crash_send">ಕ್ರ್ಯಾಶ್ ವರದಿ ಕಳುಹಿಸಿ</string>
+    <string name="crash_clear">ಕ್ರ್ಯಾಶ್ ಲಾಗ್ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="crash_cleared">ಕ್ರ್ಯಾಶ್ ಲಾಗ್ ತೆರವುಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="crash_prompt_title">InboxIQ ಅನಿರೀಕ್ಷಿತವಾಗಿ ಮುಚ್ಚಿಹೋಯಿತು</string>
+    <string name="crash_prompt_body">ವರದಿ ಕಳುಹಿಸಬೇಕೇ? ಇದು ನಿಮ್ಮ ಇಮೇಲ್ ಆ್ಯಪ್ ತೆರೆಯುತ್ತದೆ; ಏನನ್ನೂ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="crash_prompt_send">ಕಳುಹಿಸಿ</string>
+    <string name="crash_prompt_not_now">ಈಗ ಬೇಡ</string>
+    <string name="crash_after_send_title">ಕ್ರ್ಯಾಶ್ ಲಾಗ್ ತೆರವುಗೊಳಿಸಬೇಕೇ?</string>
+    <string name="crash_after_send_body">ನೀವು ವರದಿಯನ್ನು ಕಳುಹಿಸಿದ್ದರೆ, ಉಳಿಸಿದ ಕ್ರ್ಯಾಶ್ ವಿವರಗಳನ್ನು ಈಗ ಈ ಫೋನ್‌ನಿಂದ ಅಳಿಸಬಹುದು.</string>
+    <string name="crash_keep">ಇರಿಸಿ</string>
+    <string name="crash_no_email_app">ಯಾವುದೇ ಇಮೇಲ್ ಆ್ಯಪ್ ಕಂಡುಬಂದಿಲ್ಲ. ನೀವು %1$s ಗೆ ಬರೆಯಬಹುದು.</string>
+    <string name="crash_email_intro">InboxIQ ಮುಚ್ಚಿಹೋದಾಗ ನೀವು ಏನು ಮಾಡುತ್ತಿದ್ದಿರಿ? (ಐಚ್ಛಿಕ)\n\n\nಕ್ರ್ಯಾಶ್ ವಿವರಗಳು ಕೆಳಗಿವೆ. ಕಳುಹಿಸುವ ಮೊದಲು ನೀವು ಯಾವುದನ್ನಾದರೂ ಬದಲಾಯಿಸಬಹುದು ಅಥವಾ ಅಳಿಸಬಹುದು.</string>
+</resources>

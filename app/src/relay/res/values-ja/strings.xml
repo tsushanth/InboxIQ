@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">仕分けはこのスマートフォン上で行われます。InboxIQにはアカウント、広告、分析がありません。下の「Claudeに接続」をオンにしない限り、スマートフォンの外には何も送信されず、オンにした場合もInboxIQを開いている間だけです。</string>
+    <string name="settings_privacy_note">仕分けはこのスマートフォン上で行われます。InboxIQにはアカウント、広告、分析がありません。下の「Claudeに接続」をオンにした場合（その場合もInboxIQを開いている間だけ）か、クラッシュレポートをメールで送ることを選んだ場合を除き、スマートフォンの外には何も送信されません。</string>
     <string name="intro_relay_exception">設定の「Claudeに接続」は、オンにするまで無効です。これはメッセージの内容をスマートフォンの外に送信する唯一の機能で、設定を行った後にのみ動作します。InboxIQが画面に表示されている間だけ動作します。</string>
     <string name="relay_section_blurb">オプション機能です。InboxIQが画面に表示されている間、Claude（お使いのアカウントでサインインしたclaude.aiまたはClaude Desktop）がテキストメッセージを読み取り、返信の下書きを作成できます。アプリを閉じるとアクセスは終了します。オンにするまでは無効です。</string>
     <string name="relay_consent_title">InboxIQを開いている間、メッセージをClaudeと共有しますか？</string>

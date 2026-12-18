@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Доголдлын тайлан</string>
+    <string name="crash_settings_body">InboxIQ саяхан гэнэт хаагдсан. Сүүлийн хэдэн доголдлын дэлгэрэнгүй мэдээлэл энэ утсанд хадгалагдсан бөгөөд утасны дугаар, и-мэйл хаяг, холбоос, ишлэсэн текстийг хассан. Тайлан илгээхэд таны и-мэйл апп нээгдэх тул илгээхээсээ өмнө уншиж, өөрчилж болно; юу ч автоматаар илгээгдэхгүй.</string>
+    <string name="crash_send">Доголдлын тайлан илгээх</string>
+    <string name="crash_clear">Доголдлын логийг цэвэрлэх</string>
+    <string name="crash_cleared">Доголдлын лог цэвэрлэгдлээ</string>
+    <string name="crash_prompt_title">InboxIQ гэнэт хаагдлаа</string>
+    <string name="crash_prompt_body">Тайлан илгээх үү? Энэ нь таны и-мэйл аппыг нээнэ; юу ч автоматаар илгээгдэхгүй.</string>
+    <string name="crash_prompt_send">Илгээх</string>
+    <string name="crash_prompt_not_now">Одоо биш</string>
+    <string name="crash_after_send_title">Доголдлын логийг цэвэрлэх үү?</string>
+    <string name="crash_after_send_body">Хэрэв тайлангаа илгээсэн бол хадгалсан доголдлын мэдээллийг одоо энэ утаснаас устгаж болно.</string>
+    <string name="crash_keep">Хадгалах</string>
+    <string name="crash_no_email_app">И-мэйл апп олдсонгүй. Та %1$s хаяг руу бичиж болно.</string>
+    <string name="crash_email_intro">InboxIQ хаагдах үед та юу хийж байсан бэ? (заавал биш)\n\n\nДоголдлын дэлгэрэнгүй мэдээлэл доор байна. Илгээхээсээ өмнө дурын зүйлийг өөрчилж эсвэл устгаж болно.</string>
+</resources>

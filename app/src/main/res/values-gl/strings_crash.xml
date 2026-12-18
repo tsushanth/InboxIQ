@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Informes de fallos</string>
+    <string name="crash_settings_body">InboxIQ pechouse de maneira inesperada hai pouco. Os detalles dos últimos fallos gárdanse neste teléfono, sen números de teléfono, enderezos de correo electrónico, ligazóns nin texto citado. Ao enviar un informe ábrese a túa aplicación de correo para que poidas lelo e cambialo antes; non se envía nada automaticamente.</string>
+    <string name="crash_send">Enviar informe de fallo</string>
+    <string name="crash_clear">Borrar rexistro de fallos</string>
+    <string name="crash_cleared">Rexistro de fallos borrado</string>
+    <string name="crash_prompt_title">InboxIQ pechouse de maneira inesperada</string>
+    <string name="crash_prompt_body">Enviar un informe? Ábrese a túa aplicación de correo; non se envía nada automaticamente.</string>
+    <string name="crash_prompt_send">Enviar</string>
+    <string name="crash_prompt_not_now">Agora non</string>
+    <string name="crash_after_send_title">Borrar o rexistro de fallos?</string>
+    <string name="crash_after_send_body">Se enviaches o informe, agora podes eliminar deste teléfono os detalles gardados do fallo.</string>
+    <string name="crash_keep">Manter</string>
+    <string name="crash_no_email_app">Non se atopou ningunha aplicación de correo. Podes escribir a %1$s.</string>
+    <string name="crash_email_intro">Que estabas facendo cando se pechou InboxIQ? (opcional)\n\n\nOs detalles do fallo están máis abaixo. Podes cambiar ou eliminar calquera cousa antes de enviar.</string>
+</resources>

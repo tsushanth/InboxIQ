@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Извештаји о паду</string>
+    <string name="crash_settings_body">InboxIQ се недавно неочекивано затворио. Детаљи последњих неколико падова чувају се на овом телефону, а бројеви телефона, адресе е-поште, линкови и цитирани текст су уклоњени. Слањем извештаја отвара се ваша апликација за е-пошту како бисте га прво прочитали и изменили; ништа се не шаље аутоматски.</string>
+    <string name="crash_send">Пошаљи извештај о паду</string>
+    <string name="crash_clear">Обриши евиденцију падова</string>
+    <string name="crash_cleared">Евиденција падова је обрисана</string>
+    <string name="crash_prompt_title">InboxIQ се неочекивано затворио</string>
+    <string name="crash_prompt_body">Желите ли да пошаљете извештај? Отвара се ваша апликација за е-пошту; ништа се не шаље аутоматски.</string>
+    <string name="crash_prompt_send">Пошаљи</string>
+    <string name="crash_prompt_not_now">Не сада</string>
+    <string name="crash_after_send_title">Обрисати евиденцију падова?</string>
+    <string name="crash_after_send_body">Ако сте послали извештај, сада можете да обришете сачуване детаље о паду са овог телефона.</string>
+    <string name="crash_keep">Задржи</string>
+    <string name="crash_no_email_app">Апликација за е-пошту није пронађена. Можете да пишете на %1$s.</string>
+    <string name="crash_email_intro">Шта сте радили када се InboxIQ затворио? (опционо)\n\n\nДетаљи о паду су испод. Пре слања можете да измените или обришете било шта.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Ақау есептері</string>
+    <string name="crash_settings_body">InboxIQ жуырда күтпеген жерден жабылды. Соңғы бірнеше ақаудың мәліметтері осы телефонда сақталған, телефон нөмірлері, электрондық пошта мекенжайлары, сілтемелер және дәйексөз мәтіні жойылған. Есепті жіберу электрондық пошта қолданбасын ашады, сонда оны алдымен оқып, өзгерте аласыз; ештеңе автоматты түрде жіберілмейді.</string>
+    <string name="crash_send">Ақау есебін жіберу</string>
+    <string name="crash_clear">Ақау журналын тазалау</string>
+    <string name="crash_cleared">Ақау журналы тазаланды</string>
+    <string name="crash_prompt_title">InboxIQ күтпеген жерден жабылды</string>
+    <string name="crash_prompt_body">Есеп жіберілсін бе? Электрондық пошта қолданбасы ашылады; ештеңе автоматты түрде жіберілмейді.</string>
+    <string name="crash_prompt_send">Жіберу</string>
+    <string name="crash_prompt_not_now">Қазір емес</string>
+    <string name="crash_after_send_title">Ақау журналы тазалансын ба?</string>
+    <string name="crash_after_send_body">Есепті жіберген болсаңыз, сақталған ақау мәліметтерін осы телефоннан қазір жоюға болады.</string>
+    <string name="crash_keep">Қалдыру</string>
+    <string name="crash_no_email_app">Электрондық пошта қолданбасы табылмады. %1$s мекенжайына жаза аласыз.</string>
+    <string name="crash_email_intro">InboxIQ жабылғанда не істеп жатқан едіңіз? (міндетті емес)\n\n\nАқау мәліметтері төменде. Жіберер алдында кез келген нәрсені өзгертуге немесе жоюға болады.</string>
+</resources>

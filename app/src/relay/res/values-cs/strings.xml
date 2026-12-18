@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Třídění probíhá v tomto telefonu. InboxIQ nemá účty, reklamy ani analytiku. Nic telefon neopustí, dokud níže nezapneš Připojení ke Claude, a i pak jen dokud je InboxIQ otevřený.</string>
+    <string name="settings_privacy_note">Třídění probíhá v tomto telefonu. InboxIQ nemá účty, reklamy ani analytiku. Nic telefon neopustí, dokud níže nezapneš Připojení ke Claude (a i pak jen dokud je InboxIQ otevřený) nebo se nerozhodneš poslat nám zprávu o pádu e-mailem.</string>
     <string name="intro_relay_exception">Připojení ke Claude v Nastavení je vypnuté, dokud ho nezapneš. Je to jediná funkce, která odesílá obsah zpráv mimo telefon, a to až po jejím nastavení. Funguje jen dokud je InboxIQ otevřený na tvé obrazovce.</string>
     <string name="relay_section_blurb">Volitelné. Dokud je InboxIQ otevřený na tvé obrazovce, může Claude (claude.ai nebo Claude Desktop, přihlášený k tvému účtu) číst tvé textové zprávy a navrhovat odpovědi. Zavřením aplikace přístup skončí. Vypnuto, dokud to nezapneš.</string>
     <string name="relay_consent_title">Sdílet tvé zprávy s Claude, dokud je InboxIQ otevřený?</string>

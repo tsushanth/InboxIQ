@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Razvrščanje poteka v tem telefonu. InboxIQ nima računov, oglasov ali analitike. Nič ne zapusti telefona, razen če spodaj vklopite Povezavo s Claudom, in še takrat le, dokler je InboxIQ odprt.</string>
+    <string name="settings_privacy_note">Razvrščanje poteka v tem telefonu. InboxIQ nima računov, oglasov ali analitike. Nič ne zapusti telefona, razen če spodaj vklopite Povezavo s Claudom (in še takrat le, dokler je InboxIQ odprt) ali se odločite, da nam po e-pošti pošljete poročilo o zrušitvi.</string>
     <string name="intro_relay_exception">Povezava s Claudom v nastavitvah je izklopljena, dokler je ne vklopite. To je edina funkcija, ki pošilja vsebino sporočil iz telefona, in to šele, ko jo nastavite. Deluje samo, dokler je InboxIQ odprt na vašem zaslonu.</string>
     <string name="relay_section_blurb">Izbirno. Dokler je InboxIQ odprt na vašem zaslonu, lahko Claude (claude.ai ali Claude Desktop, prijavljen v vaš račun) bere vaša besedilna sporočila in pripravlja osnutke odgovorov. Ko aplikacijo zaprete, se dostop konča. Izklopljeno, dokler ne vklopite.</string>
     <string name="relay_consent_title">Delim sporočila s Claudom, dokler je InboxIQ odprt?</string>

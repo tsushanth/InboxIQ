@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Pengisihan berlaku pada telefon ini. InboxIQ tidak mempunyai akaun, iklan atau analitik. Tiada apa yang keluar dari telefon melainkan anda menghidupkan Sambung ke Claude di bawah, dan ketika itu hanya semasa InboxIQ dibuka.</string>
+    <string name="settings_privacy_note">Pengisihan berlaku pada telefon ini. InboxIQ tidak mempunyai akaun, iklan atau analitik. Tiada apa yang keluar dari telefon melainkan anda menghidupkan Sambung ke Claude di bawah (dan ketika itu hanya semasa InboxIQ dibuka) atau anda memilih untuk menghantar e-mel laporan ranap kepada kami.</string>
     <string name="intro_relay_exception">Sambung ke Claude, dalam Tetapan, dimatikan sehingga anda menghidupkannya. Ia satu-satunya ciri yang menghantar kandungan mesej keluar dari telefon, dan hanya selepas anda menyediakannya. Ia hanya berfungsi semasa InboxIQ dibuka pada skrin anda.</string>
     <string name="relay_section_blurb">Pilihan. Semasa InboxIQ dibuka pada skrin anda, Claude (claude.ai atau Claude Desktop, dilog masuk ke akaun anda) boleh membaca SMS anda dan menyediakan draf balasan. Menutup aplikasi menamatkan akses. Dimatikan sehingga anda menghidupkannya.</string>
     <string name="relay_consent_title">Kongsi mesej anda dengan Claude semasa InboxIQ dibuka?</string>

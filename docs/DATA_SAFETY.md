@@ -18,6 +18,11 @@ so it cannot transmit message content or anything else.
   the app's own network code. Play libraries add `ACCESS_NETWORK_STATE`, `WAKE_LOCK`, `RECEIVE_BOOT_COMPLETED`,
   `FOREGROUND_SERVICE` and `FOREGROUND_SERVICE_DATA_SYNC`; see `FOREGROUND_SERVICE_DECLARATION.md`.
 - Policy URL: https://kreativekoala.llc/privacy (use the core text in `privacy-policy-draft.md`).
+- Crash reports (from 0.6.6): the app keeps a redacted crash log on the device (`crash/CrashReports.kt`). It is
+  sent only if the user taps Send crash report, which opens the user's own email app with the report in the editable
+  body, addressed to the support address; the user sends it (or not) from that app. The app itself transmits
+  nothing, so this is user-initiated email, not collection by the developer under Play's definition: the answer
+  stays **No data collected**. Do not change the form for it.
 
 # Answer set B: `relay` variant (not for the Play listing)
 

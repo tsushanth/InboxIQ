@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">ပျက်ကျမှု အစီရင်ခံစာများ</string>
+    <string name="crash_settings_body">InboxIQ မကြာသေးမီက မမျှော်လင့်ဘဲ ပိတ်သွားခဲ့သည်။ နောက်ဆုံး ပျက်ကျမှုအနည်းငယ်၏ အသေးစိတ်ကို ဤဖုန်းတွင် သိမ်းထားပြီး ဖုန်းနံပါတ်များ၊ အီးမေးလ်လိပ်စာများ၊ လင့်ခ်များနှင့် ကိုးကားစာသားများကို ဖယ်ရှားထားသည်။ အစီရင်ခံစာပို့လျှင် သင့်အီးမေးလ်အက်ပ်ကို ဖွင့်ပေးသဖြင့် မပို့မီ ဖတ်ပြီး ပြင်နိုင်သည်။ ဘာမျှ အလိုအလျောက် မပို့ပါ။</string>
+    <string name="crash_send">ပျက်ကျမှု အစီရင်ခံစာ ပို့ရန်</string>
+    <string name="crash_clear">ပျက်ကျမှု မှတ်တမ်း ရှင်းရန်</string>
+    <string name="crash_cleared">ပျက်ကျမှု မှတ်တမ်းကို ရှင်းလိုက်သည်</string>
+    <string name="crash_prompt_title">InboxIQ မမျှော်လင့်ဘဲ ပိတ်သွားသည်</string>
+    <string name="crash_prompt_body">အစီရင်ခံစာ ပို့မလား။ သင့်အီးမေးလ်အက်ပ်ကို ဖွင့်ပေးမည်ဖြစ်ပြီး ဘာမျှ အလိုအလျောက် မပို့ပါ။</string>
+    <string name="crash_prompt_send">ပို့ရန်</string>
+    <string name="crash_prompt_not_now">ယခု မလုပ်ပါ</string>
+    <string name="crash_after_send_title">ပျက်ကျမှု မှတ်တမ်းကို ရှင်းမလား။</string>
+    <string name="crash_after_send_body">အစီရင်ခံစာ ပို့ပြီးပါက သိမ်းထားသော ပျက်ကျမှု အသေးစိတ်ကို ဤဖုန်းမှ ယခု ဖျက်နိုင်သည်။</string>
+    <string name="crash_keep">ထားရှိရန်</string>
+    <string name="crash_no_email_app">အီးမေးလ်အက်ပ် မတွေ့ပါ။ %1$s သို့ ရေးပို့နိုင်ပါသည်။</string>
+    <string name="crash_email_intro">InboxIQ ပိတ်သွားချိန်တွင် သင် ဘာလုပ်နေခဲ့သလဲ။ (မဖြည့်လည်းရသည်)\n\n\nပျက်ကျမှု အသေးစိတ်ကို အောက်တွင် ဖော်ပြထားသည်။ မပို့မီ မည်သည့်အရာကိုမဆို ပြင်နိုင်သည် သို့မဟုတ် ဖျက်နိုင်သည်။</string>
+</resources>

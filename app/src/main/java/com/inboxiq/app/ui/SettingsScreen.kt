@@ -66,6 +66,8 @@ class SettingsCallbacks(
     val onOpenPreviousApp: () -> Unit = {},
     val onMakeDefault: () -> Unit = {},
     val onOpenSetupLog: () -> Unit = {},
+    val onSendCrashReport: () -> Unit = {},
+    val onClearCrashLog: () -> Unit = {},
 )
 
 @Composable
@@ -86,6 +88,8 @@ fun SettingsScreen(
     canOpenPreviousApp: Boolean = false,
     /** Debug builds only: shows the on-device setup log entry. */
     showSetupLog: Boolean = false,
+    /** Crashes saved on the phone (CrashReports); 0 hides the crash report section. */
+    crashCount: Int = 0,
 ) {
     var current by remember { mutableStateOf(selectedTier) }
     val context = LocalContext.current
@@ -263,6 +267,14 @@ fun SettingsScreen(
 
             if (showCloudSections) {
                 com.inboxiq.app.feature.RelayFeatures.instance.SettingsSection()
+            }
+
+            // ---------- crash reports: only while a crash is saved ----------
+            if (crashCount > 0) {
+                Section(stringResource(R.string.crash_section))
+                Text(stringResource(R.string.crash_settings_body), style = MaterialTheme.typography.bodyMedium)
+                Button(onClick = callbacks.onSendCrashReport, modifier = Modifier.padding(top = 8.dp).heightIn(min = 48.dp)) { Text(stringResource(R.string.crash_send)) }
+                OutlinedButton(onClick = callbacks.onClearCrashLog, modifier = Modifier.padding(top = 8.dp).heightIn(min = 48.dp)) { Text(stringResource(R.string.crash_clear)) }
             }
             Spacer(Modifier.height(32.dp))
         }

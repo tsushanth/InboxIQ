@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">របាយការណ៍គាំង</string>
+    <string name="crash_settings_body">InboxIQ បានបិទដោយមិនបានរំពឹងទុកថ្មីៗនេះ។ ព័ត៌មានលម្អិតនៃការគាំងចុងក្រោយមួយចំនួនត្រូវបានរក្សាទុកនៅលើទូរសព្ទនេះ ដោយបានលុបលេខទូរសព្ទ អាសយដ្ឋានអ៊ីមែល តំណ និងអត្ថបទដកស្រង់ចេញ។ ការផ្ញើរបាយការណ៍នឹងបើកកម្មវិធីអ៊ីមែលរបស់អ្នក ដើម្បីឱ្យអ្នកអាចអាន និងកែប្រែវាជាមុន។ គ្មានអ្វីត្រូវបានផ្ញើដោយស្វ័យប្រវត្តិទេ។</string>
+    <string name="crash_send">ផ្ញើរបាយការណ៍គាំង</string>
+    <string name="crash_clear">សម្អាតកំណត់ហេតុគាំង</string>
+    <string name="crash_cleared">បានសម្អាតកំណត់ហេតុគាំង</string>
+    <string name="crash_prompt_title">InboxIQ បានបិទដោយមិនបានរំពឹងទុក</string>
+    <string name="crash_prompt_body">ផ្ញើរបាយការណ៍ឬទេ? វានឹងបើកកម្មវិធីអ៊ីមែលរបស់អ្នក។ គ្មានអ្វីត្រូវបានផ្ញើដោយស្វ័យប្រវត្តិទេ។</string>
+    <string name="crash_prompt_send">ផ្ញើ</string>
+    <string name="crash_prompt_not_now">កុំទាន់</string>
+    <string name="crash_after_send_title">សម្អាតកំណត់ហេតុគាំងឬទេ?</string>
+    <string name="crash_after_send_body">ប្រសិនបើអ្នកបានផ្ញើរបាយការណ៍ហើយ អ្នកអាចលុបព័ត៌មានលម្អិតនៃការគាំងដែលបានរក្សាទុកពីទូរសព្ទនេះឥឡូវនេះបាន។</string>
+    <string name="crash_keep">រក្សាទុក</string>
+    <string name="crash_no_email_app">រកមិនឃើញកម្មវិធីអ៊ីមែលទេ។ អ្នកអាចសរសេរទៅ %1$s។</string>
+    <string name="crash_email_intro">តើអ្នកកំពុងធ្វើអ្វីពេល InboxIQ បិទ? (ជាជម្រើស)\n\n\nព័ត៌មានលម្អិតនៃការគាំងស្ថិតនៅខាងក្រោម។ អ្នកអាចកែប្រែ ឬលុបអ្វីៗបានមុនពេលផ្ញើ។</string>
+</resources>

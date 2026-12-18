@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Çökme raporları</string>
+    <string name="crash_settings_body">InboxIQ yakın zamanda beklenmedik şekilde kapandı. Son birkaç çökmenin ayrıntıları, telefon numaraları, e-posta adresleri, bağlantılar ve alıntılanan metinler çıkarılarak bu telefonda saklanır. Rapor göndermek e-posta uygulamanı açar, böylece önce okuyup değiştirebilirsin; hiçbir şey otomatik olarak gönderilmez.</string>
+    <string name="crash_send">Çökme raporu gönder</string>
+    <string name="crash_clear">Çökme kaydını temizle</string>
+    <string name="crash_cleared">Çökme kaydı temizlendi</string>
+    <string name="crash_prompt_title">InboxIQ beklenmedik şekilde kapandı</string>
+    <string name="crash_prompt_body">Rapor gönderilsin mi? E-posta uygulamanı açar; hiçbir şey otomatik olarak gönderilmez.</string>
+    <string name="crash_prompt_send">Gönder</string>
+    <string name="crash_prompt_not_now">Şimdi değil</string>
+    <string name="crash_after_send_title">Çökme kaydı temizlensin mi?</string>
+    <string name="crash_after_send_body">Raporu gönderdiysen, kaydedilen çökme ayrıntılarını artık bu telefondan silebilirsin.</string>
+    <string name="crash_keep">Sakla</string>
+    <string name="crash_no_email_app">E-posta uygulaması bulunamadı. %1$s adresine yazabilirsin.</string>
+    <string name="crash_email_intro">InboxIQ kapandığında ne yapıyordun? (isteğe bağlı)\n\n\nÇökme ayrıntıları aşağıdadır. Göndermeden önce her şeyi değiştirebilir veya silebilirsin.</string>
+</resources>

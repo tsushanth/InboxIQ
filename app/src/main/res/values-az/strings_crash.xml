@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Çökmə hesabatları</string>
+    <string name="crash_settings_body">InboxIQ bu yaxınlarda gözlənilmədən bağlandı. Son bir neçə çökmənin təfərrüatları bu telefonda saxlanılır; telefon nömrələri, e-poçt ünvanları, keçidlər və sitat gətirilən mətn silinir. Hesabat göndərmək e-poçt tətbiqinizi açır ki, əvvəlcə onu oxuyub dəyişə biləsiniz; heç nə avtomatik göndərilmir.</string>
+    <string name="crash_send">Çökmə hesabatı göndər</string>
+    <string name="crash_clear">Çökmə jurnalını təmizlə</string>
+    <string name="crash_cleared">Çökmə jurnalı təmizləndi</string>
+    <string name="crash_prompt_title">InboxIQ gözlənilmədən bağlandı</string>
+    <string name="crash_prompt_body">Hesabat göndərilsin? Bu, e-poçt tətbiqinizi açır; heç nə avtomatik göndərilmir.</string>
+    <string name="crash_prompt_send">Göndər</string>
+    <string name="crash_prompt_not_now">İndi yox</string>
+    <string name="crash_after_send_title">Çökmə jurnalı təmizlənsin?</string>
+    <string name="crash_after_send_body">Hesabatı göndərmisinizsə, saxlanmış çökmə təfərrüatlarını indi bu telefondan silə bilərsiniz.</string>
+    <string name="crash_keep">Saxla</string>
+    <string name="crash_no_email_app">E-poçt tətbiqi tapılmadı. %1$s ünvanına yaza bilərsiniz.</string>
+    <string name="crash_email_intro">InboxIQ bağlananda nə edirdiniz? (ixtiyari)\n\n\nÇökmə təfərrüatları aşağıdadır. Göndərməzdən əvvəl istənilən şeyi dəyişə və ya silə bilərsiniz.</string>
+</resources>

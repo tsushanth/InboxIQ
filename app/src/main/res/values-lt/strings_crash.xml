@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Strigčių ataskaitos</string>
+    <string name="crash_settings_body">InboxIQ neseniai netikėtai užsidarė. Paskutinių kelių strigčių informacija išsaugota šiame telefone, pašalinus telefono numerius, el. pašto adresus, nuorodas ir cituojamą tekstą. Išsiuntus ataskaitą atidaroma jūsų el. pašto programa, kad galėtumėte ją perskaityti ir pakeisti; nieko nesiunčiama automatiškai.</string>
+    <string name="crash_send">Siųsti strigties ataskaitą</string>
+    <string name="crash_clear">Išvalyti strigčių žurnalą</string>
+    <string name="crash_cleared">Strigčių žurnalas išvalytas</string>
+    <string name="crash_prompt_title">InboxIQ netikėtai užsidarė</string>
+    <string name="crash_prompt_body">Siųsti ataskaitą? Bus atidaryta jūsų el. pašto programa; nieko nesiunčiama automatiškai.</string>
+    <string name="crash_prompt_send">Siųsti</string>
+    <string name="crash_prompt_not_now">Ne dabar</string>
+    <string name="crash_after_send_title">Išvalyti strigčių žurnalą?</string>
+    <string name="crash_after_send_body">Jei ataskaitą išsiuntėte, išsaugotą strigčių informaciją dabar galite ištrinti iš šio telefono.</string>
+    <string name="crash_keep">Palikti</string>
+    <string name="crash_no_email_app">El. pašto programa nerasta. Galite rašyti adresu %1$s.</string>
+    <string name="crash_email_intro">Ką darėte, kai InboxIQ užsidarė? (neprivaloma)\n\n\nStrigties informacija pateikta toliau. Prieš siųsdami galite bet ką pakeisti ar ištrinti.</string>
+</resources>

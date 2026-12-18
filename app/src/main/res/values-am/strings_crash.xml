@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">የብልሽት ሪፖርቶች</string>
+    <string name="crash_settings_body">InboxIQ በቅርቡ ሳይታሰብ ተዘግቷል። የመጨረሻዎቹ ጥቂት ብልሽቶች ዝርዝር የስልክ ቁጥሮች፣ የኢሜይል አድራሻዎች፣ አገናኞች እና የተጠቀሱ ጽሑፎች ተወግደው በዚህ ስልክ ላይ ተቀምጧል። ሪፖርት መላክ መጀመሪያ እንዲያነቡና እንዲቀይሩ የኢሜይል መተግበሪያዎን ይከፍታል፤ ምንም ነገር በራስ-ሰር አይላክም።</string>
+    <string name="crash_send">የብልሽት ሪፖርት ላክ</string>
+    <string name="crash_clear">የብልሽት መዝገብ አጽዳ</string>
+    <string name="crash_cleared">የብልሽት መዝገብ ጸድቷል</string>
+    <string name="crash_prompt_title">InboxIQ ሳይታሰብ ተዘግቷል</string>
+    <string name="crash_prompt_body">ሪፖርት ይላክ? የኢሜይል መተግበሪያዎን ይከፍታል፤ ምንም ነገር በራስ-ሰር አይላክም።</string>
+    <string name="crash_prompt_send">ላክ</string>
+    <string name="crash_prompt_not_now">አሁን አይደለም</string>
+    <string name="crash_after_send_title">የብልሽት መዝገቡ ይጽዳ?</string>
+    <string name="crash_after_send_body">ሪፖርቱን ከላኩ፣ የተቀመጡትን የብልሽት ዝርዝሮች አሁን ከዚህ ስልክ መሰረዝ ይችላሉ።</string>
+    <string name="crash_keep">አቆይ</string>
+    <string name="crash_no_email_app">ምንም የኢሜይል መተግበሪያ አልተገኘም። ወደ %1$s መጻፍ ይችላሉ።</string>
+    <string name="crash_email_intro">InboxIQ ሲዘጋ ምን እያደረጉ ነበር? (አማራጭ)\n\n\nየብልሽቱ ዝርዝሮች ከታች አሉ። ከመላክዎ በፊት ማንኛውንም ነገር መቀየር ወይም መሰረዝ ይችላሉ።</string>
+</resources>

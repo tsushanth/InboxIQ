@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Báo cáo sự cố</string>
+    <string name="crash_settings_body">InboxIQ gần đây đã đóng đột ngột. Chi tiết của vài sự cố gần nhất được lưu trên điện thoại này, đã loại bỏ số điện thoại, địa chỉ email, liên kết và văn bản trích dẫn. Khi gửi báo cáo, ứng dụng email của bạn sẽ mở ra để bạn đọc và chỉnh sửa trước; không có gì được gửi tự động.</string>
+    <string name="crash_send">Gửi báo cáo sự cố</string>
+    <string name="crash_clear">Xóa nhật ký sự cố</string>
+    <string name="crash_cleared">Đã xóa nhật ký sự cố</string>
+    <string name="crash_prompt_title">InboxIQ đã đóng đột ngột</string>
+    <string name="crash_prompt_body">Gửi báo cáo? Ứng dụng email của bạn sẽ mở ra; không có gì được gửi tự động.</string>
+    <string name="crash_prompt_send">Gửi</string>
+    <string name="crash_prompt_not_now">Để sau</string>
+    <string name="crash_after_send_title">Xóa nhật ký sự cố?</string>
+    <string name="crash_after_send_body">Nếu bạn đã gửi báo cáo, giờ bạn có thể xóa chi tiết sự cố đã lưu khỏi điện thoại này.</string>
+    <string name="crash_keep">Giữ lại</string>
+    <string name="crash_no_email_app">Không tìm thấy ứng dụng email. Bạn có thể viết tới %1$s.</string>
+    <string name="crash_email_intro">Bạn đang làm gì khi InboxIQ đóng? (không bắt buộc)\n\n\nChi tiết sự cố ở bên dưới. Bạn có thể thay đổi hoặc xóa bất cứ nội dung nào trước khi gửi.</string>
+</resources>

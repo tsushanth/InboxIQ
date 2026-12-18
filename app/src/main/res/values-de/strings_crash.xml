@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Absturzberichte</string>
+    <string name="crash_settings_body">InboxIQ wurde kürzlich unerwartet beendet. Details zu den letzten Abstürzen sind auf diesem Handy gespeichert, ohne Telefonnummern, E-Mail-Adressen, Links und zitierten Text. Beim Senden eines Berichts öffnet sich deine E-Mail-App, damit du ihn vorher lesen und ändern kannst; nichts wird automatisch gesendet.</string>
+    <string name="crash_send">Absturzbericht senden</string>
+    <string name="crash_clear">Absturzprotokoll löschen</string>
+    <string name="crash_cleared">Absturzprotokoll gelöscht</string>
+    <string name="crash_prompt_title">InboxIQ wurde unerwartet beendet</string>
+    <string name="crash_prompt_body">Bericht senden? Er öffnet deine E-Mail-App; nichts wird automatisch gesendet.</string>
+    <string name="crash_prompt_send">Senden</string>
+    <string name="crash_prompt_not_now">Nicht jetzt</string>
+    <string name="crash_after_send_title">Absturzprotokoll löschen?</string>
+    <string name="crash_after_send_body">Wenn du den Bericht gesendet hast, kannst du die gespeicherten Absturzdetails jetzt von diesem Handy löschen.</string>
+    <string name="crash_keep">Behalten</string>
+    <string name="crash_no_email_app">Keine E-Mail-App gefunden. Du kannst an %1$s schreiben.</string>
+    <string name="crash_email_intro">Was hast du gerade gemacht, als InboxIQ beendet wurde? (optional)\n\n\nUnten stehen die Absturzdetails. Du kannst vor dem Senden alles ändern oder löschen.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">බිඳවැටීම් වාර්තා</string>
+    <string name="crash_settings_body">InboxIQ මෑතකදී අනපේක්ෂිත ලෙස වැසුණි. අවසාන බිඳවැටීම් කිහිපයක විස්තර දුරකථන අංක, ඊමේල් ලිපින, සබැඳි සහ උපුටා දැක්වූ පෙළ ඉවත් කර මෙම දුරකථනයේ සුරකින ලදී. වාර්තාවක් යැවීමෙන් ඔබේ ඊමේල් යෙදුම විවෘත වේ, එවිට ඔබට පළමුව එය කියවා වෙනස් කළ හැක; කිසිවක් ස්වයංක්‍රීයව නොයැවේ.</string>
+    <string name="crash_send">බිඳවැටීම් වාර්තාව යවන්න</string>
+    <string name="crash_clear">බිඳවැටීම් ලොගය හිස් කරන්න</string>
+    <string name="crash_cleared">බිඳවැටීම් ලොගය හිස් කරන ලදී</string>
+    <string name="crash_prompt_title">InboxIQ අනපේක්ෂිත ලෙස වැසුණි</string>
+    <string name="crash_prompt_body">වාර්තාවක් යවන්නද? එය ඔබේ ඊමේල් යෙදුම විවෘත කරයි; කිසිවක් ස්වයංක්‍රීයව නොයැවේ.</string>
+    <string name="crash_prompt_send">යවන්න</string>
+    <string name="crash_prompt_not_now">දැන් නොවේ</string>
+    <string name="crash_after_send_title">බිඳවැටීම් ලොගය හිස් කරන්නද?</string>
+    <string name="crash_after_send_body">ඔබ වාර්තාව යැවූයේ නම්, සුරකින ලද බිඳවැටීම් විස්තර දැන් මෙම දුරකථනයෙන් මකා දැමිය හැක.</string>
+    <string name="crash_keep">තබාගන්න</string>
+    <string name="crash_no_email_app">ඊමේල් යෙදුමක් හමු නොවීය. ඔබට %1$s වෙත ලිවිය හැක.</string>
+    <string name="crash_email_intro">InboxIQ වැසෙන විට ඔබ කරමින් සිටියේ කුමක්ද? (විකල්ප)\n\n\nබිඳවැටීම් විස්තර පහත ඇත. යැවීමට පෙර ඔබට ඕනෑම දෙයක් වෙනස් කිරීමට හෝ මැකීමට හැක.</string>
+</resources>

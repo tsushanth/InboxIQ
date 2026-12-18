@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">המיון מתבצע בטלפון הזה. ל-InboxIQ אין חשבונות, פרסומות או ניתוח נתונים. שום דבר לא יוצא מהטלפון אלא אם תפעילו את \"התחברות ל-Claude\" למטה, וגם אז רק בזמן ש-InboxIQ פתוח.</string>
+    <string name="settings_privacy_note">המיון מתבצע בטלפון הזה. ל-InboxIQ אין חשבונות, פרסומות או ניתוח נתונים. שום דבר לא יוצא מהטלפון אלא אם תפעילו את \"התחברות ל-Claude\" למטה (וגם אז רק בזמן ש-InboxIQ פתוח) או שתבחרו לשלוח לנו דוח קריסה באימייל.</string>
     <string name="intro_relay_exception">האפשרות \"התחברות ל-Claude\" בהגדרות כבויה עד שתפעילו אותה. זה התכונה היחידה ששולחת תוכן הודעות אל מחוץ לטלפון, ורק לאחר שהגדרתם אותה. היא פועלת רק בזמן ש-InboxIQ פתוח על המסך.</string>
     <string name="relay_section_blurb">אופציונלי. בזמן ש-InboxIQ פתוח על המסך, Claude (claude.ai או Claude Desktop, מחוברים לחשבון שלכם) יכול לקרוא את הודעות הטקסט שלכם ולנסח תשובות. סגירת האפליקציה מסיימת את הגישה. כבוי עד שתפעילו.</string>
     <string name="relay_consent_title">לשתף את ההודעות שלכם עם Claude בזמן ש-InboxIQ פתוח?</string>

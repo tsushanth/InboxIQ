@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Звіти про збої</string>
+    <string name="crash_settings_body">Нещодавно InboxIQ неочікувано закрився. Відомості про кілька останніх збоїв зберігаються на цьому телефоні без номерів телефонів, адрес електронної пошти, посилань і цитованого тексту. Надсилання звіту відкриває ваш застосунок електронної пошти, щоб ви могли спершу прочитати й змінити його; нічого не надсилається автоматично.</string>
+    <string name="crash_send">Надіслати звіт про збій</string>
+    <string name="crash_clear">Очистити журнал збоїв</string>
+    <string name="crash_cleared">Журнал збоїв очищено</string>
+    <string name="crash_prompt_title">InboxIQ неочікувано закрився</string>
+    <string name="crash_prompt_body">Надіслати звіт? Відкриється ваш застосунок електронної пошти; нічого не надсилається автоматично.</string>
+    <string name="crash_prompt_send">Надіслати</string>
+    <string name="crash_prompt_not_now">Не зараз</string>
+    <string name="crash_after_send_title">Очистити журнал збоїв?</string>
+    <string name="crash_after_send_body">Якщо ви надіслали звіт, тепер можна видалити збережені відомості про збій із цього телефона.</string>
+    <string name="crash_keep">Залишити</string>
+    <string name="crash_no_email_app">Застосунок електронної пошти не знайдено. Ви можете написати на %1$s.</string>
+    <string name="crash_email_intro">Що ви робили, коли InboxIQ закрився? (необов’язково)\n\n\nНижче наведено відомості про збій. Перед надсиланням ви можете змінити або видалити будь-що.</string>
+</resources>

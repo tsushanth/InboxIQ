@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sailkapena telefono honetan egiten da. InboxIQ-ek ez du konturik, iragarkirik ez analitikarik. Ez da ezer telefonotik ateratzen, behean Konektatu Claude-rekin aktibatzen ez baduzu, eta orduan ere InboxIQ irekita dagoen bitartean soilik.</string>
+    <string name="settings_privacy_note">Sailkapena telefono honetan egiten da. InboxIQ-ek ez du konturik, iragarkirik ez analitikarik. Ez da ezer telefonotik ateratzen, behean Konektatu Claude-rekin aktibatzen ez baduzu (eta orduan ere InboxIQ irekita dagoen bitartean soilik) edo huts egiteen txosten bat posta elektronikoz bidaltzea aukeratzen ez baduzu.</string>
     <string name="intro_relay_exception">Ezarpenetako Konektatu Claude-rekin desaktibatuta dago aktibatzen duzun arte. Mezuen edukia telefonotik kanpora bidaltzen duen funtzio bakarra da, eta konfiguratu ondoren soilik. InboxIQ zure pantailan irekita dagoen bitartean soilik funtzionatzen du.</string>
     <string name="relay_section_blurb">Aukerakoa. InboxIQ zure pantailan irekita dagoen bitartean, Claude-k (claude.ai edo Claude Desktop, zure kontuarekin saioa hasita) zure testu-mezuak irakur ditzake eta erantzunen zirriborroak egin. Aplikazioa itxiz gero, sarbidea amaitzen da. Desaktibatuta dago aktibatzen duzun arte.</string>
     <string name="relay_consent_title">Zure mezuak Claude-rekin partekatu InboxIQ irekita dagoen bitartean?</string>

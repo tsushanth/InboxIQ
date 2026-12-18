@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Ineenstortingsverslae</string>
+    <string name="crash_settings_body">InboxIQ het onlangs onverwags toegemaak. Besonderhede van die laaste paar ineenstortings word op hierdie foon gestoor, met foonnommers, e-posadresse, skakels en aangehaalde teks verwyder. As jy \'n verslag stuur, maak dit jou e-posprogram oop sodat jy dit eers kan lees en verander; niks word outomaties gestuur nie.</string>
+    <string name="crash_send">Stuur ineenstortingsverslag</string>
+    <string name="crash_clear">Vee ineenstortingslog uit</string>
+    <string name="crash_cleared">Ineenstortingslog is uitgevee</string>
+    <string name="crash_prompt_title">InboxIQ het onverwags toegemaak</string>
+    <string name="crash_prompt_body">Stuur \'n verslag? Dit maak jou e-posprogram oop; niks word outomaties gestuur nie.</string>
+    <string name="crash_prompt_send">Stuur</string>
+    <string name="crash_prompt_not_now">Nie nou nie</string>
+    <string name="crash_after_send_title">Vee die ineenstortingslog uit?</string>
+    <string name="crash_after_send_body">As jy die verslag gestuur het, kan jy die gestoorde ineenstortingsbesonderhede nou van hierdie foon af uitvee.</string>
+    <string name="crash_keep">Hou</string>
+    <string name="crash_no_email_app">Geen e-posprogram gevind nie. Jy kan na %1$s skryf.</string>
+    <string name="crash_email_intro">Wat het jy gedoen toe InboxIQ toegemaak het? (opsioneel)\n\n\nBesonderhede oor die ineenstorting is hieronder. Jy kan enigiets verander of uitvee voordat jy stuur.</string>
+</resources>

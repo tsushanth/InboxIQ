@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Összeomlási jelentések</string>
+    <string name="crash_settings_body">Az InboxIQ nemrég váratlanul bezárult. Az utolsó néhány összeomlás részletei ezen a telefonon vannak mentve, a telefonszámok, e-mail-címek, hivatkozások és idézett szövegek eltávolításával. A jelentés küldésekor megnyílik az e-mail-alkalmazásod, így előbb elolvashatod és módosíthatod; semmi sem megy el automatikusan.</string>
+    <string name="crash_send">Összeomlási jelentés küldése</string>
+    <string name="crash_clear">Összeomlási napló törlése</string>
+    <string name="crash_cleared">Összeomlási napló törölve</string>
+    <string name="crash_prompt_title">Az InboxIQ váratlanul bezárult</string>
+    <string name="crash_prompt_body">Elküldöd a jelentést? Megnyílik az e-mail-alkalmazásod; semmi sem megy el automatikusan.</string>
+    <string name="crash_prompt_send">Küldés</string>
+    <string name="crash_prompt_not_now">Most nem</string>
+    <string name="crash_after_send_title">Törlöd az összeomlási naplót?</string>
+    <string name="crash_after_send_body">Ha elküldted a jelentést, most törölheted a mentett összeomlási részleteket erről a telefonról.</string>
+    <string name="crash_keep">Megtartás</string>
+    <string name="crash_no_email_app">Nem található e-mail-alkalmazás. Írhatsz erre a címre: %1$s.</string>
+    <string name="crash_email_intro">Mit csináltál, amikor az InboxIQ bezárult? (nem kötelező)\n\n\nAz összeomlás részletei alább találhatók. Küldés előtt bármit módosíthatsz vagy törölhetsz.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">تقارير الأعطال</string>
+    <string name="crash_settings_body">تم إغلاق InboxIQ بشكل غير متوقع مؤخرًا. تُحفظ تفاصيل آخر أعطال على هذا الهاتف، مع إزالة أرقام الهواتف وعناوين البريد الإلكتروني والروابط والنصوص المقتبسة. يؤدي إرسال تقرير إلى فتح تطبيق البريد الإلكتروني لديك لتتمكن من قراءته وتعديله أولًا؛ ولا يُرسل أي شيء تلقائيًا.</string>
+    <string name="crash_send">إرسال تقرير الأعطال</string>
+    <string name="crash_clear">مسح سجل الأعطال</string>
+    <string name="crash_cleared">تم مسح سجل الأعطال</string>
+    <string name="crash_prompt_title">تم إغلاق InboxIQ بشكل غير متوقع</string>
+    <string name="crash_prompt_body">هل تريد إرسال تقرير؟ سيؤدي ذلك إلى فتح تطبيق البريد الإلكتروني لديك؛ ولا يُرسل أي شيء تلقائيًا.</string>
+    <string name="crash_prompt_send">إرسال</string>
+    <string name="crash_prompt_not_now">ليس الآن</string>
+    <string name="crash_after_send_title">هل تريد مسح سجل الأعطال؟</string>
+    <string name="crash_after_send_body">إذا أرسلت التقرير، يمكنك الآن حذف تفاصيل الأعطال المحفوظة من هذا الهاتف.</string>
+    <string name="crash_keep">الاحتفاظ</string>
+    <string name="crash_no_email_app">لم يتم العثور على تطبيق بريد إلكتروني. يمكنك الكتابة إلى %1$s.</string>
+    <string name="crash_email_intro">ماذا كنت تفعل عندما أُغلق InboxIQ؟ (اختياري)\n\n\nتفاصيل العطل أدناه. يمكنك تعديل أي شيء أو حذفه قبل الإرسال.</string>
+</resources>

@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">分類作業在這支手機上進行。InboxIQ 沒有帳號、廣告或分析功能。除非您開啟下方的「連接 Claude」，否則任何資料都不會離開手機，而且僅在 InboxIQ 開啟時才會傳送。</string>
+    <string name="settings_privacy_note">分類作業在這支手機上進行。InboxIQ 沒有帳號、廣告或分析功能。除非您開啟下方的「連接 Claude」（而且僅在 InboxIQ 開啟時），或選擇以電子郵件傳送當機報告給我們，否則任何資料都不會離開手機。</string>
     <string name="intro_relay_exception">設定中的「連接 Claude」在您開啟之前都是關閉的。這是唯一會將訊息內容傳出手機的功能，而且必須由您設定後才會運作。它只會在 InboxIQ 顯示於螢幕上時運作。</string>
     <string name="relay_section_blurb">選用功能。當 InboxIQ 顯示於螢幕上時，Claude（claude.ai 或 Claude Desktop，並已登入您的帳號）可以讀取您的簡訊並草擬回覆。關閉應用程式後即停止存取。開啟之前皆為關閉狀態。</string>
     <string name="relay_consent_title">在 InboxIQ 開啟時與 Claude 分享您的訊息？</string>

@@ -1,6 +1,6 @@
 <resources>
     <!-- i18n-1206: machine-translated, needs native review -->
-    <string name="settings_privacy_note">Sortimine toimub selles telefonis. InboxIQ-l pole kontosid, reklaame ega analüütikat. Miski ei lahku telefonist, kui sa allpool ei lülita sisse valikut Ühenda Claude\'iga, ja siis ainult siis, kui InboxIQ on avatud.</string>
+    <string name="settings_privacy_note">Sortimine toimub selles telefonis. InboxIQ-l pole kontosid, reklaame ega analüütikat. Miski ei lahku telefonist, kui sa allpool ei lülita sisse valikut Ühenda Claude\'iga (ja siis ainult siis, kui InboxIQ on avatud) või ei otsusta meile kokkujooksmise aruannet e-postiga saata.</string>
     <string name="intro_relay_exception">Ühenda Claude\'iga seadetes on välja lülitatud, kuni sa selle sisse lülitad. See on ainus funktsioon, mis saadab sõnumite sisu telefonist välja, ja alles pärast seadistamist. See töötab ainult siis, kui InboxIQ on sinu ekraanil avatud.</string>
     <string name="relay_section_blurb">Valikuline. Kui InboxIQ on sinu ekraanil avatud, saab Claude (claude.ai või Claude Desktop, sisse logitud sinu kontole) lugeda sinu tekstsõnumeid ja koostada vastuste mustandeid. Rakenduse sulgemine lõpetab juurdepääsu. Välja lülitatud, kuni sa selle sisse lülitad.</string>
     <string name="relay_consent_title">Kas jagada oma sõnumeid Claude\'iga, kui InboxIQ on avatud?</string>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Αναφορές κατάρρευσης</string>
+    <string name="crash_settings_body">Το InboxIQ έκλεισε απροσδόκητα πρόσφατα. Λεπτομέρειες για τις τελευταίες καταρρεύσεις αποθηκεύονται σε αυτό το τηλέφωνο, χωρίς αριθμούς τηλεφώνου, διευθύνσεις email, συνδέσμους και παρατιθέμενο κείμενο. Όταν στέλνεις μια αναφορά, ανοίγει η εφαρμογή email σου ώστε να τη διαβάσεις και να την αλλάξεις πρώτα· τίποτα δεν στέλνεται αυτόματα.</string>
+    <string name="crash_send">Αποστολή αναφοράς κατάρρευσης</string>
+    <string name="crash_clear">Εκκαθάριση αρχείου καταρρεύσεων</string>
+    <string name="crash_cleared">Το αρχείο καταρρεύσεων εκκαθαρίστηκε</string>
+    <string name="crash_prompt_title">Το InboxIQ έκλεισε απροσδόκητα</string>
+    <string name="crash_prompt_body">Να σταλεί αναφορά; Ανοίγει την εφαρμογή email σου· τίποτα δεν στέλνεται αυτόματα.</string>
+    <string name="crash_prompt_send">Αποστολή</string>
+    <string name="crash_prompt_not_now">Όχι τώρα</string>
+    <string name="crash_after_send_title">Εκκαθάριση του αρχείου καταρρεύσεων;</string>
+    <string name="crash_after_send_body">Αν έστειλες την αναφορά, μπορείς τώρα να διαγράψεις από αυτό το τηλέφωνο τις αποθηκευμένες λεπτομέρειες κατάρρευσης.</string>
+    <string name="crash_keep">Διατήρηση</string>
+    <string name="crash_no_email_app">Δεν βρέθηκε εφαρμογή email. Μπορείς να γράψεις στο %1$s.</string>
+    <string name="crash_email_intro">Τι έκανες όταν έκλεισε το InboxIQ; (προαιρετικό)\n\n\nΟι λεπτομέρειες της κατάρρευσης είναι παρακάτω. Μπορείς να αλλάξεις ή να διαγράψεις οτιδήποτε πριν στείλεις.</string>
+</resources>

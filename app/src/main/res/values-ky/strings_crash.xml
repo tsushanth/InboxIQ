@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Кыйроо отчеттору</string>
+    <string name="crash_settings_body">InboxIQ жакында күтүлбөгөн жерден жабылып калды. Акыркы бир нече кыйроонун чоо-жайы ушул телефондо сакталат, телефон номерлери, электрондук почта даректери, шилтемелер жана цитата тексттер алынып салынат. Отчетту жөнөтсөңүз, электрондук почта колдонмоңуз ачылат, ошондо аны алгач окуп, өзгөртө аласыз; эч нерсе автоматтык түрдө жөнөтүлбөйт.</string>
+    <string name="crash_send">Кыйроо отчетун жөнөтүү</string>
+    <string name="crash_clear">Кыйроо журналын тазалоо</string>
+    <string name="crash_cleared">Кыйроо журналы тазаланды</string>
+    <string name="crash_prompt_title">InboxIQ күтүлбөгөн жерден жабылды</string>
+    <string name="crash_prompt_body">Отчет жөнөтөсүзбү? Ал электрондук почта колдонмоңузду ачат; эч нерсе автоматтык түрдө жөнөтүлбөйт.</string>
+    <string name="crash_prompt_send">Жөнөтүү</string>
+    <string name="crash_prompt_not_now">Азыр эмес</string>
+    <string name="crash_after_send_title">Кыйроо журналын тазалайсызбы?</string>
+    <string name="crash_after_send_body">Отчетту жөнөткөн болсоңуз, кыйроонун сакталган чоо-жайын азыр ушул телефондон жок кылсаңыз болот.</string>
+    <string name="crash_keep">Калтыруу</string>
+    <string name="crash_no_email_app">Электрондук почта колдонмосу табылган жок. %1$s дарегине жаза аласыз.</string>
+    <string name="crash_email_intro">InboxIQ жабылганда эмне кылып жүргөнсүз? (милдеттүү эмес)\n\n\nКыйроонун чоо-жайы төмөндө. Жөнөтүүдөн мурун каалаган нерсени өзгөртүп же өчүрсөңүз болот.</string>
+</resources>

@@ -49,7 +49,12 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.delay
 import androidx.compose.ui.res.stringResource
+import com.inboxiq.app.BuildConfig
 import com.inboxiq.app.R
+import com.inboxiq.app.crash.CrashReports
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import com.inboxiq.app.classify.ClassifierTierPreference
 import com.inboxiq.app.data.MessageLabel
 import com.inboxiq.app.sms.DefaultSmsRole
@@ -200,6 +205,30 @@ class MainActivity : ComponentActivity() {
     private var firstLookPending by mutableStateOf(false)
     private fun markOnboarded() { firstRun.onboardingDone = true }
 
+    // ---- crash reports (CrashReports): nothing is sent unless the user sends it from their own email app ----
+    private var crashCount by mutableStateOf(0)
+    /** The one-time "closed unexpectedly" prompt on the first start after a crash. */
+    private var crashPrompt by mutableStateOf(false)
+    /** Back from the email app: offer to clear the log. */
+    private var crashAskClear by mutableStateOf(false)
+    private var crashEmailOpened = false
+
+    private fun refreshCrashes() { crashCount = CrashReports.count(this) }
+
+    private fun sendCrashReport() {
+        if (CrashReports.openEmail(this, getString(R.string.crash_email_intro))) {
+            crashEmailOpened = true
+        } else {
+            vm.launch { vm.snackbar.showSnackbar(getString(R.string.crash_no_email_app, CrashReports.SUPPORT_EMAIL)) }
+        }
+    }
+
+    private fun clearCrashLog() {
+        CrashReports.clear(this)
+        refreshCrashes()
+        vm.launch { vm.snackbar.showSnackbar(getString(R.string.crash_cleared)) }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge(
             statusBarStyle = SystemBarStyle.auto(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
@@ -214,7 +243,17 @@ class MainActivity : ComponentActivity() {
         // Before the first role sample: decides once whether this is an install that predates the first-look card.
         firstRun.noteLaunch(alreadyDefault = DefaultSmsRole.isDefault(this) || com.inboxiq.app.demo.DemoHooks.shownAsDefault(this))
         refreshDefault()
+        // Debug builds only: `adb shell am start -n com.inboxiq.app/.ui.MainActivity --ez debug_crash true` crashes on
+        // purpose, with personal-looking text in the message, to check the crash prompt and the redaction by hand.
+        if (BuildConfig.DEBUG && intent?.getBooleanExtra("debug_crash", false) == true) {
+            throw IllegalStateException(
+                "Debug test crash: message from alex.doe@example.com (+1 813-600-0258) said \"Are we still on for dinner at 7 tonight?\" " +
+                    "code 482913, link https://example.com/track?id=99",
+            )
+        }
+        refreshCrashes()
         if (savedInstanceState == null) {
+            crashPrompt = CrashReports.promptPending(this)
             // Existing users already chose InboxIQ as default; only brand-new installs see the introduction.
             if (isDefault) markOnboarded()
             if (!firstRun.onboardingDone) {
@@ -227,7 +266,10 @@ class MainActivity : ComponentActivity() {
         lifecycleScope.launch { ScheduledSend.reenqueueAll(applicationContext) }
 
         lifecycle.addObserver(LifecycleEventObserver { _, e ->
-            if (e == Lifecycle.Event.ON_RESUME) { refreshDefault(); refreshNotifications() }
+            if (e == Lifecycle.Event.ON_RESUME) {
+                refreshDefault(); refreshNotifications(); refreshCrashes()
+                if (crashEmailOpened) { crashEmailOpened = false; if (crashCount > 0) crashAskClear = true }
+            }
             // Back from Settings or a system dialog: the default may have changed while we were away.
             if (e == Lifecycle.Event.ON_START) roleWatcher.check(force = true)
         })
@@ -352,11 +394,14 @@ class MainActivity : ComponentActivity() {
                             onOpenPreviousApp = { DefaultAppHelper.previousLaunchIntent(this@MainActivity, firstRun)?.let { startActivity(it) } },
                             onMakeDefault = { requestDefaultRole() },
                             onOpenSetupLog = { vm.screen = Screen.SetupLog },
+                            onSendCrashReport = { sendCrashReport() },
+                            onClearCrashLog = { clearCrashLog() },
                         ),
                         isDefault = isDefault,
                         previousAppName = remember(isDefault) { DefaultAppHelper.previousLabel(this@MainActivity, firstRun) },
                         canOpenPreviousApp = remember(isDefault) { DefaultAppHelper.previousLaunchIntent(this@MainActivity, firstRun) != null },
                         showSetupLog = funnel.isEnabled,
+                        crashCount = crashCount,
                     )
                     screen is Screen.AutoReply && AutoResponder.buildEnabled() -> AutoReplyScreen(
                         config = autoCfg, isDefaultSms = isDefault, sentCount = autoLog.size,
@@ -423,6 +468,27 @@ class MainActivity : ComponentActivity() {
                             markOnboarded()
                             vm.screen = if (screen.firstRun) Screen.Inbox else Screen.Settings
                         },
+                    )
+                }
+
+                val showCrashPrompt = crashPrompt && screen !is Screen.Onboarding
+                LaunchedEffect(showCrashPrompt) { if (showCrashPrompt) CrashReports.promptShown(this@MainActivity) }
+                if (showCrashPrompt) {
+                    AlertDialog(
+                        onDismissRequest = { crashPrompt = false },
+                        title = { Text(stringResource(R.string.crash_prompt_title)) },
+                        text = { Text(stringResource(R.string.crash_prompt_body)) },
+                        confirmButton = { TextButton(onClick = { crashPrompt = false; sendCrashReport() }) { Text(stringResource(R.string.crash_prompt_send)) } },
+                        dismissButton = { TextButton(onClick = { crashPrompt = false }) { Text(stringResource(R.string.crash_prompt_not_now)) } },
+                    )
+                }
+                if (crashAskClear) {
+                    AlertDialog(
+                        onDismissRequest = { crashAskClear = false },
+                        title = { Text(stringResource(R.string.crash_after_send_title)) },
+                        text = { Text(stringResource(R.string.crash_after_send_body)) },
+                        confirmButton = { TextButton(onClick = { crashAskClear = false; clearCrashLog() }) { Text(stringResource(R.string.crash_clear)) } },
+                        dismissButton = { TextButton(onClick = { crashAskClear = false }) { Text(stringResource(R.string.crash_keep)) } },
                     )
                 }
 

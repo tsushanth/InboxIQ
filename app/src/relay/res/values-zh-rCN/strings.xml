@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">分类在本机上进行。InboxIQ 没有账号、广告或分析功能。除非您开启下方的“连接到 Claude”，否则不会有任何内容离开手机，而且开启后也仅在 InboxIQ 处于打开状态时才会发送。</string>
+    <string name="settings_privacy_note">分类在本机上进行。InboxIQ 没有账号、广告或分析功能。除非您开启下方的“连接到 Claude”（而且开启后也仅在 InboxIQ 处于打开状态时才会发送），或选择通过电子邮件向我们发送崩溃报告，否则不会有任何内容离开手机。</string>
     <string name="intro_relay_exception">设置中的“连接到 Claude”在您开启之前一直处于关闭状态。它是唯一会将短信内容发送到手机之外的功能，并且只有在您完成设置之后才会生效。它仅在 InboxIQ 在您的屏幕上打开时才工作。</string>
     <string name="relay_section_blurb">可选功能。当 InboxIQ 在您的屏幕上打开时，Claude（已登录您账号的 claude.ai 或 Claude Desktop）可以读取您的短信并起草回复。关闭应用即结束访问。在您开启之前处于关闭状态。</string>
     <string name="relay_consent_title">在 InboxIQ 打开期间与 Claude 共享您的短信？</string>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">ക്രാഷ് റിപ്പോർട്ടുകൾ</string>
+    <string name="crash_settings_body">InboxIQ അടുത്തിടെ അപ്രതീക്ഷിതമായി അടഞ്ഞുപോയി. അവസാനത്തെ ചില ക്രാഷുകളുടെ വിശദാംശങ്ങൾ ഈ ഫോണിൽ സേവ് ചെയ്തിട്ടുണ്ട്; ഫോൺ നമ്പറുകൾ, ഇമെയിൽ വിലാസങ്ങൾ, ലിങ്കുകൾ, ഉദ്ധരിച്ച ടെക്സ്റ്റ് എന്നിവ നീക്കം ചെയ്തിട്ടുണ്ട്. റിപ്പോർട്ട് അയയ്ക്കുമ്പോൾ നിങ്ങളുടെ ഇമെയിൽ ആപ്പ് തുറക്കും, അതിനാൽ അയയ്ക്കുംമുമ്പ് വായിക്കാനും മാറ്റാനും കഴിയും; ഒന്നും സ്വയമേവ അയയ്ക്കില്ല.</string>
+    <string name="crash_send">ക്രാഷ് റിപ്പോർട്ട് അയയ്ക്കുക</string>
+    <string name="crash_clear">ക്രാഷ് ലോഗ് മായ്ക്കുക</string>
+    <string name="crash_cleared">ക്രാഷ് ലോഗ് മായ്ച്ചു</string>
+    <string name="crash_prompt_title">InboxIQ അപ്രതീക്ഷിതമായി അടഞ്ഞു</string>
+    <string name="crash_prompt_body">റിപ്പോർട്ട് അയയ്ക്കണോ? ഇത് നിങ്ങളുടെ ഇമെയിൽ ആപ്പ് തുറക്കും; ഒന്നും സ്വയമേവ അയയ്ക്കില്ല.</string>
+    <string name="crash_prompt_send">അയയ്ക്കുക</string>
+    <string name="crash_prompt_not_now">ഇപ്പോൾ വേണ്ട</string>
+    <string name="crash_after_send_title">ക്രാഷ് ലോഗ് മായ്ക്കണോ?</string>
+    <string name="crash_after_send_body">റിപ്പോർട്ട് അയച്ചെങ്കിൽ, സേവ് ചെയ്ത ക്രാഷ് വിശദാംശങ്ങൾ ഇപ്പോൾ ഈ ഫോണിൽ നിന്ന് ഇല്ലാതാക്കാം.</string>
+    <string name="crash_keep">നിലനിർത്തുക</string>
+    <string name="crash_no_email_app">ഇമെയിൽ ആപ്പ് കണ്ടെത്തിയില്ല. നിങ്ങൾക്ക് %1$s എന്ന വിലാസത്തിലേക്ക് എഴുതാം.</string>
+    <string name="crash_email_intro">InboxIQ അടഞ്ഞപ്പോൾ നിങ്ങൾ എന്തു ചെയ്യുകയായിരുന്നു? (ഓപ്ഷണൽ)\n\n\nക്രാഷ് വിശദാംശങ്ങൾ താഴെയുണ്ട്. അയയ്ക്കുംമുമ്പ് ഏതും മാറ്റുകയോ ഇല്ലാതാക്കുകയോ ചെയ്യാം.</string>
+</resources>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- wave2: machine-translated, needs native review -->
-    <string name="settings_privacy_note">분류는 이 휴대전화에서 이루어져요. InboxIQ에는 계정, 광고, 분석이 없어요. 아래의 Claude에 연결을 켜지 않는 한 휴대전화 밖으로 나가는 것은 없으며, 켜더라도 InboxIQ가 열려 있는 동안에만 해당돼요.</string>
+    <string name="settings_privacy_note">분류는 이 휴대전화에서 이루어져요. InboxIQ에는 계정, 광고, 분석이 없어요. 아래의 Claude에 연결을 켜지 않는 한(켜더라도 InboxIQ가 열려 있는 동안에만) 또는 직접 비정상 종료 보고서를 이메일로 보내기로 선택하지 않는 한 휴대전화 밖으로 나가는 것은 없어요.</string>
     <string name="intro_relay_exception">설정의 Claude에 연결은 켜기 전까지 꺼져 있어요. 이 기능은 메시지 내용을 휴대전화 밖으로 보내는 유일한 기능이며, 직접 설정한 뒤에만 작동해요. InboxIQ가 화면에 열려 있는 동안에만 작동해요.</string>
     <string name="relay_section_blurb">선택 사항이에요. InboxIQ가 화면에 열려 있는 동안 Claude(회원님의 계정으로 로그인한 claude.ai 또는 Claude Desktop)가 문자 메시지를 읽고 답장 초안을 작성할 수 있어요. 앱을 닫으면 접근이 끝나요. 켜기 전까지는 꺼져 있어요.</string>
     <string name="relay_consent_title">InboxIQ가 열려 있는 동안 Claude와 메시지를 공유할까요?</string>

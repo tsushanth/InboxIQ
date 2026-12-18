@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Kraschrapporter</string>
+    <string name="crash_settings_body">InboxIQ stängdes oväntat nyligen. Information om de senaste krascherna sparas på den här telefonen, med telefonnummer, e-postadresser, länkar och citerad text borttagna. När du skickar en rapport öppnas din e-postapp så att du kan läsa och ändra den först; inget skickas automatiskt.</string>
+    <string name="crash_send">Skicka kraschrapport</string>
+    <string name="crash_clear">Rensa kraschloggen</string>
+    <string name="crash_cleared">Kraschloggen har rensats</string>
+    <string name="crash_prompt_title">InboxIQ stängdes oväntat</string>
+    <string name="crash_prompt_body">Vill du skicka en rapport? Din e-postapp öppnas; inget skickas automatiskt.</string>
+    <string name="crash_prompt_send">Skicka</string>
+    <string name="crash_prompt_not_now">Inte nu</string>
+    <string name="crash_after_send_title">Rensa kraschloggen?</string>
+    <string name="crash_after_send_body">Om du har skickat rapporten kan du ta bort den sparade kraschinformationen från den här telefonen nu.</string>
+    <string name="crash_keep">Behåll</string>
+    <string name="crash_no_email_app">Ingen e-postapp hittades. Du kan skriva till %1$s.</string>
+    <string name="crash_email_intro">Vad gjorde du när InboxIQ stängdes? (valfritt)\n\n\nKraschinformationen finns nedan. Du kan ändra eller ta bort vad som helst innan du skickar.</string>
+</resources>

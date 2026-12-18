@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">ავარიის ანგარიშები</string>
+    <string name="crash_settings_body">InboxIQ ცოტა ხნის წინ მოულოდნელად დაიხურა. ბოლო რამდენიმე ავარიის დეტალები ინახება ამ ტელეფონზე; ტელეფონის ნომრები, ელფოსტის მისამართები, ბმულები და ციტირებული ტექსტი წაშლილია. ანგარიშის გაგზავნისას იხსნება თქვენი ელფოსტის აპი, რათა ჯერ წაიკითხოთ და შეცვალოთ; არაფერი იგზავნება ავტომატურად.</string>
+    <string name="crash_send">ავარიის ანგარიშის გაგზავნა</string>
+    <string name="crash_clear">ავარიების ჟურნალის გასუფთავება</string>
+    <string name="crash_cleared">ავარიების ჟურნალი გასუფთავდა</string>
+    <string name="crash_prompt_title">InboxIQ მოულოდნელად დაიხურა</string>
+    <string name="crash_prompt_body">გავგზავნოთ ანგარიში? გაიხსნება თქვენი ელფოსტის აპი; არაფერი იგზავნება ავტომატურად.</string>
+    <string name="crash_prompt_send">გაგზავნა</string>
+    <string name="crash_prompt_not_now">ახლა არა</string>
+    <string name="crash_after_send_title">გავასუფთავოთ ავარიების ჟურნალი?</string>
+    <string name="crash_after_send_body">თუ ანგარიში გააგზავნეთ, შეგიძლიათ ახლა წაშალოთ ამ ტელეფონზე შენახული ავარიის დეტალები.</string>
+    <string name="crash_keep">დატოვება</string>
+    <string name="crash_no_email_app">ელფოსტის აპი ვერ მოიძებნა. მისწერეთ მისამართზე: %1$s.</string>
+    <string name="crash_email_intro">რას აკეთებდით, როცა InboxIQ დაიხურა? (სურვილისამებრ)\n\n\nავარიის დეტალები ქვემოთ არის. გაგზავნამდე ნებისმიერი რამ შეგიძლიათ შეცვალოთ ან წაშალოთ.</string>
+</resources>

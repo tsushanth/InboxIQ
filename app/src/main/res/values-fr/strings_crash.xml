@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">Rapports de plantage</string>
+    <string name="crash_settings_body">InboxIQ s’est fermée de façon inattendue récemment. Les détails des derniers plantages sont enregistrés sur ce téléphone, sans numéros de téléphone, adresses e-mail, liens ni texte cité. L’envoi d’un rapport ouvre ton application e-mail pour que tu puisses le lire et le modifier d’abord ; rien n’est envoyé automatiquement.</string>
+    <string name="crash_send">Envoyer le rapport de plantage</string>
+    <string name="crash_clear">Effacer le journal des plantages</string>
+    <string name="crash_cleared">Journal des plantages effacé</string>
+    <string name="crash_prompt_title">InboxIQ s’est fermée de façon inattendue</string>
+    <string name="crash_prompt_body">Envoyer un rapport ? Il ouvre ton application e-mail ; rien n’est envoyé automatiquement.</string>
+    <string name="crash_prompt_send">Envoyer</string>
+    <string name="crash_prompt_not_now">Pas maintenant</string>
+    <string name="crash_after_send_title">Effacer le journal des plantages ?</string>
+    <string name="crash_after_send_body">Si tu as envoyé le rapport, tu peux maintenant supprimer de ce téléphone les détails enregistrés du plantage.</string>
+    <string name="crash_keep">Conserver</string>
+    <string name="crash_no_email_app">Aucune application e-mail trouvée. Tu peux écrire à %1$s.</string>
+    <string name="crash_email_intro">Que faisais-tu quand InboxIQ s’est fermée ? (facultatif)\n\n\nLes détails du plantage sont ci-dessous. Tu peux modifier ou supprimer n’importe quoi avant l’envoi.</string>
+</resources>

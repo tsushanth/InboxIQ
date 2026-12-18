@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">ক্র্যাশ রিপোর্ট</string>
+    <string name="crash_settings_body">InboxIQ সম্প্রতি অপ্রত্যাশিতভাবে বন্ধ হয়ে গেছে। শেষ কয়েকটি ক্র্যাশের বিবরণ এই ফোনে সংরক্ষিত আছে, যেখান থেকে ফোন নম্বর, ইমেইল ঠিকানা, লিংক ও উদ্ধৃত লেখা সরিয়ে ফেলা হয়েছে। রিপোর্ট পাঠালে আপনার ইমেইল অ্যাপ খোলে, যাতে আপনি আগে সেটি পড়ে বদলাতে পারেন; কিছুই স্বয়ংক্রিয়ভাবে পাঠানো হয় না।</string>
+    <string name="crash_send">ক্র্যাশ রিপোর্ট পাঠান</string>
+    <string name="crash_clear">ক্র্যাশ লগ মুছুন</string>
+    <string name="crash_cleared">ক্র্যাশ লগ মুছে ফেলা হয়েছে</string>
+    <string name="crash_prompt_title">InboxIQ অপ্রত্যাশিতভাবে বন্ধ হয়ে গেছে</string>
+    <string name="crash_prompt_body">রিপোর্ট পাঠাবেন? এটি আপনার ইমেইল অ্যাপ খোলে; কিছুই স্বয়ংক্রিয়ভাবে পাঠানো হয় না।</string>
+    <string name="crash_prompt_send">পাঠান</string>
+    <string name="crash_prompt_not_now">এখন নয়</string>
+    <string name="crash_after_send_title">ক্র্যাশ লগ মুছবেন?</string>
+    <string name="crash_after_send_body">আপনি রিপোর্ট পাঠিয়ে থাকলে, এখন এই ফোন থেকে সংরক্ষিত ক্র্যাশের বিবরণ মুছে ফেলতে পারেন।</string>
+    <string name="crash_keep">রাখুন</string>
+    <string name="crash_no_email_app">কোনো ইমেইল অ্যাপ পাওয়া যায়নি। আপনি %1$s-এ লিখতে পারেন।</string>
+    <string name="crash_email_intro">InboxIQ বন্ধ হওয়ার সময় আপনি কী করছিলেন? (ঐচ্ছিক)\n\n\nক্র্যাশের বিবরণ নিচে আছে। পাঠানোর আগে আপনি যেকোনো কিছু বদলাতে বা মুছতে পারেন।</string>
+</resources>

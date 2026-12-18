@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- crash reports: machine-translated 2026-12-18, needs native review -->
+    <string name="crash_section">クラッシュレポート</string>
+    <string name="crash_settings_body">InboxIQは最近、予期せず終了しました。直近の数件のクラッシュの詳細がこのスマートフォンに保存されています。電話番号、メールアドレス、リンク、引用テキストは削除されています。レポートを送信するとメールアプリが開くので、先に内容を確認して変更できます。自動的には何も送信されません。</string>
+    <string name="crash_send">クラッシュレポートを送信</string>
+    <string name="crash_clear">クラッシュログを消去</string>
+    <string name="crash_cleared">クラッシュログを消去しました</string>
+    <string name="crash_prompt_title">InboxIQが予期せず終了しました</string>
+    <string name="crash_prompt_body">レポートを送信しますか？メールアプリが開きます。自動的には何も送信されません。</string>
+    <string name="crash_prompt_send">送信</string>
+    <string name="crash_prompt_not_now">後で</string>
+    <string name="crash_after_send_title">クラッシュログを消去しますか？</string>
+    <string name="crash_after_send_body">レポートを送信した場合は、保存されているクラッシュの詳細をこのスマートフォンから削除できます。</string>
+    <string name="crash_keep">残す</string>
+    <string name="crash_no_email_app">メールアプリが見つかりません。%1$s 宛てにご連絡いただけます。</string>
+    <string name="crash_email_intro">InboxIQが終了したとき、何をしていましたか？（任意）\n\n\nクラッシュの詳細は以下のとおりです。送信前に内容を自由に変更または削除できます。</string>
+</resources>
