@@ -2,6 +2,11 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## 2026-12-18 Play store listing: en-US full description (committed)
+- Play store listing, en-US full description updated (committed). Prior text of every locale and the exact change: docs/play-listing-history/2026-12-18-before.json and 2026-12-18-change.md. No build or track change.
+- committed through the Android Publisher API on 2026-12-18 (edit 08176300061186979076, commit with changesInReviewBehavior=ERROR_IF_IN_REVIEW); en-US read back from Play equal to the new text, every other locale unchanged. Google reviews listing changes before the store shows them.
+- Only the main store listing's en-US fullDescription was written (one short-lived edit, nothing else in it). Custom store listings were not touched.
+
 ## Android 0.6.7 (21) 2026-12-18: production completed 100% (straight to 100% on the owner's rule; not through the release-approvals ladder)
 - Source: origin/main `3330a72` (#62, squash), tag `play/0.6.7-21`. Built in a clean detached worktree of that commit, `--no-daemon --no-build-cache :app:testCoreDebugUnitTest :app:bundleCoreRelease`, no minify, the gitignored sorting-model file copied in (sha256 `757e9119...dd63`, as for 20), the real `ratingkit` module. `jarsigner -verify` jar verified, certificate SHA-256 `ED:D1:37:83:...:52:F7`, same as 20.
 - AAB sha256 `f364df558e77d507a50febceb324654996dd1ae696d428046f92d5a4a3a81295` (Play reported the same). Manifest 0.6.7 (21). Both asset packs in the bundle.
