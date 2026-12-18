@@ -2,6 +2,19 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## Android 0.6.7 (21) 2026-12-18: production completed 100% (straight to 100% on the owner's rule; not through the release-approvals ladder)
+- Source: origin/main `3330a72` (#62, squash), tag `play/0.6.7-21`. Built in a clean detached worktree of that commit, `--no-daemon --no-build-cache :app:testCoreDebugUnitTest :app:bundleCoreRelease`, no minify, the gitignored sorting-model file copied in (sha256 `757e9119...dd63`, as for 20), the real `ratingkit` module. `jarsigner -verify` jar verified, certificate SHA-256 `ED:D1:37:83:...:52:F7`, same as 20.
+- AAB sha256 `f364df558e77d507a50febceb324654996dd1ae696d428046f92d5a4a3a81295` (Play reported the same). Manifest 0.6.7 (21). Both asset packs in the bundle.
+- Upload: `fastlane deploy` failed with "This edit has expired" during the 392 MB upload (nothing committed; read back showed production still 20). Released instead with a Play Developer API script (one edit: bundle upload, production `completed` with the en-US note, commit; edit id 18183592281110910706, about 20:28Z).
+- Play read-back after the commit (read-only edit, deleted): production 0.6.7 (21) completed, the only release there; internal still 0.6.5 (19); alpha and beta 16.
+- Permissions: same 14 as 20; no `INTERNET`. Only `CrashReports.kt`, its test, the version lines and the changelog changed since `play/0.6.6-20`.
+- Data safety: unchanged, "No data collected".
+- Release note (en-US): "Crash reports you choose to send now go to our support address, support@scribeai.online. Nothing else changed, and nothing is sent automatically."
+- Contents: #62. "Send crash report" emails are addressed to support@scribeai.online (owner decision 2026-12-18) instead of puzzleverseai@gmail.com; the Play listing contact address is unchanged. Routing checked 2026-12-18: Cloudflare Email Routing on scribeai.online has a rule for support@ to the Worker `inbound-reply-webhook`, which forwards to the owner's verified Gmail (and posts sender, subject and body to the calldesk-tech inbound-reply webhook, which acts only on outreach leads). A test from puzzleverseai@gmail.com ran that Worker with outcome ok and no exception, and no bounce came back. Arrival in the destination inbox was not seen. Privacy text: kreative-koala-legal #68 (main `df1eb86`).
+- Checks: `testCoreDebugUnitTest` 586 tests, 0 failures. No device run of this build (the change is one string constant, pinned by `CrashReportsTest`).
+- NOT verified: as for 20, Gmail's compose screen with the report and a crash in a release build.
+- Rollback: a fix or a revert ships as a higher versionCode.
+
 ## Android 0.6.6 (20) 2026-12-18: production completed 100% (uploaded straight to 100% by hand on the owner's rule; not through the release-approvals ladder)
 - Source: origin/main `d7df519` (#60, squash), tag `play/0.6.6-20`. Built in a clean detached worktree of that commit, `--no-daemon --no-build-cache :app:bundleCoreRelease`, no minify, the gitignored sorting-model file copied in (sha256 `757e9119...dd63`, as for 19), the real `ratingkit` module (no change there since 2026-12-10). Upload key signed: `jarsigner -verify` jar verified, certificate SHA-256 `ED:D1:37:83:...:52:F7`, same as 19.
 - AAB sha256 `2a961181dab0cd2cdede3640e3c80c78e5a1b3372e244faf14e8a769449884e9`. Manifest 0.6.6 (20). Uploaded with `fastlane deploy` (production, `release_status: completed`, listing text and images skipped).
