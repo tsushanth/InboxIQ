@@ -329,6 +329,10 @@ class MainActivity : ComponentActivity() {
             if (repliedInThread && screen !is Screen.Thread && screen !is Screen.Media && screen !is Screen.Viewer) {
                 repliedInThread = false
                 com.kreativekoala.ratingkit.RatingKit.trackAction(this@MainActivity)
+                com.kreativekoala.enjoy.Enjoy.recordSuccess(this@MainActivity)
+                // After the review ask has had its turn (the module stays quiet if that showed), and only back on the inbox.
+                kotlinx.coroutines.delay(2_500)
+                if (hasWindowFocus() && screen == Screen.Inbox) com.kreativekoala.enjoy.Enjoy.maybeShow(this@MainActivity, "after_reply")
             }
         }
 

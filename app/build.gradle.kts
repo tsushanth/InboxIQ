@@ -21,8 +21,8 @@ android {
         applicationId = "com.inboxiq.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 21
-        versionName = "0.6.7"
+        versionCode = 22
+        versionName = "0.6.8"
 
         // Native whisper.cpp build for on-device voice-memo transcription (zero network).
         ndk {
@@ -136,10 +136,10 @@ kotlin {
 
 // A store build must carry the real RatingKit, not the no-op stand-in (see settings.gradle.kts).
 gradle.taskGraph.whenReady {
-    val usesStub = gradle.extra["ratingkitIsStub"] == true
+    val usesStub = gradle.extra["ratingkitIsStub"] == true || gradle.extra["enjoyIsStub"] == true
     val releaseTask = allTasks.any { it.project == project && (it.name.contains("Release") && (it.name.startsWith("bundle") || it.name.startsWith("assemble") || it.name.startsWith("publish"))) }
     if (usesStub && releaseTask && project.findProperty("allowRatingKitStub") != "true") {
-        throw GradleException("This release build would use ratingkit-stub (the real RatingKit module was not found). Point -Pratingkit.dir at it, or pass -PallowRatingKitStub=true to build without it on purpose.")
+        throw GradleException("This release build would use ratingkit-stub or enjoy-stub (the real RatingKit-Android modules were not found). Point -Pratingkit.dir at RatingKit-Android/ratingkit (enjoy must sit next to it), or pass -PallowRatingKitStub=true to build without them on purpose.")
     }
 }
 
@@ -149,6 +149,7 @@ dependencies {
 
     implementation("androidx.core:core-ktx:1.13.1")
     implementation(project(":ratingkit"))
+    implementation(project(":enjoy"))
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.4")
     implementation("androidx.lifecycle:lifecycle-service:2.8.4")
     implementation("androidx.lifecycle:lifecycle-process:2.8.4")
