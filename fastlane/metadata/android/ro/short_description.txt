@@ -1,0 +1,1 @@
+Aplicație SMS care sortează spamul, înșelătoriile și codurile, fără AI în cloud.

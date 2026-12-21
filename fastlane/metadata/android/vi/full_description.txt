@@ -1,0 +1,22 @@
+InboxIQ là ứng dụng nhắn tin văn bản (SMS và MMS) giúp bạn phân loại hộp thư đến ngay trên điện thoại.
+
+Mọi tin nhắn bạn nhận được, từ ngân hàng, dịch vụ giao hàng, mã xác minh, spam, các vụ lừa đảo và người quen, đều rơi vào một hộp thư và trông giống nhau. InboxIQ xếp từng cuộc trò chuyện vào Cá nhân, Công việc, Giao dịch, Khuyến mãi, Mã, Spam hoặc Lừa đảo, để bạn thấy ngay điều gì cần chú ý.
+
+ỨNG DỤNG LÀM ĐƯỢC GÌ
+• Thay thế ứng dụng nhắn tin mặc định: gửi, nhận và xem tin nhắn văn bản và tin nhắn hình ảnh. Không hỗ trợ các tính năng trò chuyện RCS (chỉ báo đang nhập, xác nhận đã đọc, trò chuyện qua Wi-Fi) hoặc cuộc trò chuyện nhóm có tin nhắn hình ảnh.
+• Phân loại tin nhắn trên điện thoại bằng một mô hình nhỏ chạy hoàn toàn trên thiết bị. Nội dung tin nhắn không bao giờ được gửi đi đâu để phân loại.
+• Cho biết tin nào cần trả lời: đánh dấu các cuộc trò chuyện đang chờ bạn và gợi ý trả lời nhanh.
+• Giúp dễ nhận ra spam và lừa đảo: spam và tin nghi lừa đảo được chuyển vào Tin rác, còn liên kết trông rủi ro sẽ có cảnh báo trước khi bạn mở.
+• Mã xác minh có nút Sao chép mã.
+• Chặn số, tìm kiếm tin nhắn, chế độ tối và hiện tên liên hệ thay cho số thô.
+• Ghi chú giọng nói: giữ nút để đọc. Âm thanh được chuyển thành văn bản ngay trên điện thoại (chỉ tiếng Anh) và không được lưu hay gửi đi.
+
+QUYỀN RIÊNG TƯ CỦA BẠN
+InboxIQ được xây dựng quanh một quy tắc đơn giản: tin nhắn của bạn là của bạn. Không có dịch vụ AI đám mây nào tham gia đọc hay phân loại tin nhắn của bạn. Nội dung tin nhắn, danh bạ và số điện thoại của bạn ở lại trên thiết bị. Chính sách quyền riêng tư đầy đủ: https://kreativekoala.llc/privacy
+
+Quyền truy cập và lý do: SMS và MMS cho phép InboxIQ nhận, gửi và đọc tin nhắn văn bản và tin nhắn hình ảnh của bạn, điều mà mọi ứng dụng SMS mặc định đều phải làm. Danh bạ hiển thị tên liên hệ đã lưu thay cho số thô. Thông báo báo cho bạn khi có tin nhắn mới. Micrô chỉ được dùng khi bạn giữ nút ghi chú giọng nói. Không có gì khác.
+
+Câu hỏi hoặc sự cố: puzzleverseai@gmail.com
+
+NGÔN NGỮ
+Giao diện ứng dụng có tiếng Anh và hơn 70 ngôn ngữ khác (phần lớn được dịch bằng máy). Tính năng sắp xếp tin nhắn và phát hiện spam được xây dựng và thử nghiệm trên văn bản tiếng Anh, nên văn bản bằng các ngôn ngữ khác có thể được sắp xếp kém chính xác hơn.

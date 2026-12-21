@@ -1,0 +1,1 @@
+Tekstiviestisovellus, joka lajittelee roskan, huijaukset ja koodit puhelimessa.

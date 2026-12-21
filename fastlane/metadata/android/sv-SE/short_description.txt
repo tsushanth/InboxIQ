@@ -1,0 +1,1 @@
+SMS-app som sorterar skräp, bedrägerier och koder i telefonen, utan moln-AI.

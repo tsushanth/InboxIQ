@@ -1,0 +1,24 @@
+O InboxIQ é uma aplicação de mensagens de texto (SMS e MMS) que organiza a sua caixa de entrada por si, no seu telemóvel.
+
+Todas as mensagens que recebe, de bancos, serviços de entrega, códigos de verificação, spam, tentativas de burla e pessoas que conhece, chegam a uma única caixa de entrada com o mesmo aspeto. O InboxIQ arquiva cada conversa como Pessoal, Trabalho, Transação, Promoção, Código, Spam ou Golpe, para que veja logo o que precisa da sua atenção.
+
+O QUE FAZ
+
+• Substitui a sua aplicação de mensagens predefinida: envie, receba e veja mensagens de texto e de imagem. Não suporta as funcionalidades de chat RCS (indicadores de escrita, confirmações de leitura, conversas por Wi-Fi) nem conversas de grupo com mensagens de imagem.
+• Organiza as mensagens no seu telemóvel com um pequeno modelo que corre inteiramente no dispositivo. O texto das mensagens nunca é enviado para lado nenhum para ser organizado.
+• Mostra o que precisa de resposta: assinala as conversas que estão à sua espera e sugere respostas rápidas.
+• Torna fácil detetar spam e burlas: o spam e as suspeitas de burla vão para Lixo, e as ligações com aspeto arriscado mostram um aviso antes de as abrir.
+• Os códigos de verificação ganham um botão Copiar código.
+• Bloqueio de números, pesquisa de mensagens, modo escuro e nomes de contactos em vez de números soltos.
+• Notas de voz: mantenha o botão premido para ditar. O áudio é convertido em texto no seu telemóvel (apenas em inglês) e não é guardado nem enviado.
+
+A SUA PRIVACIDADE
+
+O InboxIQ foi criado em torno de uma regra simples: as suas mensagens de texto são suas. Não há nenhum serviço de IA na nuvem envolvido na leitura ou na classificação das suas mensagens. O conteúdo das mensagens, os seus contactos e os seus números de telefone ficam no seu dispositivo. Política de privacidade completa: https://kreativekoala.llc/privacy
+
+Permissões e porquê: SMS e MMS permitem que o InboxIQ receba, envie e leia as suas mensagens de texto e de imagem, o que qualquer aplicação de SMS predefinida tem de fazer. Contactos mostra o nome de um contacto guardado em vez de um número solto. As notificações avisam-no de novas mensagens. O microfone só é usado enquanto mantém premido o botão de nota de voz. Nada mais.
+
+Dúvidas ou problemas: puzzleverseai@gmail.com
+
+IDIOMAS
+A interface da aplicação está disponível em inglês e em mais de 70 outros idiomas (a maioria com tradução automática). A ordenação de mensagens e a deteção de spam foram desenvolvidas e testadas com textos em inglês, pelo que os textos noutros idiomas podem ser ordenados com menos precisão.

@@ -1,0 +1,22 @@
+InboxIQ är en app för textmeddelanden (SMS och MMS) som sorterar din inkorg åt dig, direkt i telefonen.
+
+Varje meddelande du får, från banker, leveranstjänster, verifieringskoder, skräppost, bedrägeriförsök och människor du känner, hamnar i en och samma inkorg och ser likadant ut. InboxIQ sorterar varje konversation som Personligt, Jobb, Transaktion, Reklam, Kod, Spam eller Bedrägeri, så att du ser direkt vad som behöver din uppmärksamhet.
+
+DET HÄR GÖR DEN
+• Ersätter din standardapp för meddelanden: skicka, ta emot och visa textmeddelanden och bildmeddelanden. Den stöder inte RCS-chattfunktioner (skrivindikatorer, läskvitton, Wi-Fi-chattar) eller gruppkonversationer med bildmeddelanden.
+• Sorterar meddelanden i telefonen med en liten modell som körs helt på enheten. Meddelandetext skickas aldrig någonstans för att sorteras.
+• Visar vad som behöver svar: den flaggar konversationer som väntar på dig och föreslår snabbsvar.
+• Gör det lätt att upptäcka skräp och bedrägerier: skräp och misstänkta bedrägerier hamnar i Skräp, och länkar som ser riskabla ut får en varning innan du öppnar dem.
+• Verifieringskoder får en knapp Kopiera kod.
+• Blockera nummer, sök i meddelanden, mörkt läge och kontaktnamn i stället för råa nummer.
+• Röstmemon: håll in knappen för att diktera. Ljudet görs om till text i telefonen (endast engelska) och sparas eller skickas inte.
+
+DIN INTEGRITET
+InboxIQ är byggd kring en enkel regel: dina textmeddelanden är dina. Ingen moln-AI-tjänst används för att läsa eller kategorisera dina meddelanden. Innehållet i dina meddelanden, dina kontakter och dina telefonnummer stannar på din enhet. Fullständig integritetspolicy: https://kreativekoala.llc/privacy
+
+Behörigheter och varför: SMS och MMS låter InboxIQ ta emot, skicka och läsa dina textmeddelanden och bildmeddelanden, vilket varje standardapp för SMS måste kunna. Kontakter visar namnet på en sparad kontakt i stället för ett rått nummer. Aviseringar meddelar dig om nya meddelanden. Mikrofonen används bara medan du håller in röstmemoknappen. Inget mer.
+
+Frågor eller problem: puzzleverseai@gmail.com
+
+SPRÅK
+Appens gränssnitt finns på engelska och fler än 70 andra språk (de flesta maskinöversatta). Meddelandesortering och skräppostdetektering har utvecklats och testats på engelska texter, så texter på andra språk kan sorteras mindre exakt.

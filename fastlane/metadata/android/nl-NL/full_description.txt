@@ -1,0 +1,22 @@
+InboxIQ is een app voor tekstberichten (sms en mms) die je inbox voor je sorteert, op je telefoon.
+
+Elk bericht dat je krijgt, van banken, bezorgdiensten, verificatiecodes, spam, oplichtingspogingen en mensen die je kent, komt in één inbox terecht en ziet er hetzelfde uit. InboxIQ rangschikt elk gesprek als Persoonlijk, Werk, Transactie, Promo, Code, Spam of Oplichting, zodat je in één oogopslag ziet wat je aandacht nodig heeft.
+
+WAT HET DOET
+• Vervangt je standaardapp voor berichten: tekst- en beeldberichten versturen, ontvangen en bekijken. RCS-chatfuncties (typindicatoren, leesbevestigingen, wifi-chats) en groepsgesprekken met beeldberichten worden niet ondersteund.
+• Sorteert berichten op je telefoon met een klein model dat volledig op het apparaat draait. De tekst van berichten wordt voor het sorteren nergens naartoe gestuurd.
+• Laat zien waar een antwoord nodig is: gesprekken die op jou wachten worden gemarkeerd, met suggesties voor snelle antwoorden.
+• Maakt spam en oplichting makkelijk te herkennen: spam en vermoedelijke oplichting gaan naar Ongewenst, en riskant ogende links krijgen een waarschuwing voordat je ze opent.
+• Verificatiecodes krijgen een knop Code kopiëren.
+• Nummers blokkeren, berichten zoeken, donkere modus en contactnamen in plaats van kale nummers.
+• Spraaknotities: houd de knop ingedrukt om te dicteren. De audio wordt op je telefoon omgezet in tekst (alleen Engels) en niet opgeslagen of verstuurd.
+
+JE PRIVACY
+InboxIQ is gebouwd rond één simpele regel: je tekstberichten zijn van jou. Er is geen cloud-AI-dienst betrokken bij het lezen of indelen van je berichten. De inhoud van je berichten, je contacten en je telefoonnummers blijven op je apparaat. Volledig privacybeleid: https://kreativekoala.llc/privacy
+
+Machtigingen en waarom: Met sms en mms kan InboxIQ je tekstberichten en beeldberichten ontvangen, versturen en lezen, wat elke standaard-sms-app moet kunnen. Contacten toont de naam van een opgeslagen contact in plaats van een kaal nummer. Meldingen waarschuwen je bij nieuwe berichten. De microfoon wordt alleen gebruikt zolang je de knop voor spraaknotities ingedrukt houdt. Verder niets.
+
+Vragen of problemen: puzzleverseai@gmail.com
+
+TALEN
+De interface van de app is beschikbaar in het Engels en meer dan 70 andere talen (de meeste automatisch vertaald). Berichtsortering en spamdetectie zijn ontwikkeld en getest op Engelse teksten, dus teksten in andere talen worden mogelijk minder nauwkeurig gesorteerd.

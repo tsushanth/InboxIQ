@@ -1,0 +1,22 @@
+Az InboxIQ egy üzenetküldő (SMS és MMS) alkalmazás, amely helyetted rendezi a beérkezett üzeneteket, közvetlenül a telefonodon.
+
+Minden üzenet, amit kapsz, bankoktól, futárszolgálatoktól, ellenőrző kódokkal, spamként, csalási kísérletként és ismerősöktől, egyetlen postaládába érkezik, és egyformán néz ki. Az InboxIQ minden beszélgetést Személyes, Munka, Tranzakció, Promóció, Kód, Spam vagy Csalás címkével lát el, így egy pillantással látod, mi igényli a figyelmedet.
+
+MIRE KÉPES
+• Lecseréli az alapértelmezett üzenetküldő appodat: szöveges és képes üzeneteket küldhetsz, fogadhatsz és nézhetsz meg. Nem támogatja az RCS-csevegés funkcióit (gépelésjelző, olvasási visszaigazolás, Wi-Fi-csevegés), sem a képes üzenetek csoportos beszélgetéseit.
+• Egy kis modellel rendezi az üzeneteket a telefonodon, a modell teljes egészében az eszközön fut. Az üzenetek szövegét a rendezéshez sehová nem küldi el.
+• Megmutatja, mire kell válaszolni: megjelöli a rád váró beszélgetéseket, és gyors válaszokat javasol.
+• Könnyen észreveheted a spamet és a csalásokat: a spam és a gyanús csalások a Szemét mappába kerülnek, a kockázatosnak tűnő linkek megnyitás előtt figyelmeztetést kapnak.
+• Az ellenőrző kódokhoz Kód másolása gomb jár.
+• Számok tiltása, üzenetek keresése, sötét mód, és nyers számok helyett névjegynevek.
+• Hangjegyzetek: tartsd lenyomva a gombot, és diktálj. A hang a telefonodon alakul szöveggé (csak angolul), nem mentődik és nem kerül elküldésre.
+
+AZ ADATVÉDELMED
+Az InboxIQ egyetlen egyszerű szabályra épül: a szöveges üzeneteid a tieid. Az üzeneteid olvasásában és kategorizálásában nem vesz részt felhőalapú MI-szolgáltatás. Az üzeneteid tartalma, a névjegyeid és a telefonszámaid az eszközödön maradnak. Teljes adatvédelmi irányelvek: https://kreativekoala.llc/privacy
+
+Engedélyek és az okuk: Az SMS és MMS engedéllyel az InboxIQ fogadhatja, küldheti és olvashatja a szöveges és képes üzeneteidet, amit minden alapértelmezett SMS-appnak tudnia kell. A Névjegyek a mentett névjegy nevét mutatja a nyers szám helyett. Az Értesítések új üzenetről tájékoztatnak. A mikrofont csak addig használja, amíg lenyomva tartod a hangjegyzet gombot. Semmi mást.
+
+Kérdés vagy probléma esetén: puzzleverseai@gmail.com
+
+NYELVEK
+Az app felülete angolul és több mint 70 további nyelven érhető el (a legtöbb gépi fordítás). Az üzenetek rendezését és a spamészlelést angol szövegeken fejlesztették és tesztelték, ezért más nyelvű szövegek rendezése kevésbé lehet pontos.

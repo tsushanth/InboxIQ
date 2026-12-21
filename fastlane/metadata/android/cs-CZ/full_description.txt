@@ -1,0 +1,22 @@
+InboxIQ je aplikace pro textové zprávy (SMS a MMS), která za vás třídí doručenou poštu přímo v telefonu.
+
+Každá zpráva, kterou dostanete, od bank, doručovatelů, ověřovacích kódů, spamu, pokusů o podvod i od lidí, které znáte, skončí v jedné schránce a vypadá stejně. InboxIQ zařadí každou konverzaci jako Osobní, Pracovní, Transakce, Promo akce, Kódy, Spam nebo Podvod, takže na první pohled vidíte, co vyžaduje pozornost.
+
+CO UMÍ
+• Nahradí výchozí aplikaci pro zprávy: odesílání, příjem a zobrazení textových zpráv a zpráv s obrázky. Nepodporuje chatové funkce RCS (indikátory psaní, potvrzení o přečtení, chaty přes Wi-Fi) ani skupinové konverzace se zprávami s obrázky.
+• Třídí zprávy v telefonu pomocí malého modelu, který běží celý na zařízení. Text zpráv se k třídění nikam neodesílá.
+• Ukáže, co čeká na odpověď: označí konverzace, které čekají na vás, a nabídne návrhy rychlých odpovědí.
+• Usnadní odhalit spam a podvody: spam a podezřelé podvody jdou do složky Nevyžádané a rizikově vypadající odkazy dostanou před otevřením varování.
+• Ověřovací kódy dostanou tlačítko Kopírovat kód.
+• Blokování čísel, vyhledávání ve zprávách, tmavý režim a jména kontaktů místo čísel.
+• Hlasové poznámky: podržte tlačítko a diktujte. Zvuk se převede na text přímo v telefonu (pouze anglicky) a neukládá se ani neodesílá.
+
+VAŠE SOUKROMÍ
+InboxIQ vznikl na jednoduchém pravidlu: vaše textové zprávy patří vám. Při čtení ani třídění zpráv se nepoužívá žádná cloudová služba umělé inteligence. Obsah zpráv, kontakty i telefonní čísla zůstávají ve vašem zařízení. Úplné zásady ochrany soukromí: https://kreativekoala.llc/privacy
+
+Oprávnění a proč je potřebujeme: SMS a MMS umožňují InboxIQ přijímat, odesílat a číst vaše textové zprávy a zprávy s obrázky, což musí umět každá výchozí aplikace pro SMS. Kontakty slouží k zobrazení jména uloženého kontaktu místo čísla. Oznámení vás upozorní na nové zprávy. Mikrofon se používá jen po dobu, kdy držíte tlačítko hlasové poznámky. Nic víc.
+
+Dotazy nebo problémy: puzzleverseai@gmail.com
+
+JAZYKY
+Rozhraní aplikace je k dispozici v angličtině a více než 70 dalších jazycích (většina je přeložena strojově). Třídění zpráv a detekce spamu byly vytvořeny a otestovány na anglických textech, proto mohou být texty v jiných jazycích tříděny méně přesně.

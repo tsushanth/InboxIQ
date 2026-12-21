@@ -1,0 +1,22 @@
+InboxIQ on tekstiviestisovellus (SMS ja MMS), joka lajittelee saapuneet viestisi puolestasi puhelimellasi.
+
+Jokainen saamasi viesti, pankeilta, toimituspalveluilta, vahvistuskoodeina, roskana, huijausyrityksinä ja tuttavilta, päätyy samaan postilaatikkoon ja näyttää samalta. InboxIQ lajittelee jokaisen keskustelun luokkaan Henkilökohtainen, Työ, Tapahtuma, Mainos, Koodi, Spam tai Huijaus, joten näet yhdellä silmäyksellä, mikä vaatii huomiotasi.
+
+MITÄ SE TEKEE
+• Korvaa oletusviestisovelluksesi: lähetä, vastaanota ja katso tekstiviestejä ja kuvaviestejä. Se ei tue RCS-chatin ominaisuuksia (kirjoitusilmaisimet, lukukuittaukset, Wi-Fi-chatit) eikä kuvaviestien ryhmäkeskusteluja.
+• Lajittelee viestit puhelimessasi pienellä mallilla, joka toimii kokonaan laitteella. Viestien tekstiä ei lähetetä minnekään lajittelua varten.
+• Näyttää, mihin pitää vastata: merkitsee keskustelut, jotka odottavat sinua, ja tarjoaa pikavastausehdotuksia.
+• Tekee roskasta ja huijauksista helposti havaittavia: roska ja epäillyt huijaukset menevät Roskat-kansioon, ja riskiltä näyttävistä linkeistä näytetään varoitus ennen avaamista.
+• Vahvistuskoodeille tulee Kopioi koodi -painike.
+• Numeroiden esto, viestihaku, tumma tila ja yhteystietojen nimet raakojen numeroiden sijaan.
+• Ääniviestit: pidä painiketta painettuna ja sanele. Ääni muutetaan tekstiksi puhelimessasi (vain englanniksi), eikä sitä tallenneta tai lähetetä.
+
+YKSITYISYYTESI
+InboxIQ on rakennettu yhden yksinkertaisen säännön ympärille: tekstiviestisi ovat sinun. Viestiesi lukemiseen tai luokitteluun ei käytetä pilvipohjaista tekoälypalvelua. Viestien sisältö, yhteystiedot ja puhelinnumerot pysyvät laitteellasi. Koko tietosuojaseloste: https://kreativekoala.llc/privacy
+
+Käyttöoikeudet ja niiden syyt: SMS ja MMS antavat InboxIQ:n vastaanottaa, lähettää ja lukea tekstiviestisi ja kuvaviestisi, mikä jokaisen oletusarvoisen SMS-sovelluksen on tehtävä. Yhteystiedot näyttävät tallennetun yhteystiedon nimen raa'an numeron sijaan. Ilmoitukset kertovat uusista viesteistä. Mikrofonia käytetään vain, kun pidät ääniviestipainiketta painettuna. Ei mitään muuta.
+
+Kysymykset tai ongelmat: puzzleverseai@gmail.com
+
+KIELET
+Sovelluksen käyttöliittymä on saatavilla englanniksi ja yli 70 muulla kielellä (useimmat konekäännettyjä). Viestien lajittelu ja roskapostin tunnistus on kehitetty ja testattu englanninkielisillä teksteillä, joten muunkielisten viestien lajittelu voi olla epätarkempaa.

@@ -1,0 +1,1 @@
+App de SMS que separa spam, golpes e códigos no celular, sem IA na nuvem.

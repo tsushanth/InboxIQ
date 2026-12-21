@@ -1,0 +1,22 @@
+InboxIQ to aplikacja do wiadomości tekstowych (SMS i MMS), która sortuje skrzynkę odbiorczą za Ciebie, w Twoim telefonie.
+
+Każda wiadomość, którą dostajesz, od banków, firm kurierskich, kody weryfikacyjne, spam, próby oszustwa i wiadomości od znajomych, trafia do jednej skrzynki i wygląda tak samo. InboxIQ przypisuje każdą rozmowę do kategorii Osobiste, Praca, Transakcja, Promocja, Kod, Spam lub Oszustwo, dzięki czemu od razu widzisz, co wymaga Twojej uwagi.
+
+CO ROBI
+• Zastępuje domyślną aplikację do wiadomości: wysyłaj, odbieraj i przeglądaj SMS-y oraz wiadomości z obrazkami. Nie obsługuje funkcji czatu RCS (wskaźników pisania, potwierdzeń odczytu, czatów przez Wi-Fi) ani rozmów grupowych z wiadomościami z obrazkami.
+• Sortuje wiadomości w telefonie za pomocą małego modelu, który działa w całości na urządzeniu. Treść wiadomości nie jest nigdzie wysyłana w celu sortowania.
+• Pokazuje, co wymaga odpowiedzi: oznacza rozmowy, które czekają na Ciebie, i podpowiada szybkie odpowiedzi.
+• Ułatwia wychwycenie spamu i oszustw: spam i podejrzane oszustwa trafiają do Niechcianych, a linki wyglądające na ryzykowne dostają ostrzeżenie przed otwarciem.
+• Kody weryfikacyjne mają przycisk Kopiuj kod.
+• Blokowanie numerów, wyszukiwanie wiadomości, tryb ciemny i nazwy kontaktów zamiast gołych numerów.
+• Notatki głosowe: przytrzymaj przycisk i dyktuj. Dźwięk jest zamieniany na tekst w Twoim telefonie (tylko po angielsku) i nie jest zapisywany ani wysyłany.
+
+TWOJA PRYWATNOŚĆ
+InboxIQ powstał wokół jednej prostej zasady: Twoje wiadomości tekstowe należą do Ciebie. W czytaniu ani kategoryzowaniu wiadomości nie bierze udziału żadna chmurowa usługa AI. Treść wiadomości, kontakty i numery telefonów zostają na Twoim urządzeniu. Pełna polityka prywatności: https://kreativekoala.llc/privacy
+
+Uprawnienia i po co są: SMS i MMS pozwalają InboxIQ odbierać, wysyłać i czytać Twoje wiadomości tekstowe oraz z obrazkami, co musi robić każda domyślna aplikacja SMS. Kontakty pokazują nazwę zapisanego kontaktu zamiast gołego numeru. Powiadomienia informują o nowych wiadomościach. Mikrofon jest używany tylko wtedy, gdy przytrzymujesz przycisk notatki głosowej. Nic więcej.
+
+Pytania lub problemy: puzzleverseai@gmail.com
+
+JĘZYKI
+Interfejs aplikacji jest dostępny po angielsku i w ponad 70 innych językach (większość to tłumaczenia maszynowe). Sortowanie wiadomości i wykrywanie spamu zostały opracowane i przetestowane na tekstach angielskich, więc teksty w innych językach mogą być sortowane mniej dokładnie.

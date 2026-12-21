@@ -1,0 +1,22 @@
+InboxIQ este o aplicație de mesaje text (SMS și MMS) care îți sortează căsuța de intrare în locul tău, direct pe telefon.
+
+Fiecare mesaj pe care îl primești, de la bănci, servicii de livrare, coduri de verificare, spam, tentative de înșelătorie și oameni pe care îi cunoști, ajunge într-o singură căsuță și arată la fel. InboxIQ încadrează fiecare conversație ca Personal, Serviciu, Tranzacție, Promoție, Cod, Spam sau Înșelătorie, ca să vezi dintr-o privire ce are nevoie de atenția ta.
+
+CE FACE
+• Înlocuiește aplicația ta de mesaje implicită: trimite, primește și vezi mesaje text și mesaje cu imagini. Nu acceptă funcțiile de chat RCS (indicatori de tastare, confirmări de citire, chat prin Wi-Fi) și nici conversațiile de grup cu mesaje cu imagini.
+• Sortează mesajele pe telefonul tău cu un model mic care rulează în întregime pe dispozitiv. Textul mesajelor nu este trimis nicăieri pentru a fi sortat.
+• Arată ce are nevoie de răspuns: marchează conversațiile care te așteaptă și oferă sugestii de răspuns rapid.
+• Face ușoară recunoașterea spamului și a înșelătoriilor: spamul și presupusele înșelătorii merg la Nedorite, iar linkurile cu aspect riscant primesc un avertisment înainte de a le deschide.
+• Codurile de verificare primesc un buton Copiază codul.
+• Blocarea numerelor, căutarea mesajelor, modul întunecat și numele contactelor în loc de numere simple.
+• Mesaje vocale: ține apăsat butonul pentru a dicta. Sunetul este transformat în text pe telefonul tău (doar în engleză) și nu este salvat sau trimis.
+
+CONFIDENȚIALITATEA TA
+InboxIQ a fost construit în jurul unei reguli simple: mesajele tale text sunt ale tale. Niciun serviciu AI din cloud nu este implicat în citirea sau încadrarea mesajelor tale. Conținutul mesajelor, contactele și numerele de telefon rămân pe dispozitivul tău. Politica de confidențialitate completă: https://kreativekoala.llc/privacy
+
+Permisiuni și de ce sunt necesare: SMS și MMS permit InboxIQ să primească, să trimită și să citească mesajele tale text și cu imagini, ceea ce trebuie să facă orice aplicație SMS implicită. Contactele arată numele unui contact salvat în loc de un număr simplu. Notificările te anunță despre mesajele noi. Microfonul este folosit doar cât timp ții apăsat butonul de mesaj vocal. Nimic mai mult.
+
+Întrebări sau probleme: puzzleverseai@gmail.com
+
+LIMBI
+Interfața aplicației este disponibilă în engleză și în peste 70 de alte limbi (majoritatea traduse automat). Sortarea mesajelor și detectarea spamului au fost create și testate pe texte în engleză, așa că textele în alte limbi pot fi sortate mai puțin precis.

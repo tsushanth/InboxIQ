@@ -1,0 +1,22 @@
+O InboxIQ é um app de mensagens de texto (SMS e MMS) que organiza sua caixa de entrada para você, no seu celular.
+
+Toda mensagem que você recebe, de bancos, serviços de entrega, códigos de verificação, spam, tentativas de golpe e pessoas que você conhece, cai em uma única caixa de entrada e parece igual. O InboxIQ classifica cada conversa como Pessoal, Trabalho, Transação, Promoção, Código, Spam ou Golpe, para você ver de relance o que precisa da sua atenção.
+
+O QUE ELE FAZ
+• Substitui seu app de mensagens padrão: envie, receba e veja mensagens de texto e com imagem. Não oferece suporte aos recursos de chat RCS (indicadores de digitação, confirmações de leitura, chats por Wi-Fi) nem a conversas em grupo com mensagens de imagem.
+• Classifica as mensagens no seu celular com um modelo pequeno que roda inteiramente no aparelho. O texto das mensagens nunca é enviado a lugar nenhum para ser classificado.
+• Mostra o que precisa de resposta: sinaliza as conversas que estão esperando por você e sugere respostas rápidas.
+• Facilita identificar spam e golpes: spam e suspeitas de golpe vão para Lixo, e links com aparência arriscada mostram um aviso antes de você abri-los.
+• Os códigos de verificação ganham um botão Copiar código.
+• Bloqueio de números, busca de mensagens, modo escuro e nomes de contatos no lugar de números soltos.
+• Notas de voz: segure o botão para ditar. O áudio vira texto no seu celular (somente em inglês) e não é salvo nem enviado.
+
+SUA PRIVACIDADE
+O InboxIQ foi criado em torno de uma regra simples: suas mensagens de texto são suas. Nenhum serviço de IA na nuvem participa da leitura ou da classificação das suas mensagens. O conteúdo das mensagens, seus contatos e seus números de telefone ficam no seu aparelho. Política de privacidade completa: https://kreativekoala.llc/privacy
+
+Permissões e por que são necessárias: SMS e MMS permitem que o InboxIQ receba, envie e leia suas mensagens de texto e com imagem, o que todo app de SMS padrão precisa fazer. Contatos mostra o nome de um contato salvo no lugar de um número solto. Notificações avisam sobre novas mensagens. O microfone é usado apenas enquanto você segura o botão de nota de voz. Nada além disso.
+
+Dúvidas ou problemas: puzzleverseai@gmail.com
+
+IDIOMAS
+A interface do app está disponível em inglês e em mais de 70 outros idiomas (a maioria com tradução automática). A classificação de mensagens e a detecção de spam foram desenvolvidas e testadas com textos em inglês, então textos em outros idiomas podem ser classificados com menos precisão.

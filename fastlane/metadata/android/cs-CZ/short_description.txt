@@ -1,0 +1,1 @@
+SMS aplikace, která v telefonu třídí spam, podvody a kódy, bez cloudové AI.
