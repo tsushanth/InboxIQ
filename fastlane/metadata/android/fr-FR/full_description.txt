@@ -1,0 +1,22 @@
+InboxIQ est une appli de messagerie texte (SMS et MMS) qui trie votre boîte de réception à votre place, sur votre téléphone.
+
+Chaque message que vous recevez, de vos banques, des livreurs, des codes de vérification, des spams, des tentatives d'arnaque et de vos proches, arrive dans une seule boîte et se ressemble. InboxIQ classe chaque conversation en Personnel, Travail, Transaction, Promo, Code, Spam ou Arnaque, pour voir d'un coup d'œil ce qui demande votre attention.
+
+CE QU'ELLE FAIT
+• Remplace votre appli de messagerie par défaut : envoyez, recevez et consultez des SMS et des messages avec images. Elle ne prend pas en charge les fonctions de chat RCS (indicateurs de saisie, accusés de lecture, chats par Wi-Fi) ni les conversations de groupe avec images.
+• Trie les messages sur votre téléphone avec un petit modèle qui fonctionne entièrement sur l'appareil. Le texte des messages n'est envoyé nulle part pour être trié.
+• Montre ce qui attend une réponse : elle signale les conversations qui vous attendent et propose des réponses rapides.
+• Repère facilement les spams et les arnaques : les spams et les arnaques présumées vont dans Indésirables, et les liens à l'air risqué affichent un avertissement avant l'ouverture.
+• Les codes de vérification disposent d'un bouton Copier le code.
+• Blocage de numéros, recherche de messages, mode sombre et noms des contacts à la place des numéros bruts.
+• Notes vocales : maintenez le bouton pour dicter. L'audio est transformé en texte sur votre téléphone (en anglais uniquement) et n'est ni enregistré ni envoyé.
+
+VOTRE VIE PRIVÉE
+InboxIQ repose sur une règle simple : vos SMS vous appartiennent. Aucun service d'IA dans le cloud n'intervient pour lire ou classer vos messages. Le contenu de vos messages, vos contacts et vos numéros de téléphone restent sur votre appareil. Politique de confidentialité complète : https://kreativekoala.llc/privacy
+
+Autorisations et pourquoi : SMS et MMS permettent à InboxIQ de recevoir, d'envoyer et de lire vos SMS et vos messages avec images, ce que toute appli SMS par défaut doit faire. Contacts affiche le nom d'un contact enregistré à la place d'un numéro brut. Notifications vous prévient des nouveaux messages. Le micro n'est utilisé que pendant que vous maintenez le bouton de note vocale. Rien de plus.
+
+Questions ou problèmes : puzzleverseai@gmail.com
+
+LANGUES
+L'interface de l'appli est disponible en anglais et dans plus de 70 autres langues (la plupart traduites automatiquement). Le tri des messages et la détection du spam ont été conçus et testés sur des textes en anglais ; les textes dans d'autres langues peuvent donc être triés avec moins de précision.

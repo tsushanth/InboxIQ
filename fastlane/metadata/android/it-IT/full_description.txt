@@ -1,0 +1,22 @@
+InboxIQ è un'app di messaggi di testo (SMS e MMS) che ordina la tua posta in arrivo al posto tuo, direttamente sul telefono.
+
+Ogni messaggio che ricevi, da banche, corrieri, codici di verifica, spam, tentativi di truffa e persone che conosci, arriva in un'unica casella e sembra uguale agli altri. InboxIQ classifica ogni conversazione come Personale, Lavoro, Transazione, Promozione, Codice, Spam o Truffa, così vedi a colpo d'occhio cosa richiede la tua attenzione.
+
+COSA FA
+• Sostituisce la tua app di messaggi predefinita: invia, ricevi e visualizza SMS e messaggi con immagini. Non supporta le funzioni chat RCS (indicatori di scrittura, conferme di lettura, chat via Wi-Fi) né le conversazioni di gruppo con messaggi con immagini.
+• Ordina i messaggi sul tuo telefono con un piccolo modello che funziona interamente sul dispositivo. Il testo dei messaggi non viene mai inviato altrove per essere ordinato.
+• Mostra cosa richiede una risposta: segnala le conversazioni che aspettano te e propone risposte rapide.
+• Rende facile riconoscere spam e truffe: spam e presunte truffe vanno in Indesiderati, e i link dall'aspetto rischioso mostrano un avviso prima di essere aperti.
+• I codici di verifica hanno un pulsante Copia codice.
+• Blocco dei numeri, ricerca nei messaggi, modalità scura e nomi dei contatti al posto dei numeri.
+• Note vocali: tieni premuto il pulsante per dettare. L'audio diventa testo sul tuo telefono (solo in inglese) e non viene salvato né inviato.
+
+LA TUA PRIVACY
+InboxIQ è nato attorno a una regola semplice: i tuoi messaggi di testo sono tuoi. Nessun servizio di IA nel cloud interviene per leggere o classificare i tuoi messaggi. Il contenuto dei messaggi, i contatti e i numeri di telefono restano sul tuo dispositivo. Informativa sulla privacy completa: https://kreativekoala.llc/privacy
+
+Autorizzazioni e perché servono: SMS e MMS permettono a InboxIQ di ricevere, inviare e leggere i tuoi messaggi di testo e con immagini, cosa che qualsiasi app SMS predefinita deve fare. Contatti mostra il nome di un contatto salvato al posto del numero. Notifiche ti avvisa dei nuovi messaggi. Il microfono viene usato solo mentre tieni premuto il pulsante della nota vocale. Nient'altro.
+
+Domande o problemi: puzzleverseai@gmail.com
+
+LINGUE
+L'interfaccia dell'app è disponibile in inglese e in oltre 70 altre lingue (la maggior parte tradotte automaticamente). L'ordinamento dei messaggi e il rilevamento dello spam sono stati sviluppati e testati su testi in inglese, quindi i testi in altre lingue potrebbero essere ordinati con minore precisione.

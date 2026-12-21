@@ -1,0 +1,22 @@
+InboxIQ, gelen kutunuzu sizin yerinize telefonunuzda ayıran bir kısa mesaj (SMS ve MMS) uygulamasıdır.
+
+Bankalardan, kargo firmalarından, doğrulama kodlarından, spamden, dolandırıcılık girişimlerinden ve tanıdığınız kişilerden gelen her mesaj tek bir gelen kutusuna düşer ve aynı görünür. InboxIQ her sohbeti Kişisel, İş, İşlem, Promosyon, Kod, Spam veya Dolandırıcılık olarak ayırır; böylece neyin dikkatinizi gerektirdiğini tek bakışta görürsünüz.
+
+NE YAPAR
+• Varsayılan mesajlaşma uygulamanızın yerini alır: kısa mesaj ve resimli mesaj gönderin, alın ve görüntüleyin. RCS sohbet özelliklerini (yazıyor göstergeleri, okundu bilgisi, Wi-Fi sohbetleri) veya resimli mesaj grup sohbetlerini desteklemez.
+• Mesajları telefonunuzda, tamamen cihaz üzerinde çalışan küçük bir modelle ayırır. Ayırmak için mesaj metni hiçbir yere gönderilmez.
+• Neye yanıt verilmesi gerektiğini gösterir: sizi bekleyen sohbetleri işaretler ve hızlı yanıt önerileri sunar.
+• Spam ve dolandırıcılığı fark etmeyi kolaylaştırır: spam ve şüpheli dolandırıcılık mesajları Gereksiz klasörüne gider, riskli görünen bağlantılar açılmadan önce uyarı gösterir.
+• Doğrulama kodlarında Kodu kopyala düğmesi bulunur.
+• Numara engelleme, mesajlarda arama, koyu mod ve ham numaralar yerine kişi adları.
+• Sesli notlar: konuşmak için düğmeyi basılı tutun. Ses telefonunuzda metne çevrilir (yalnızca İngilizce) ve kaydedilmez veya gönderilmez.
+
+GİZLİLİĞİNİZ
+InboxIQ tek bir basit kuralla yapıldı: kısa mesajlarınız size aittir. Mesajlarınızı okumak veya sınıflandırmak için hiçbir bulut yapay zeka hizmeti kullanılmaz. Mesaj içeriğiniz, kişileriniz ve telefon numaralarınız cihazınızda kalır. Gizlilik politikasının tamamı: https://kreativekoala.llc/privacy
+
+İzinler ve nedenleri: SMS ve MMS izinleri, InboxIQ'nun kısa mesajlarınızı ve resimli mesajlarınızı almasını, göndermesini ve okumasını sağlar; bu, her varsayılan SMS uygulamasının yapması gereken bir şeydir. Kişiler izni, ham numara yerine kayıtlı kişinin adını gösterir. Bildirimler sizi yeni mesajlardan haberdar eder. Mikrofon yalnızca sesli not düğmesini basılı tuttuğunuz sürece kullanılır. Daha fazlası yok.
+
+Sorular veya sorunlar: puzzleverseai@gmail.com
+
+DİLLER
+Uygulama arayüzü İngilizce ve 70'ten fazla başka dilde kullanılabilir (çoğu makine çevirisidir). Mesaj sıralama ve spam algılama İngilizce metinler üzerinde geliştirilip test edildi; bu nedenle diğer dillerdeki metinler daha az doğru sıralanabilir.

@@ -1,0 +1,1 @@
+App de SMS que separa spam, burlas e códigos no telemóvel, sem IA na nuvem.

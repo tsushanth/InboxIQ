@@ -1,0 +1,1 @@
+SMS-app: a telefonon rendezi a spamet, csalásokat és kódokat, felhő-MI nélkül.

@@ -1,0 +1,22 @@
+InboxIQ adalah aplikasi pesan teks (SMS dan MMS) yang memilah kotak masuk Anda langsung di ponsel.
+
+Setiap pesan yang Anda terima, dari bank, jasa kurir, kode verifikasi, spam, upaya penipuan, hingga orang yang Anda kenal, masuk ke satu kotak masuk dan tampil sama. InboxIQ mengelompokkan setiap percakapan sebagai Pribadi, Kerja, Transaksi, Promo, Kode, Spam, atau Penipuan, sehingga Anda bisa langsung melihat mana yang perlu perhatian.
+
+FITUR UTAMA
+• Menggantikan aplikasi pesan bawaan Anda: kirim, terima, dan lihat pesan teks serta pesan bergambar. Tidak mendukung fitur chat RCS (indikator mengetik, tanda sudah dibaca, chat Wi-Fi) atau percakapan grup berisi pesan bergambar.
+• Memilah pesan di ponsel Anda dengan model kecil yang berjalan sepenuhnya di perangkat. Teks pesan tidak pernah dikirim ke mana pun untuk dipilah.
+• Menunjukkan apa yang perlu dibalas: menandai percakapan yang menunggu balasan Anda dan menawarkan saran balasan cepat.
+• Memudahkan Anda mengenali spam dan penipuan: spam dan dugaan penipuan masuk ke Sampah, dan tautan yang tampak berisiko diberi peringatan sebelum dibuka.
+• Kode verifikasi mendapat tombol Salin kode.
+• Blokir nomor, cari pesan, mode gelap, dan nama kontak sebagai ganti nomor mentah.
+• Memo suara: tahan tombol untuk mendikte. Audio diubah menjadi teks di ponsel Anda (hanya bahasa Inggris) dan tidak disimpan maupun dikirim.
+
+PRIVASI ANDA
+InboxIQ dibangun dengan satu aturan sederhana: pesan teks Anda adalah milik Anda. Tidak ada layanan AI cloud yang terlibat dalam membaca atau mengategorikan pesan Anda. Isi pesan, kontak, dan nomor telepon Anda tetap berada di perangkat. Kebijakan privasi lengkap: https://kreativekoala.llc/privacy
+
+Izin dan alasannya: SMS dan MMS memungkinkan InboxIQ menerima, mengirim, dan membaca pesan teks serta pesan bergambar Anda, yang wajib dilakukan setiap aplikasi SMS bawaan. Kontak menampilkan nama kontak tersimpan sebagai ganti nomor mentah. Notifikasi memberi tahu Anda tentang pesan baru. Mikrofon hanya digunakan selama Anda menahan tombol memo suara. Tidak lebih.
+
+Pertanyaan atau masalah: puzzleverseai@gmail.com
+
+BAHASA
+Antarmuka aplikasi tersedia dalam bahasa Inggris dan lebih dari 70 bahasa lain (sebagian besar diterjemahkan dengan mesin). Pengurutan pesan dan deteksi spam dibuat dan diuji pada teks berbahasa Inggris, sehingga teks dalam bahasa lain mungkin diurutkan dengan kurang akurat.

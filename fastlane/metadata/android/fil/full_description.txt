@@ -1,0 +1,22 @@
+Ang InboxIQ ay isang text-messaging (SMS at MMS) app na nag-aayos ng inbox mo para sa iyo, mismo sa phone mo.
+
+Bawat text na natatanggap mo, mula sa mga bangko, delivery service, verification code, spam, scam attempt at mga taong kilala mo, ay napupunta sa iisang inbox at pare-pareho ang itsura. Inilalagay ng InboxIQ ang bawat usapan bilang Personal, Trabaho, Transaksyon, Promo, Code, Spam o Scam, para makita mo agad kung alin ang kailangan ng atensyon mo.
+
+ANO ANG GINAGAWA NITO
+• Pinapalitan ang default messaging app mo: magpadala, tumanggap at tumingin ng text at picture message. Hindi nito sinusuportahan ang mga RCS chat feature (typing indicator, read receipt, Wi-Fi chat) o ang mga group conversation ng picture message.
+• Inaayos ang mga mensahe sa phone mo gamit ang maliit na modelo na tumatakbo nang buo sa device. Hindi kailanman ipinapadala saanman ang text ng mensahe para ayusin.
+• Ipinapakita kung ano ang kailangang sagutin: minamarkahan ang mga usapang naghihintay sa iyo at nag-aalok ng mga mabilis na sagot.
+• Madaling makita ang spam at scam: napupunta sa Junk ang spam at mga pinaghihinalaang scam, at may babala ang mga link na mukhang mapanganib bago mo buksan.
+• May button na Kopyahin ang code ang mga verification code.
+• Mag-block ng numero, maghanap ng mensahe, dark mode, at pangalan ng contact sa halip na hilaw na numero.
+• Voice memo: pindutin nang matagal ang button para magdikta. Ginagawang text ang audio sa phone mo (English lang) at hindi ito sine-save o ipinapadala.
+
+ANG IYONG PRIVACY
+Binuo ang InboxIQ sa isang simpleng patakaran: sa iyo ang mga text message mo. Walang cloud AI service na kasama sa pagbasa o pag-uuri ng mga mensahe mo. Nananatili sa device mo ang nilalaman ng mensahe, mga contact at numero ng telepono. Buong privacy policy: https://kreativekoala.llc/privacy
+
+Mga pahintulot at kung bakit: Dahil sa SMS at MMS, nakakatanggap, nakakapagpadala at nakakabasa ang InboxIQ ng mga text at picture message mo, na dapat gawin ng anumang default SMS app. Ipinapakita ng Contacts ang pangalan ng naka-save na contact sa halip na hilaw na numero. Ipinapaalam ng Notifications ang mga bagong mensahe. Ginagamit lang ang mikropono habang pinipindot mo ang button ng voice memo. Wala nang iba.
+
+Mga tanong o problema: puzzleverseai@gmail.com
+
+MGA WIKA
+Available ang interface ng app sa English at mahigit 70 pang wika (karamihan ay machine translated). Ang pag-uuri ng mensahe at pag-detect ng spam ay ginawa at sinubukan sa mga tekstong Ingles, kaya maaaring mas hindi tumpak ang pag-uuri ng mga teksto sa ibang wika.

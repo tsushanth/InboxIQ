@@ -1,0 +1,22 @@
+InboxIQ ialah apl pemesejan teks (SMS dan MMS) yang menyusun peti masuk anda untuk anda, pada telefon anda.
+
+Setiap mesej yang anda terima, daripada bank, perkhidmatan penghantaran, kod pengesahan, spam, cubaan penipuan dan orang yang anda kenali, masuk ke satu peti masuk dan kelihatan sama. InboxIQ mengelaskan setiap perbualan sebagai Peribadi, Kerja, Transaksi, Promo, Kod, Spam atau Penipuan, supaya anda dapat melihat sekali imbas apa yang memerlukan perhatian anda.
+
+APA YANG DILAKUKANNYA
+• Menggantikan apl pemesejan lalai anda: hantar, terima dan lihat mesej teks dan mesej gambar. Ia tidak menyokong ciri sembang RCS (penunjuk menaip, resit baca, sembang Wi-Fi) atau perbualan kumpulan mesej gambar.
+• Menyusun mesej pada telefon anda dengan model kecil yang berjalan sepenuhnya pada peranti. Teks mesej tidak pernah dihantar ke mana-mana untuk disusun.
+• Menunjukkan apa yang perlu dibalas: ia menanda perbualan yang menunggu anda dan menawarkan cadangan balasan pantas.
+• Memudahkan anda mengesan spam dan penipuan: spam dan penipuan yang disyaki masuk ke Sampah, dan pautan yang kelihatan berisiko diberi amaran sebelum dibuka.
+• Kod pengesahan mendapat butang Salin kod.
+• Sekat nombor, cari mesej, mod gelap, dan nama kenalan menggantikan nombor mentah.
+• Memo suara: tahan butang untuk mendikte. Audio ditukar kepada teks pada telefon anda (bahasa Inggeris sahaja) dan tidak disimpan atau dihantar.
+
+PRIVASI ANDA
+InboxIQ dibina berasaskan satu peraturan mudah: mesej teks anda ialah milik anda. Tiada perkhidmatan AI awan yang terlibat dalam membaca atau mengkategorikan mesej anda. Kandungan mesej, kenalan dan nombor telefon anda kekal pada peranti anda. Dasar privasi penuh: https://kreativekoala.llc/privacy
+
+Kebenaran dan sebabnya: SMS dan MMS membolehkan InboxIQ menerima, menghantar dan membaca mesej teks dan mesej gambar anda, yang mesti dilakukan oleh mana-mana apl SMS lalai. Kenalan memaparkan nama kenalan yang disimpan menggantikan nombor mentah. Pemberitahuan memaklumkan anda tentang mesej baharu. Mikrofon hanya digunakan semasa anda menahan butang memo suara. Tidak lebih daripada itu.
+
+Soalan atau masalah: puzzleverseai@gmail.com
+
+BAHASA
+Antara muka apl tersedia dalam bahasa Inggeris dan lebih 70 bahasa lain (kebanyakannya diterjemah oleh mesin). Pengisihan mesej dan pengesanan spam dibina dan diuji pada teks bahasa Inggeris, jadi teks dalam bahasa lain mungkin diisih dengan kurang tepat.

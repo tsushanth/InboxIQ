@@ -1,0 +1,22 @@
+InboxIQ ist eine Nachrichten-App für SMS und MMS, die Ihren Posteingang direkt auf dem Handy für Sie sortiert.
+
+Jede Nachricht, die Sie erhalten, von Banken, Lieferdiensten, Bestätigungscodes, Spam, Betrugsversuchen und Menschen, die Sie kennen, landet in einem Posteingang und sieht gleich aus. InboxIQ ordnet jede Unterhaltung als Persönlich, Arbeit, Transaktionen, Promos, Codes, Spam oder Betrug ein, damit Sie auf einen Blick sehen, was Ihre Aufmerksamkeit braucht.
+
+DAS KANN DIE APP
+• Ersetzt Ihre Standard-Nachrichten-App: SMS und Bildnachrichten senden, empfangen und ansehen. RCS-Chatfunktionen (Tippanzeige, Lesebestätigungen, WLAN-Chats) und Gruppenunterhaltungen mit Bildnachrichten werden nicht unterstützt.
+• Sortiert Nachrichten auf Ihrem Handy mit einem kleinen Modell, das komplett auf dem Gerät läuft. Zum Sortieren wird kein Nachrichtentext irgendwohin gesendet.
+• Zeigt, was eine Antwort braucht: Unterhaltungen, die auf Sie warten, werden markiert, dazu gibt es Vorschläge für schnelle Antworten.
+• Macht Spam und Betrug leicht erkennbar: Spam und mutmaßlicher Betrug landen in Junk, und riskant aussehende Links werden vor dem Öffnen mit einer Warnung versehen.
+• Bestätigungscodes erhalten eine Schaltfläche Code kopieren.
+• Nummern blockieren, Nachrichten durchsuchen, dunkles Design und Kontaktnamen statt roher Nummern.
+• Sprachnotizen: Taste gedrückt halten und diktieren. Das Audio wird auf Ihrem Handy in Text umgewandelt (nur Englisch) und weder gespeichert noch gesendet.
+
+IHRE PRIVATSPHÄRE
+InboxIQ folgt einer einfachen Regel: Ihre Textnachrichten gehören Ihnen. Zum Lesen oder Sortieren Ihrer Nachrichten wird kein Cloud-KI-Dienst verwendet. Nachrichteninhalte, Kontakte und Telefonnummern bleiben auf Ihrem Gerät. Vollständige Datenschutzerklärung: https://kreativekoala.llc/privacy
+
+Berechtigungen und wozu sie dienen: SMS und MMS erlauben InboxIQ, Ihre Textnachrichten und Bildnachrichten zu empfangen, zu senden und zu lesen, was jede Standard-SMS-App tun muss. Kontakte zeigt statt einer rohen Nummer den Namen eines gespeicherten Kontakts. Benachrichtigungen weisen Sie auf neue Nachrichten hin. Das Mikrofon wird nur verwendet, solange Sie die Sprachnotiz-Taste gedrückt halten. Mehr nicht.
+
+Fragen oder Probleme: puzzleverseai@gmail.com
+
+SPRACHEN
+Die App-Oberfläche gibt es auf Englisch und in mehr als 70 weiteren Sprachen (die meisten maschinell übersetzt). Nachrichtensortierung und Spam-Erkennung wurden mit englischen Texten entwickelt und getestet, daher werden Texte in anderen Sprachen möglicherweise weniger genau sortiert.

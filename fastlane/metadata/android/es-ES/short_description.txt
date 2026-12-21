@@ -1,0 +1,1 @@
+App de SMS que clasifica spam, estafas y códigos en tu móvil, sin IA en la nube.
