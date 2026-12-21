@@ -60,7 +60,8 @@ not requested.
 
 Honest caveat on "network-capable classes": the core APK still contains `com.squareup.okhttp` 2.x (about 160 classes)
 because `org.fossify:mmslib` (MMS PDU encoding) depends on it, plus Android framework references such as
-`ConnectivityManager` from WorkManager and Play libraries. Without the INTERNET permission the OS refuses to let this app
+`ConnectivityManager` from WorkManager and Play libraries. The `:enjoy` module ("Enjoying InboxIQ?")
+also contains an HTTP sender, which InboxIQ does not use: it is set up with the email sender. Without the INTERNET permission the OS refuses to let this app
 open sockets, so that code cannot reach the network; no InboxIQ-authored class references any network API. MMS
 send uses the system path (`setUseSystemSending(true)`) and MMS download uses `SmsManager.downloadMultimediaMessage`,
 both performed by the system, so neither needs our INTERNET permission. The Gemma model pack is delivered by Google Play

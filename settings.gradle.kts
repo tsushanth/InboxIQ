@@ -34,3 +34,8 @@ include(":ratingkit")
 project(":ratingkit").projectDir = ratingkitDir ?: file("ratingkit-stub")
 gradle.extra["ratingkitIsStub"] = ratingkitDir == null
 if (ratingkitDir == null) logger.warn("RatingKit module not found: building with ratingkit-stub (no review prompts).")
+// :enjoy ("Enjoying InboxIQ?") sits next to :ratingkit in the same private repository; enjoy-stub does nothing.
+val enjoyDir: File? = ratingkitDir?.let { File(it.parentFile, "enjoy") }?.takeIf { File(it, "build.gradle.kts").isFile }
+include(":enjoy")
+project(":enjoy").projectDir = enjoyDir ?: file("enjoy-stub")
+gradle.extra["enjoyIsStub"] = enjoyDir == null

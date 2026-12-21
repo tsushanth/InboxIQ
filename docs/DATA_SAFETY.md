@@ -23,6 +23,9 @@ so it cannot transmit message content or anything else.
   body, addressed to the support address; the user sends it (or not) from that app. The app itself transmits
   nothing, so this is user-initiated email, not collection by the developer under Play's definition: the answer
   stays **No data collected**. Do not change the form for it.
+- "Enjoying InboxIQ?" question (from 0.6.8): after a No, the user can type what is wrong. Tapping send opens the user's
+  own email app with that text addressed to the support address, the same way as a crash report. The app transmits
+  nothing, so the answer stays **No data collected**.
 
 # Answer set B: `relay` variant (not for the Play listing)
 

@@ -1,0 +1,1 @@
+New: InboxIQ may ask once whether you are enjoying it. If something is not right, you can tell us in a few words from your own email app. Nothing is sent automatically.
