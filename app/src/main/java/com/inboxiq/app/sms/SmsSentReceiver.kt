@@ -19,6 +19,7 @@ class SmsSentReceiver : BroadcastReceiver() {
         val providerUri = intent.getStringExtra(SmsSender.EXTRA_PROVIDER_URI)
         val code = resultCode
         val ok = resultCode == Activity.RESULT_OK
+        val countsAsReply = intent.getBooleanExtra(SmsSender.EXTRA_COUNTS_AS_REPLY, false)
 
         val pendingResult = goAsync()
         CoroutineScope(Dispatchers.IO).launch {
@@ -28,6 +29,7 @@ class SmsSentReceiver : BroadcastReceiver() {
                 // A part that succeeded after another part failed still leaves the whole text failed.
                 val errorCode = if (!ok) code else android.telephony.SmsManager.RESULT_ERROR_GENERIC_FAILURE
                 OutgoingSmsSync.create(context).finish(messageId, providerUri, finalOk, errorCode)
+                if (finalOk && countsAsReply) com.inboxiq.app.rating.ReplyMoment.onConfirmedSend(context, messageId)
             } finally {
                 pendingResult.finish()
             }

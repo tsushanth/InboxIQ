@@ -49,7 +49,12 @@ class InboxIqApp : Application() {
         // After an upgrade that changed the classifier, re-sort old conversations once (see ClassifyMessagesWorker.PIPELINE_VERSION).
         com.inboxiq.app.worker.ClassifyMessagesWorker.enqueueIfRefreshPending(this)
 
-        com.kreativekoala.ratingkit.RatingKit.init(this, appId = "inboxiq")
+        // Rating moment = a confirmed send (rating/ReplyMoment.kt). 1 moment, from day 1.
+        com.kreativekoala.ratingkit.RatingKit.init(
+            this,
+            appId = "inboxiq",
+            config = com.kreativekoala.ratingkit.RatingPolicy.Config(minMoments = 1, minDaysSinceFirstOpen = 1),
+        )
         // "Enjoying InboxIQ?" The app has no INTERNET permission: a "No" with text opens the person's own mail app, nothing is sent by us.
         com.kreativekoala.enjoy.Enjoy.init(
             this,

@@ -14,13 +14,15 @@ object SmsSender {
 
     const val EXTRA_MESSAGE_ID = "message_id"
     const val EXTRA_PROVIDER_URI = "provider_uri"
+    /** True when the user wrote this text (not an auto-reply): a confirmed send is the rating moment. */
+    const val EXTRA_COUNTS_AS_REPLY = "counts_as_reply"
 
     /** A stored outgoing row that has not been handed to the radio yet. */
     internal data class Prepared(val id: Long, val address: String, val body: String, val timestamp: Long)
 
     /** Returns the id of the stored outgoing row (<= 0 when the insert was ignored). */
-    suspend fun send(context: Context, rawAddress: String, body: String): Long =
-        transmit(context, prepare(context, rawAddress, body))
+    suspend fun send(context: Context, rawAddress: String, body: String, countsAsReply: Boolean = true): Long =
+        transmit(context, prepare(context, rawAddress, body), countsAsReply)
 
     /**
      * Step 1: persist the outgoing row as PENDING. Split from [transmit] so a scheduled send can claim its queue row
@@ -66,7 +68,7 @@ object SmsSender {
     private const val MAX_TIMESTAMP_BUMPS = 50
 
     /** Step 2: hand a [prepare]d row to the radio. */
-    internal suspend fun transmit(context: Context, p: Prepared): Long {
+    internal suspend fun transmit(context: Context, p: Prepared, countsAsReply: Boolean = true): Long {
         val (id, address, body, timestamp) = p
         val dao = AppDatabase.get(context).messageDao()
         val sync = OutgoingSmsSync.create(context)
@@ -75,6 +77,7 @@ object SmsSender {
 
         val sentIntent = Intent(context, SmsSentReceiver::class.java).apply {
             putExtra(EXTRA_MESSAGE_ID, id)
+            putExtra(EXTRA_COUNTS_AS_REPLY, countsAsReply)
             providerUri?.let { putExtra(EXTRA_PROVIDER_URI, it) }
         }
         val pendingIntent = PendingIntent.getBroadcast(
