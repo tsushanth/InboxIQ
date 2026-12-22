@@ -53,7 +53,7 @@ class InboxIqApp : Application() {
         // "Enjoying InboxIQ?" The app has no INTERNET permission: a "No" with text opens the person's own mail app, nothing is sent by us.
         com.kreativekoala.enjoy.Enjoy.init(
             this,
-            com.kreativekoala.enjoy.Enjoy.Config(appName = "InboxIQ", sink = com.kreativekoala.enjoy.EmailSink(com.inboxiq.app.crash.CrashReports.SUPPORT_EMAIL)),
+            com.kreativekoala.enjoy.Enjoy.Config(appName = "InboxIQ", sink = com.kreativekoala.enjoy.EmailSink(com.inboxiq.app.crash.CrashReports.SUPPORT_EMAIL), replyEmail = "support@kreativekoala.llc"),
         )
         com.inboxiq.app.feature.RelayFeatures.instance.onAppStart(this)
     }
