@@ -251,6 +251,11 @@ class MainActivity : ComponentActivity() {
                     "code 482913, link https://example.com/track?id=99",
             )
         }
+        // Debuggable test builds only (never a Play build): stands in for a carrier-confirmed send on a test phone without a SIM.
+        //   adb shell am start -n <package>/com.inboxiq.app.ui.MainActivity --el debug_confirmed_send <id>
+        if ((applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) {
+            intent?.getLongExtra("debug_confirmed_send", 0L)?.takeIf { it > 0 }?.let { com.inboxiq.app.rating.ReplyMoment.onConfirmedSend(this, it) }
+        }
         refreshCrashes()
         if (savedInstanceState == null) {
             crashPrompt = CrashReports.promptPending(this)
