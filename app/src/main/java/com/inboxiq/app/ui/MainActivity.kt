@@ -94,8 +94,8 @@ class MainActivity : ComponentActivity() {
     private var isDefault by mutableStateOf(false)
     private var theme by mutableStateOf(ThemeSettings())
     private var undoSeconds by mutableStateOf(0)
-    /** Set when the user sends a text; consumed when they leave the conversation (the rating moment). */
-    private var repliedInThread = false
+    /** Bumped on every resume, so the inbox re-offers a waiting review card after the app comes back to the front. */
+    private var resumeTick by mutableStateOf(0)
 
     private val requestRole = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
         refreshDefault()
@@ -251,6 +251,11 @@ class MainActivity : ComponentActivity() {
                     "code 482913, link https://example.com/track?id=99",
             )
         }
+        // Debuggable test builds only (never a Play build): stands in for a carrier-confirmed send on a test phone without a SIM.
+        //   adb shell am start -n <package>/com.inboxiq.app.ui.MainActivity --el debug_confirmed_send <id>
+        if ((applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) {
+            intent?.getLongExtra("debug_confirmed_send", 0L)?.takeIf { it > 0 }?.let { com.inboxiq.app.rating.ReplyMoment.onConfirmedSend(this, it) }
+        }
         refreshCrashes()
         if (savedInstanceState == null) {
             crashPrompt = CrashReports.promptPending(this)
@@ -268,6 +273,7 @@ class MainActivity : ComponentActivity() {
         lifecycle.addObserver(LifecycleEventObserver { _, e ->
             if (e == Lifecycle.Event.ON_RESUME) {
                 refreshDefault(); refreshNotifications(); refreshCrashes()
+                resumeTick++
                 if (crashEmailOpened) { crashEmailOpened = false; if (crashCount > 0) crashAskClear = true }
             }
             // Back from Settings or a system dialog: the default may have changed while we were away.
@@ -323,16 +329,18 @@ class MainActivity : ComponentActivity() {
             if (firstRunUi.notificationsOff) { funnelNotifCardSeen = true; funnel.record(FunnelStep.NOTIFICATIONS_CARD_SHOWN) }
         }
 
-        // Rating moment: the user replied to someone and has now left the conversation (back, archive, ...).
-        // Never while they are still typing or reading the thread.
-        LaunchedEffect(screen) {
-            if (repliedInThread && screen !is Screen.Thread && screen !is Screen.Media && screen !is Screen.Viewer) {
-                repliedInThread = false
-                com.kreativekoala.ratingkit.RatingKit.trackAction(this@MainActivity)
-                com.kreativekoala.enjoy.Enjoy.recordSuccess(this@MainActivity)
-                // After the review ask has had its turn (the module stays quiet if that showed), and only back on the inbox.
+        // Rating moment: a send the carrier confirmed (rating/ReplyMoment.kt, persisted by RatingKit). Offer the review card
+        // only on the inbox, never while the user is still typing or reading a thread. Enjoying? comes after the card has
+        // had its turn, and only once the card has been asked on this install.
+        LaunchedEffect(screen, resumeTick) {
+            if (screen == Screen.Inbox) {
+                kotlinx.coroutines.delay(1_500)
+                if (!hasWindowFocus() || vm.screen != Screen.Inbox) return@LaunchedEffect
+                com.inboxiq.app.rating.ReplyMoment.onCalmScreen(this@MainActivity)
                 kotlinx.coroutines.delay(2_500)
-                if (hasWindowFocus() && screen == Screen.Inbox) com.kreativekoala.enjoy.Enjoy.maybeShow(this@MainActivity, "after_reply")
+                if (hasWindowFocus() && vm.screen == Screen.Inbox && !com.kreativekoala.ratingkit.RatingKit.askedThisSession() &&
+                    com.inboxiq.app.rating.ReplyMoment.enjoyAllowed(this@MainActivity)
+                ) com.kreativekoala.enjoy.Enjoy.maybeShow(this@MainActivity, "after_reply")
             }
         }
 
@@ -552,7 +560,6 @@ class MainActivity : ComponentActivity() {
             ThreadCallbacks(
                 onBack = { vm.screen = Screen.Inbox },
                 onSend = { body, imageUri ->
-                    repliedInThread = true
                     if (imageUri != null) lifecycleScope.launch { MmsSender.send(applicationContext, address, body, imageUri) }
                     else vm.sendText(address, body)
                 },

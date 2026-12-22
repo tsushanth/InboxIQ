@@ -41,6 +41,8 @@ class MmsStatusReceiver : BroadcastReceiver() {
                 val dao = AppDatabase.get(context).messageDao()
                 val message = dao.getById(localId)
                 settle(dao, localId, sent)
+                // Pictures are only ever sent by the user (no auto path): a carrier-accepted one is a rating moment.
+                if (sent) com.inboxiq.app.rating.ReplyMoment.onConfirmedSend(context, localId)
                 // Only a genuine recovery, not every first-time send, deserves the "Fixed!" notification.
                 if (sent && message?.sendStatus == SendStatus.FAILED) {
                     val displayName = com.inboxiq.app.data.ContactResolver.displayNameFor(context, message.address)

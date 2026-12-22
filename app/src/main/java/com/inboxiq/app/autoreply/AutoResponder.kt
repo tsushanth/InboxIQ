@@ -38,7 +38,7 @@ object AutoResponder {
     fun buildEnabled(): Boolean = buildEnabledOverride ?: BuildConfig.AUTO_RESPONDER_ENABLED
 
     // Seams for tests; the defaults are the real thing.
-    @Volatile var sender: AutoReplySender = AutoReplySender { c, a, b -> SmsSender.send(c, a, b) }
+    @Volatile var sender: AutoReplySender = AutoReplySender { c, a, b -> SmsSender.send(c, a, b, countsAsReply = false) }
     @Volatile var clock: () -> Long = { System.currentTimeMillis() }
     @Volatile var zone: () -> ZoneId = { ZoneId.systemDefault() }
     @Volatile var isDefaultSms: (Context) -> Boolean = { DefaultSmsRole.isDefault(it) }
@@ -49,7 +49,7 @@ object AutoResponder {
 
     fun resetForTests() {
         buildEnabledOverride = null
-        sender = AutoReplySender { c, a, b -> SmsSender.send(c, a, b) }
+        sender = AutoReplySender { c, a, b -> SmsSender.send(c, a, b, countsAsReply = false) }
         clock = { System.currentTimeMillis() }
         zone = { ZoneId.systemDefault() }
         isDefaultSms = { DefaultSmsRole.isDefault(it) }
