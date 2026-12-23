@@ -11,7 +11,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
-/** The rating moment is a confirmed send, counted once per message; Enjoying? waits until the review card was asked. */
+/** The rating moment is a confirmed send, counted once per message; it is also the Enjoying? success. */
 @RunWith(RobolectricTestRunner::class)
 @Config(application = android.app.Application::class)
 class ReplyMomentTest {
@@ -41,15 +41,15 @@ class ReplyMomentTest {
         }
     }
 
-    @Test fun `Enjoy never before the review card`() {
-        assertFalse(ReplyMoment.enjoyAllowed(cardAsked = false, ratingKitAttempts = 0))
-        assertTrue(ReplyMoment.enjoyAllowed(cardAsked = true, ratingKitAttempts = 0))
-        assertTrue(ReplyMoment.enjoyAllowed(cardAsked = false, ratingKitAttempts = 1))
-
-        assertFalse("fresh install: no card yet, so no Enjoy", ReplyMoment.enjoyAllowed(ctx))
-        ReplyMoment.onConfirmedSend(ctx, 1L)
-        assertFalse("a moment alone does not open Enjoy", ReplyMoment.enjoyAllowed(ctx))
-        ctx.getSharedPreferences("ratingkit_prefs", Context.MODE_PRIVATE).edit().putInt("attempts", 1).commit()
-        assertTrue("asked by an earlier version counts", ReplyMoment.enjoyAllowed(ctx))
+    @Test fun `each confirmed message is also an Enjoy success and there is no app-side Enjoy gate`() {
+        val src = java.io.File("src/main/java/com/inboxiq/app/rating/ReplyMoment.kt").readText()
+        val send = src.substring(src.indexOf("fun onConfirmedSend"))
+        assertTrue(send.indexOf("RatingKit.recordSuccess(context)") in 0 until send.indexOf("Enjoy.recordSuccess(context)"))
+        assertFalse(src.contains("enjoyAllowed"))
+        val main = java.io.File("src/main/java/com/inboxiq/app/ui/MainActivity.kt").readText()
+        assertFalse(main.contains("enjoyAllowed"))
+        // Review card first, then Enjoying?, never in a session where the card was requested.
+        assertTrue(main.indexOf("ReplyMoment.onCalmScreen(this@MainActivity)") < main.indexOf("Enjoy.maybeShow(this@MainActivity, \"after_reply\")"))
+        assertTrue(main.contains("!com.kreativekoala.ratingkit.RatingKit.askedThisSession()) {"))
     }
 }

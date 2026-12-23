@@ -331,16 +331,16 @@ class MainActivity : ComponentActivity() {
 
         // Rating moment: a send the carrier confirmed (rating/ReplyMoment.kt, persisted by RatingKit). Offer the review card
         // only on the inbox, never while the user is still typing or reading a thread. Enjoying? comes after the card has
-        // had its turn, and only once the card has been asked on this install.
+        // had its turn and never in a session where the card was requested; the library owns the rest of its eligibility.
         LaunchedEffect(screen, resumeTick) {
             if (screen == Screen.Inbox) {
                 kotlinx.coroutines.delay(1_500)
                 if (!hasWindowFocus() || vm.screen != Screen.Inbox) return@LaunchedEffect
                 com.inboxiq.app.rating.ReplyMoment.onCalmScreen(this@MainActivity)
                 kotlinx.coroutines.delay(2_500)
-                if (hasWindowFocus() && vm.screen == Screen.Inbox && !com.kreativekoala.ratingkit.RatingKit.askedThisSession() &&
-                    com.inboxiq.app.rating.ReplyMoment.enjoyAllowed(this@MainActivity)
-                ) com.kreativekoala.enjoy.Enjoy.maybeShow(this@MainActivity, "after_reply")
+                if (hasWindowFocus() && vm.screen == Screen.Inbox && !com.kreativekoala.ratingkit.RatingKit.askedThisSession()) {
+                    com.kreativekoala.enjoy.Enjoy.maybeShow(this@MainActivity, "after_reply")
+                }
             }
         }
 
