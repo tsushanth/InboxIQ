@@ -44,7 +44,7 @@ class ReplyMomentTest {
     @Test fun `each confirmed message is also an Enjoy success and there is no app-side Enjoy gate`() {
         val src = java.io.File("src/main/java/com/inboxiq/app/rating/ReplyMoment.kt").readText()
         val send = src.substring(src.indexOf("fun onConfirmedSend"))
-        assertTrue(send.indexOf("RatingKit.recordSuccess(context)") in 0 until send.indexOf("Enjoy.recordSuccess(context)"))
+        assertTrue(send.indexOf("RatingKit.recordSuccess(context)") in 0 until send.indexOf("Enjoy.recordSuccess(context, action = \"message_sent\")"))
         assertFalse(src.contains("enjoyAllowed"))
         val main = java.io.File("src/main/java/com/inboxiq/app/ui/MainActivity.kt").readText()
         assertFalse(main.contains("enjoyAllowed"))
