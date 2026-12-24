@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Atsauksmes</string>
+    <string name="feedback_row">Sūtīt atsauksmi</string>
+    <string name="feedback_row_body">Viens ātrs jautājums. Jūsu atbilde tiks atvērta kā e-pasta melnraksts jūsu pasta lietotnē. Nekas netiek nosūtīts, ja vien jūs to nenosūtāt.</string>
+    <string name="feedback_question">Kas jums nedarbojas?</string>
+    <string name="feedback_opt_broken">Kaut kas nedarbojas</string>
+    <string name="feedback_opt_sorting">Ziņas ir sakārtotas nepareizi</string>
+    <string name="feedback_opt_sending">Īsziņu sūtīšana vai saņemšana</string>
+    <string name="feedback_opt_missing">Kaut kā trūkst</string>
+    <string name="feedback_opt_other">Kaut kas cits</string>
+    <string name="feedback_never">Vairs nejautāt</string>
+</resources>

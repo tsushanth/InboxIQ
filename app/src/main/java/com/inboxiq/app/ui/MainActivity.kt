@@ -408,6 +408,7 @@ class MainActivity : ComponentActivity() {
                             onOpenSetupLog = { vm.screen = Screen.SetupLog },
                             onSendCrashReport = { sendCrashReport() },
                             onClearCrashLog = { clearCrashLog() },
+                            onSendFeedback = { com.inboxiq.app.feedback.ExitFeedback.onSettingsFeedback(this@MainActivity) },
                         ),
                         isDefault = isDefault,
                         previousAppName = remember(isDefault) { DefaultAppHelper.previousLabel(this@MainActivity, firstRun) },
@@ -503,6 +504,8 @@ class MainActivity : ComponentActivity() {
                         dismissButton = { TextButton(onClick = { crashAskClear = false }) { Text(stringResource(R.string.crash_keep)) } },
                     )
                 }
+
+                com.inboxiq.app.feedback.ExitFeedbackHost()
 
                 SnackbarHost(
                     vm.snackbar,

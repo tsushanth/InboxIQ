@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">ຄຳຕິຊົມ</string>
+    <string name="feedback_row">ສົ່ງຄຳຕິຊົມ</string>
+    <string name="feedback_row_body">ຄຳຖາມສັ້ນໆໜຶ່ງຂໍ້. ຄຳຕອບຂອງທ່ານຈະເປີດເປັນຮ່າງອີເມວໃນແອັບອີເມວຂອງທ່ານ. ບໍ່ມີຫຍັງຖືກສົ່ງ ເວັ້ນເສຍແຕ່ທ່ານຈະສົ່ງເອງ.</string>
+    <string name="feedback_question">ຫຍັງທີ່ໃຊ້ບໍ່ໄດ້ສຳລັບທ່ານ?</string>
+    <string name="feedback_opt_broken">ມີບາງຢ່າງໃຊ້ບໍ່ໄດ້</string>
+    <string name="feedback_opt_sorting">ຂໍ້ຄວາມຖືກຈັດລຽງຜິດ</string>
+    <string name="feedback_opt_sending">ການສົ່ງ ຫຼື ຮັບຂໍ້ຄວາມ</string>
+    <string name="feedback_opt_missing">ມີບາງຢ່າງຂາດໄປ</string>
+    <string name="feedback_opt_other">ອື່ນໆ</string>
+    <string name="feedback_never">ບໍ່ຕ້ອງຖາມອີກ</string>
+</resources>

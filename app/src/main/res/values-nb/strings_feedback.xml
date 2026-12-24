@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Tilbakemelding</string>
+    <string name="feedback_row">Send tilbakemelding</string>
+    <string name="feedback_row_body">Ett raskt spørsmål. Svaret ditt åpnes som et e-postutkast i e-postappen din. Ingenting sendes med mindre du sender det selv.</string>
+    <string name="feedback_question">Hva fungerer ikke for deg?</string>
+    <string name="feedback_opt_broken">Noe fungerer ikke</string>
+    <string name="feedback_opt_sorting">Meldinger er sortert feil</string>
+    <string name="feedback_opt_sending">Sending eller mottak av SMS</string>
+    <string name="feedback_opt_missing">Noe mangler</string>
+    <string name="feedback_opt_other">Noe annet</string>
+    <string name="feedback_never">Ikke spør igjen</string>
+</resources>

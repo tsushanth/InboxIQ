@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Feedback</string>
+    <string name="feedback_row">Send feedback</string>
+    <string name="feedback_row_body">Ét hurtigt spørgsmål. Dit svar åbnes som en e-mailkladde i din mailapp. Intet sendes, medmindre du selv sender det.</string>
+    <string name="feedback_question">Hvad virker ikke for dig?</string>
+    <string name="feedback_opt_broken">Noget virker ikke</string>
+    <string name="feedback_opt_sorting">Beskeder er sorteret forkert</string>
+    <string name="feedback_opt_sending">Afsendelse eller modtagelse af sms\'er</string>
+    <string name="feedback_opt_missing">Noget mangler</string>
+    <string name="feedback_opt_other">Noget andet</string>
+    <string name="feedback_never">Spørg ikke igen</string>
+</resources>

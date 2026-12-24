@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">अभिप्राय</string>
+    <string name="feedback_row">अभिप्राय पाठवा</string>
+    <string name="feedback_row_body">एक छोटा प्रश्न. तुमचे उत्तर तुमच्या मेल अ‍ॅपमध्ये ईमेल मसुदा म्हणून उघडते. तुम्ही पाठवल्याशिवाय काहीही पाठवले जात नाही.</string>
+    <string name="feedback_question">तुमच्यासाठी काय काम करत नाही?</string>
+    <string name="feedback_opt_broken">काहीतरी काम करत नाही</string>
+    <string name="feedback_opt_sorting">संदेश चुकीच्या पद्धतीने वर्गीकृत केले आहेत</string>
+    <string name="feedback_opt_sending">संदेश पाठवणे किंवा मिळवणे</string>
+    <string name="feedback_opt_missing">काहीतरी कमी आहे</string>
+    <string name="feedback_opt_other">दुसरे काहीतरी</string>
+    <string name="feedback_never">पुन्हा विचारू नका</string>
+</resources>

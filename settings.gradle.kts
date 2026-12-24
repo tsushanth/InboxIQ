@@ -39,3 +39,20 @@ val enjoyDir: File? = ratingkitDir?.let { File(it.parentFile, "enjoy") }?.takeIf
 include(":enjoy")
 project(":enjoy").projectDir = enjoyDir ?: file("enjoy-stub")
 gradle.extra["enjoyIsStub"] = enjoyDir == null
+// UserSignalKit (the "Send feedback" question, app/.../feedback/ExitFeedback.kt) is also a separate, non-public repository.
+// Found in this order: -Pusersignal.dir=<path> or $USERSIGNAL_DIR, ~/Documents/GitHub/UserSignalKit-Android/usersignal,
+// ../UserSignalKit-Android/usersignal; otherwise usersignal-stub (same API, never grants a question, so "Send feedback"
+// opens a plain email draft instead). -Pusersignal.dir=stub forces the stub. Release builds refuse the stub unless
+// -PallowRatingKitStub=true (the same switch as the RatingKit stubs).
+val usersignalRequested: String? = providers.gradleProperty("usersignal.dir").orNull ?: System.getenv("USERSIGNAL_DIR")
+val usersignalDir: File? =
+    if (usersignalRequested == "stub") null
+    else listOfNotNull(
+        usersignalRequested,
+        "${System.getProperty("user.home")}/Documents/GitHub/UserSignalKit-Android/usersignal",
+        "../UserSignalKit-Android/usersignal",
+    ).map { file(it) }.firstOrNull { File(it, "build.gradle.kts").isFile }
+include(":usersignal")
+project(":usersignal").projectDir = usersignalDir ?: file("usersignal-stub")
+gradle.extra["usersignalIsStub"] = usersignalDir == null
+if (usersignalDir == null) logger.warn("UserSignalKit module not found: building with usersignal-stub (feedback row opens a plain email).")

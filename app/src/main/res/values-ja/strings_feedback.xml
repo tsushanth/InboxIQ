@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">フィードバック</string>
+    <string name="feedback_row">フィードバックを送信</string>
+    <string name="feedback_row_body">簡単な質問が1つあります。回答はメールアプリでメールの下書きとして開きます。ご自身で送信しない限り、何も送信されません。</string>
+    <string name="feedback_question">うまくいかないことは何ですか?</string>
+    <string name="feedback_opt_broken">何かが動作しない</string>
+    <string name="feedback_opt_sorting">メッセージの分類が間違っている</string>
+    <string name="feedback_opt_sending">メッセージの送受信</string>
+    <string name="feedback_opt_missing">足りない機能がある</string>
+    <string name="feedback_opt_other">その他</string>
+    <string name="feedback_never">今後表示しない</string>
+</resources>

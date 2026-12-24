@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Spätná väzba</string>
+    <string name="feedback_row">Poslať spätnú väzbu</string>
+    <string name="feedback_row_body">Jedna rýchla otázka. Vaša odpoveď sa otvorí ako koncept e-mailu vo vašej poštovej aplikácii. Nič sa neodošle, kým to neodošlete vy.</string>
+    <string name="feedback_question">Čo vám nefunguje?</string>
+    <string name="feedback_opt_broken">Niečo nefunguje</string>
+    <string name="feedback_opt_sorting">Správy sú zle roztriedené</string>
+    <string name="feedback_opt_sending">Odosielanie alebo prijímanie SMS</string>
+    <string name="feedback_opt_missing">Niečo chýba</string>
+    <string name="feedback_opt_other">Niečo iné</string>
+    <string name="feedback_never">Už sa nepýtať</string>
+</resources>

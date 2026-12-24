@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Σχόλια</string>
+    <string name="feedback_row">Αποστολή σχολίων</string>
+    <string name="feedback_row_body">Μία γρήγορη ερώτηση. Η απάντησή σας ανοίγει ως πρόχειρο email στην εφαρμογή αλληλογραφίας σας. Δεν στέλνεται τίποτα αν δεν το στείλετε εσείς.</string>
+    <string name="feedback_question">Τι δεν λειτουργεί για εσάς;</string>
+    <string name="feedback_opt_broken">Κάτι δεν λειτουργεί</string>
+    <string name="feedback_opt_sorting">Τα μηνύματα ταξινομούνται λάθος</string>
+    <string name="feedback_opt_sending">Αποστολή ή λήψη μηνυμάτων</string>
+    <string name="feedback_opt_missing">Κάτι λείπει</string>
+    <string name="feedback_opt_other">Κάτι άλλο</string>
+    <string name="feedback_never">Να μην ξαναρωτηθώ</string>
+</resources>

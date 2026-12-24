@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Komente</string>
+    <string name="feedback_row">Dërgo koment</string>
+    <string name="feedback_row_body">Një pyetje e shpejtë. Përgjigjja jote hapet si draft emaili në aplikacionin tënd të postës. Asgjë nuk dërgohet nëse nuk e dërgon vetë.</string>
+    <string name="feedback_question">Çfarë nuk funksionon për ty?</string>
+    <string name="feedback_opt_broken">Diçka nuk funksionon</string>
+    <string name="feedback_opt_sorting">Mesazhet janë renditur gabim</string>
+    <string name="feedback_opt_sending">Dërgimi ose marrja e mesazheve</string>
+    <string name="feedback_opt_missing">Mungon diçka</string>
+    <string name="feedback_opt_other">Diçka tjetër</string>
+    <string name="feedback_never">Mos pyet më</string>
+</resources>

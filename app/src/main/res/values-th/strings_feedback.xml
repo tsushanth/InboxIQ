@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">ความคิดเห็น</string>
+    <string name="feedback_row">ส่งความคิดเห็น</string>
+    <string name="feedback_row_body">คำถามสั้นๆ หนึ่งข้อ คำตอบของคุณจะเปิดเป็นร่างอีเมลในแอปอีเมลของคุณ จะไม่มีอะไรถูกส่งจนกว่าคุณจะส่งเอง</string>
+    <string name="feedback_question">อะไรที่ใช้งานไม่ได้สำหรับคุณ</string>
+    <string name="feedback_opt_broken">มีบางอย่างใช้งานไม่ได้</string>
+    <string name="feedback_opt_sorting">จัดเรียงข้อความผิด</string>
+    <string name="feedback_opt_sending">การส่งหรือรับข้อความ</string>
+    <string name="feedback_opt_missing">ขาดบางอย่างไป</string>
+    <string name="feedback_opt_other">อย่างอื่น</string>
+    <string name="feedback_never">ไม่ต้องถามอีก</string>
+</resources>

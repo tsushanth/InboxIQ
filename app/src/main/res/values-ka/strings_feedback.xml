@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">გამოხმაურება</string>
+    <string name="feedback_row">გამოხმაურების გაგზავნა</string>
+    <string name="feedback_row_body">ერთი სწრაფი კითხვა. თქვენი პასუხი გაიხსნება ელფოსტის მონახაზად თქვენს საფოსტო აპში. არაფერი იგზავნება, სანამ თავად არ გააგზავნით.</string>
+    <string name="feedback_question">რა არ მუშაობს თქვენთვის?</string>
+    <string name="feedback_opt_broken">რაღაც არ მუშაობს</string>
+    <string name="feedback_opt_sorting">შეტყობინებები არასწორად არის დალაგებული</string>
+    <string name="feedback_opt_sending">შეტყობინებების გაგზავნა ან მიღება</string>
+    <string name="feedback_opt_missing">რაღაც აკლია</string>
+    <string name="feedback_opt_other">სხვა რამ</string>
+    <string name="feedback_never">აღარ მკითხო</string>
+</resources>

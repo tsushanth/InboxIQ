@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Geri bildirim</string>
+    <string name="feedback_row">Geri bildirim gönder</string>
+    <string name="feedback_row_body">Kısa bir soru. Yanıtınız posta uygulamanızda bir e-posta taslağı olarak açılır. Siz göndermediğiniz sürece hiçbir şey gönderilmez.</string>
+    <string name="feedback_question">Sizin için ne çalışmıyor?</string>
+    <string name="feedback_opt_broken">Bir şey çalışmıyor</string>
+    <string name="feedback_opt_sorting">Mesajlar yanlış sıralanmış</string>
+    <string name="feedback_opt_sending">SMS gönderme veya alma</string>
+    <string name="feedback_opt_missing">Bir şey eksik</string>
+    <string name="feedback_opt_other">Başka bir şey</string>
+    <string name="feedback_never">Bir daha sorma</string>
+</resources>

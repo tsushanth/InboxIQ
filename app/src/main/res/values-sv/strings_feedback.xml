@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Feedback</string>
+    <string name="feedback_row">Skicka feedback</string>
+    <string name="feedback_row_body">En snabb fråga. Ditt svar öppnas som ett e-postutkast i din e-postapp. Inget skickas om du inte skickar det själv.</string>
+    <string name="feedback_question">Vad fungerar inte för dig?</string>
+    <string name="feedback_opt_broken">Något fungerar inte</string>
+    <string name="feedback_opt_sorting">Meddelanden sorteras fel</string>
+    <string name="feedback_opt_sending">Skicka eller ta emot sms</string>
+    <string name="feedback_opt_missing">Något saknas</string>
+    <string name="feedback_opt_other">Något annat</string>
+    <string name="feedback_never">Fråga inte igen</string>
+</resources>

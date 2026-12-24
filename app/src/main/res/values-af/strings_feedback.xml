@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Terugvoer</string>
+    <string name="feedback_row">Stuur terugvoer</string>
+    <string name="feedback_row_body">Een vinnige vraag. Jou antwoord maak as \'n e-poskonsep in jou e-posprogram oop. Niks word gestuur tensy jy dit stuur nie.</string>
+    <string name="feedback_question">Wat werk nie vir jou nie?</string>
+    <string name="feedback_opt_broken">Iets werk nie</string>
+    <string name="feedback_opt_sorting">Boodskappe is verkeerd gesorteer</string>
+    <string name="feedback_opt_sending">Stuur of ontvang van SMS\'e</string>
+    <string name="feedback_opt_missing">Iets ontbreek</string>
+    <string name="feedback_opt_other">Iets anders</string>
+    <string name="feedback_never">Moenie weer vra nie</string>
+</resources>

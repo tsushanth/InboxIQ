@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Fikr-mulohaza</string>
+    <string name="feedback_row">Fikr yuborish</string>
+    <string name="feedback_row_body">Bitta qisqa savol. Javobingiz pochta ilovangizda xat qoralamasi sifatida ochiladi. O‘zingiz yubormaguningizcha hech narsa yuborilmaydi.</string>
+    <string name="feedback_question">Sizda nima ishlamayapti?</string>
+    <string name="feedback_opt_broken">Nimadir ishlamayapti</string>
+    <string name="feedback_opt_sorting">Xabarlar noto‘g‘ri saralangan</string>
+    <string name="feedback_opt_sending">SMS yuborish yoki qabul qilish</string>
+    <string name="feedback_opt_missing">Nimadir yetishmayapti</string>
+    <string name="feedback_opt_other">Boshqa narsa</string>
+    <string name="feedback_never">Boshqa so‘ramang</string>
+</resources>

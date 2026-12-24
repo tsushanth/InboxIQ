@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Отзыв</string>
+    <string name="feedback_row">Отправить отзыв</string>
+    <string name="feedback_row_body">Один короткий вопрос. Ваш ответ откроется как черновик письма в вашем почтовом приложении. Ничего не отправляется, пока вы сами не отправите.</string>
+    <string name="feedback_question">Что у вас не работает?</string>
+    <string name="feedback_opt_broken">Что-то не работает</string>
+    <string name="feedback_opt_sorting">Сообщения сортируются неправильно</string>
+    <string name="feedback_opt_sending">Отправка или получение SMS</string>
+    <string name="feedback_opt_missing">Чего-то не хватает</string>
+    <string name="feedback_opt_other">Другое</string>
+    <string name="feedback_never">Больше не спрашивать</string>
+</resources>

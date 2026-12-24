@@ -136,10 +136,10 @@ kotlin {
 
 // A store build must carry the real RatingKit, not the no-op stand-in (see settings.gradle.kts).
 gradle.taskGraph.whenReady {
-    val usesStub = gradle.extra["ratingkitIsStub"] == true || gradle.extra["enjoyIsStub"] == true
+    val usesStub = gradle.extra["ratingkitIsStub"] == true || gradle.extra["enjoyIsStub"] == true || gradle.extra["usersignalIsStub"] == true
     val releaseTask = allTasks.any { it.project == project && (it.name.contains("Release") && (it.name.startsWith("bundle") || it.name.startsWith("assemble") || it.name.startsWith("publish"))) }
     if (usesStub && releaseTask && project.findProperty("allowRatingKitStub") != "true") {
-        throw GradleException("This release build would use ratingkit-stub or enjoy-stub (the real RatingKit-Android modules were not found). Point -Pratingkit.dir at RatingKit-Android/ratingkit (enjoy must sit next to it), or pass -PallowRatingKitStub=true to build without them on purpose.")
+        throw GradleException("This release build would use ratingkit-stub, enjoy-stub or usersignal-stub (the real RatingKit-Android / UserSignalKit-Android modules were not found). Point -Pratingkit.dir at RatingKit-Android/ratingkit (enjoy must sit next to it) and -Pusersignal.dir at UserSignalKit-Android/usersignal, or pass -PallowRatingKitStub=true to build without them on purpose.")
     }
 }
 
@@ -150,6 +150,8 @@ dependencies {
     implementation("androidx.core:core-ktx:1.13.1")
     implementation(project(":ratingkit"))
     implementation(project(":enjoy"))
+    // UserSignalKit: the "Send feedback" question (feedback/ExitFeedback.kt). Answers become a mail draft; no network.
+    implementation(project(":usersignal"))
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.4")
     implementation("androidx.lifecycle:lifecycle-service:2.8.4")
     implementation("androidx.lifecycle:lifecycle-process:2.8.4")

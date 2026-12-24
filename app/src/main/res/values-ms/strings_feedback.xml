@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Maklum balas</string>
+    <string name="feedback_row">Hantar maklum balas</string>
+    <string name="feedback_row_body">Satu soalan ringkas. Jawapan anda dibuka sebagai draf e-mel dalam apl mel anda. Tiada apa-apa dihantar melainkan anda menghantarnya.</string>
+    <string name="feedback_question">Apakah yang tidak berfungsi untuk anda?</string>
+    <string name="feedback_opt_broken">Sesuatu tidak berfungsi</string>
+    <string name="feedback_opt_sorting">Mesej diisih dengan salah</string>
+    <string name="feedback_opt_sending">Menghantar atau menerima SMS</string>
+    <string name="feedback_opt_missing">Ada sesuatu yang kurang</string>
+    <string name="feedback_opt_other">Perkara lain</string>
+    <string name="feedback_never">Jangan tanya lagi</string>
+</resources>

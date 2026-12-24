@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">意見</string>
+    <string name="feedback_row">傳送意見</string>
+    <string name="feedback_row_body">一個簡短問題。你的回答會在電郵應用程式中以電郵草稿開啟。除非你自己傳送，否則不會傳送任何內容。</string>
+    <string name="feedback_question">有咩唔好用？</string>
+    <string name="feedback_opt_broken">有功能用唔到</string>
+    <string name="feedback_opt_sorting">訊息分類錯誤</string>
+    <string name="feedback_opt_sending">傳送或接收短訊</string>
+    <string name="feedback_opt_missing">缺少某啲功能</string>
+    <string name="feedback_opt_other">其他</string>
+    <string name="feedback_never">不要再問</string>
+</resources>

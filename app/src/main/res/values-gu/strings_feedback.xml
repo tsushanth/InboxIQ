@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">પ્રતિસાદ</string>
+    <string name="feedback_row">પ્રતિસાદ મોકલો</string>
+    <string name="feedback_row_body">એક ઝડપી પ્રશ્ન. તમારો જવાબ તમારી મેઇલ ઍપમાં ઇમેઇલ ડ્રાફ્ટ તરીકે ખૂલે છે. તમે મોકલો નહીં ત્યાં સુધી કંઈ મોકલાતું નથી.</string>
+    <string name="feedback_question">તમારા માટે શું કામ નથી કરતું?</string>
+    <string name="feedback_opt_broken">કંઈક કામ નથી કરતું</string>
+    <string name="feedback_opt_sorting">સંદેશા ખોટી રીતે ગોઠવાયા છે</string>
+    <string name="feedback_opt_sending">સંદેશા મોકલવા કે મેળવવા</string>
+    <string name="feedback_opt_missing">કંઈક ખૂટે છે</string>
+    <string name="feedback_opt_other">બીજું કંઈક</string>
+    <string name="feedback_never">ફરી પૂછશો નહીં</string>
+</resources>

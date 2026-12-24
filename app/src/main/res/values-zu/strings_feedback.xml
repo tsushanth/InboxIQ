@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Impendulo</string>
+    <string name="feedback_row">Thumela impendulo</string>
+    <string name="feedback_row_body">Umbuzo owodwa osheshayo. Impendulo yakho ivuleka njengohlaka lwe-imeyili kuhlelo lwakho lweposi. Akukho okuthunyelwayo ngaphandle uma ukuthumela wena.</string>
+    <string name="feedback_question">Yini engakusebenzeli?</string>
+    <string name="feedback_opt_broken">Kukhona okungasebenzi</string>
+    <string name="feedback_opt_sorting">Imilayezo ihlelwe kabi</string>
+    <string name="feedback_opt_sending">Ukuthumela noma ukwamukela imilayezo</string>
+    <string name="feedback_opt_missing">Kukhona okushodayo</string>
+    <string name="feedback_opt_other">Okunye</string>
+    <string name="feedback_never">Ungabe usabuza</string>
+</resources>

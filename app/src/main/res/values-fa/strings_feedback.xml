@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">بازخورد</string>
+    <string name="feedback_row">ارسال بازخورد</string>
+    <string name="feedback_row_body">یک سؤال کوتاه. پاسخ شما به‌صورت پیش‌نویس ایمیل در برنامهٔ ایمیلتان باز می‌شود. تا خودتان نفرستید، چیزی ارسال نمی‌شود.</string>
+    <string name="feedback_question">چه چیزی برای شما کار نمی‌کند؟</string>
+    <string name="feedback_opt_broken">چیزی کار نمی‌کند</string>
+    <string name="feedback_opt_sorting">پیام‌ها اشتباه دسته‌بندی شده‌اند</string>
+    <string name="feedback_opt_sending">ارسال یا دریافت پیامک</string>
+    <string name="feedback_opt_missing">چیزی کم است</string>
+    <string name="feedback_opt_other">چیز دیگری</string>
+    <string name="feedback_never">دوباره نپرس</string>
+</resources>
