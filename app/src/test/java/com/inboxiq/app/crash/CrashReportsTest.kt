@@ -93,4 +93,19 @@ class CrashReportsTest {
         assertEquals(null, i.clipData)
         assertEquals(0, i.flags and Intent.FLAG_GRANT_READ_URI_PERMISSION)
     }
+
+    @Test fun `the subject and the report are in the mailto URI, because Gmail ignores the extras`() {
+        crash("boom & bust")
+        val i = CrashReports.emailIntent(context, "INTRO")
+        val uri = i.data!!
+        assertEquals("support@scribeai.online", uri.schemeSpecificPart.substringBefore('?'))
+        val raw = uri.toString()
+        assertTrue(raw, raw.startsWith("mailto:support@scribeai.online?subject=InboxIQ%20crash%20report%2C%20"))
+        assertTrue("& in the text is encoded, never a parameter break", raw.contains("boom%20%26%20bust"))
+        assertEquals(1, Regex("&body=").findAll(raw).count())
+        // The decoded URI parts equal the extras exactly.
+        val q = uri.schemeSpecificPart.substringAfter('?')
+        assertEquals(i.getStringExtra(Intent.EXTRA_SUBJECT), q.substringAfter("subject=").substringBefore("&body="))
+        assertEquals(i.getStringExtra(Intent.EXTRA_TEXT), q.substringAfter("&body="))
+    }
 }

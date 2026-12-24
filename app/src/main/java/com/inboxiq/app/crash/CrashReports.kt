@@ -97,12 +97,23 @@ object CrashReports {
 
     fun subject(): String = "InboxIQ crash report, ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})"
 
-    /** The email: only email apps answer ACTION_SENDTO with a mailto: address. */
-    fun emailIntent(context: Context, intro: String): Intent =
-        Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$SUPPORT_EMAIL"))
+    /**
+     * The email: only email apps answer ACTION_SENDTO with a mailto: address. The subject and the report go in the mailto: URI
+     * (RFC 6068 `?subject=&body=`) because Gmail ignores EXTRA_SUBJECT / EXTRA_TEXT on ACTION_SENDTO (the 0.6.12 feedback
+     * draft opened empty, InboxIQ #74). The extras stay for mail apps that read them instead. The log is capped at
+     * [CrashLog.MAX_BYTES], so the encoded URI stays far below the binder transaction limit.
+     */
+    fun emailIntent(context: Context, intro: String): Intent {
+        val body = CrashLog.emailBody(intro, readLog(context))
+        return Intent(Intent.ACTION_SENDTO, Uri.parse(mailtoUri(subject(), body)))
             .putExtra(Intent.EXTRA_EMAIL, arrayOf(SUPPORT_EMAIL))
             .putExtra(Intent.EXTRA_SUBJECT, subject())
-            .putExtra(Intent.EXTRA_TEXT, CrashLog.emailBody(intro, readLog(context)))
+            .putExtra(Intent.EXTRA_TEXT, body)
+    }
+
+    /** mailto:support@...?subject=...&body=..., every part percent-encoded. */
+    fun mailtoUri(subject: String, body: String): String =
+        "mailto:" + Uri.encode(SUPPORT_EMAIL, "@") + "?subject=" + Uri.encode(subject) + "&body=" + Uri.encode(body)
 
     /** Opens the user's email app with the report. False if no email app is installed. */
     fun openEmail(context: Context, intro: String): Boolean = try {
