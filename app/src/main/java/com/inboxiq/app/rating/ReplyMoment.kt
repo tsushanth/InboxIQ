@@ -33,7 +33,7 @@ object ReplyMoment {
             p.edit().putLong(K_LAST_MESSAGE_ID, messageId).commit()
         }
         RatingKit.recordSuccess(context)
-        com.kreativekoala.enjoy.Enjoy.recordSuccess(context)
+        com.kreativekoala.enjoy.Enjoy.recordSuccess(context, action = "message_sent")
         Log.d(TAG, "rating moment: confirmed send $messageId")
     }
 
