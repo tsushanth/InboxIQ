@@ -152,14 +152,23 @@ object ExitFeedback {
         return "${q.prompt.resolve("en")}\n${labels.joinToString(", ")}\n\n--\nInboxIQ $versionLabel" // i18n-ok: email text
     }
 
-    /** The draft: only email apps answer ACTION_SENDTO with a mailto: address. */
+    /**
+     * The draft: only email apps answer ACTION_SENDTO with a mailto: address. The subject and the answer go in the mailto: URI
+     * (RFC 6068 `?subject=&body=`) because Gmail ignores EXTRA_SUBJECT / EXTRA_TEXT on ACTION_SENDTO (seen on the Pixel 9 Pro
+     * test of 0.6.12: the draft opened empty). The extras stay for mail apps that read them instead. Same as Enjoy's ReplyEmail.
+     */
     fun draftIntent(text: String?): Intent =
-        Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$FEEDBACK_EMAIL")).apply {
+        Intent(Intent.ACTION_SENDTO, Uri.parse(mailtoUri(text))).apply {
             putExtra(Intent.EXTRA_EMAIL, arrayOf(FEEDBACK_EMAIL))
             putExtra(Intent.EXTRA_SUBJECT, SUBJECT)
             if (text != null) putExtra(Intent.EXTRA_TEXT, text)
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
+
+    /** mailto:support@...?subject=InboxIQ%20feedback[&body=...], every part percent-encoded. Pure, for tests. */
+    fun mailtoUri(text: String?): String =
+        "mailto:" + Uri.encode(FEEDBACK_EMAIL, "@") + "?subject=" + Uri.encode(SUBJECT) +
+            (if (text != null) "&body=" + Uri.encode(text) else "")
 
     private fun openDraft(context: Context, text: String?) {
         Handler(Looper.getMainLooper()).post {

@@ -75,9 +75,18 @@ class ExitFeedbackTest {
         assertNull(ExitFeedback.emailText("nope", listOf("sending"), "1"))
         val i = ExitFeedback.draftIntent(text)
         assertEquals(Intent.ACTION_SENDTO, i.action)
-        assertEquals("mailto:support@kreativekoala.llc", i.dataString)
+        // Gmail reads only the URI on ACTION_SENDTO: the subject and the answer must be in it, encoded.
+        assertEquals(
+            "mailto:support@kreativekoala.llc?subject=InboxIQ%20feedback&body=" +
+                "What%20is%20not%20working%20for%20you%3F%0ASending%20or%20receiving%20texts%0A%0A--%0AInboxIQ%200.6.11",
+            i.dataString,
+        )
+        assertEquals("support@kreativekoala.llc", i.data!!.schemeSpecificPart.substringBefore('?'))
         assertEquals(text, i.getStringExtra(Intent.EXTRA_TEXT))
-        assertNull(ExitFeedback.draftIntent(null).getStringExtra(Intent.EXTRA_TEXT))
+        assertEquals(ExitFeedback.SUBJECT, i.getStringExtra(Intent.EXTRA_SUBJECT))
+        val plain = ExitFeedback.draftIntent(null)
+        assertEquals("mailto:support@kreativekoala.llc?subject=InboxIQ%20feedback", plain.dataString)
+        assertNull(plain.getStringExtra(Intent.EXTRA_TEXT))
         assertEquals("0.6.11+debug", ExitFeedback.versionLabel("0.6.11", true))
         assertEquals("0.6.11", ExitFeedback.versionLabel("0.6.11", false))
     }
