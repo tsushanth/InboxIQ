@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Feedback</string>
+    <string name="feedback_row">Trimite feedback</string>
+    <string name="feedback_row_body">O întrebare rapidă. Răspunsul tău se deschide ca ciornă de e-mail în aplicația ta de e-mail. Nu se trimite nimic decât dacă îl trimiți tu.</string>
+    <string name="feedback_question">Ce nu funcționează pentru tine?</string>
+    <string name="feedback_opt_broken">Ceva nu funcționează</string>
+    <string name="feedback_opt_sorting">Mesajele sunt sortate greșit</string>
+    <string name="feedback_opt_sending">Trimiterea sau primirea mesajelor</string>
+    <string name="feedback_opt_missing">Lipsește ceva</string>
+    <string name="feedback_opt_other">Altceva</string>
+    <string name="feedback_never">Nu mai întreba</string>
+</resources>

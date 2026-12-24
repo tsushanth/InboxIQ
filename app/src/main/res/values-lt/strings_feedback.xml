@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Atsiliepimai</string>
+    <string name="feedback_row">Siųsti atsiliepimą</string>
+    <string name="feedback_row_body">Vienas trumpas klausimas. Jūsų atsakymas atsidarys kaip el. laiško juodraštis jūsų pašto programoje. Niekas neišsiunčiama, kol patys neišsiųsite.</string>
+    <string name="feedback_question">Kas jums neveikia?</string>
+    <string name="feedback_opt_broken">Kažkas neveikia</string>
+    <string name="feedback_opt_sorting">Žinutės surūšiuotos neteisingai</string>
+    <string name="feedback_opt_sending">SMS siuntimas ar gavimas</string>
+    <string name="feedback_opt_missing">Kažko trūksta</string>
+    <string name="feedback_opt_other">Kažkas kita</string>
+    <string name="feedback_never">Daugiau neklausti</string>
+</resources>

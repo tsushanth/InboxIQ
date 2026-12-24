@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">মতামত</string>
+    <string name="feedback_row">মতামত পাঠান</string>
+    <string name="feedback_row_body">একটি ছোট প্রশ্ন। আপনার উত্তর আপনার মেল অ্যাপে একটি ইমেল খসড়া হিসেবে খুলবে। আপনি না পাঠালে কিছুই পাঠানো হয় না।</string>
+    <string name="feedback_question">আপনার জন্য কী কাজ করছে না?</string>
+    <string name="feedback_opt_broken">কিছু একটা কাজ করছে না</string>
+    <string name="feedback_opt_sorting">মেসেজ ভুলভাবে সাজানো হয়েছে</string>
+    <string name="feedback_opt_sending">মেসেজ পাঠানো বা পাওয়া</string>
+    <string name="feedback_opt_missing">কিছু একটা নেই</string>
+    <string name="feedback_opt_other">অন্য কিছু</string>
+    <string name="feedback_never">আর জিজ্ঞেস করবেন না</string>
+</resources>

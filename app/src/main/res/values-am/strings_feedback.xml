@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">አስተያየት</string>
+    <string name="feedback_row">አስተያየት ይላኩ</string>
+    <string name="feedback_row_body">አንድ ፈጣን ጥያቄ። መልስዎ በኢሜይል መተግበሪያዎ ውስጥ እንደ ረቂቅ ኢሜይል ይከፈታል። እርስዎ ካልላኩት በስተቀር ምንም አይላክም።</string>
+    <string name="feedback_question">ምን አልሰራልዎትም?</string>
+    <string name="feedback_opt_broken">የሆነ ነገር አይሰራም</string>
+    <string name="feedback_opt_sorting">መልዕክቶች በተሳሳተ መንገድ ተደርድረዋል</string>
+    <string name="feedback_opt_sending">መልዕክቶችን መላክ ወይም መቀበል</string>
+    <string name="feedback_opt_missing">የሆነ ነገር ይጎድላል</string>
+    <string name="feedback_opt_other">ሌላ ነገር</string>
+    <string name="feedback_never">ዳግም አትጠይቅ</string>
+</resources>

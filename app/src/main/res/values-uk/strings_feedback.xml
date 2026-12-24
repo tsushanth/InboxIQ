@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Відгук</string>
+    <string name="feedback_row">Надіслати відгук</string>
+    <string name="feedback_row_body">Одне коротке запитання. Ваша відповідь відкриється як чернетка листа у вашому поштовому застосунку. Нічого не надсилається, доки ви самі не надішлете.</string>
+    <string name="feedback_question">Що у вас не працює?</string>
+    <string name="feedback_opt_broken">Щось не працює</string>
+    <string name="feedback_opt_sorting">Повідомлення відсортовано неправильно</string>
+    <string name="feedback_opt_sending">Надсилання або отримання SMS</string>
+    <string name="feedback_opt_missing">Чогось не вистачає</string>
+    <string name="feedback_opt_other">Щось інше</string>
+    <string name="feedback_never">Більше не питати</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feedback_section">Feedback</string>
+    <string name="feedback_row">Send feedback</string>
+    <string name="feedback_row_body">One quick question. Your answer opens as an email draft in your mail app. Nothing is sent unless you send it.</string>
+    <string name="feedback_question">What is not working for you?</string>
+    <string name="feedback_opt_broken">Something does not work</string>
+    <string name="feedback_opt_sorting">Messages are sorted wrong</string>
+    <string name="feedback_opt_sending">Sending or receiving texts</string>
+    <string name="feedback_opt_missing">Something is missing</string>
+    <string name="feedback_opt_other">Something else</string>
+    <string name="feedback_never">Don\'t ask again</string>
+</resources>

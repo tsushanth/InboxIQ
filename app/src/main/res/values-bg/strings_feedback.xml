@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Обратна връзка</string>
+    <string name="feedback_row">Изпращане на отзив</string>
+    <string name="feedback_row_body">Един бърз въпрос. Отговорът ви се отваря като чернова на имейл в пощенското ви приложение. Нищо не се изпраща, освен ако не го изпратите вие.</string>
+    <string name="feedback_question">Какво не работи за вас?</string>
+    <string name="feedback_opt_broken">Нещо не работи</string>
+    <string name="feedback_opt_sorting">Съобщенията са сортирани грешно</string>
+    <string name="feedback_opt_sending">Изпращане или получаване на SMS</string>
+    <string name="feedback_opt_missing">Нещо липсва</string>
+    <string name="feedback_opt_other">Нещо друго</string>
+    <string name="feedback_never">Не питай отново</string>
+</resources>

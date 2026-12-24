@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Tagasiside</string>
+    <string name="feedback_row">Saada tagasisidet</string>
+    <string name="feedback_row_body">Üks kiire küsimus. Sinu vastus avaneb meilirakenduses e-kirja mustandina. Midagi ei saadeta, kui sa seda ise ei saada.</string>
+    <string name="feedback_question">Mis sinu jaoks ei tööta?</string>
+    <string name="feedback_opt_broken">Miski ei tööta</string>
+    <string name="feedback_opt_sorting">Sõnumid on valesti sorditud</string>
+    <string name="feedback_opt_sending">Sõnumite saatmine või vastuvõtmine</string>
+    <string name="feedback_opt_missing">Midagi on puudu</string>
+    <string name="feedback_opt_other">Midagi muud</string>
+    <string name="feedback_never">Ära enam küsi</string>
+</resources>

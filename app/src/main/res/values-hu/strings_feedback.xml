@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Visszajelzés</string>
+    <string name="feedback_row">Visszajelzés küldése</string>
+    <string name="feedback_row_body">Egy gyors kérdés. A válaszod e-mail-piszkozatként nyílik meg a levelezőalkalmazásodban. Semmi nem megy el, amíg te el nem küldöd.</string>
+    <string name="feedback_question">Mi nem működik nálad?</string>
+    <string name="feedback_opt_broken">Valami nem működik</string>
+    <string name="feedback_opt_sorting">Az üzenetek rosszul vannak rendezve</string>
+    <string name="feedback_opt_sending">SMS küldése vagy fogadása</string>
+    <string name="feedback_opt_missing">Valami hiányzik</string>
+    <string name="feedback_opt_other">Valami más</string>
+    <string name="feedback_never">Ne kérdezd újra</string>
+</resources>

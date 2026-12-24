@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">ප්‍රතිපෝෂණ</string>
+    <string name="feedback_row">ප්‍රතිපෝෂණ යවන්න</string>
+    <string name="feedback_row_body">එක් ඉක්මන් ප්‍රශ්නයක්. ඔබේ පිළිතුර ඔබේ තැපැල් යෙදුමේ ඊමේල් කෙටුම්පතක් ලෙස විවෘත වේ. ඔබ නොයවන තුරු කිසිවක් යවනු නොලැබේ.</string>
+    <string name="feedback_question">ඔබට වැඩ නොකරන්නේ කුමක්ද?</string>
+    <string name="feedback_opt_broken">යමක් වැඩ කරන්නේ නැත</string>
+    <string name="feedback_opt_sorting">පණිවිඩ වැරදියට වර්ග කර ඇත</string>
+    <string name="feedback_opt_sending">පණිවිඩ යැවීම හෝ ලැබීම</string>
+    <string name="feedback_opt_missing">යමක් අඩුයි</string>
+    <string name="feedback_opt_other">වෙනත් දෙයක්</string>
+    <string name="feedback_never">නැවත අසන්න එපා</string>
+</resources>

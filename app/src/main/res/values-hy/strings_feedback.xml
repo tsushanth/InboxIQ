@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Կարծիք</string>
+    <string name="feedback_row">Ուղարկել կարծիք</string>
+    <string name="feedback_row_body">Մեկ արագ հարց։ Ձեր պատասխանը կբացվի որպես նամակի սևագիր ձեր փոստի հավելվածում։ Ոչինչ չի ուղարկվում, քանի դեռ դուք չեք ուղարկել։</string>
+    <string name="feedback_question">Ի՞նչն է ձեզ մոտ չաշխատում</string>
+    <string name="feedback_opt_broken">Ինչ-որ բան չի աշխատում</string>
+    <string name="feedback_opt_sorting">Հաղորդագրությունները սխալ են դասակարգված</string>
+    <string name="feedback_opt_sending">Հաղորդագրությունների ուղարկում կամ ստացում</string>
+    <string name="feedback_opt_missing">Ինչ-որ բան պակասում է</string>
+    <string name="feedback_opt_other">Այլ բան</string>
+    <string name="feedback_never">Այլևս չհարցնել</string>
+</resources>

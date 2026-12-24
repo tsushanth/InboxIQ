@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Пікір</string>
+    <string name="feedback_row">Пікір жіберу</string>
+    <string name="feedback_row_body">Бір қысқа сұрақ. Жауабыңыз пошта қолданбаңызда электрондық хат жобасы ретінде ашылады. Өзіңіз жібермейінше ештеңе жіберілмейді.</string>
+    <string name="feedback_question">Сізде не жұмыс істемей тұр?</string>
+    <string name="feedback_opt_broken">Бірдеңе жұмыс істемейді</string>
+    <string name="feedback_opt_sorting">Хабарлар қате сұрыпталған</string>
+    <string name="feedback_opt_sending">SMS жіберу немесе алу</string>
+    <string name="feedback_opt_missing">Бірдеңе жетіспейді</string>
+    <string name="feedback_opt_other">Басқа нәрсе</string>
+    <string name="feedback_never">Қайта сұрамау</string>
+</resources>

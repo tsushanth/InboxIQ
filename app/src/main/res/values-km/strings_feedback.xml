@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">មតិកែលម្អ</string>
+    <string name="feedback_row">ផ្ញើមតិកែលម្អ</string>
+    <string name="feedback_row_body">សំណួររហ័សមួយ។ ចម្លើយរបស់អ្នកនឹងបើកជាសេចក្តីព្រាងអ៊ីមែលនៅក្នុងកម្មវិធីអ៊ីមែលរបស់អ្នក។ គ្មានអ្វីត្រូវបានផ្ញើទេ លុះត្រាតែអ្នកផ្ញើវា។</string>
+    <string name="feedback_question">តើអ្វីដែលមិនដំណើរការសម្រាប់អ្នក?</string>
+    <string name="feedback_opt_broken">មានអ្វីមួយមិនដំណើរការ</string>
+    <string name="feedback_opt_sorting">សារត្រូវបានតម្រៀបខុស</string>
+    <string name="feedback_opt_sending">ការផ្ញើ ឬទទួលសារ</string>
+    <string name="feedback_opt_missing">ខ្វះអ្វីមួយ</string>
+    <string name="feedback_opt_other">អ្វីផ្សេងទៀត</string>
+    <string name="feedback_never">កុំសួរម្តងទៀត</string>
+</resources>

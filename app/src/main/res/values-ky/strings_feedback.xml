@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Пикир</string>
+    <string name="feedback_row">Пикир жөнөтүү</string>
+    <string name="feedback_row_body">Бир кыска суроо. Жообуңуз почта колдонмоңуздо кат долбоору катары ачылат. Өзүңүз жөнөтмөйүнчө эч нерсе жөнөтүлбөйт.</string>
+    <string name="feedback_question">Сизде эмне иштебей жатат?</string>
+    <string name="feedback_opt_broken">Бир нерсе иштебейт</string>
+    <string name="feedback_opt_sorting">Билдирүүлөр туура эмес иреттелген</string>
+    <string name="feedback_opt_sending">SMS жөнөтүү же алуу</string>
+    <string name="feedback_opt_missing">Бир нерсе жетишпейт</string>
+    <string name="feedback_opt_other">Башка нерсе</string>
+    <string name="feedback_never">Кайра сурабоо</string>
+</resources>

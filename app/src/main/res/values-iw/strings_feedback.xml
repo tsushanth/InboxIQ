@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">משוב</string>
+    <string name="feedback_row">שליחת משוב</string>
+    <string name="feedback_row_body">שאלה אחת קצרה. התשובה שלך תיפתח כטיוטת אימייל באפליקציית הדואר שלך. שום דבר לא נשלח אלא אם תשלח/י אותו בעצמך.</string>
+    <string name="feedback_question">מה לא עובד בשבילך?</string>
+    <string name="feedback_opt_broken">משהו לא עובד</string>
+    <string name="feedback_opt_sorting">ההודעות ממוינות לא נכון</string>
+    <string name="feedback_opt_sending">שליחה או קבלה של הודעות</string>
+    <string name="feedback_opt_missing">משהו חסר</string>
+    <string name="feedback_opt_other">משהו אחר</string>
+    <string name="feedback_never">לא לשאול שוב</string>
+</resources>

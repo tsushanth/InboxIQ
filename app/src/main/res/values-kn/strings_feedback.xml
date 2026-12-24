@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="feedback_row">ಪ್ರತಿಕ್ರಿಯೆ ಕಳುಹಿಸಿ</string>
+    <string name="feedback_row_body">ಒಂದು ಚಿಕ್ಕ ಪ್ರಶ್ನೆ. ನಿಮ್ಮ ಉತ್ತರವು ನಿಮ್ಮ ಮೇಲ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ಇಮೇಲ್ ಡ್ರಾಫ್ಟ್ ಆಗಿ ತೆರೆಯುತ್ತದೆ. ನೀವು ಕಳುಹಿಸದ ಹೊರತು ಏನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="feedback_question">ನಿಮಗೆ ಏನು ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ?</string>
+    <string name="feedback_opt_broken">ಏನೋ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ</string>
+    <string name="feedback_opt_sorting">ಸಂದೇಶಗಳನ್ನು ತಪ್ಪಾಗಿ ವಿಂಗಡಿಸಲಾಗಿದೆ</string>
+    <string name="feedback_opt_sending">ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸುವುದು ಅಥವಾ ಸ್ವೀಕರಿಸುವುದು</string>
+    <string name="feedback_opt_missing">ಏನೋ ಕಾಣೆಯಾಗಿದೆ</string>
+    <string name="feedback_opt_other">ಬೇರೆ ಏನೋ</string>
+    <string name="feedback_never">ಮತ್ತೆ ಕೇಳಬೇಡಿ</string>
+</resources>

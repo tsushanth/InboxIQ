@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">الملاحظات</string>
+    <string name="feedback_row">إرسال ملاحظات</string>
+    <string name="feedback_row_body">سؤال واحد سريع. تُفتح إجابتك كمسودة بريد إلكتروني في تطبيق البريد لديك. لا يُرسل أي شيء ما لم ترسله أنت.</string>
+    <string name="feedback_question">ما الذي لا يعمل جيدًا بالنسبة لك؟</string>
+    <string name="feedback_opt_broken">شيء ما لا يعمل</string>
+    <string name="feedback_opt_sorting">الرسائل مرتبة بشكل خاطئ</string>
+    <string name="feedback_opt_sending">إرسال الرسائل النصية أو استلامها</string>
+    <string name="feedback_opt_missing">شيء ما ناقص</string>
+    <string name="feedback_opt_other">شيء آخر</string>
+    <string name="feedback_never">لا تسألني مرة أخرى</string>
+</resources>

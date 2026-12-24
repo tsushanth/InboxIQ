@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Rəy</string>
+    <string name="feedback_row">Rəy göndər</string>
+    <string name="feedback_row_body">Bir qısa sual. Cavabınız poçt tətbiqinizdə e-poçt qaralaması kimi açılır. Siz göndərməsəniz, heç nə göndərilmir.</string>
+    <string name="feedback_question">Sizin üçün nə işləmir?</string>
+    <string name="feedback_opt_broken">Nəsə işləmir</string>
+    <string name="feedback_opt_sorting">Mesajlar səhv çeşidlənib</string>
+    <string name="feedback_opt_sending">SMS göndərmək və ya almaq</string>
+    <string name="feedback_opt_missing">Nəsə çatışmır</string>
+    <string name="feedback_opt_other">Başqa bir şey</string>
+    <string name="feedback_never">Bir daha soruşma</string>
+</resources>

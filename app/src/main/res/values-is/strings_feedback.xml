@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Ábendingar</string>
+    <string name="feedback_row">Senda ábendingu</string>
+    <string name="feedback_row_body">Ein stutt spurning. Svarið þitt opnast sem drög að tölvupósti í póstforritinu þínu. Ekkert er sent nema þú sendir það sjálf(ur).</string>
+    <string name="feedback_question">Hvað virkar ekki fyrir þig?</string>
+    <string name="feedback_opt_broken">Eitthvað virkar ekki</string>
+    <string name="feedback_opt_sorting">Skilaboð eru rangt flokkuð</string>
+    <string name="feedback_opt_sending">Að senda eða taka á móti SMS</string>
+    <string name="feedback_opt_missing">Eitthvað vantar</string>
+    <string name="feedback_opt_other">Eitthvað annað</string>
+    <string name="feedback_never">Ekki spyrja aftur</string>
+</resources>

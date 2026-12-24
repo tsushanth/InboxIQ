@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">反馈</string>
+    <string name="feedback_row">发送反馈</string>
+    <string name="feedback_row_body">一个简短的问题。您的回答会在邮件应用中以邮件草稿的形式打开。除非您自己发送，否则不会发送任何内容。</string>
+    <string name="feedback_question">哪些地方不好用？</string>
+    <string name="feedback_opt_broken">有功能无法使用</string>
+    <string name="feedback_opt_sorting">短信分类错误</string>
+    <string name="feedback_opt_sending">发送或接收短信</string>
+    <string name="feedback_opt_missing">缺少某些功能</string>
+    <string name="feedback_opt_other">其他</string>
+    <string name="feedback_never">不再询问</string>
+</resources>

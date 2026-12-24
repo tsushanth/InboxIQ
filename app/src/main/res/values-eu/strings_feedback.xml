@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Iritziak</string>
+    <string name="feedback_row">Bidali iritzia</string>
+    <string name="feedback_row_body">Galdera azkar bat. Zure erantzuna posta-aplikazioan mezu-zirriborro gisa irekiko da. Ez da ezer bidaltzen zuk bidaltzen ez baduzu.</string>
+    <string name="feedback_question">Zer ez dabil ondo zuretzat?</string>
+    <string name="feedback_opt_broken">Zerbaitek ez du funtzionatzen</string>
+    <string name="feedback_opt_sorting">Mezuak gaizki sailkatuta daude</string>
+    <string name="feedback_opt_sending">Mezuak bidaltzea edo jasotzea</string>
+    <string name="feedback_opt_missing">Zerbait falta da</string>
+    <string name="feedback_opt_other">Beste zerbait</string>
+    <string name="feedback_never">Ez galdetu berriro</string>
+</resources>

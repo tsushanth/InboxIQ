@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">అభిప్రాయం</string>
+    <string name="feedback_row">అభిప్రాయం పంపండి</string>
+    <string name="feedback_row_body">ఒక చిన్న ప్రశ్న. మీ సమాధానం మీ మెయిల్ యాప్‌లో ఈమెయిల్ డ్రాఫ్ట్‌గా తెరుచుకుంటుంది. మీరు పంపితే తప్ప ఏదీ పంపబడదు.</string>
+    <string name="feedback_question">మీకు ఏది పని చేయడం లేదు?</string>
+    <string name="feedback_opt_broken">ఏదో పని చేయడం లేదు</string>
+    <string name="feedback_opt_sorting">మెసేజ్‌లు తప్పుగా వర్గీకరించబడ్డాయి</string>
+    <string name="feedback_opt_sending">మెసేజ్‌లు పంపడం లేదా స్వీకరించడం</string>
+    <string name="feedback_opt_missing">ఏదో లోపించింది</string>
+    <string name="feedback_opt_other">ఇంకేదైనా</string>
+    <string name="feedback_never">మళ్లీ అడగవద్దు</string>
+</resources>

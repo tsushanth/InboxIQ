@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">의견</string>
+    <string name="feedback_row">의견 보내기</string>
+    <string name="feedback_row_body">간단한 질문 하나입니다. 답변은 메일 앱에서 이메일 임시보관함으로 열립니다. 직접 보내기 전에는 아무것도 전송되지 않습니다.</string>
+    <string name="feedback_question">어떤 점이 잘 안 되나요?</string>
+    <string name="feedback_opt_broken">작동하지 않는 기능이 있음</string>
+    <string name="feedback_opt_sorting">메시지가 잘못 분류됨</string>
+    <string name="feedback_opt_sending">문자 보내기 또는 받기</string>
+    <string name="feedback_opt_missing">부족한 기능이 있음</string>
+    <string name="feedback_opt_other">기타</string>
+    <string name="feedback_never">다시 묻지 않기</string>
+</resources>

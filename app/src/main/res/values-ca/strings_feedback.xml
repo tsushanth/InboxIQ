@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Comentaris</string>
+    <string name="feedback_row">Envia comentaris</string>
+    <string name="feedback_row_body">Una pregunta ràpida. La teva resposta s\'obre com un esborrany de correu a la teva aplicació de correu. No s\'envia res si no l\'envies tu.</string>
+    <string name="feedback_question">Què no et funciona?</string>
+    <string name="feedback_opt_broken">Alguna cosa no funciona</string>
+    <string name="feedback_opt_sorting">Els missatges estan mal classificats</string>
+    <string name="feedback_opt_sending">Enviar o rebre missatges</string>
+    <string name="feedback_opt_missing">Hi falta alguna cosa</string>
+    <string name="feedback_opt_other">Una altra cosa</string>
+    <string name="feedback_never">No ho tornis a preguntar</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">फ़ीडबैक</string>
+    <string name="feedback_row">फ़ीडबैक भेजें</string>
+    <string name="feedback_row_body">एक छोटा सवाल। आपका जवाब आपके मेल ऐप में ईमेल ड्राफ़्ट के रूप में खुलता है। जब तक आप खुद न भेजें, कुछ नहीं भेजा जाता।</string>
+    <string name="feedback_question">आपके लिए क्या काम नहीं कर रहा है?</string>
+    <string name="feedback_opt_broken">कुछ काम नहीं कर रहा</string>
+    <string name="feedback_opt_sorting">मैसेज गलत तरीके से छांटे गए हैं</string>
+    <string name="feedback_opt_sending">मैसेज भेजना या पाना</string>
+    <string name="feedback_opt_missing">कुछ कमी है</string>
+    <string name="feedback_opt_other">कुछ और</string>
+    <string name="feedback_never">दोबारा न पूछें</string>
+</resources>

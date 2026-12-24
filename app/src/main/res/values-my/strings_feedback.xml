@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">အကြံပြုချက်</string>
+    <string name="feedback_row">အကြံပြုချက် ပို့ရန်</string>
+    <string name="feedback_row_body">အမြန်မေးခွန်းတစ်ခု။ သင့်အဖြေသည် သင့်မေးလ်အက်ပ်တွင် အီးမေးလ်မူကြမ်းအဖြစ် ပွင့်လာပါမည်။ သင်ကိုယ်တိုင် မပို့မချင်း ဘာမျှ မပို့ပါ။</string>
+    <string name="feedback_question">သင့်အတွက် ဘာအလုပ်မလုပ်ပါသလဲ။</string>
+    <string name="feedback_opt_broken">တစ်ခုခု အလုပ်မလုပ်ပါ</string>
+    <string name="feedback_opt_sorting">မက်ဆေ့ချ်များကို မှားယွင်းစွာ စီထားသည်</string>
+    <string name="feedback_opt_sending">မက်ဆေ့ချ် ပို့ခြင်း သို့မဟုတ် လက်ခံခြင်း</string>
+    <string name="feedback_opt_missing">တစ်ခုခု လိုနေသည်</string>
+    <string name="feedback_opt_other">အခြားအရာ</string>
+    <string name="feedback_never">ထပ်မမေးပါနှင့်</string>
+</resources>

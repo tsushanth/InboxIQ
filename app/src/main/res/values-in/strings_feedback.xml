@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Masukan</string>
+    <string name="feedback_row">Kirim masukan</string>
+    <string name="feedback_row_body">Satu pertanyaan singkat. Jawaban Anda terbuka sebagai draf email di aplikasi email Anda. Tidak ada yang terkirim kecuali Anda mengirimnya.</string>
+    <string name="feedback_question">Apa yang tidak berfungsi untuk Anda?</string>
+    <string name="feedback_opt_broken">Ada yang tidak berfungsi</string>
+    <string name="feedback_opt_sorting">Pesan diurutkan dengan salah</string>
+    <string name="feedback_opt_sending">Mengirim atau menerima SMS</string>
+    <string name="feedback_opt_missing">Ada yang kurang</string>
+    <string name="feedback_opt_other">Hal lainnya</string>
+    <string name="feedback_never">Jangan tanya lagi</string>
+</resources>

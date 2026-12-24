@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Feedback</string>
+    <string name="feedback_row">Magpadala ng feedback</string>
+    <string name="feedback_row_body">Isang mabilis na tanong. Bubukas ang sagot mo bilang draft ng email sa iyong mail app. Walang ipapadala maliban kung ikaw mismo ang magpadala.</string>
+    <string name="feedback_question">Ano ang hindi gumagana para sa iyo?</string>
+    <string name="feedback_opt_broken">May hindi gumagana</string>
+    <string name="feedback_opt_sorting">Mali ang pagkakaayos ng mga mensahe</string>
+    <string name="feedback_opt_sending">Pagpapadala o pagtanggap ng text</string>
+    <string name="feedback_opt_missing">May kulang</string>
+    <string name="feedback_opt_other">Iba pa</string>
+    <string name="feedback_never">Huwag nang magtanong ulit</string>
+</resources>

@@ -68,6 +68,7 @@ class SettingsCallbacks(
     val onOpenSetupLog: () -> Unit = {},
     val onSendCrashReport: () -> Unit = {},
     val onClearCrashLog: () -> Unit = {},
+    val onSendFeedback: () -> Unit = {},
 )
 
 @Composable
@@ -268,6 +269,11 @@ fun SettingsScreen(
             if (showCloudSections) {
                 com.inboxiq.app.feature.RelayFeatures.instance.SettingsSection()
             }
+
+            // ---------- feedback: one question, answered as an email draft (feedback/ExitFeedback.kt) ----------
+            Section(stringResource(R.string.feedback_section))
+            Text(stringResource(R.string.feedback_row_body), style = MaterialTheme.typography.bodyMedium)
+            OutlinedButton(onClick = callbacks.onSendFeedback, modifier = Modifier.padding(top = 8.dp).heightIn(min = 48.dp)) { Text(stringResource(R.string.feedback_row)) }
 
             // ---------- crash reports: only while a crash is saved ----------
             if (crashCount > 0) {

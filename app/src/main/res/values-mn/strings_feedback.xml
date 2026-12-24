@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Санал хүсэлт</string>
+    <string name="feedback_row">Санал илгээх</string>
+    <string name="feedback_row_body">Нэг богино асуулт. Таны хариулт имэйл аппад тань имэйлийн ноорог болж нээгдэнэ. Та өөрөө илгээхгүй бол юу ч илгээгдэхгүй.</string>
+    <string name="feedback_question">Танд юу ажиллахгүй байна вэ?</string>
+    <string name="feedback_opt_broken">Ямар нэг зүйл ажиллахгүй байна</string>
+    <string name="feedback_opt_sorting">Мессежүүд буруу ангилагдсан</string>
+    <string name="feedback_opt_sending">Мессеж илгээх эсвэл хүлээн авах</string>
+    <string name="feedback_opt_missing">Ямар нэг зүйл дутуу байна</string>
+    <string name="feedback_opt_other">Өөр зүйл</string>
+    <string name="feedback_never">Дахиж бүү асуу</string>
+</resources>

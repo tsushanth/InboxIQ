@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">ഫീഡ്‌ബാക്ക്</string>
+    <string name="feedback_row">ഫീഡ്‌ബാക്ക് അയയ്ക്കുക</string>
+    <string name="feedback_row_body">ഒരു ചെറിയ ചോദ്യം. നിങ്ങളുടെ ഉത്തരം നിങ്ങളുടെ മെയിൽ ആപ്പിൽ ഒരു ഇമെയിൽ ഡ്രാഫ്റ്റായി തുറക്കും. നിങ്ങൾ അയയ്ക്കാതെ ഒന്നും അയയ്ക്കില്ല.</string>
+    <string name="feedback_question">നിങ്ങൾക്ക് എന്താണ് ശരിയായി പ്രവർത്തിക്കാത്തത്?</string>
+    <string name="feedback_opt_broken">എന്തോ പ്രവർത്തിക്കുന്നില്ല</string>
+    <string name="feedback_opt_sorting">സന്ദേശങ്ങൾ തെറ്റായി തരംതിരിച്ചിരിക്കുന്നു</string>
+    <string name="feedback_opt_sending">സന്ദേശങ്ങൾ അയയ്ക്കലോ സ്വീകരിക്കലോ</string>
+    <string name="feedback_opt_missing">എന്തോ കുറവുണ്ട്</string>
+    <string name="feedback_opt_other">മറ്റെന്തെങ്കിലും</string>
+    <string name="feedback_never">വീണ്ടും ചോദിക്കരുത്</string>
+</resources>

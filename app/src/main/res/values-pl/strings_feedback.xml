@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Opinie</string>
+    <string name="feedback_row">Wyślij opinię</string>
+    <string name="feedback_row_body">Jedno szybkie pytanie. Twoja odpowiedź otworzy się jako szkic e-maila w Twojej aplikacji pocztowej. Nic nie zostanie wysłane, dopóki sam tego nie wyślesz.</string>
+    <string name="feedback_question">Co u Ciebie nie działa?</string>
+    <string name="feedback_opt_broken">Coś nie działa</string>
+    <string name="feedback_opt_sorting">Wiadomości są źle posortowane</string>
+    <string name="feedback_opt_sending">Wysyłanie lub odbieranie SMS-ów</string>
+    <string name="feedback_opt_missing">Czegoś brakuje</string>
+    <string name="feedback_opt_other">Coś innego</string>
+    <string name="feedback_never">Nie pytaj ponownie</string>
+</resources>

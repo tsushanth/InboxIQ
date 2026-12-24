@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Maoni</string>
+    <string name="feedback_row">Tuma maoni</string>
+    <string name="feedback_row_body">Swali moja la haraka. Jibu lako linafunguka kama rasimu ya barua pepe katika programu yako ya barua. Hakuna kinachotumwa usipokituma wewe mwenyewe.</string>
+    <string name="feedback_question">Ni nini kisichokufanyia kazi?</string>
+    <string name="feedback_opt_broken">Kuna kitu hakifanyi kazi</string>
+    <string name="feedback_opt_sorting">Ujumbe umepangwa vibaya</string>
+    <string name="feedback_opt_sending">Kutuma au kupokea SMS</string>
+    <string name="feedback_opt_missing">Kuna kitu kinakosekana</string>
+    <string name="feedback_opt_other">Kitu kingine</string>
+    <string name="feedback_never">Usiulize tena</string>
+</resources>

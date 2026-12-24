@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">கருத்து</string>
+    <string name="feedback_row">கருத்தை அனுப்பு</string>
+    <string name="feedback_row_body">ஒரு சிறிய கேள்வி. உங்கள் பதில் உங்கள் மெயில் ஆப்ஸில் மின்னஞ்சல் வரைவாகத் திறக்கும். நீங்கள் அனுப்பாத வரை எதுவும் அனுப்பப்படாது.</string>
+    <string name="feedback_question">உங்களுக்கு எது சரியாக வேலை செய்யவில்லை?</string>
+    <string name="feedback_opt_broken">ஏதோ வேலை செய்யவில்லை</string>
+    <string name="feedback_opt_sorting">மெசேஜ்கள் தவறாக வகைப்படுத்தப்பட்டுள்ளன</string>
+    <string name="feedback_opt_sending">மெசேஜ் அனுப்புதல் அல்லது பெறுதல்</string>
+    <string name="feedback_opt_missing">ஏதோ குறைவாக உள்ளது</string>
+    <string name="feedback_opt_other">வேறு ஏதாவது</string>
+    <string name="feedback_never">மீண்டும் கேட்க வேண்டாம்</string>
+</resources>

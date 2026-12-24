@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Góp ý</string>
+    <string name="feedback_row">Gửi góp ý</string>
+    <string name="feedback_row_body">Một câu hỏi nhanh. Câu trả lời của bạn mở dưới dạng email nháp trong ứng dụng thư. Không có gì được gửi trừ khi bạn tự gửi.</string>
+    <string name="feedback_question">Điều gì không hoạt động với bạn?</string>
+    <string name="feedback_opt_broken">Có gì đó không hoạt động</string>
+    <string name="feedback_opt_sorting">Tin nhắn bị phân loại sai</string>
+    <string name="feedback_opt_sending">Gửi hoặc nhận tin nhắn</string>
+    <string name="feedback_opt_missing">Thiếu tính năng</string>
+    <string name="feedback_opt_other">Lý do khác</string>
+    <string name="feedback_never">Không hỏi lại</string>
+</resources>

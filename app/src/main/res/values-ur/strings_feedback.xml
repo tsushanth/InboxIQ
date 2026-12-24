@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">رائے</string>
+    <string name="feedback_row">رائے بھیجیں</string>
+    <string name="feedback_row_body">ایک مختصر سوال۔ آپ کا جواب آپ کی میل ایپ میں ای میل ڈرافٹ کے طور پر کھلتا ہے۔ جب تک آپ خود نہ بھیجیں، کچھ نہیں بھیجا جاتا۔</string>
+    <string name="feedback_question">آپ کے لیے کیا کام نہیں کر رہا؟</string>
+    <string name="feedback_opt_broken">کچھ کام نہیں کر رہا</string>
+    <string name="feedback_opt_sorting">پیغامات غلط ترتیب دیے گئے ہیں</string>
+    <string name="feedback_opt_sending">پیغامات بھیجنا یا وصول کرنا</string>
+    <string name="feedback_opt_missing">کچھ کمی ہے</string>
+    <string name="feedback_opt_other">کچھ اور</string>
+    <string name="feedback_never">دوبارہ نہ پوچھیں</string>
+</resources>

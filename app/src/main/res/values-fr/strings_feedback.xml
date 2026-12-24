@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Commentaires</string>
+    <string name="feedback_row">Envoyer un commentaire</string>
+    <string name="feedback_row_body">Une petite question. Votre réponse s\'ouvre comme brouillon d\'e-mail dans votre appli de messagerie. Rien n\'est envoyé si vous ne l\'envoyez pas vous-même.</string>
+    <string name="feedback_question">Qu\'est-ce qui ne fonctionne pas pour vous ?</string>
+    <string name="feedback_opt_broken">Quelque chose ne fonctionne pas</string>
+    <string name="feedback_opt_sorting">Les messages sont mal triés</string>
+    <string name="feedback_opt_sending">Envoi ou réception de SMS</string>
+    <string name="feedback_opt_missing">Il manque quelque chose</string>
+    <string name="feedback_opt_other">Autre chose</string>
+    <string name="feedback_never">Ne plus demander</string>
+</resources>

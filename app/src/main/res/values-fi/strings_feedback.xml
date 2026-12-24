@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Palaute</string>
+    <string name="feedback_row">Lähetä palautetta</string>
+    <string name="feedback_row_body">Yksi nopea kysymys. Vastauksesi avautuu sähköpostiluonnoksena sähköpostisovelluksessasi. Mitään ei lähetetä, ellet lähetä sitä itse.</string>
+    <string name="feedback_question">Mikä ei toimi sinulla?</string>
+    <string name="feedback_opt_broken">Jokin ei toimi</string>
+    <string name="feedback_opt_sorting">Viestit on lajiteltu väärin</string>
+    <string name="feedback_opt_sending">Viestien lähettäminen tai vastaanottaminen</string>
+    <string name="feedback_opt_missing">Jotain puuttuu</string>
+    <string name="feedback_opt_other">Jotain muuta</string>
+    <string name="feedback_never">Älä kysy uudelleen</string>
+</resources>

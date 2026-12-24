@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Send feedback question: machine-translated 2026-12-23, needs native review -->
+    <string name="feedback_section">Povratne informacije</string>
+    <string name="feedback_row">Pošalji povratne informacije</string>
+    <string name="feedback_row_body">Jedno kratko pitanje. Vaš odgovor se otvara kao nacrt e-maila u vašoj aplikaciji za poštu. Ništa se ne šalje dok ga vi ne pošaljete.</string>
+    <string name="feedback_question">Šta vam ne radi?</string>
+    <string name="feedback_opt_broken">Nešto ne radi</string>
+    <string name="feedback_opt_sorting">Poruke su pogrešno razvrstane</string>
+    <string name="feedback_opt_sending">Slanje ili primanje poruka</string>
+    <string name="feedback_opt_missing">Nešto nedostaje</string>
+    <string name="feedback_opt_other">Nešto drugo</string>
+    <string name="feedback_never">Ne pitaj ponovo</string>
+</resources>
