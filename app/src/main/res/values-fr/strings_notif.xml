@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Translation of the proposed English (2026-12-25, awaiting owner OK). -->
+    <string name="notif_msg_switch_title">Notifications de messages</string>
+    <string name="notif_msg_switch_body">Afficher une notification à la réception d\'un SMS.</string>
+</resources>
