@@ -16,6 +16,33 @@ enum class FunnelStep(val label: String) {
     NOTIFICATIONS_CARD_SHOWN("Notifications-off card shown"),
     NOTIFICATIONS_ON("Notifications turned on"),
     SWITCH_BACK_OPENED("Opened Android default apps settings"),
+    // Notification events (owner 2026-12-25: notif_shown / notif_opened / notif_permission). Same local-only log: the core app
+    // has no INTERNET permission, so these never leave the phone, and release builds record nothing (see FunnelLog).
+    NOTIF_SHOWN("Notification shown"),
+    NOTIF_OPENED("Notification opened"),
+    NOTIF_PERMISSION_GRANTED("Notification permission allowed"),
+    NOTIF_PERMISSION_DENIED("Notification permission refused"),
+}
+
+/** Notification event hooks (notif_shown / notif_opened / notif_permission), recorded in the local [FunnelLog]. */
+object NotifEvents {
+    /** Extra on the tap intents of InboxIQ's own notifications; MainActivity counts it once and removes it. */
+    const val EXTRA_FROM_NOTIFICATION = "com.inboxiq.app.EXTRA_FROM_NOTIFICATION"
+
+    fun shown(context: Context) = FunnelLog(context).record(FunnelStep.NOTIF_SHOWN)
+
+    fun permission(context: Context, granted: Boolean) =
+        FunnelLog(context).record(permissionStep(granted))
+
+    fun permissionStep(granted: Boolean) = if (granted) FunnelStep.NOTIF_PERMISSION_GRANTED else FunnelStep.NOTIF_PERMISSION_DENIED
+
+    /** True (and recorded once) when [intent] is a tap on one of our notifications. */
+    fun openedFrom(context: Context, intent: android.content.Intent?): Boolean {
+        if (intent?.getBooleanExtra(EXTRA_FROM_NOTIFICATION, false) != true) return false
+        intent.removeExtra(EXTRA_FROM_NOTIFICATION)
+        FunnelLog(context).record(FunnelStep.NOTIF_OPENED)
+        return true
+    }
 }
 
 data class FunnelEntry(val step: FunnelStep, val count: Int, val firstAt: Long, val lastAt: Long)
