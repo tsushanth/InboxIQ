@@ -18,10 +18,10 @@ enum class FunnelStep(val label: String) {
     SWITCH_BACK_OPENED("Opened Android default apps settings"),
     // Notification events (owner 2026-12-25: notif_shown / notif_opened / notif_permission). Same local-only log: the core app
     // has no INTERNET permission, so these never leave the phone, and release builds record nothing (see FunnelLog).
-    NOTIF_SHOWN("Notification shown"),
-    NOTIF_OPENED("Notification opened"),
-    NOTIF_PERMISSION_GRANTED("Notification permission allowed"),
-    NOTIF_PERMISSION_DENIED("Notification permission refused"),
+    NOTIF_SHOWN("Notification shown"), // i18n-ok: debug-only setup log label
+    NOTIF_OPENED("Notification opened"), // i18n-ok: debug-only setup log label
+    NOTIF_PERMISSION_GRANTED("Notification permission allowed"), // i18n-ok: debug-only setup log label
+    NOTIF_PERMISSION_DENIED("Notification permission refused"), // i18n-ok: debug-only setup log label
 }
 
 /** Notification event hooks (notif_shown / notif_opened / notif_permission), recorded in the local [FunnelLog]. */
