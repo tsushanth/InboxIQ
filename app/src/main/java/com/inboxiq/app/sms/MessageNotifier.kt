@@ -49,6 +49,7 @@ object MessageNotifier {
         val openIntent = Intent(context, MainActivity::class.java).apply {
             data = Uri.parse("inboxiq://thread/$address")
             putExtra(MainActivity.EXTRA_THREAD_ADDRESS, address)
+            putExtra(com.inboxiq.app.firstrun.NotifEvents.EXTRA_FROM_NOTIFICATION, true)
         }
         val pendingIntent = PendingIntent.getActivity(
             context,
@@ -73,6 +74,7 @@ object MessageNotifier {
             return
         }
         NotificationManagerCompat.from(context).notify("heal_$address".hashCode(), notification)
+        com.inboxiq.app.firstrun.NotifEvents.shown(context)
     }
 
     const val ACTION_REPLY = "com.inboxiq.app.action.REPLY"
@@ -130,6 +132,7 @@ object MessageNotifier {
         val openIntent = Intent(context, MainActivity::class.java).apply {
             data = Uri.parse("inboxiq://thread/$address")
             putExtra(MainActivity.EXTRA_THREAD_ADDRESS, address)
+            putExtra(com.inboxiq.app.firstrun.NotifEvents.EXTRA_FROM_NOTIFICATION, true)
         }
         val openPending = PendingIntent.getActivity(context, address.hashCode(), openIntent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
 
@@ -174,5 +177,6 @@ object MessageNotifier {
             ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) return
         NotificationManagerCompat.from(context).notify(address.hashCode(), builder.build())
+        com.inboxiq.app.firstrun.NotifEvents.shown(context)
     }
 }

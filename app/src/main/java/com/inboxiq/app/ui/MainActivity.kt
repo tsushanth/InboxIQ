@@ -110,7 +110,8 @@ class MainActivity : ComponentActivity() {
         roleWatcher.check(force = true)
     }
 
-    private val requestNotifications = registerForActivityResult(ActivityResultContracts.RequestPermission()) {
+    private val requestNotifications = registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        com.inboxiq.app.firstrun.NotifEvents.permission(this, granted)
         refreshNotifications()
     }
 
@@ -133,6 +134,7 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
+        com.inboxiq.app.firstrun.NotifEvents.openedFrom(this, intent)
         addressFromIntent(intent)?.let { vm.screen = Screen.Thread(it) }
     }
 
@@ -258,6 +260,7 @@ class MainActivity : ComponentActivity() {
         }
         refreshCrashes()
         if (savedInstanceState == null) {
+            com.inboxiq.app.firstrun.NotifEvents.openedFrom(this, intent)
             crashPrompt = CrashReports.promptPending(this)
             // Existing users already chose InboxIQ as default; only brand-new installs see the introduction.
             if (isDefault) markOnboarded()
