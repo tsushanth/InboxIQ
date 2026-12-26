@@ -137,6 +137,15 @@ fun SettingsScreen(
                     Text(stringResource(R.string.default_open_previous, previousAppName))
                 }
             }
+            // In-app off switch for incoming-message notifications (texts are still received and saved).
+            val settingsContext = androidx.compose.ui.platform.LocalContext.current
+            var messageNotifs by remember { mutableStateOf(com.inboxiq.app.sms.NotificationPreferences.messagesOn(settingsContext)) }
+            Spacer(Modifier.height(8.dp))
+            SwitchRow(stringResource(R.string.notif_msg_switch_title), stringResource(R.string.notif_msg_switch_body), messageNotifs) { on ->
+                com.inboxiq.app.sms.NotificationPreferences.setMessagesOn(settingsContext, on)
+                com.inboxiq.app.firstrun.NotifEvents.setting(settingsContext, on)
+                messageNotifs = on
+            }
 
             // ---------- appearance ----------
             Section(stringResource(R.string.settings_appearance))

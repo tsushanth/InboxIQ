@@ -22,6 +22,8 @@ enum class FunnelStep(val label: String) {
     NOTIF_OPENED("Notification opened"), // i18n-ok: debug-only setup log label
     NOTIF_PERMISSION_GRANTED("Notification permission allowed"), // i18n-ok: debug-only setup log label
     NOTIF_PERMISSION_DENIED("Notification permission refused"), // i18n-ok: debug-only setup log label
+    NOTIF_SETTING_ON("Message notifications switched on"), // i18n-ok: debug-only setup log label
+    NOTIF_SETTING_OFF("Message notifications switched off"), // i18n-ok: debug-only setup log label
 }
 
 /** Notification event hooks (notif_shown / notif_opened / notif_permission), recorded in the local [FunnelLog]. */
@@ -33,6 +35,9 @@ object NotifEvents {
 
     fun permission(context: Context, granted: Boolean) =
         FunnelLog(context).record(permissionStep(granted))
+
+    fun setting(context: Context, enabled: Boolean) =
+        FunnelLog(context).record(if (enabled) FunnelStep.NOTIF_SETTING_ON else FunnelStep.NOTIF_SETTING_OFF)
 
     fun permissionStep(granted: Boolean) = if (granted) FunnelStep.NOTIF_PERMISSION_GRANTED else FunnelStep.NOTIF_PERMISSION_DENIED
 

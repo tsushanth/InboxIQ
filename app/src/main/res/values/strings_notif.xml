@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings switch for incoming-message notifications. proposed 2026-12-25, awaiting owner OK -->
+    <string name="notif_msg_switch_title">Message notifications</string>
+    <string name="notif_msg_switch_body">Show a notification when a text arrives.</string>
+</resources>
