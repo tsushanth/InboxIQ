@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "listVersion": "0.0.1-prototype",
+  "generatedOn": "2026-12-11",
+  "purpose": "InboxIQ phase 0 signed-list prototype. Navigation targets and sender codes for the 'Is this real?' toll check. NOT signed: see signature block.",
+  "signature": {
+    "status": "UNSIGNED_PLACEHOLDER",
+    "algorithm": "PLACEHOLDER (owner/engineering to choose, e.g. Ed25519)",
+    "keyId": "PLACEHOLDER-NO-KEY-GENERATED",
+    "signedPayload": "PLACEHOLDER (canonical JSON of the 'operators' array)",
+    "value": "PLACEHOLDER-NOT-A-SIGNATURE"
+  },
+  "verificationNotes": [
+    "Every URL below was requested on 2026-12-11 (UTC) from this Mac. 'status' says what was actually read.",
+    "verified_operator_page = the operator's own page or file was fetched and read. verified_redirect = the operator's own host answered with an HTTP redirect we observed. reported_secondary = only news or government press coverage; do not treat as verified.",
+    "e-zpassny.com and sunpass.com sit behind bot protection (Imperva/Incapsula challenge) and returned only a challenge page to automated fetches; for those two operators the evidence is: redirects observed from the aliases, the operator's own PDF (SunPass), the NY Governor's press release (E-ZPass NY), and the Google Play listing."
+  ],
+  "operators": [
+    {
+      "id": "EZPASS_NY",
+      "displayName": "E-ZPass NY (NYS Thruway Authority / Tolls by Mail NY)",
+      "homeState": "NY",
+      "brandTokens": ["ezpass", "e-zpass", "ezpassny", "tollsbymail", "nytoll"],
+      "officialDomains": [
+        {
+          "domain": "e-zpassny.com",
+          "role": "primary",
+          "status": "verified_redirect",
+          "evidence": [
+            {"url": "https://ezpassny.com/", "checked": "2026-12-11", "observed": "HTTP 301 to https://www.ezpassny.com/, which answers HTTP 302 to https://www.e-zpassny.com/"},
+            {"url": "https://e-zpassny.com/", "checked": "2026-12-11", "observed": "HTTP 301 to https://www.e-zpassny.com/ (page body is a bot-protection challenge, not readable)"},
+            {"url": "https://www.governor.ny.gov/news/governor-hochul-warns-consumers-e-zpass-text-message-scam", "checked": "2026-12-11", "observed": "NY Governor release (2025-02-16) names EZPassNY.com and TollsByMailNY.com as the official sites; the EZPassNY.com link in it points at an e-zpassny.com address"}
+          ]
+        },
+        {
+          "domain": "ezpassny.com",
+          "role": "redirect_alias",
+          "status": "verified_redirect",
+          "evidence": [
+            {"url": "https://ezpassny.com/", "checked": "2026-12-11", "observed": "redirects into e-zpassny.com (see above); DNS NS for ezpassny.com, e-zpassny.com and tollsbymailny.com are the same name servers (itocservices.net)"}
+          ]
+        },
+        {
+          "domain": "tollsbymailny.com",
+          "role": "redirect_alias",
+          "status": "verified_redirect",
+          "evidence": [
+            {"url": "https://www.tollsbymailny.com/", "checked": "2026-12-11", "observed": "final URL after redirects https://www.e-zpassny.com/"},
+            {"url": "https://www.governor.ny.gov/news/governor-hochul-warns-consumers-e-zpass-text-message-scam", "checked": "2026-12-11", "observed": "named as an official site"}
+          ]
+        },
+        {
+          "domain": "thruway.ny.gov",
+          "role": "informational",
+          "status": "verified_operator_page",
+          "evidence": [
+            {"url": "https://thruway.ny.gov/", "checked": "2026-12-11", "observed": "NYS Thruway Authority home page; directs customers to 'the only official authorized app' for E-ZPass and Tolls by Mail"}
+          ]
+        }
+      ],
+      "paymentPaths": [
+        {"label": "E-ZPass NY account and Tolls by Mail", "url": "https://www.e-zpassny.com/", "status": "verified_redirect", "checked": "2026-12-11", "note": "Open the site yourself and log in or search by plate; never use a link from a text."}
+      ],
+      "androidApps": [
+        {
+          "package": "com.conduent.ezpass",
+          "listingName": "Official E-ZPass NY",
+          "publisherOnStore": "Conduent Incorporated",
+          "status": "verified_store_listing",
+          "evidence": [{"url": "https://play.google.com/store/apps/details?id=com.conduent.ezpass", "checked": "2026-12-11", "observed": "Play listing text: 'the only official authorized app for E-ZPass NY and Tolls by Mail customers'; thruway.ny.gov points to the same app"}]
+        }
+      ],
+      "senderShortCodes": [
+        {
+          "code": "39769",
+          "confirmedByOperator": false,
+          "status": "reported_secondary",
+          "evidence": [{"url": "https://www.governor.ny.gov/news/governor-hochul-warns-consumers-e-zpass-text-message-scam", "checked": "2026-12-11", "observed": "release gives NO sender code, only 'Forward unwanted texts to 7726'"}],
+          "note": "39769 and the 'EZPNY' message prefix come from news coverage (PIX11 and others) and search snippets of the opt-in FAQ at e-zpassny.com/en/faq/mobile_alerts.shtml, which could not be read. Treat as unconfirmed; the detector never downgrades or upgrades a verdict on an unconfirmed code except to add a reason."
+        }
+      ],
+      "textPolicy": {
+        "paymentRequestByText": "limited",
+        "statement": "E-ZPass or Tolls by Mail will never send a text or email requesting sensitive personal information (NY Governor release 2025-02-16). Does not say E-ZPass never texts.",
+        "evidenceUrl": "https://www.governor.ny.gov/news/governor-hochul-warns-consumers-e-zpass-text-message-scam"
+      },
+      "relatedNote": "E-ZPass Group says it holds no customer accounts; a message from 'E-ZPass' claiming a toll debt is not from the Group. Phone numbers (voice, from the release): E-ZPass 1-800-333-8655, Tolls by Mail 1-844-826-8400."
+    },
+    {
+      "id": "SUNPASS",
+      "displayName": "SunPass (Florida's Turnpike Enterprise)",
+      "homeState": "FL",
+      "brandTokens": ["sunpass"],
+      "officialDomains": [
+        {
+          "domain": "sunpass.com",
+          "role": "primary",
+          "status": "verified_operator_page",
+          "evidence": [
+            {"url": "https://www.sunpass.com/en/common/docs/Fraud_alert.pdf", "checked": "2026-12-11", "observed": "SunPass-hosted fraud alert PDF (HTTP 200): 'If SunPass needs to contact its customers ... Email: customerservice@sunpass.com or noreply@sunpass.com Text: 786727'; 'SunPass does not ask customers via text to make a payment or to take immediate action'"},
+            {"url": "https://floridasturnpike.com/wp-content/uploads/2025/04/Phishing_Alert_Message.pdf", "checked": "2026-12-11", "observed": "Florida's Turnpike copy of the alert (search snippet): 'log in to your account via sunpass.com'"}
+          ]
+        },
+        {
+          "domain": "floridasturnpike.com",
+          "role": "informational",
+          "status": "verified_operator_page",
+          "evidence": [{"url": "https://floridasturnpike.com/tolls/sunpass/", "checked": "2026-12-11", "observed": "Florida's Turnpike Enterprise SunPass page: 'Go to SunPass.com' and 'Call ... 1-888-TOLL-FLA (1-888-865-5352)'"}]
+        }
+      ],
+      "paymentPaths": [
+        {"label": "SunPass account and Toll-by-Plate invoices", "url": "https://www.sunpass.com/", "status": "verified_operator_page", "checked": "2026-12-11", "note": "Home page is bot-protected for automated fetches; its existence and domain are confirmed by the operator's own PDF. Deep payment URLs are NOT recorded because they could not be read."}
+      ],
+      "androidApps": [
+        {
+          "package": "com.Sunpass.Sunpass_Android",
+          "listingName": "SunPass",
+          "publisherOnStore": "Florida's Turnpike Enterprise",
+          "status": "verified_store_listing",
+          "evidence": [{"url": "https://play.google.com/store/apps/details?hl=en&id=com.Sunpass.Sunpass_Android", "checked": "2026-12-11", "observed": "Play listing, developer 'Florida's Turnpike Enterprise', support email tpk.sunpass.developer@dot.state.fl.us; floridasturnpike.com says to use the free SunPass mobile apps"}]
+        }
+      ],
+      "senderShortCodes": [
+        {
+          "code": "786727",
+          "confirmedByOperator": true,
+          "status": "verified_operator_page",
+          "evidence": [{"url": "https://www.sunpass.com/en/common/docs/Fraud_alert.pdf", "checked": "2026-12-11", "observed": "'Text: 786727'"}]
+        }
+      ],
+      "textPolicy": {
+        "paymentRequestByText": "never",
+        "statement": "SunPass does not ask customers via text to make a payment or to take immediate action on their account.",
+        "evidenceUrl": "https://www.sunpass.com/en/common/docs/Fraud_alert.pdf"
+      }
+    },
+    {
+      "id": "FASTRAK",
+      "displayName": "Bay Area FasTrak (MTC / Bay Area Toll Authority)",
+      "homeState": "CA",
+      "brandTokens": ["fastrak"],
+      "officialDomains": [
+        {
+          "domain": "bayareafastrak.org",
+          "role": "primary",
+          "status": "verified_operator_page",
+          "evidence": [
+            {"url": "https://www.bayareafastrak.org/", "checked": "2026-12-11", "observed": "HTTP 200 at https://www.bayareafastrak.org/en/home/index.shtml; banner 'FRAUD ALERT: FasTrak does not request payment by text with a link to a website.'"},
+            {"url": "https://www.bayareafastrak.org/en/cms/news-detail-article28.shtml", "checked": "2026-12-11", "observed": "alert directs customers to conduct business 'only at bayareafastrak.org'"}
+          ]
+        }
+      ],
+      "paymentPaths": [
+        {"label": "Pay an invoice or violation", "url": "https://www.bayareafastrak.org/en/routers/invoice.html", "status": "verified_operator_page", "checked": "2026-12-11", "note": "Linked as 'Make a Payment' / 'Pay an Invoice or Violation' from the home page; returned HTTP 200."}
+      ],
+      "androidApps": [],
+      "androidAppsNote": "No official Bay Area FasTrak Android app was found on the operator's pages or in searches. 'The Toll Roads' app is a different agency's (Orange County).",
+      "senderShortCodes": [],
+      "senderShortCodesNote": "None published on the operator pages read.",
+      "textPolicy": {
+        "paymentRequestByText": "never",
+        "statement": "FasTrak does not request payment by text with a link to a website.",
+        "evidenceUrl": "https://www.bayareafastrak.org/en/cms/news-detail-article28.shtml"
+      },
+      "relatedNote": "The brand name 'FasTrak' is shared with California's other agencies (for example The Toll Roads accounts are also FasTrak accounts). Customer service voice line on the alert page: 877-229-8655."
+    },
+    {
+      "id": "TOLL_ROADS",
+      "displayName": "The Toll Roads (Transportation Corridor Agencies, Orange County CA)",
+      "homeState": "CA",
+      "brandTokens": ["tollroads", "toll-roads", "tollroad"],
+      "officialDomains": [
+        {
+          "domain": "thetollroads.com",
+          "role": "primary",
+          "status": "verified_operator_page",
+          "evidence": [
+            {"url": "https://thetollroads.com/phishing-scam", "checked": "2026-12-11", "observed": "agency advisory: 'The Toll Roads do not send text messages to non-accountholders'; links all point to secure.thetollroads.com"},
+            {"url": "https://secure.thetollroads.com/tolls/pay-toll", "checked": "2026-12-11", "observed": "HTTP 200 (page is bot-protected; the URL is the agency's own link)"}
+          ]
+        }
+      ],
+      "paymentPaths": [
+        {"label": "Pay a toll / resolve a violation", "url": "https://secure.thetollroads.com/tolls/pay-toll", "status": "verified_operator_page", "checked": "2026-12-11", "note": "Account and violation logins are on secure.thetollroads.com, a subdomain of the primary domain."}
+      ],
+      "androidApps": [
+        {
+          "package": "com.seta.tollroaddroid.app",
+          "listingName": "The Toll Roads",
+          "publisherOnStore": "not read",
+          "status": "operator_page_link",
+          "evidence": [{"url": "https://thetollroads.com/", "checked": "2026-12-11", "observed": "agency page links https://play.google.com/store/apps/details?id=com.seta.tollroaddroid.app; the Play page itself was not loaded by my tooling, so the publisher is not independently confirmed"}]
+        }
+      ],
+      "senderShortCodes": [],
+      "senderShortCodesNote": "None published on the pages read. Agency voice line (949) 727-4800 is not an SMS sender.",
+      "textPolicy": {
+        "paymentRequestByText": "limited",
+        "statement": "The Toll Roads do not send text messages to non-accountholders. Accountholders can enrol phone numbers for notifications ('verify text notifications' page on secure.thetollroads.com).",
+        "evidenceUrl": "https://thetollroads.com/phishing-scam"
+      }
+    },
+    {
+      "id": "TXTAG",
+      "displayName": "TxTag (TxDOT; accounts and billing now run by Harris County Toll Road Authority, EZ TAG)",
+      "homeState": "TX",
+      "brandTokens": ["txtag", "tx-tag", "eztag", "hctra"],
+      "officialDomains": [
+        {
+          "domain": "txtag.org",
+          "role": "primary",
+          "status": "verified_redirect",
+          "evidence": [
+            {"url": "https://www.txtag.org/", "checked": "2026-12-11", "observed": "www.txtag.org answered HTTP 301/200 ending at https://www.txdot.gov/discover/toll-roads-managed-lanes.html; the txtag.org page text (via search) carries 'SCAM ALERT! ... TxTag does not send email or SMS text messages to customers regarding balances due', and says online TxTag.org payments ended 2025-02-22 and customers are directed to hctra.org"}
+          ]
+        },
+        {
+          "domain": "txdot.gov",
+          "role": "informational",
+          "status": "verified_operator_page",
+          "evidence": [{"url": "https://www.txdot.gov/about/newsroom/statewide/2024/txdot-warning-drivers-of-spike-in-texting-scams-targeting-txtag-customers.html", "checked": "2026-12-11", "observed": "TxDOT release (marked UPDATE 2/25/25): 'Any text messages sent to TxTag customers will be sent from 22498'"}]
+        },
+        {
+          "domain": "hctra.org",
+          "role": "operational_billing",
+          "status": "verified_operator_page",
+          "evidence": [
+            {"url": "https://www.txdot.gov/discover/toll-roads-managed-lanes/paying-tolls/how-tags-work.html", "checked": "2026-12-11", "observed": "TxDOT: manage TxTag accounts and make payments at hctra.org; customer service HCTRA 281-875-EASY"},
+            {"url": "https://www.hctra.org/", "checked": "2026-12-11", "observed": "HTTP 200"}
+          ]
+        }
+      ],
+      "paymentPaths": [
+        {"label": "TxTag / EZ TAG account, statements, missed tolls, violation invoices", "url": "https://www.hctra.org/", "status": "verified_operator_page", "checked": "2026-12-11", "note": "HCTRA's own Play listing says 'Log-in to HCTRA.org if you need to ... Pay Missed Tolls, Pay Violation Invoices'. TxTag.org itself no longer takes online payments."}
+      ],
+      "androidApps": [
+        {
+          "package": "org.hctra.eztag",
+          "listingName": "EZ TAG",
+          "publisherOnStore": "Harris County Toll Road Authority",
+          "status": "verified_store_listing",
+          "evidence": [{"url": "https://play.google.com/store/apps/details?hl=en&id=org.hctra.eztag", "checked": "2026-12-11", "observed": "Play listing by Harris County Toll Road Authority"}]
+        }
+      ],
+      "androidAppsNote": "A Play app 'TxTag Tolls' (com.pragmistic.txtag, Pragmistic LLC) exists and its own description says it is not associated with TxDOT or TxTag. It is NOT official and must never be in this list.",
+      "senderShortCodes": [
+        {
+          "code": "22498",
+          "confirmedByOperator": true,
+          "status": "verified_operator_page",
+          "evidence": [{"url": "https://www.txdot.gov/about/newsroom/statewide/2024/txdot-warning-drivers-of-spike-in-texting-scams-targeting-txtag-customers.html", "checked": "2026-12-11", "observed": "'Any text messages sent to TxTag customers will be sent from 22498.' Same release: TxTag will not send text messages regarding final payment reminders or past due balances."}]
+        }
+      ],
+      "textPolicy": {
+        "paymentRequestByText": "never",
+        "statement": "TxTag will not send text messages regarding final payment reminders or past due balances (TxDOT release, update 2025-02-25); TxTag.org: 'TxTag does not send email or SMS text messages to customers regarding balances due.'",
+        "evidenceUrl": "https://www.txdot.gov/about/newsroom/statewide/2024/txdot-warning-drivers-of-spike-in-texting-scams-targeting-txtag-customers.html"
+      },
+      "relatedNote": "Since 2024-11-09 HCTRA processes TxDOT-road tolls in Austin and Houston; a legitimate billing message about a TxTag toll may now name hctra.org. A CBS report listed 'TxTag.com'; TxDOT and every other source use txtag.org, and txtag.com is not in this list."
+    }
+  ],
+  "knownNonOfficial": [
+    {"domain": "nytollservices.com", "reason": "named by the NYS Thruway Authority (via news coverage) as not affiliated with Tolls by Mail NY; recorded as an example only, not used in the test set"}
+  ]
+}
