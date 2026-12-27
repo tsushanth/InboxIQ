@@ -2,6 +2,13 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## Android 0.6.14 (28) 2026-12-26: production completed 100%
+- Carries [PR 78](https://github.com/tsushanth/InboxIQ/pull/78): Settings switch "Message notifications" ("Show a notification when a text arrives."). Off works like a muted conversation: no notice for incoming texts, every text still received and saved; delivery-fix notices and Android's own channel settings are not affected. On by default. Local debug funnel steps for switching it on or off; nothing leaves the phone. Owner approved the wording 2026-12-26 (status page item notif-wording-batch = yes).
+- Built from `main` `f08f32d` (squash of #78, tree identical to the PR head), `:app:testCoreDebugUnitTest :app:bundleCoreRelease`, no minify, the gitignored sorting-model file copied in.
+- Permissions: no `INTERNET` (checked in the bundle manifest and the prtest APK). Data safety unchanged, "No data collected"; privacy text needs no change.
+- Play edit `12406311515165273533`, notes "Improvements and fixes.". Read back: production = 28 only, completed. Rollback: promote the previous code again or ship 29 from a revert.
+- S22 release `.prtest`: no notification ask at launch; Settings shows "Message notifications" on by default; switched off, it stayed off after a force-stop and relaunch; switched back on. Not tested on the phone: a real incoming text with the switch off, because that needs InboxIQ as the default SMS app and the owner's default SMS app was left unchanged (the rule is pinned by unit tests: `NotificationPreferences.shouldNotify`).
+
 ## 2026-12-18 Play store listing: en-US full description (committed)
 - Play store listing, en-US full description updated (committed). Prior text of every locale and the exact change: docs/play-listing-history/2026-12-18-before.json and 2026-12-18-change.md. No build or track change.
 - committed through the Android Publisher API on 2026-12-18 (edit 08176300061186979076, commit with changesInReviewBehavior=ERROR_IF_IN_REVIEW); en-US read back from Play equal to the new text, every other locale unchanged. Google reviews listing changes before the store shows them.
