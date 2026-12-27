@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Translation of the proposed English (2026-12-25, awaiting owner OK). -->
+    <string name="notif_msg_switch_title">메시지 알림</string>
+    <string name="notif_msg_switch_body">문자 메시지가 도착하면 알림을 표시합니다.</string>
+</resources>

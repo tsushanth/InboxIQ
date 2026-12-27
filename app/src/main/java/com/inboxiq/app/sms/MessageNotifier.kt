@@ -124,7 +124,9 @@ object MessageNotifier {
         receivedAt: Long = System.currentTimeMillis(),
         muted: Boolean = false,
     ) {
-        val plan = NotificationPolicy.plan(label, body, receivedAt, System.currentTimeMillis(), muted)
+        // Settings > Message notifications off: same as a muted conversation (the message is still saved).
+        val plan = NotificationPolicy.plan(label, body, receivedAt, System.currentTimeMillis(),
+            muted = !NotificationPreferences.shouldNotify(NotificationPreferences.messagesOn(context), muted))
         if (!plan.notify) return
         ensureChannel(context)
         ensureMessageChannels(context)

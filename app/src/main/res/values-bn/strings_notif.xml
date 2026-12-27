@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Translation of the proposed English (2026-12-25, awaiting owner OK). -->
+    <string name="notif_msg_switch_title">মেসেজের বিজ্ঞপ্তি</string>
+    <string name="notif_msg_switch_body">কোনো টেক্সট মেসেজ এলে বিজ্ঞপ্তি দেখান।</string>
+</resources>

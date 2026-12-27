@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Translation of the proposed English (2026-12-25, awaiting owner OK). -->
+    <string name="notif_msg_switch_title">सन्देशसम्बन्धी सूचनाहरू</string>
+    <string name="notif_msg_switch_body">टेक्स्ट म्यासेज आउँदा सूचना देखाउनुहोस्।</string>
+</resources>
