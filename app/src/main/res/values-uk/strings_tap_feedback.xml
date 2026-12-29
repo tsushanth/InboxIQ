@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Не вдалося. Спробуйте ще раз.</string>
+    <string name="tap_no_settings">Не вдалося відкрити налаштування на цьому телефоні.</string>
+    <string name="tap_app_unavailable">Не вдалося відкрити цей застосунок.</string>
+    <string name="tap_send_not_default">Не надіслано: InboxIQ може надсилати повідомлення лише тоді, коли це ваш типовий застосунок для SMS.</string>
+    <string name="tap_send_failed">Не вдалося надіслати це повідомлення. Перевірте сигнал і SIM-картку та спробуйте ще раз.</string>
+    <string name="tap_sms_retry_manual">InboxIQ не може самостійно повторно надіслати невдале повідомлення. Скопіюйте його й надішліть знову.</string>
+    <string name="tap_mms_retrying">Повторне надсилання зображення</string>
+    <string name="tap_mms_retry_failed">Не вдалося повторно надіслати зображення. Перевірте сигнал і спробуйте ще раз.</string>
+    <string name="tap_role_not_granted">Android не встановив InboxIQ як ваш застосунок для SMS. Ви можете вибрати його в налаштуваннях «Типові застосунки».</string>
+    <string name="tap_contact_no_number">Для цього контакту не збережено номер телефону.</string>
+    <string name="tap_mic_settings">Доступ до мікрофона для InboxIQ вимкнено. Увімкніть його в налаштуваннях, у розділі «Дозволи».</string>
+    <string name="tap_share_failed">Не вдалося поділитися. Жоден застосунок на цьому телефоні не може це прийняти.</string>
+    <string name="tap_numbers_blocked">Заблоковано. Розблокувати номери можна в налаштуваннях, у розділі «Заблоковані номери».</string>
+    <string name="tap_no_file_picker">На цьому телефоні немає засобу вибору файлів, тому резервні копії тут не можна зберегти або відновити.</string>
+</resources>

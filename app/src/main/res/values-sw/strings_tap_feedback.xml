@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Haikufanya kazi. Tafadhali jaribu tena.</string>
+    <string name="tap_no_settings">Imeshindikana kufungua Mipangilio kwenye simu hii.</string>
+    <string name="tap_app_unavailable">Imeshindikana kufungua programu hiyo.</string>
+    <string name="tap_send_not_default">Haijatumwa: InboxIQ inaweza kutuma ujumbe wa SMS tu ikiwa ndiyo programu yako chaguo-msingi ya SMS.</string>
+    <string name="tap_send_failed">Imeshindikana kutuma ujumbe huu. Angalia mtandao na SIM kadi, kisha ujaribu tena.</string>
+    <string name="tap_sms_retry_manual">InboxIQ haiwezi kutuma tena ujumbe ulioshindwa yenyewe. Nakili na uutume tena.</string>
+    <string name="tap_mms_retrying">Inatuma tena picha</string>
+    <string name="tap_mms_retry_failed">Imeshindikana kutuma tena picha. Angalia mtandao, kisha ujaribu tena.</string>
+    <string name="tap_role_not_granted">Android haikufanya InboxIQ kuwa programu yako ya SMS. Unaweza kuichagua katika mipangilio ya Programu chaguo-msingi.</string>
+    <string name="tap_contact_no_number">Mwasiliani huyo hana nambari ya simu iliyohifadhiwa.</string>
+    <string name="tap_mic_settings">Ruhusa ya kutumia maikrofoni imezimwa kwa InboxIQ. Iwashe katika Mipangilio, chini ya Ruhusa.</string>
+    <string name="tap_share_failed">Imeshindikana kushiriki hii. Hakuna programu kwenye simu hii inayoweza kuipokea.</string>
+    <string name="tap_numbers_blocked">Imezuiwa. Unaweza kufungua nambari katika Mipangilio, chini ya Nambari zilizozuiwa.</string>
+    <string name="tap_no_file_picker">Simu hii haina kichagua faili, kwa hiyo nakala rudufu haziwezi kuhifadhiwa au kurejeshwa hapa.</string>
+</resources>

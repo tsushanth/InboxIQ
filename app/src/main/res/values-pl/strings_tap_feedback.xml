@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Coś poszło nie tak. Spróbuj ponownie.</string>
+    <string name="tap_no_settings">Nie udało się otworzyć Ustawień na tym telefonie.</string>
+    <string name="tap_app_unavailable">Nie udało się otworzyć tej aplikacji.</string>
+    <string name="tap_send_not_default">Nie wysłano: InboxIQ może wysyłać wiadomości SMS tylko wtedy, gdy jest Twoją domyślną aplikacją SMS.</string>
+    <string name="tap_send_failed">Nie udało się wysłać tej wiadomości. Sprawdź zasięg i kartę SIM, a następnie spróbuj ponownie.</string>
+    <string name="tap_sms_retry_manual">InboxIQ nie może sam ponownie wysłać nieudanego SMS-a. Skopiuj go i wyślij ponownie.</string>
+    <string name="tap_mms_retrying">Ponowne wysyłanie zdjęcia</string>
+    <string name="tap_mms_retry_failed">Nie udało się ponownie wysłać zdjęcia. Sprawdź zasięg i spróbuj ponownie.</string>
+    <string name="tap_role_not_granted">Android nie ustawił InboxIQ jako Twojej aplikacji SMS. Możesz ją wybrać w Ustawieniach, w sekcji Domyślne aplikacje.</string>
+    <string name="tap_contact_no_number">Ten kontakt nie ma zapisanego numeru telefonu.</string>
+    <string name="tap_mic_settings">Dostęp do mikrofonu dla InboxIQ jest wyłączony. Włącz go w Ustawieniach, w sekcji Uprawnienia.</string>
+    <string name="tap_share_failed">Nie udało się udostępnić tego. Żadna aplikacja w tym telefonie nie może tego przyjąć.</string>
+    <string name="tap_numbers_blocked">Zablokowano. Numery możesz odblokować w Ustawieniach, w sekcji Zablokowane numery.</string>
+    <string name="tap_no_file_picker">Ten telefon nie ma narzędzia do wyboru plików, więc kopii zapasowych nie można tu zapisać ani przywrócić.</string>
+</resources>

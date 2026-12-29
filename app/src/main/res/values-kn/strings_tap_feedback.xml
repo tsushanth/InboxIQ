@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">ಕೆಲಸ ಮಾಡಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="tap_no_settings">ಈ ಫೋನಿನಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="tap_app_unavailable">ಆ ಆ್ಯಪ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="tap_send_not_default">ಕಳುಹಿಸಲಾಗಿಲ್ಲ: InboxIQ ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ SMS ಆ್ಯಪ್ ಆಗಿದ್ದಾಗ ಮಾತ್ರ ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸಬಹುದು.</string>
+    <string name="tap_send_failed">ಈ ಸಂದೇಶವನ್ನು ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಿಗ್ನಲ್ ಮತ್ತು SIM ಪರಿಶೀಲಿಸಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="tap_sms_retry_manual">ವಿಫಲವಾದ ಸಂದೇಶವನ್ನು InboxIQ ತಾನಾಗಿಯೇ ಮತ್ತೆ ಕಳುಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಅದನ್ನು ನಕಲಿಸಿ ಮತ್ತೆ ಕಳುಹಿಸಿ.</string>
+    <string name="tap_mms_retrying">ಚಿತ್ರವನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="tap_mms_retry_failed">ಚಿತ್ರವನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಿಗ್ನಲ್ ಪರಿಶೀಲಿಸಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="tap_role_not_granted">InboxIQ ಅನ್ನು ನಿಮ್ಮ SMS ಆ್ಯಪ್ ಆಗಿ Android ಹೊಂದಿಸಲಿಲ್ಲ. ನೀವು ಡೀಫಾಲ್ಟ್ ಆ್ಯಪ್‌ಗಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅದನ್ನು ಆಯ್ಕೆ ಮಾಡಬಹುದು.</string>
+    <string name="tap_contact_no_number">ಆ ಸಂಪರ್ಕಕ್ಕೆ ಉಳಿಸಿದ ಫೋನ್ ಸಂಖ್ಯೆ ಇಲ್ಲ.</string>
+    <string name="tap_mic_settings">InboxIQಗೆ ಮೈಕ್ರೊಫೋನ್ ಪ್ರವೇಶ ಆಫ್ ಆಗಿದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ, ಅನುಮತಿಗಳ ಅಡಿಯಲ್ಲಿ ಅದನ್ನು ಆನ್ ಮಾಡಿ.</string>
+    <string name="tap_share_failed">ಇದನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಈ ಫೋನಿನ ಯಾವುದೇ ಆ್ಯಪ್ ಇದನ್ನು ಸ್ವೀಕರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <string name="tap_numbers_blocked">ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ, ನಿರ್ಬಂಧಿಸಿದ ಸಂಖ್ಯೆಗಳ ಅಡಿಯಲ್ಲಿ ನೀವು ಸಂಖ್ಯೆಗಳ ನಿರ್ಬಂಧ ತೆಗೆಯಬಹುದು.</string>
+    <string name="tap_no_file_picker">ಈ ಫೋನಿನಲ್ಲಿ ಫೈಲ್ ಆಯ್ಕೆಗಾರ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಇಲ್ಲಿ ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಉಳಿಸಲು ಅಥವಾ ಮರುಸ್ಥಾಪಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+</resources>

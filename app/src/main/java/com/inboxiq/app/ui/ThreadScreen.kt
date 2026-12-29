@@ -760,7 +760,7 @@ private fun DetailRow(label: String, value: String) {
 
 private fun shareText(context: Context, text: String) {
     val send = Intent(Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(Intent.EXTRA_TEXT, text) }
-    runCatching { context.startActivity(Intent.createChooser(send, null).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+    TapFeedback.startActivity(context, Intent.createChooser(send, null), R.string.tap_share_failed)
 }
 
 // ------------------------------------------------------------------------ schedule
@@ -902,6 +902,16 @@ private fun VoiceButton(onText: (String) -> Unit) {
     val requestMic = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (!granted) Toast.makeText(context, context.getString(R.string.toast_allow_microphone), Toast.LENGTH_SHORT).show()
     }
+    val askMic: () -> Unit = {
+        if (TapFeedback.permanentlyDenied(context, Manifest.permission.RECORD_AUDIO)) {
+            // Android no longer shows the dialog: asking again did nothing, every time. The app's settings page is the way back.
+            TapFeedback.toast(context, R.string.tap_mic_settings)
+            TapFeedback.startActivity(context, TapFeedback.appSettingsIntent(context), R.string.tap_no_settings)
+        } else {
+            TapFeedback.noteAsked(context, Manifest.permission.RECORD_AUDIO)
+            requestMic.launch(Manifest.permission.RECORD_AUDIO)
+        }
+    }
     if (isTranscribing) {
         Box(Modifier.size(48.dp).semantics { contentDescription = transcribingDescription }, contentAlignment = Alignment.Center) {
             CircularProgressIndicator(modifier = Modifier.size(22.dp), strokeWidth = 2.dp)
@@ -919,7 +929,7 @@ private fun VoiceButton(onText: (String) -> Unit) {
                             offerModel = true; return@detectTapGestures
                         }
                         if (!transcriber.hasRecordPermission()) {
-                            requestMic.launch(Manifest.permission.RECORD_AUDIO); return@detectTapGestures
+                            askMic(); return@detectTapGestures
                         }
                         if (!transcriber.startRecording()) {
                             Toast.makeText(context, context.getString(R.string.toast_recording_failed), Toast.LENGTH_SHORT).show(); return@detectTapGestures
@@ -930,11 +940,20 @@ private fun VoiceButton(onText: (String) -> Unit) {
                         if (released) {
                             isTranscribing = true
                             scope.launch {
-                                when (val r = transcriber.stopAndTranscribe()) {
-                                    is VoiceTranscriber.Result.Success -> onText(r.text)
-                                    is VoiceTranscriber.Result.Failure -> Toast.makeText(context, context.getString(r.reasonRes), Toast.LENGTH_SHORT).show()
+                                try {
+                                    when (val r = transcriber.stopAndTranscribe()) {
+                                        is VoiceTranscriber.Result.Success -> onText(r.text)
+                                        is VoiceTranscriber.Result.Failure -> Toast.makeText(context, context.getString(r.reasonRes), Toast.LENGTH_SHORT).show()
+                                    }
+                                } catch (e: kotlinx.coroutines.CancellationException) {
+                                    throw e
+                                } catch (e: Throwable) {
+                                    // A native load error must not leave the spinner up for good.
+                                    TapFeedback.report("transcribe", e)
+                                    TapFeedback.toast(context, R.string.voice_error_failed)
+                                } finally {
+                                    isTranscribing = false
                                 }
-                                isTranscribing = false
                             }
                         } else transcriber.cancelRecording()
                     })

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">មិនបានជោគជ័យ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="tap_no_settings">មិនអាចបើកការកំណត់នៅលើទូរសព្ទនេះបានទេ។</string>
+    <string name="tap_app_unavailable">មិនអាចបើកកម្មវិធីនោះបានទេ។</string>
+    <string name="tap_send_not_default">មិនបានផ្ញើ៖ InboxIQ អាចផ្ញើសារបានតែនៅពេលវាជាកម្មវិធី SMS លំនាំដើមរបស់អ្នកប៉ុណ្ណោះ។</string>
+    <string name="tap_send_failed">មិនអាចផ្ញើសារនេះបានទេ។ សូមពិនិត្យសញ្ញាបណ្តាញ និងស៊ីមរបស់អ្នក ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="tap_sms_retry_manual">InboxIQ មិនអាចផ្ញើសារដែលបរាជ័យឡើងវិញដោយខ្លួនឯងបានទេ។ សូមចម្លងវា ហើយផ្ញើឡើងវិញ។</string>
+    <string name="tap_mms_retrying">កំពុងផ្ញើរូបភាពឡើងវិញ</string>
+    <string name="tap_mms_retry_failed">មិនអាចផ្ញើរូបភាពឡើងវិញបានទេ។ សូមពិនិត្យសញ្ញាបណ្តាញ ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="tap_role_not_granted">Android មិនបានកំណត់ InboxIQ ជាកម្មវិធី SMS របស់អ្នកទេ។ អ្នកអាចជ្រើសរើសវានៅក្នុងការកំណត់កម្មវិធីលំនាំដើម។</string>
+    <string name="tap_contact_no_number">ទំនាក់ទំនងនោះមិនមានលេខទូរសព្ទដែលបានរក្សាទុកទេ។</string>
+    <string name="tap_mic_settings">ការចូលប្រើមីក្រូហ្វូនសម្រាប់ InboxIQ ត្រូវបានបិទ។ សូមបើកវានៅក្នុងការកំណត់ ក្រោមការអនុញ្ញាត។</string>
+    <string name="tap_share_failed">មិនអាចចែករំលែកនេះបានទេ។ គ្មានកម្មវិធីណាមួយនៅលើទូរសព្ទនេះអាចទទួលវាបានទេ។</string>
+    <string name="tap_numbers_blocked">បានទប់ស្កាត់។ អ្នកអាចដករាយលេខចេញពីការទប់ស្កាត់នៅក្នុងការកំណត់ ក្រោមលេខដែលបានទប់ស្កាត់។</string>
+    <string name="tap_no_file_picker">ទូរសព្ទនេះមិនមានកម្មវិធីជ្រើសរើសឯកសារទេ ដូច្នេះមិនអាចរក្សាទុក ឬស្ដារការបម្រុងទុកនៅទីនេះបានទេ។</string>
+</resources>

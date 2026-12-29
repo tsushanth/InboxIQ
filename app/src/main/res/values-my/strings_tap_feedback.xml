@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">မအောင်မြင်ပါ။ ကျေးဇူးပြု၍ ထပ်ကြိုးစားပါ။</string>
+    <string name="tap_no_settings">ဤဖုန်းတွင် ဆက်တင်များကို ဖွင့်၍ မရပါ။</string>
+    <string name="tap_app_unavailable">ထိုအက်ပ်ကို ဖွင့်၍ မရပါ။</string>
+    <string name="tap_send_not_default">မပို့ရသေးပါ- InboxIQ သည် သင့်မူလ SMS အက်ပ် ဖြစ်နေချိန်တွင်သာ စာများ ပို့နိုင်ပါသည်။</string>
+    <string name="tap_send_failed">ဤစာကို ပို့၍ မရပါ။ ထုတ်လွှင့်မှုနှင့် SIM ကို စစ်ဆေးပြီး ထပ်ကြိုးစားပါ။</string>
+    <string name="tap_sms_retry_manual">မအောင်မြင်သော စာကို InboxIQ က ကိုယ်တိုင် ပြန်ပို့၍ မရပါ။ ကူးယူပြီး ထပ်ပို့ပါ။</string>
+    <string name="tap_mms_retrying">ပုံကို ပြန်ပို့နေသည်</string>
+    <string name="tap_mms_retry_failed">ပုံကို ပြန်ပို့၍ မရပါ။ ထုတ်လွှင့်မှုကို စစ်ဆေးပြီး ထပ်ကြိုးစားပါ။</string>
+    <string name="tap_role_not_granted">Android က InboxIQ ကို သင့် SMS အက်ပ် မသတ်မှတ်ပေးပါ။ မူလအက်ပ်များ ဆက်တင်တွင် ရွေးချယ်နိုင်ပါသည်။</string>
+    <string name="tap_contact_no_number">ထိုအဆက်အသွယ်တွင် ဖုန်းနံပါတ် သိမ်းထားခြင်း မရှိပါ။</string>
+    <string name="tap_mic_settings">InboxIQ အတွက် မိုက်ခရိုဖုန်းဝင်ခွင့် ပိတ်ထားသည်။ ဆက်တင်များတွင် ခွင့်ပြုချက်များအောက်မှ ဖွင့်ပါ။</string>
+    <string name="tap_share_failed">ဤအရာကို မျှဝေ၍ မရပါ။ ဤဖုန်းရှိ အက်ပ်မှ လက်ခံနိုင်မည်မဟုတ်ပါ။</string>
+    <string name="tap_numbers_blocked">ပိတ်ထားသည်။ ဆက်တင်များတွင် ပိတ်ထားသော နံပါတ်များအောက်မှ နံပါတ်များကို ပြန်ဖွင့်နိုင်ပါသည်။</string>
+    <string name="tap_no_file_picker">ဤဖုန်းတွင် ဖိုင်ရွေးချယ်ကိရိယာ မရှိသဖြင့် အရန်သိမ်းဆည်းမှုများကို ဤနေရာတွင် သိမ်း/ပြန်ယူ၍ မရပါ။</string>
+</resources>

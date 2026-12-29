@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">त्यो काम भएन। कृपया फेरि प्रयास गर्नुहोस्।</string>
+    <string name="tap_no_settings">यस फोनमा सेटिङ्स खोल्न सकिएन।</string>
+    <string name="tap_app_unavailable">त्यो एप खोल्न सकिएन।</string>
+    <string name="tap_send_not_default">पठाइएन: InboxIQ तपाईंको डिफल्ट SMS एप हुँदा मात्र सन्देश पठाउन सक्छ।</string>
+    <string name="tap_send_failed">यो सन्देश पठाउन सकिएन। सिग्नल र SIM जाँच गरेर फेरि प्रयास गर्नुहोस्।</string>
+    <string name="tap_sms_retry_manual">InboxIQ आफैँले असफल सन्देश फेरि पठाउन सक्दैन। यसलाई कपी गरेर फेरि पठाउनुहोस्।</string>
+    <string name="tap_mms_retrying">तस्बिर फेरि पठाउँदै</string>
+    <string name="tap_mms_retry_failed">तस्बिर फेरि पठाउन सकिएन। सिग्नल जाँच गरेर फेरि प्रयास गर्नुहोस्।</string>
+    <string name="tap_role_not_granted">Android ले InboxIQ लाई तपाईंको SMS एप बनाएन। तपाईं यसलाई डिफल्ट एपहरू सेटिङ्समा छान्न सक्नुहुन्छ।</string>
+    <string name="tap_contact_no_number">त्यो सम्पर्कमा फोन नम्बर सेभ गरिएको छैन।</string>
+    <string name="tap_mic_settings">InboxIQ का लागि माइक्रोफोन पहुँच बन्द छ। सेटिङ्समा, अनुमतिहरू अन्तर्गत यसलाई खोल्नुहोस्।</string>
+    <string name="tap_share_failed">यो साझा गर्न सकिएन। यस फोनमा यो लिन सक्ने कुनै एप छैन।</string>
+    <string name="tap_numbers_blocked">ब्लक गरियो। सेटिङ्समा, ब्लक गरिएका नम्बरहरू अन्तर्गत नम्बरहरू अनब्लक गर्न सक्नुहुन्छ।</string>
+    <string name="tap_no_file_picker">यस फोनमा फाइल पिकर नभएकाले ब्याकअप यहाँ सेभ वा रिस्टोर गर्न सकिँदैन।</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">ვერ შესრულდა. სცადეთ ხელახლა.</string>
+    <string name="tap_no_settings">ამ ტელეფონზე პარამეტრების გახსნა ვერ მოხერხდა.</string>
+    <string name="tap_app_unavailable">ამ აპლიკაციის გახსნა ვერ მოხერხდა.</string>
+    <string name="tap_send_not_default">არ გაიგზავნა: InboxIQ შეტყობინებებს მხოლოდ მაშინ გააგზავნის, თუ ის თქვენი ნაგულისხმევი SMS აპლიკაციაა.</string>
+    <string name="tap_send_failed">ამ შეტყობინების გაგზავნა ვერ მოხერხდა. შეამოწმეთ ქსელის სიგნალი და SIM ბარათი, შემდეგ სცადეთ ხელახლა.</string>
+    <string name="tap_sms_retry_manual">InboxIQ ვერ შეძლებს ვერ გაგზავნილი SMS-ის ავტომატურად ხელახლა გაგზავნას. დააკოპირეთ და ხელახლა გაგზავნეთ.</string>
+    <string name="tap_mms_retrying">სურათის ხელახლა გაგზავნა</string>
+    <string name="tap_mms_retry_failed">სურათის ხელახლა გაგზავნა ვერ მოხერხდა. შეამოწმეთ ქსელის სიგნალი და სცადეთ ხელახლა.</string>
+    <string name="tap_role_not_granted">Android-მა InboxIQ თქვენს SMS აპლიკაციად არ დააყენა. შეგიძლიათ ის აირჩიოთ ნაგულისხმევი აპლიკაციების პარამეტრებში.</string>
+    <string name="tap_contact_no_number">ამ კონტაქტს შენახული ტელეფონის ნომერი არ აქვს.</string>
+    <string name="tap_mic_settings">InboxIQ-ისთვის მიკროფონზე წვდომა გამორთულია. ჩართეთ პარამეტრებში, ნებართვების განყოფილებაში.</string>
+    <string name="tap_share_failed">ამის გაზიარება ვერ მოხერხდა. ამ ტელეფონზე ვერცერთი აპლიკაცია ვერ მიიღებს მას.</string>
+    <string name="tap_numbers_blocked">დაბლოკილია. ნომრების განბლოკვა შეგიძლიათ პარამეტრებში, დაბლოკილი ნომრების განყოფილებაში.</string>
+    <string name="tap_no_file_picker">ამ ტელეფონზე ფაილის ამრჩევი არ არის, ამიტომ სარეზერვო ასლების შენახვა ან აღდგენა აქ შეუძლებელია.</string>
+</resources>

@@ -179,7 +179,7 @@ private fun ZoomableImage(partUri: String, description: String, onZoomChanged: (
 
 /** Shares a copy through the app's own FileProvider, so the picker never needs access to the SMS provider. */
 fun shareImage(context: Context, partUri: String) {
-    runCatching {
+    val ok = runCatching {
         val dir = File(context.filesDir, "mms_images").apply { mkdirs() }
         val out = File(dir, "share_${System.currentTimeMillis()}.jpg")
         context.contentResolver.openInputStream(Uri.parse(partUri))?.use { input -> out.outputStream().use { input.copyTo(it) } }
@@ -188,5 +188,7 @@ fun shareImage(context: Context, partUri: String) {
             type = "image/*"; putExtra(Intent.EXTRA_STREAM, uri); addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         }
         context.startActivity(Intent.createChooser(send, null).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-    }
+    }.onFailure { TapFeedback.report("share photo", it) }.isSuccess
+    // The photo file is gone or no app takes images: say so instead of doing nothing.
+    if (!ok) TapFeedback.toast(context, R.string.tap_share_failed)
 }

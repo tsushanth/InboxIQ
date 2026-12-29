@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Bu işlem başarısız oldu. Lütfen tekrar deneyin.</string>
+    <string name="tap_no_settings">Bu telefonda Ayarlar açılamadı.</string>
+    <string name="tap_app_unavailable">Bu uygulama açılamadı.</string>
+    <string name="tap_send_not_default">Gönderilmedi: InboxIQ, yalnızca varsayılan SMS uygulamanız olduğunda mesaj gönderebilir.</string>
+    <string name="tap_send_failed">Bu mesaj gönderilemedi. Sinyalinizi ve SIM kartınızı kontrol edip tekrar deneyin.</string>
+    <string name="tap_sms_retry_manual">InboxIQ, başarısız olan mesajı kendiliğinden yeniden gönderemez. Mesajı kopyalayıp tekrar gönderin.</string>
+    <string name="tap_mms_retrying">Resim yeniden gönderiliyor</string>
+    <string name="tap_mms_retry_failed">Resim yeniden gönderilemedi. Sinyalinizi kontrol edip tekrar deneyin.</string>
+    <string name="tap_role_not_granted">Android, InboxIQ\'yu SMS uygulamanız olarak ayarlamadı. Bunu Varsayılan uygulamalar ayarlarından seçebilirsiniz.</string>
+    <string name="tap_contact_no_number">Bu kişi için kayıtlı telefon numarası yok.</string>
+    <string name="tap_mic_settings">InboxIQ için mikrofon erişimi kapalı. Ayarlar\'da, İzinler altından açın.</string>
+    <string name="tap_share_failed">Bu paylaşılamadı. Bu telefondaki hiçbir uygulama bunu işleyemiyor.</string>
+    <string name="tap_numbers_blocked">Engellendi. Engeli kaldırmak için Ayarlar\'da, Engellenen numaralar altından işlem yapabilirsiniz.</string>
+    <string name="tap_no_file_picker">Bu telefonda dosya seçici yok, bu yüzden yedeklemeler burada kaydedilemez veya geri yüklenemez.</string>
+</resources>

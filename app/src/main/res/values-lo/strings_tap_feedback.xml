@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">ບໍ່ສຳເລັດ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງ.</string>
+    <string name="tap_no_settings">ບໍ່ສາມາດເປີດການຕັ້ງຄ່າໃນໂທລະສັບນີ້ໄດ້.</string>
+    <string name="tap_app_unavailable">ບໍ່ສາມາດເປີດແອັບນັ້ນໄດ້.</string>
+    <string name="tap_send_not_default">ຍັງບໍ່ໄດ້ສົ່ງ: InboxIQ ສາມາດສົ່ງຂໍ້ຄວາມໄດ້ພຽງເວລາເປັນແອັບ SMS ເລີ່ມຕົ້ນຂອງທ່ານເທົ່ານັ້ນ.</string>
+    <string name="tap_send_failed">ບໍ່ສາມາດສົ່ງຂໍ້ຄວາມນີ້ໄດ້. ກະລຸນາກວດສອບສັນຍານ ແລະ ຊິມ ແລ້ວລອງໃໝ່ອີກຄັ້ງ.</string>
+    <string name="tap_sms_retry_manual">InboxIQ ບໍ່ສາມາດສົ່ງຂໍ້ຄວາມທີ່ລົ້ມເຫຼວອີກຄັ້ງດ້ວຍຕົນເອງໄດ້. ກະລຸນາຄັດລອກແລ້ວສົ່ງໃໝ່.</string>
+    <string name="tap_mms_retrying">ກຳລັງສົ່ງຮູບພາບອີກຄັ້ງ</string>
+    <string name="tap_mms_retry_failed">ບໍ່ສາມາດສົ່ງຮູບພາບອີກຄັ້ງໄດ້. ກະລຸນາກວດສອບສັນຍານ ແລ້ວລອງໃໝ່ອີກຄັ້ງ.</string>
+    <string name="tap_role_not_granted">Android ບໍ່ໄດ້ຕັ້ງ InboxIQ ເປັນແອັບ SMS ຂອງທ່ານ. ທ່ານສາມາດເລືອກໄດ້ໃນການຕັ້ງຄ່າແອັບເລີ່ມຕົ້ນ.</string>
+    <string name="tap_contact_no_number">ລາຍຊື່ຜູ້ຕິດຕໍ່ນັ້ນບໍ່ມີເບີໂທລະສັບທີ່ບັນທຶກໄວ້.</string>
+    <string name="tap_mic_settings">ການເຂົ້າເຖິງໄມໂຄຣໂຟນສຳລັບ InboxIQ ຖືກປິດຢູ່. ກະລຸນາເປີດໃນການຕັ້ງຄ່າ ພາຍໃຕ້ການອະນຸຍາດ.</string>
+    <string name="tap_share_failed">ບໍ່ສາມາດແບ່ງປັນສິ່ງນີ້ໄດ້. ບໍ່ມີແອັບໃດໃນໂທລະສັບນີ້ທີ່ຮັບໄວ້ໄດ້.</string>
+    <string name="tap_numbers_blocked">ຖືກບລັອກແລ້ວ. ທ່ານສາມາດປົດບລັອກເບີໄດ້ໃນການຕັ້ງຄ່າ ພາຍໃຕ້ເບີທີ່ຖືກບລັອກ.</string>
+    <string name="tap_no_file_picker">ໂທລະສັບນີ້ບໍ່ມີຕົວເລືອກໄຟລ໌, ດັ່ງນັ້ນບໍ່ສາມາດບັນທຶກ ຫຼື ກູ້ຄືນການສຳຮອງຂໍ້ມູນໄດ້ບ່ອນນີ້.</string>
+</resources>

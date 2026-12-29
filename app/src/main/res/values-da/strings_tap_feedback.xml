@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Det virkede ikke. Prøv igen.</string>
+    <string name="tap_no_settings">Indstillinger kunne ikke åbnes på denne telefon.</string>
+    <string name="tap_app_unavailable">Appen kunne ikke åbnes.</string>
+    <string name="tap_send_not_default">Ikke sendt: InboxIQ kan kun sende sms\'er, når den er din standard-sms-app.</string>
+    <string name="tap_send_failed">Sms\'en kunne ikke sendes. Tjek signalet og SIM-kortet, og prøv igen.</string>
+    <string name="tap_sms_retry_manual">InboxIQ kan ikke sende en mislykket sms igen af sig selv. Kopiér den og send den igen.</string>
+    <string name="tap_mms_retrying">Billedet sendes igen</string>
+    <string name="tap_mms_retry_failed">Billedet kunne ikke sendes igen. Tjek signalet, og prøv igen.</string>
+    <string name="tap_role_not_granted">Android gjorde ikke InboxIQ til din sms-app. Du kan vælge den under Standardapps i indstillingerne.</string>
+    <string name="tap_contact_no_number">Den kontakt har ikke et telefonnummer gemt.</string>
+    <string name="tap_mic_settings">Mikrofonadgang er slået fra for InboxIQ. Slå den til under Tilladelser i Indstillinger.</string>
+    <string name="tap_share_failed">Dette kunne ikke deles. Ingen app på denne telefon kan håndtere det.</string>
+    <string name="tap_numbers_blocked">Blokeret. Du kan fjerne blokeringen af numre under Blokerede numre i Indstillinger.</string>
+    <string name="tap_no_file_picker">Denne telefon har ingen filvælger, så sikkerhedskopier kan ikke gemmes eller gendannes her.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">ते काम झाले नाही. कृपया पुन्हा प्रयत्न करा.</string>
+    <string name="tap_no_settings">या फोनवर सेटिंग्ज उघडता आल्या नाहीत.</string>
+    <string name="tap_app_unavailable">ते ॲप उघडता आले नाही.</string>
+    <string name="tap_send_not_default">पाठवले नाही: InboxIQ तुमचे डीफॉल्ट SMS ॲप असतानाच मेसेज पाठवू शकते.</string>
+    <string name="tap_send_failed">हा मेसेज पाठवता आला नाही. सिग्नल आणि SIM तपासा, मग पुन्हा प्रयत्न करा.</string>
+    <string name="tap_sms_retry_manual">अयशस्वी झालेला मेसेज InboxIQ स्वतः पुन्हा पाठवू शकत नाही. तो कॉपी करून पुन्हा पाठवा.</string>
+    <string name="tap_mms_retrying">चित्र पुन्हा पाठवत आहे</string>
+    <string name="tap_mms_retry_failed">चित्र पुन्हा पाठवता आले नाही. सिग्नल तपासा, मग पुन्हा प्रयत्न करा.</string>
+    <string name="tap_role_not_granted">Android ने InboxIQ ला तुमचे SMS ॲप बनवले नाही. तुम्ही ते डीफॉल्ट ॲप्स सेटिंग्जमध्ये निवडू शकता.</string>
+    <string name="tap_contact_no_number">त्या संपर्कात फोन नंबर सेव्ह केलेला नाही.</string>
+    <string name="tap_mic_settings">InboxIQ साठी मायक्रोफोन अ‍ॅक्सेस बंद आहे. सेटिंग्जमध्ये, परवानग्या अंतर्गत तो चालू करा.</string>
+    <string name="tap_share_failed">हे शेअर करता आले नाही. या फोनवरील कोणतेही ॲप हे स्वीकारू शकत नाही.</string>
+    <string name="tap_numbers_blocked">ब्लॉक केले आहे. सेटिंग्जमध्ये, ब्लॉक केलेले नंबर अंतर्गत तुम्ही नंबर अनब्लॉक करू शकता.</string>
+    <string name="tap_no_file_picker">या फोनवर फाइल पिकर नसल्यामुळे बॅकअप येथे सेव्ह किंवा रिस्टोअर करता येणार नाहीत.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Không thành công. Vui lòng thử lại.</string>
+    <string name="tap_no_settings">Không thể mở Cài đặt trên điện thoại này.</string>
+    <string name="tap_app_unavailable">Không thể mở ứng dụng đó.</string>
+    <string name="tap_send_not_default">Chưa gửi: InboxIQ chỉ có thể gửi tin nhắn khi đây là ứng dụng SMS mặc định của bạn.</string>
+    <string name="tap_send_failed">Không thể gửi tin nhắn này. Kiểm tra sóng và SIM, rồi thử lại.</string>
+    <string name="tap_sms_retry_manual">InboxIQ không thể tự gửi lại tin nhắn không thành công. Hãy sao chép và gửi lại.</string>
+    <string name="tap_mms_retrying">Đang gửi lại ảnh</string>
+    <string name="tap_mms_retry_failed">Không thể gửi lại ảnh. Kiểm tra sóng rồi thử lại.</string>
+    <string name="tap_role_not_granted">Android không đặt InboxIQ làm ứng dụng SMS của bạn. Bạn có thể chọn trong phần Ứng dụng mặc định của Cài đặt.</string>
+    <string name="tap_contact_no_number">Liên hệ này chưa lưu số điện thoại.</string>
+    <string name="tap_mic_settings">InboxIQ đang tắt quyền truy cập micro. Hãy bật trong Cài đặt, mục Quyền.</string>
+    <string name="tap_share_failed">Không thể chia sẻ. Không có ứng dụng nào trên điện thoại này có thể nhận nội dung này.</string>
+    <string name="tap_numbers_blocked">Đã chặn. Bạn có thể bỏ chặn số trong Cài đặt, mục Số đã chặn.</string>
+    <string name="tap_no_file_picker">Điện thoại này không có trình chọn tệp, nên không thể lưu hoặc khôi phục bản sao lưu ở đây.</string>
+</resources>

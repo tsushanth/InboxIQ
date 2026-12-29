@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">పని చేయలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="tap_no_settings">ఈ ఫోన్‌లో సెట్టింగ్‌లను తెరవలేకపోయాం.</string>
+    <string name="tap_app_unavailable">ఆ యాప్‌ను తెరవలేకపోయాం.</string>
+    <string name="tap_send_not_default">పంపలేదు: InboxIQ మీ డిఫాల్ట్ SMS యాప్‌గా ఉన్నప్పుడు మాత్రమే సందేశాలను పంపగలదు.</string>
+    <string name="tap_send_failed">ఈ సందేశాన్ని పంపలేకపోయాం. సిగ్నల్, SIM కార్డ్‌ను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
+    <string name="tap_sms_retry_manual">విఫలమైన సందేశాన్ని InboxIQ స్వయంగా మళ్లీ పంపలేదు. దాన్ని కాపీ చేసి, మళ్లీ పంపండి.</string>
+    <string name="tap_mms_retrying">చిత్రాన్ని మళ్లీ పంపుతోంది</string>
+    <string name="tap_mms_retry_failed">చిత్రాన్ని మళ్లీ పంపలేకపోయాం. సిగ్నల్ తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
+    <string name="tap_role_not_granted">InboxIQని మీ SMS యాప్‌గా Android సెట్ చేయలేదు. మీరు డిఫాల్ట్ యాప్‌ల సెట్టింగ్‌లలో దాన్ని ఎంచుకోవచ్చు.</string>
+    <string name="tap_contact_no_number">ఆ కాంటాక్ట్‌కు ఫోన్ నంబర్ సేవ్ చేయలేదు.</string>
+    <string name="tap_mic_settings">InboxIQ కోసం మైక్రోఫోన్ యాక్సెస్ ఆఫ్‌లో ఉంది. సెట్టింగ్‌లలో, అనుమతులు కింద దాన్ని ఆన్ చేయండి.</string>
+    <string name="tap_share_failed">దీన్ని షేర్ చేయలేకపోయాం. ఈ ఫోన్‌లో ఏ యాప్ కూడా దీన్ని స్వీకరించలేదు.</string>
+    <string name="tap_numbers_blocked">బ్లాక్ చేయబడింది. సెట్టింగ్‌లలో, బ్లాక్ చేసిన నంబర్‌లు కింద నంబర్‌లను అన్‌బ్లాక్ చేయవచ్చు.</string>
+    <string name="tap_no_file_picker">ఈ ఫోన్‌లో ఫైల్ పికర్ లేదు, కాబట్టి బ్యాకప్‌లను ఇక్కడ సేవ్ చేయలేరు లేదా పునరుద్ధరించలేరు.</string>
+</resources>

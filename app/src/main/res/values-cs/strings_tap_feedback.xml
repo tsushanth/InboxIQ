@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Něco se nepovedlo. Zkuste to prosím znovu.</string>
+    <string name="tap_no_settings">Na tomto telefonu nelze otevřít Nastavení.</string>
+    <string name="tap_app_unavailable">Tuto aplikaci nelze otevřít.</string>
+    <string name="tap_send_not_default">Neodesláno: InboxIQ může odesílat SMS jen tehdy, když je vaší výchozí aplikací pro SMS.</string>
+    <string name="tap_send_failed">Tuto zprávu nelze odeslat. Zkontrolujte signál a SIM kartu a zkuste to znovu.</string>
+    <string name="tap_sms_retry_manual">InboxIQ sama neodešle nedoručenou SMS. Zkopírujte ji a odešlete znovu.</string>
+    <string name="tap_mms_retrying">Obrázek se znovu odesílá</string>
+    <string name="tap_mms_retry_failed">Obrázek nelze znovu odeslat. Zkontrolujte signál a zkuste to znovu.</string>
+    <string name="tap_role_not_granted">Android nenastavil InboxIQ jako vaši aplikaci pro SMS. Můžete ji zvolit v nastavení Výchozí aplikace.</string>
+    <string name="tap_contact_no_number">Tento kontakt nemá uložené telefonní číslo.</string>
+    <string name="tap_mic_settings">Přístup k mikrofonu je pro InboxIQ vypnutý. Zapněte jej v Nastavení v části Oprávnění.</string>
+    <string name="tap_share_failed">Tuto položku nelze sdílet. Žádná aplikace v tomto telefonu ji nedokáže zpracovat.</string>
+    <string name="tap_numbers_blocked">Zablokováno. Čísla můžete odblokovat v Nastavení v části Blokovaná čísla.</string>
+    <string name="tap_no_file_picker">Tento telefon nemá nástroj pro výběr souborů, takže zálohy zde nelze uložit ani obnovit.</string>
+</resources>

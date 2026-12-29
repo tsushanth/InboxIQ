@@ -101,6 +101,13 @@ fun SettingsScreen(
         )
     }
     if (showCloudSections) LaunchedEffect(Unit) { GemmaModelStore.observeDownloadState(context).collect { modelState = it } }
+    val confirmModel = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.StartIntentSenderForResult(),
+    ) { }
+    val fetchModel: () -> Unit = {
+        if (modelState is ModelDownloadState.RequiresConfirmation && GemmaModelStore.showConfirmation(context, confirmModel)) Unit
+        else GemmaModelStore.requestDownload(context) { code -> modelState = ModelDownloadState.Failed(code) }
+    }
 
     Column(modifier.fillMaxSize().statusBarsPadding()) {
         Row(Modifier.fillMaxWidth().padding(4.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -191,7 +198,7 @@ fun SettingsScreen(
                         .selectable(selected = current == tier, enabled = tier.available, role = Role.RadioButton) {
                             current = tier
                             callbacks.onSelectTier(tier)
-                            if (tier == ClassifierTier.MID && modelState !is ModelDownloadState.Ready) GemmaModelStore.requestDownload(context)
+                            if (tier == ClassifierTier.MID && modelState !is ModelDownloadState.Ready) fetchModel()
                         }
                         .padding(vertical = 4.dp),
                     verticalAlignment = Alignment.CenterVertically,

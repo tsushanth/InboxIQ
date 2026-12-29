@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Dat is niet gelukt. Probeer het opnieuw.</string>
+    <string name="tap_no_settings">Instellingen kunnen niet worden geopend op deze telefoon.</string>
+    <string name="tap_app_unavailable">Die app kan niet worden geopend.</string>
+    <string name="tap_send_not_default">Niet verzonden: InboxIQ kan alleen sms\'jes versturen als het je standaard sms-app is.</string>
+    <string name="tap_send_failed">Dit bericht kon niet worden verzonden. Controleer je bereik en simkaart en probeer het opnieuw.</string>
+    <string name="tap_sms_retry_manual">InboxIQ kan een mislukt bericht niet zelf opnieuw versturen. Kopieer het en verstuur het opnieuw.</string>
+    <string name="tap_mms_retrying">Foto wordt opnieuw verzonden</string>
+    <string name="tap_mms_retry_failed">Foto kon niet opnieuw worden verzonden. Controleer je bereik en probeer het opnieuw.</string>
+    <string name="tap_role_not_granted">Android heeft InboxIQ niet als je sms-app ingesteld. Je kunt dit kiezen in de instellingen voor Standaardapps.</string>
+    <string name="tap_contact_no_number">Dit contact heeft geen telefoonnummer opgeslagen.</string>
+    <string name="tap_mic_settings">Microfoontoegang is uit voor InboxIQ. Zet deze aan in Instellingen, onder Machtigingen.</string>
+    <string name="tap_share_failed">Dit kon niet worden gedeeld. Geen enkele app op deze telefoon kan het verwerken.</string>
+    <string name="tap_numbers_blocked">Geblokkeerd. Je kunt nummers deblokkeren in Instellingen, onder Geblokkeerde nummers.</string>
+    <string name="tap_no_file_picker">Deze telefoon heeft geen bestandskiezer, dus back-ups kunnen hier niet worden opgeslagen of hersteld.</string>
+</resources>

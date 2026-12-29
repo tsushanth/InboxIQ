@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">එය වැඩ කළේ නැත. කරුණාකර නැවත උත්සාහ කරන්න.</string>
+    <string name="tap_no_settings">මෙම දුරකථනයේ සැකසීම් විවෘත කළ නොහැකි විය.</string>
+    <string name="tap_app_unavailable">එම යෙදුම විවෘත කළ නොහැකි විය.</string>
+    <string name="tap_send_not_default">යවා නැත: InboxIQ ඔබේ පෙරනිමි SMS යෙදුම වන විට පමණක් පණිවිඩ යැවිය හැක.</string>
+    <string name="tap_send_failed">මෙම පණිවිඩය යැවිය නොහැකි විය. සංඥාව සහ SIM පත පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="tap_sms_retry_manual">InboxIQ ට අසාර්ථක SMS එකක් ස්වයංක්‍රීයව නැවත යැවිය නොහැක. එය පිටපත් කර නැවත යවන්න.</string>
+    <string name="tap_mms_retrying">පින්තූරය නැවත යවමින්</string>
+    <string name="tap_mms_retry_failed">පින්තූරය නැවත යැවිය නොහැකි විය. සංඥාව පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="tap_role_not_granted">InboxIQ ඔබේ SMS යෙදුම ලෙස Android විසින් සකසා නැත. ඔබට එය පෙරනිමි යෙදුම් සැකසීම් තුළ තේරිය හැක.</string>
+    <string name="tap_contact_no_number">එම සම්බන්ධතාවට සුරකින ලද දුරකථන අංකයක් නැත.</string>
+    <string name="tap_mic_settings">InboxIQ සඳහා microphone ප්‍රවේශය අක්‍රියයි. සැකසීම් තුළ, අවසරයන් යටතේ එය ක්‍රියාත්මක කරන්න.</string>
+    <string name="tap_share_failed">මෙය බෙදා ගැනීමට නොහැකි විය. මෙම දුරකථනයේ කිසිදු යෙදුමකට එය ලබාගත නොහැක.</string>
+    <string name="tap_numbers_blocked">අවහිර කළ. සැකසීම් තුළ, අවහිර කළ අංක යටතේ අංක අවහිරතාවය ඉවත් කළ හැක.</string>
+    <string name="tap_no_file_picker">මෙම දුරකථනයේ ගොනු තෝරන්නෙක් නැත, එබැවින් මෙහි උපස්ථ සුරැකීමට හෝ ප්‍රතිෂ්ඨාපනය කිරීමට නොහැක.</string>
+</resources>

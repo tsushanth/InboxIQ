@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Амжилтгүй боллоо. Дахин оролдоно уу.</string>
+    <string name="tap_no_settings">Энэ утсан дээр Тохиргоог нээж чадсангүй.</string>
+    <string name="tap_app_unavailable">Тэр аппыг нээж чадсангүй.</string>
+    <string name="tap_send_not_default">Илгээгдээгүй: InboxIQ нь таны үндсэн SMS апп байх үед л мессеж илгээх боломжтой.</string>
+    <string name="tap_send_failed">Энэ мессежийг илгээж чадсангүй. Дохио болон SIM-ээ шалгаад дахин оролдоно уу.</string>
+    <string name="tap_sms_retry_manual">InboxIQ амжилтгүй мессежийг өөрөө дахин илгээж чадахгүй. Хуулж аваад дахин илгээнэ үү.</string>
+    <string name="tap_mms_retrying">Зургийг дахин илгээж байна</string>
+    <string name="tap_mms_retry_failed">Зургийг дахин илгээж чадсангүй. Дохио шалгаад дахин оролдоно уу.</string>
+    <string name="tap_role_not_granted">Android InboxIQ-г таны SMS апп болгож чадсангүй. Үндсэн аппуудын тохиргоонд та үүнийг сонгож болно.</string>
+    <string name="tap_contact_no_number">Тэр харилцагчид утасны дугаар хадгалагдаагүй байна.</string>
+    <string name="tap_mic_settings">InboxIQ-д микрофоны хандалт унтраалттай байна. Тохиргоо дотроос Зөвшөөрөл хэсэгт асаана уу.</string>
+    <string name="tap_share_failed">Үүнийг хуваалцаж чадсангүй. Энэ утсан дээр үүнийг авах апп байхгүй байна.</string>
+    <string name="tap_numbers_blocked">Блоклогдсон. Тохиргоо дотроос Блоклосон дугаарууд хэсгээс дугаарын блокыг тайлж болно.</string>
+    <string name="tap_no_file_picker">Энэ утсан дээр файл сонгогч байхгүй тул нөөц хуулбарыг энд хадгалах эсвэл сэргээх боломжгүй.</string>
+</resources>

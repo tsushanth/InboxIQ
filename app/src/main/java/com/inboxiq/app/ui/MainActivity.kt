@@ -106,6 +106,8 @@ class MainActivity : ComponentActivity() {
         } else {
             roleDeclined = true
             funnel.record(FunnelStep.ROLE_DECLINED)
+            // After "Don't ask again" Android answers at once without showing anything, so the button looked dead.
+            vm.say(getString(R.string.tap_role_not_granted), getString(R.string.ui_settings)) { openDefaultAppsSettings() }
         }
         roleWatcher.check(force = true)
     }
@@ -117,7 +119,10 @@ class MainActivity : ComponentActivity() {
 
     private var onContactPicked: ((String?) -> Unit)? = null
     private val pickContact = registerForActivityResult(ActivityResultContracts.PickContact()) { uri ->
-        onContactPicked?.invoke(uri?.let { resolvePickedContactNumber(this, it) })
+        if (uri == null) return@registerForActivityResult // the user backed out: nothing to say
+        val number = try { resolvePickedContactNumber(this, uri) } catch (e: Exception) { TapFeedback.report("contact", e); null }
+        if (number == null) TapFeedback.toast(this, R.string.tap_contact_no_number)
+        else onContactPicked?.invoke(number)
     }
 
     private var onImagePicked: ((Uri?) -> Unit)? = null
@@ -175,7 +180,17 @@ class MainActivity : ComponentActivity() {
     private fun requestDefaultRole() {
         funnel.record(FunnelStep.ROLE_REQUESTED)
         DefaultAppHelper.rememberPrevious(this, firstRun)
-        requestRole.launch(DefaultSmsRole.requestIntent(this))
+        try {
+            requestRole.launch(DefaultSmsRole.requestIntent(this))
+        } catch (e: Exception) {
+            // A phone without the system "change SMS app" screen: Default apps settings is the only way there.
+            TapFeedback.report("role request", e)
+            openDefaultAppsSettings()
+        }
+    }
+
+    private fun openDefaultAppsSettings() {
+        TapFeedback.startActivity(this, DefaultAppHelper.defaultAppsIntent(this), R.string.tap_no_settings)
     }
 
     private fun onNotificationsCardAction() {
@@ -184,11 +199,7 @@ class MainActivity : ComponentActivity() {
                 firstRun.notificationsAsked = true
                 requestNotifications.launch(android.Manifest.permission.POST_NOTIFICATIONS)
             }
-            NotificationNudge.Action.OPEN_SETTINGS -> startActivity(
-                Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
-                    .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, packageName)
-                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
-            )
+            NotificationNudge.Action.OPEN_SETTINGS -> TapFeedback.openNotificationSettings(this, R.string.tap_no_settings)
         }
     }
 
@@ -407,14 +418,20 @@ class MainActivity : ComponentActivity() {
                             onTheme = { theme = it; ThemePreferences.set(this@MainActivity, it) },
                             onUndoSeconds = { undoSeconds = it; SendPreferences.setUndoSeconds(this@MainActivity, it) },
                             onOpenBlocked = { vm.screen = Screen.Blocked },
-                            onExport = { createBackup.launch("inboxiq-backup-" + SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date()) + ".json") },
-                            onImport = { openBackup.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) },
+                            onExport = {
+                                launchPicker { createBackup.launch("inboxiq-backup-" + SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date()) + ".json") }
+                            },
+                            onImport = { launchPicker { openBackup.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) } },
                             onShowIntro = { vm.screen = Screen.Onboarding(firstRun = false) },
                             onOpenDefaultSettings = {
                                 funnel.record(FunnelStep.SWITCH_BACK_OPENED)
-                                startActivity(DefaultAppHelper.defaultAppsIntent(this@MainActivity))
+                                openDefaultAppsSettings()
                             },
-                            onOpenPreviousApp = { DefaultAppHelper.previousLaunchIntent(this@MainActivity, firstRun)?.let { startActivity(it) } },
+                            onOpenPreviousApp = {
+                                val launch = DefaultAppHelper.previousLaunchIntent(this@MainActivity, firstRun)
+                                if (launch == null) TapFeedback.toast(this@MainActivity, R.string.tap_app_unavailable)
+                                else TapFeedback.startActivity(this@MainActivity, launch, R.string.tap_app_unavailable)
+                            },
                             onMakeDefault = { requestDefaultRole() },
                             onOpenSetupLog = { vm.screen = Screen.SetupLog },
                             onSendCrashReport = { sendCrashReport() },
@@ -476,8 +493,11 @@ class MainActivity : ComponentActivity() {
                         )
                     }
                     screen is Screen.Viewer -> {
-                        val media by vm.threadMedia(screen.address).collectAsState(initial = emptyList())
+                        val loaded by vm.threadMedia(screen.address).collectAsState(initial = null)
+                        val media = loaded.orEmpty()
                         val start = media.indexOfFirst { it.id == screen.startMessageId }.coerceAtLeast(0)
+                        // Every photo gone (deleted meanwhile): back to the gallery, which says there are none, not a blank screen.
+                        LaunchedEffect(loaded) { if (loaded?.isEmpty() == true) vm.screen = Screen.Media(screen.address) }
                         if (media.isNotEmpty()) key(screen.startMessageId) {
                             ImageViewerScreen(media, start, onClose = { vm.screen = Screen.Media(screen.address) })
                         }
@@ -548,7 +568,7 @@ class MainActivity : ComponentActivity() {
         onMarkRead = { addrs -> vm.launch { addrs.forEach { vm.actions.markRead(it) } } },
         onMarkAllRead = { vm.launch { vm.actions.markAllRead() } },
         onDelete = { addrs -> vm.deleteThreads(addrs) },
-        onBlock = { addrs -> vm.launch { addrs.forEach { vm.actions.setBlocked(it, true) } } },
+        onBlock = { addrs -> vm.block(addrs) },
         onCorrectLabel = { a, l -> vm.launch { vm.actions.correctLabel(a, l) } },
         onReportSpam = { a, block -> vm.launch { vm.actions.reportSpam(a, block) } },
     )
@@ -574,13 +594,15 @@ class MainActivity : ComponentActivity() {
             ThreadCallbacks(
                 onBack = { vm.screen = Screen.Inbox },
                 onSend = { body, imageUri ->
-                    if (imageUri != null) lifecycleScope.launch { MmsSender.send(applicationContext, address, body, imageUri) }
+                    if (imageUri != null) vm.launch { MmsSender.send(applicationContext, address, body, imageUri) }
                     else vm.sendText(address, body)
+                    // Not the default SMS app: the send fails (the bubble says Failed), so say why and offer the fix.
+                    if (!isDefault) vm.say(getString(R.string.tap_send_not_default), getString(R.string.ui_choose_inboxiq_as_default)) { requestDefaultRole() }
                 },
                 onPickImage = { callback -> onImagePicked = callback; pickImage.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) },
                 onDeleteConversation = { vm.screen = Screen.Inbox; vm.deleteThreads(setOf(address)) },
                 onDeleteMessage = { vm.deleteMessage(it) },
-                onRetryNow = { id -> vm.launch { retryNow(id) } },
+                onRetryNow = { id -> vm.retryMessage(id) { body -> copyToClipboard(this@MainActivity, getString(R.string.clip_label_message), body) } },
                 onToggleBlock = { vm.launch { vm.actions.setBlocked(address, address !in vm.blocked.value) } },
                 onPin = { pin -> vm.pin(setOf(address), pin) },
                 onArchive = { archived -> vm.archive(setOf(address), archived); if (archived) vm.screen = Screen.Inbox },
@@ -616,11 +638,12 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private suspend fun retryNow(id: Long) {
-        val dao = com.inboxiq.app.data.AppDatabase.get(applicationContext).messageDao()
-        // Dispatching only means handed off, not delivered; MmsStatusReceiver owns the real result.
-        val msg = dao.getById(id) ?: return
-        MmsSender.retry(applicationContext, msg)
+    /** A system picker (backup save / restore) can be missing or disabled; say so instead of crashing. */
+    private fun launchPicker(launch: () -> Unit) {
+        try { launch() } catch (e: Exception) {
+            TapFeedback.report("picker", e)
+            TapFeedback.toast(this, R.string.tap_no_file_picker)
+        }
     }
 
 }

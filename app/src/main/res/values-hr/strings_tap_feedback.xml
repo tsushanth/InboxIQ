@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Nije uspjelo. Pokušajte ponovo.</string>
+    <string name="tap_no_settings">Postavke nije moguće otvoriti na ovom telefonu.</string>
+    <string name="tap_app_unavailable">Tu aplikaciju nije moguće otvoriti.</string>
+    <string name="tap_send_not_default">Nije poslano: InboxIQ može slati poruke samo dok je vaša zadana SMS aplikacija.</string>
+    <string name="tap_send_failed">Ova poruka nije poslana. Provjerite signal i SIM karticu pa pokušajte ponovo.</string>
+    <string name="tap_sms_retry_manual">InboxIQ ne može sam ponovno poslati neuspjelu poruku. Kopirajte je i pošaljite ponovno.</string>
+    <string name="tap_mms_retrying">Ponovno slanje slike</string>
+    <string name="tap_mms_retry_failed">Slika nije ponovno poslana. Provjerite signal pa pokušajte ponovo.</string>
+    <string name="tap_role_not_granted">Android nije postavio InboxIQ kao vašu SMS aplikaciju. Možete je odabrati u postavkama Zadane aplikacije.</string>
+    <string name="tap_contact_no_number">Taj kontakt nema spremljen telefonski broj.</string>
+    <string name="tap_mic_settings">Pristup mikrofonu za InboxIQ isključen je. Uključite ga u Postavkama, pod Dopuštenjima.</string>
+    <string name="tap_share_failed">Ovo nije moguće dijeliti. Nijedna aplikacija na ovom telefonu to ne može primiti.</string>
+    <string name="tap_numbers_blocked">Blokirano. Brojeve možete deblokirati u Postavkama, pod Blokirani brojevi.</string>
+    <string name="tap_no_file_picker">Ovaj telefon nema birač datoteka, pa se sigurnosne kopije ovdje ne mogu spremiti ni vratiti.</string>
+</resources>

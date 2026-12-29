@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">הפעולה לא הצליחה. נסה שוב.</string>
+    <string name="tap_no_settings">לא ניתן לפתוח את ההגדרות בטלפון הזה.</string>
+    <string name="tap_app_unavailable">לא ניתן לפתוח את האפליקציה הזו.</string>
+    <string name="tap_send_not_default">ההודעה לא נשלחה: InboxIQ יכול לשלוח הודעות SMS רק כשהוא אפליקציית ה-SMS שנבחרה כברירת מחדל.</string>
+    <string name="tap_send_failed">לא ניתן לשלוח את ההודעה הזו. בדוק את הקליטה ואת כרטיס ה-SIM ונסה שוב.</string>
+    <string name="tap_sms_retry_manual">InboxIQ לא יכול לשלוח שוב הודעת SMS שנכשלה בעצמו. העתק אותה ושלח שוב.</string>
+    <string name="tap_mms_retrying">שולח שוב את התמונה</string>
+    <string name="tap_mms_retry_failed">לא ניתן לשלוח שוב את התמונה. בדוק את הקליטה ונסה שוב.</string>
+    <string name="tap_role_not_granted">Android לא הגדיר את InboxIQ כאפליקציית ה-SMS שלך. אפשר לבחור בה בהגדרות אפליקציות ברירת מחדל.</string>
+    <string name="tap_contact_no_number">לאיש קשר זה לא שמור מספר טלפון.</string>
+    <string name="tap_mic_settings">הגישה למיקרופון כבויה עבור InboxIQ. הפעל אותה בהגדרות, תחת הרשאות.</string>
+    <string name="tap_share_failed">לא ניתן לשתף את זה. אף אפליקציה בטלפון הזה לא יכולה לקבל את זה.</string>
+    <string name="tap_numbers_blocked">חסום. אפשר לבטל את החסימה של מספרים בהגדרות, תחת מספרים חסומים.</string>
+    <string name="tap_no_file_picker">בטלפון הזה אין בורר קבצים, ולכן לא ניתן לשמור או לשחזר גיבויים כאן.</string>
+</resources>

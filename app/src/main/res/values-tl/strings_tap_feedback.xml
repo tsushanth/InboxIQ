@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Hindi gumana iyon. Subukan muli.</string>
+    <string name="tap_no_settings">Hindi mabuksan ang Mga Setting sa telepono na ito.</string>
+    <string name="tap_app_unavailable">Hindi mabuksan ang app na iyon.</string>
+    <string name="tap_send_not_default">Hindi naipadala: Maaari lamang magpadala ng text ang InboxIQ kapag ito ang iyong default na SMS app.</string>
+    <string name="tap_send_failed">Hindi naipadala ang text na ito. Tingnan ang signal at SIM mo, saka subukan muli.</string>
+    <string name="tap_sms_retry_manual">Hindi kayang muling ipadala ng InboxIQ ang text na hindi naipadala. Kopyahin ito at ipadala muli.</string>
+    <string name="tap_mms_retrying">Muling ipinapadala ang larawan</string>
+    <string name="tap_mms_retry_failed">Hindi muling naipadala ang larawan. Tingnan ang signal mo, saka subukan muli.</string>
+    <string name="tap_role_not_granted">Hindi ginawang SMS app ng Android ang InboxIQ. Maaari mo itong piliin sa mga setting ng Default apps.</string>
+    <string name="tap_contact_no_number">Walang nakasave na numero ng telepono ang contact na iyon.</string>
+    <string name="tap_mic_settings">Naka-off ang access sa mikropono para sa InboxIQ. I-on ito sa Mga Setting, sa ilalim ng Mga Pahintulot.</string>
+    <string name="tap_share_failed">Hindi maibahagi ito. Walang app sa telepono na ito ang makakatanggap nito.</string>
+    <string name="tap_numbers_blocked">Na-block. Maaari mong i-unblock ang mga numero sa Mga Setting, sa ilalim ng Mga naka-block na numero.</string>
+    <string name="tap_no_file_picker">Walang file picker ang telepono na ito, kaya hindi maisave o maibalik dito ang mga backup.</string>
+</resources>

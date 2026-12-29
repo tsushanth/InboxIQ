@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">See ei õnnestunud. Palun proovi uuesti.</string>
+    <string name="tap_no_settings">Seadeid ei saanud selles telefonis avada.</string>
+    <string name="tap_app_unavailable">Seda rakendust ei saanud avada.</string>
+    <string name="tap_send_not_default">Ei saadetud: InboxIQ saab SMS-e saata ainult siis, kui see on sinu vaikimisi SMS-rakendus.</string>
+    <string name="tap_send_failed">Seda SMS-i ei saanud saata. Kontrolli levi ja SIM-kaarti ning proovi uuesti.</string>
+    <string name="tap_sms_retry_manual">InboxIQ ei saa ebaõnnestunud SMS-i ise uuesti saata. Kopeeri see ja saada uuesti.</string>
+    <string name="tap_mms_retrying">Pilti saadetakse uuesti</string>
+    <string name="tap_mms_retry_failed">Pildi ei saanud uuesti saata. Kontrolli levi ja proovi uuesti.</string>
+    <string name="tap_role_not_granted">Android ei määranud InboxIQ-d sinu SMS-rakenduseks. Saad selle valida seadete jaotises Vaikerakendused.</string>
+    <string name="tap_contact_no_number">Sellel kontaktil pole telefoninumbrit salvestatud.</string>
+    <string name="tap_mic_settings">InboxIQ-l on mikrofonile juurdepääs välja lülitatud. Lülita see sisse seadetes jaotises Load.</string>
+    <string name="tap_share_failed">Seda ei saanud jagada. Ükski rakendus selles telefonis ei saa seda vastu võtta.</string>
+    <string name="tap_numbers_blocked">Blokeeritud. Saad numbreid deblokeerida seadete jaotises Blokeeritud numbrid.</string>
+    <string name="tap_no_file_picker">Selles telefonis pole failivalijat, seetõttu ei saa varukoopiaid siin salvestada ega taastada.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Չստացվեց։ Խնդրում ենք փորձել նորից։</string>
+    <string name="tap_no_settings">Այս հեռախոսում չհաջողվեց բացել Կարգավորումները։</string>
+    <string name="tap_app_unavailable">Չհաջողվեց բացել այդ հավելվածը։</string>
+    <string name="tap_send_not_default">Չուղարկվեց։ InboxIQ-ը կարող է SMS ուղարկել միայն այն ժամանակ, երբ այն ձեր լռելյայն SMS հավելվածն է։</string>
+    <string name="tap_send_failed">Չհաջողվեց ուղարկել այս հաղորդագրությունը։ Ստուգեք ազդանշանը և SIM-ը, ապա փորձեք նորից։</string>
+    <string name="tap_sms_retry_manual">InboxIQ-ը չի կարող ինքնուրույն նորից ուղարկել չհաջողված SMS-ը։ Պատճենեք այն և ուղարկեք նորից։</string>
+    <string name="tap_mms_retrying">Նկարը նորից է ուղարկվում</string>
+    <string name="tap_mms_retry_failed">Չհաջողվեց նորից ուղարկել նկարը։ Ստուգեք ազդանշանը և փորձեք նորից։</string>
+    <string name="tap_role_not_granted">Android-ը InboxIQ-ին որպես SMS հավելված չնշանակեց։ Կարող եք այն ընտրել Լռելյայն հավելվածների կարգավորումներում։</string>
+    <string name="tap_contact_no_number">Այս կոնտակտում հեռախոսահամար պահված չէ։</string>
+    <string name="tap_mic_settings">Խոսափողի հասանելիությունն անջատված է InboxIQ-ի համար։ Միացրեք այն Կարգավորումներում՝ Թույլտվություններ բաժնում։</string>
+    <string name="tap_share_failed">Չհաջողվեց կիսվել սրանով։ Այս հեռախոսի ոչ մի հավելված չի կարող այն ընդունել։</string>
+    <string name="tap_numbers_blocked">Արգելափակված է։ Համարների արգելափակումը կարող եք հանել Կարգավորումներում՝ Արգելափակված համարներ բաժնից։</string>
+    <string name="tap_no_file_picker">Այս հեռախոսում ֆայլերի ընտրիչ չկա, ուստի պահուստները այստեղ չեն կարող պահվել կամ վերականգնվել։</string>
+</resources>

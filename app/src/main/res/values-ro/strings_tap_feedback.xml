@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Nu a funcionat. Încearcă din nou.</string>
+    <string name="tap_no_settings">Setările nu au putut fi deschise pe acest telefon.</string>
+    <string name="tap_app_unavailable">Aplicația nu a putut fi deschisă.</string>
+    <string name="tap_send_not_default">Nu s-a trimis: InboxIQ poate trimite SMS-uri doar cât timp este aplicația ta SMS implicită.</string>
+    <string name="tap_send_failed">Nu s-a putut trimite acest mesaj. Verifică semnalul și cartela SIM, apoi încearcă din nou.</string>
+    <string name="tap_sms_retry_manual">InboxIQ nu poate retrimite singur un SMS eșuat. Copiază-l și trimite-l din nou.</string>
+    <string name="tap_mms_retrying">Se retrimite imaginea</string>
+    <string name="tap_mms_retry_failed">Imaginea nu a putut fi retrimisă. Verifică semnalul, apoi încearcă din nou.</string>
+    <string name="tap_role_not_granted">Android nu a setat InboxIQ ca aplicație SMS. O poți alege din Setări, la Aplicații implicite.</string>
+    <string name="tap_contact_no_number">Acest contact nu are un număr de telefon salvat.</string>
+    <string name="tap_mic_settings">Accesul la microfon este dezactivat pentru InboxIQ. Activează-l în Setări, la Permisiuni.</string>
+    <string name="tap_share_failed">Nu s-a putut partaja. Nicio aplicație de pe acest telefon nu o poate primi.</string>
+    <string name="tap_numbers_blocked">Blocat. Poți debloca numere din Setări, la Numere blocate.</string>
+    <string name="tap_no_file_picker">Acest telefon nu are un selector de fișiere, așa că backup-urile nu pot fi salvate sau restaurate aici.</string>
+</resources>

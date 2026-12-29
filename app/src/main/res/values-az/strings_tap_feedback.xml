@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Alınmadı. Yenidən cəhd edin.</string>
+    <string name="tap_no_settings">Bu telefonda Ayarlar açıla bilmədi.</string>
+    <string name="tap_app_unavailable">Həmin tətbiq açıla bilmədi.</string>
+    <string name="tap_send_not_default">Göndərilmədi: InboxIQ yalnız standart SMS tətbiqiniz olduqda mesaj göndərə bilər.</string>
+    <string name="tap_send_failed">Bu mesaj göndərilə bilmədi. Siqnalı və SIM-kartı yoxlayın, sonra yenidən cəhd edin.</string>
+    <string name="tap_sms_retry_manual">InboxIQ uğursuz mesajı özü yenidən göndərə bilməz. Kopyalayın və yenidən göndərin.</string>
+    <string name="tap_mms_retrying">Şəkil yenidən göndərilir</string>
+    <string name="tap_mms_retry_failed">Şəkil yenidən göndərilə bilmədi. Siqnalı yoxlayın, sonra yenidən cəhd edin.</string>
+    <string name="tap_role_not_granted">Android InboxIQ-ni SMS tətbiqiniz etmədi. Bunu Defolt tətbiqlər ayarlarında seçə bilərsiniz.</string>
+    <string name="tap_contact_no_number">Bu kontaktda yadda saxlanılmış telefon nömrəsi yoxdur.</string>
+    <string name="tap_mic_settings">InboxIQ üçün mikrofon icazəsi söndürülüb. Ayarlar bölməsində, İcazələr altında yandırın.</string>
+    <string name="tap_share_failed">Bunu paylaşmaq olmadı. Bu telefonda onu qəbul edə bilən tətbiq yoxdur.</string>
+    <string name="tap_numbers_blocked">Bloklandı. Ayarlar bölməsində, Bloklanmış nömrələr altında nömrələrin blokunu aça bilərsiniz.</string>
+    <string name="tap_no_file_picker">Bu telefonda fayl seçicisi yoxdur, buna görə ehtiyat nüsxələr burada saxlanıla və ya bərpa edilə bilməz.</string>
+</resources>

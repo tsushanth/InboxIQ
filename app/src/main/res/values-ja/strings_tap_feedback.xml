@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">うまくいきませんでした。もう一度お試しください。</string>
+    <string name="tap_no_settings">この端末で設定を開けませんでした。</string>
+    <string name="tap_app_unavailable">そのアプリを開けませんでした。</string>
+    <string name="tap_send_not_default">送信されていません。InboxIQは、デフォルトのSMSアプリに設定されている場合のみメッセージを送信できます。</string>
+    <string name="tap_send_failed">このメッセージを送信できませんでした。電波状況とSIMを確認して、もう一度お試しください。</string>
+    <string name="tap_sms_retry_manual">InboxIQでは、送信に失敗したSMSを自動で再送信できません。コピーして、もう一度送信してください。</string>
+    <string name="tap_mms_retrying">画像を再送信しています</string>
+    <string name="tap_mms_retry_failed">画像を再送信できませんでした。電波状況を確認して、もう一度お試しください。</string>
+    <string name="tap_role_not_granted">AndroidでInboxIQがSMSアプリに設定されませんでした。デフォルトのアプリの設定から選択できます。</string>
+    <string name="tap_contact_no_number">この連絡先には電話番号が保存されていません。</string>
+    <string name="tap_mic_settings">InboxIQのマイクへのアクセスがオフになっています。設定の「権限」からオンにしてください。</string>
+    <string name="tap_share_failed">共有できませんでした。この端末にこれを受け取れるアプリがありません。</string>
+    <string name="tap_numbers_blocked">ブロックされました。設定の「ブロックした番号」からブロックを解除できます。</string>
+    <string name="tap_no_file_picker">この端末にはファイルピッカーがないため、ここではバックアップを保存または復元できません。</string>
+</resources>

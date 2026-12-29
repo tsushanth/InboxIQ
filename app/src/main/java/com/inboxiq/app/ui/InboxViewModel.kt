@@ -89,8 +89,30 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
     fun search(query: String): Flow<List<MessageEntity>> =
         if (query.isBlank()) flowOf(emptyList()) else db.messageDao().searchMessagesLiteral(SearchLogic.escapeLike(query.trim()))
 
+    /**
+     * Runs a tap's work. A failure (a database error, a provider that refuses) used to crash the app or vanish; now it
+     * says so in the snackbar every screen shows.
+     */
     fun launch(block: suspend () -> Unit) {
-        viewModelScope.launch { block() }
+        viewModelScope.launch {
+            try {
+                block()
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                TapFeedback.report("action", e)
+                say(app.getString(R.string.tap_error_generic))
+            }
+        }
+    }
+
+    /** One-line message in the shared snackbar; [actionLabel] + [onAction] add a button. */
+    fun say(text: String, actionLabel: String? = null, onAction: (() -> Unit)? = null) {
+        viewModelScope.launch {
+            snackbar.currentSnackbarData?.dismiss()
+            val r = snackbar.showSnackbar(text, actionLabel = actionLabel, duration = if (actionLabel != null) SnackbarDuration.Long else SnackbarDuration.Short)
+            if (r == SnackbarResult.ActionPerformed) onAction?.invoke()
+        }
     }
 
     fun threadState(address: String) = db.threadStateDao().observe(address)
@@ -119,7 +141,7 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
     // ---------------- actions with undo ----------------
 
     fun deleteThreads(addresses: Set<String>) {
-        viewModelScope.launch {
+        launch {
             val snapshots = addresses.map { actions.delete(it) }
             val text = app.resources.getQuantityString(R.plurals.snack_conversations_deleted, snapshots.size, snapshots.size)
             snackbar.currentSnackbarData?.dismiss()
@@ -130,7 +152,7 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun deleteMessage(id: Long) {
-        viewModelScope.launch {
+        launch {
             val removed = actions.deleteMessage(id) ?: return@launch
             snackbar.currentSnackbarData?.dismiss()
             val result = snackbar.showSnackbar(app.getString(R.string.snack_message_deleted), actionLabel = undo, duration = SnackbarDuration.Long)
@@ -139,7 +161,7 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun archive(addresses: Set<String>, archived: Boolean) {
-        viewModelScope.launch {
+        launch {
             addresses.forEach { actions.setArchived(it, archived) }
             snackbar.currentSnackbarData?.dismiss()
             val text = app.resources.getQuantityString(if (archived) R.plurals.snack_conversations_archived else R.plurals.snack_conversations_unarchived, addresses.size, addresses.size)
@@ -150,7 +172,7 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
 
     /** Pin or unpin, and say so (a snackbar is announced by screen readers; the pin icon alone is not a confirmation). */
     fun pin(addresses: Set<String>, pinned: Boolean) {
-        viewModelScope.launch {
+        launch {
             addresses.forEach { actions.setPinned(it, pinned) }
             snackbar.currentSnackbarData?.dismiss()
             val text = app.resources.getQuantityString(if (pinned) R.plurals.snack_conversations_pinned else R.plurals.snack_conversations_unpinned, addresses.size, addresses.size)
@@ -160,21 +182,49 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun mute(addresses: Set<String>, choice: MuteDuration?) {
-        viewModelScope.launch {
+        launch {
             val until = choice?.until(System.currentTimeMillis())
             addresses.forEach { actions.setMutedUntil(it, until) }
         }
     }
 
-    /** Sends a text now, or after the user's undo window. Pictures always go straight out. */
+    /**
+     * Sends a text now, or after the user's undo window. Pictures always go straight out. A hand-off the radio refuses
+     * (no SIM, airplane mode, no SMS permission, an invalid number) used to crash the app: the row is already marked
+     * failed by SmsSender, so here it is only said.
+     */
     fun sendText(address: String, body: String) {
         val app = getApplication<Application>()
         viewModelScope.launch {
-            val secs = SendPreferences.undoSeconds(app)
-            if (secs <= 0) { SmsSender.send(app, address, body); return@launch }
-            val id = ScheduledSend.schedule(app, address, body, System.currentTimeMillis() + secs * 1_000L, isUndoWindow = true)
-            delay(secs * 1_000L)
-            ScheduledSend.dispatch(app, id)
+            try {
+                val secs = SendPreferences.undoSeconds(app)
+                if (secs <= 0) { SmsSender.send(app, address, body); return@launch }
+                val id = ScheduledSend.schedule(app, address, body, System.currentTimeMillis() + secs * 1_000L, isUndoWindow = true)
+                delay(secs * 1_000L)
+                ScheduledSend.dispatch(app, id)
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                TapFeedback.report("send", e)
+                // Not the default SMS app: the thread screen already said why (tap_send_not_default).
+                if (com.inboxiq.app.sms.DefaultSmsRole.isDefault(app)) say(app.getString(R.string.tap_send_failed))
+            }
+        }
+    }
+
+    /**
+     * "Retry now" under a failed message. Pictures are handed to the radio again; a plain text has no resend path
+     * (MmsSender.retry only knows pictures), so it says how to send it again and offers to copy it.
+     */
+    fun retryMessage(id: Long, copy: (String) -> Unit) {
+        launch {
+            val msg = db.messageDao().getById(id)
+            when {
+                msg == null -> say(app.getString(R.string.tap_error_generic))
+                msg.imagePartUri == null -> say(app.getString(R.string.tap_sms_retry_manual), app.getString(R.string.ui_copy_text)) { copy(msg.body) }
+                com.inboxiq.app.sms.MmsSender.retry(app, msg) -> say(app.getString(R.string.tap_mms_retrying))
+                else -> say(app.getString(R.string.tap_mms_retry_failed))
+            }
         }
     }
 
@@ -186,7 +236,15 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun schedule(address: String, body: String, at: Long) {
-        viewModelScope.launch { ScheduledSend.schedule(getApplication(), address, body, at, isUndoWindow = false) }
+        launch { ScheduledSend.schedule(getApplication(), address, body, at, isUndoWindow = false) }
+    }
+
+    /** Blocking a number changes nothing in the list, so say it happened and where to undo it. */
+    fun block(addresses: Set<String>) {
+        launch {
+            addresses.forEach { actions.setBlocked(it, true) }
+            say(app.getString(R.string.tap_numbers_blocked))
+        }
     }
 
     // ---------------- backup ----------------

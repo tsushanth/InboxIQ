@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">कुछ गड़बड़ हो गई। कृपया फिर से कोशिश करें।</string>
+    <string name="tap_no_settings">इस फ़ोन पर सेटिंग नहीं खुल सकी।</string>
+    <string name="tap_app_unavailable">वह ऐप नहीं खुल सका।</string>
+    <string name="tap_send_not_default">भेजा नहीं गया: InboxIQ केवल तभी मैसेज भेज सकता है जब वह आपका डिफ़ॉल्ट SMS ऐप हो।</string>
+    <string name="tap_send_failed">यह मैसेज नहीं भेजा जा सका। सिग्नल और SIM जाँचें, फिर से कोशिश करें।</string>
+    <string name="tap_sms_retry_manual">InboxIQ खुद से विफल मैसेज दोबारा नहीं भेज सकता। इसे कॉपी करके फिर से भेजें।</string>
+    <string name="tap_mms_retrying">फ़ोटो फिर से भेजी जा रही है</string>
+    <string name="tap_mms_retry_failed">फ़ोटो फिर से नहीं भेजी जा सकी। सिग्नल जाँचें, फिर से कोशिश करें।</string>
+    <string name="tap_role_not_granted">Android ने InboxIQ को आपका SMS ऐप नहीं बनाया। आप इसे डिफ़ॉल्ट ऐप्स सेटिंग में चुन सकते हैं।</string>
+    <string name="tap_contact_no_number">इस संपर्क में कोई फ़ोन नंबर सेव नहीं है।</string>
+    <string name="tap_mic_settings">InboxIQ के लिए माइक्रोफ़ोन की अनुमति बंद है। सेटिंग में, अनुमतियाँ के अंतर्गत इसे चालू करें।</string>
+    <string name="tap_share_failed">इसे शेयर नहीं किया जा सका। इस फ़ोन का कोई भी ऐप इसे स्वीकार नहीं कर सकता।</string>
+    <string name="tap_numbers_blocked">ब्लॉक किया गया। आप सेटिंग में, ब्लॉक किए गए नंबर के अंतर्गत नंबर अनब्लॉक कर सकते हैं।</string>
+    <string name="tap_no_file_picker">इस फ़ोन में फ़ाइल पिकर नहीं है, इसलिए बैकअप यहाँ सेव या रीस्टोर नहीं किए जा सकते।</string>
+</resources>

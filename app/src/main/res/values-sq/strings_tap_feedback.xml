@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Nuk funksionoi. Provoni përsëri.</string>
+    <string name="tap_no_settings">Cilësimet nuk mund të hapen në këtë telefon.</string>
+    <string name="tap_app_unavailable">Nuk mund ta hap këtë aplikacion.</string>
+    <string name="tap_send_not_default">Nuk u dërgua: InboxIQ mund të dërgojë mesazhe vetëm kur është aplikacioni juaj i parazgjedhur për SMS.</string>
+    <string name="tap_send_failed">Nuk u dërgua ky mesazh. Kontrolloni sinjalin dhe kartën SIM, pastaj provoni përsëri.</string>
+    <string name="tap_sms_retry_manual">InboxIQ nuk mund ta ridërgojë vetë mesazhin e dështuar. Kopjojeni dhe dërgojeni përsëri.</string>
+    <string name="tap_mms_retrying">Duke ridërguar fotografinë</string>
+    <string name="tap_mms_retry_failed">Nuk u ridërgua fotografia. Kontrolloni sinjalin, pastaj provoni përsëri.</string>
+    <string name="tap_role_not_granted">Android nuk e bëri InboxIQ aplikacionin tuaj për SMS. Mund ta zgjidhni te Cilësimet e Aplikacioneve të parazgjedhura.</string>
+    <string name="tap_contact_no_number">Ky kontakt nuk ka numër telefoni të ruajtur.</string>
+    <string name="tap_mic_settings">Qasja te mikrofoni është e çaktivizuar për InboxIQ. Aktivizojeni te Cilësimet, nën Lejet.</string>
+    <string name="tap_share_failed">Nuk mund ta ndaj këtë. Asnjë aplikacion në këtë telefon nuk mund ta pranojë.</string>
+    <string name="tap_numbers_blocked">I bllokuar. Mund t\'i zhbllokoni numrat te Cilësimet, nën Numrat e bllokuar.</string>
+    <string name="tap_no_file_picker">Ky telefon nuk ka zgjedhës skedarësh, ndaj kopjet rezervë nuk mund të ruhen ose rikthehen këtu.</string>
+</resources>

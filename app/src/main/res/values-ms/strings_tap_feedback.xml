@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Tindakan tidak berjaya. Sila cuba lagi.</string>
+    <string name="tap_no_settings">Tidak dapat membuka Tetapan pada telefon ini.</string>
+    <string name="tap_app_unavailable">Tidak dapat membuka apl itu.</string>
+    <string name="tap_send_not_default">Tidak dihantar: InboxIQ hanya boleh menghantar mesej semasa ia apl SMS lalai anda.</string>
+    <string name="tap_send_failed">Mesej ini tidak dapat dihantar. Semak isyarat dan SIM anda, kemudian cuba lagi.</string>
+    <string name="tap_sms_retry_manual">InboxIQ tidak boleh menghantar semula mesej yang gagal dengan sendirinya. Salin dan hantar semula.</string>
+    <string name="tap_mms_retrying">Menghantar semula gambar</string>
+    <string name="tap_mms_retry_failed">Tidak dapat menghantar semula gambar. Semak isyarat anda, kemudian cuba lagi.</string>
+    <string name="tap_role_not_granted">Android tidak menjadikan InboxIQ apl SMS anda. Anda boleh memilihnya dalam tetapan Apl lalai.</string>
+    <string name="tap_contact_no_number">Kenalan itu tidak mempunyai nombor telefon yang disimpan.</string>
+    <string name="tap_mic_settings">Akses mikrofon dimatikan untuk InboxIQ. Hidupkannya dalam Tetapan, di bawah Kebenaran.</string>
+    <string name="tap_share_failed">Tidak dapat berkongsi ini. Tiada apl pada telefon ini yang boleh menerimanya.</string>
+    <string name="tap_numbers_blocked">Disekat. Anda boleh menyahsekat nombor dalam Tetapan, di bawah Nombor yang disekat.</string>
+    <string name="tap_no_file_picker">Telefon ini tiada pemilih fail, jadi sandaran tidak boleh disimpan atau dipulihkan di sini.</string>
+</resources>
