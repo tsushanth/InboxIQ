@@ -24,6 +24,20 @@ enum class FunnelStep(val label: String) {
     NOTIF_PERMISSION_DENIED("Notification permission refused"), // i18n-ok: debug-only setup log label
     NOTIF_SETTING_ON("Message notifications switched on"), // i18n-ok: debug-only setup log label
     NOTIF_SETTING_OFF("Message notifications switched off"), // i18n-ok: debug-only setup log label
+    // Google Play's in-app update dialog (RatingKit-Android :update, offline mode; see InboxIqApp). Same local-only log.
+    UPDATE_PROMPT_SHOWN("Play update dialog shown"), // i18n-ok: debug-only setup log label
+    UPDATE_ACCEPTED("Play update accepted"), // i18n-ok: debug-only setup log label
+    UPDATE_DISMISSED("Play update dismissed"), // i18n-ok: debug-only setup log label
+    UPDATE_INSTALLED("Play update installed"), // i18n-ok: debug-only setup log label
+}
+
+/** InAppUpdate event name -> local funnel step; null for names the offline mode never sends. */
+fun updateEventStep(name: String): FunnelStep? = when (name) {
+    "update_prompt_shown" -> FunnelStep.UPDATE_PROMPT_SHOWN
+    "update_accepted" -> FunnelStep.UPDATE_ACCEPTED
+    "update_dismissed" -> FunnelStep.UPDATE_DISMISSED
+    "update_installed" -> FunnelStep.UPDATE_INSTALLED
+    else -> null
 }
 
 /** Notification event hooks (notif_shown / notif_opened / notif_permission), recorded in the local [FunnelLog]. */

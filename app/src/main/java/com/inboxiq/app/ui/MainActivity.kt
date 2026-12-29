@@ -340,11 +340,19 @@ class MainActivity : ComponentActivity() {
                 kotlinx.coroutines.delay(1_500)
                 if (!hasWindowFocus() || vm.screen != Screen.Inbox) return@LaunchedEffect
                 com.inboxiq.app.rating.ReplyMoment.onCalmScreen(this@MainActivity)
+                // Play's in-app update dialog: only after a confirmed send (InAppUpdate.noteCalmMoment in ReplyMoment), and
+                // never in a session where the review card or Enjoying? appeared (the module checks RatingKit).
+                com.kreativekoala.update.InAppUpdate.onHomeResumed(this@MainActivity)
                 kotlinx.coroutines.delay(2_500)
                 if (hasWindowFocus() && vm.screen == Screen.Inbox && !com.kreativekoala.ratingkit.RatingKit.askedThisSession()) {
                     com.kreativekoala.enjoy.Enjoy.maybeShow(this@MainActivity, "after_reply")
                 }
             }
+        }
+
+        // Leaving the inbox for another screen (no activity pause) cancels this visit's pending Play update prompt.
+        if (screen == Screen.Inbox) {
+            androidx.compose.runtime.DisposableEffect(Unit) { onDispose { com.kreativekoala.update.InAppUpdate.onHomeLeft() } }
         }
 
         BackHandler(enabled = screen != Screen.Inbox) {

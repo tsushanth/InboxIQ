@@ -62,6 +62,21 @@ class InboxIqApp : Application() {
             this,
             com.kreativekoala.enjoy.Enjoy.Config(appName = "InboxIQ", sink = com.kreativekoala.enjoy.EmailSink(com.inboxiq.app.crash.CrashReports.SUPPORT_EMAIL)),
         )
+        // Google Play's own in-app update dialog (RatingKit-Android :update), offline mode (owner Yes 2026-12-29): no flag
+        // fetch, no What's new card, no network call from the module (Play's API talks to the Play Store app), no permission.
+        // Always on, with the module's quiet-moment rules: after a confirmed send (ReplyMoment), back on the inbox.
+        // Events go to the local FunnelLog (debug builds only, never leaves the phone) and logcat.
+        com.kreativekoala.update.InAppUpdate.init(
+            this,
+            com.kreativekoala.update.InAppUpdate.Config(
+                remoteFlag = false,
+                whatsNew = false,
+                analytics = { name, params ->
+                    android.util.Log.i("UpdateEvents", "$name $params")
+                    com.inboxiq.app.firstrun.updateEventStep(name)?.let { com.inboxiq.app.firstrun.FunnelLog(this).record(it) }
+                },
+            ),
+        )
         com.inboxiq.app.feature.RelayFeatures.instance.onAppStart(this)
     }
 }
