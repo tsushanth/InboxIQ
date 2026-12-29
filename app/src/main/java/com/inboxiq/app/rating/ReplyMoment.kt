@@ -34,6 +34,8 @@ object ReplyMoment {
         }
         RatingKit.recordSuccess(context)
         com.kreativekoala.enjoy.Enjoy.recordSuccess(context, action = "message_sent")
+        // Also the calm moment for Play's in-app update dialog: it only marks it; the next inbox visit may use it.
+        com.kreativekoala.update.InAppUpdate.noteCalmMoment()
         Log.d(TAG, "rating moment: confirmed send $messageId")
     }
 

@@ -39,6 +39,17 @@ val enjoyDir: File? = ratingkitDir?.let { File(it.parentFile, "enjoy") }?.takeIf
 include(":enjoy")
 project(":enjoy").projectDir = enjoyDir ?: file("enjoy-stub")
 gradle.extra["enjoyIsStub"] = enjoyDir == null
+// :update (Google Play's own in-app update dialog, offline mode: no flag fetch, no What's new card) sits next to :ratingkit
+// in the same private repository and needs :whatsnew there at compile time (never started in InboxIQ). update-stub does nothing.
+val updateDir: File? = ratingkitDir?.let { File(it.parentFile, "update") }?.takeIf { File(it, "build.gradle.kts").isFile }
+val whatsnewDir: File? = ratingkitDir?.let { File(it.parentFile, "whatsnew") }?.takeIf { File(it, "build.gradle.kts").isFile }
+include(":update")
+project(":update").projectDir = if (updateDir != null && whatsnewDir != null) updateDir else file("update-stub")
+if (updateDir != null && whatsnewDir != null) {
+    include(":whatsnew")
+    project(":whatsnew").projectDir = whatsnewDir
+}
+gradle.extra["updateIsStub"] = updateDir == null || whatsnewDir == null
 // UserSignalKit (the "Send feedback" question, app/.../feedback/ExitFeedback.kt) is also a separate, non-public repository.
 // Found in this order: -Pusersignal.dir=<path> or $USERSIGNAL_DIR, ~/Documents/GitHub/UserSignalKit-Android/usersignal,
 // ../UserSignalKit-Android/usersignal; otherwise usersignal-stub (same API, never grants a question, so "Send feedback"
