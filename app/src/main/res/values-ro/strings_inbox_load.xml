@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Nu s-au putut încărca mesajele</string>
+    <string name="inbox_load_failed_body">A apărut o eroare la citirea mesajelor. Atinge Încearcă din nou.</string>
+    <string name="inbox_load_retry">Încearcă din nou</string>
+</resources>

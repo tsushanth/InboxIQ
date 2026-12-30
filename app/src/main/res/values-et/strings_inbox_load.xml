@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Sõnumite laadimine ebaõnnestus</string>
+    <string name="inbox_load_failed_body">Sõnumite lugemisel tekkis viga. Puudutage nuppu Proovi uuesti.</string>
+    <string name="inbox_load_retry">Proovi uuesti</string>
+</resources>

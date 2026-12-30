@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">ไม่สามารถโหลดข้อความได้</string>
+    <string name="inbox_load_failed_body">เกิดข้อผิดพลาดขณะอ่านข้อความของคุณ แตะ ลองใหม่</string>
+    <string name="inbox_load_retry">ลองใหม่</string>
+</resources>

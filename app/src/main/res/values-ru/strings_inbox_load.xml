@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Не удалось загрузить сообщения</string>
+    <string name="inbox_load_failed_body">Произошла ошибка при чтении сообщений. Нажмите «Повторить», чтобы попробовать снова.</string>
+    <string name="inbox_load_retry">Повторить</string>
+</resources>

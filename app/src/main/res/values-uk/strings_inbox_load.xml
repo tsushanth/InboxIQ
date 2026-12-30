@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Не вдалося завантажити повідомлення</string>
+    <string name="inbox_load_failed_body">Під час читання повідомлень виникла помилка. Натисніть «Повторити», щоб спробувати ще раз.</string>
+    <string name="inbox_load_retry">Повторити</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Viestien lataaminen ei onnistunut</string>
+    <string name="inbox_load_failed_body">Viestien lukemisessa tapahtui virhe. Napauta Yritä uudelleen.</string>
+    <string name="inbox_load_retry">Yritä uudelleen</string>
+</resources>

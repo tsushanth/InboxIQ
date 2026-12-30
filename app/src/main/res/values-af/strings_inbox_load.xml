@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Kon nie jou boodskappe laai nie</string>
+    <string name="inbox_load_failed_body">Iets het verkeerd gegaan met die lees van jou boodskappe. Tik op Probeer weer.</string>
+    <string name="inbox_load_retry">Probeer weer</string>
+</resources>

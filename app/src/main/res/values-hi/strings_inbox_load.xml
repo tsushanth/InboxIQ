@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">आपके संदेश लोड नहीं हो पाए</string>
+    <string name="inbox_load_failed_body">आपके संदेश पढ़ते समय कुछ गड़बड़ हो गई। पुनः प्रयास करें पर टैप करें।</string>
+    <string name="inbox_load_retry">पुनः प्रयास करें</string>
+</resources>

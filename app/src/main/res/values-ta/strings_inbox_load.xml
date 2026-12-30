@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">உங்கள் செய்திகளை ஏற்ற முடியவில்லை</string>
+    <string name="inbox_load_failed_body">உங்கள் செய்திகளைப் படிக்கும்போது சிக்கல் ஏற்பட்டது. மீண்டும் முயற்சி என்பதைத் தட்டவும்.</string>
+    <string name="inbox_load_retry">மீண்டும் முயற்சி</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Таны мессежүүдийг ачаалж чадсангүй</string>
+    <string name="inbox_load_failed_body">Мессеж унших явцад алдаа гарлаа. Дахин оролдох товчийг дарна уу.</string>
+    <string name="inbox_load_retry">Дахин оролдох</string>
+</resources>

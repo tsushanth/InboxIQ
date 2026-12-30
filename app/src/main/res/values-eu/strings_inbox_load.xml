@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Ezin izan dira mezuak kargatu</string>
+    <string name="inbox_load_failed_body">Errore bat gertatu da mezuak irakurtzean. Sakatu Saiatu berriro.</string>
+    <string name="inbox_load_retry">Saiatu berriro</string>
+</resources>

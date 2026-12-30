@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Съобщенията ви не можаха да се заредят</string>
+    <string name="inbox_load_failed_body">Възникна грешка при четенето на съобщенията ви. Докоснете „Опитай отново“.</string>
+    <string name="inbox_load_retry">Опитай отново</string>
+</resources>

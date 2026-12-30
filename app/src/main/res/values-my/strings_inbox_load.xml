@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">သင့်စာတိုများ ဖွင့်မရပါ</string>
+    <string name="inbox_load_failed_body">သင့်စာတိုများ ဖတ်ရာတွင် အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်။ ပြန်ကြိုးစားပါ ကို နှိပ်ပါ။</string>
+    <string name="inbox_load_retry">ပြန်ကြိုးစားပါ</string>
+</resources>

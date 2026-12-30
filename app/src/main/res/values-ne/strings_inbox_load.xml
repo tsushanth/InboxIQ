@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">तपाईंका सन्देशहरू लोड गर्न सकिएन</string>
+    <string name="inbox_load_failed_body">तपाईंका सन्देशहरू पढ्दा समस्या भयो। पुनः प्रयास गर्नुहोस् मा ट्याप गर्नुहोस्।</string>
+    <string name="inbox_load_retry">पुनः प्रयास गर्नुहोस्</string>
+</resources>

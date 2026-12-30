@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Не можеше да се вчитаат вашите пораки</string>
+    <string name="inbox_load_failed_body">Настана грешка при читањето на пораките. Допрете Обиди се повторно.</string>
+    <string name="inbox_load_retry">Обиди се повторно</string>
+</resources>

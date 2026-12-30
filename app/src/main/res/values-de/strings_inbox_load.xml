@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Nachrichten konnten nicht geladen werden</string>
+    <string name="inbox_load_failed_body">Beim Lesen deiner Nachrichten ist ein Fehler aufgetreten. Tippe auf „Wiederholen“.</string>
+    <string name="inbox_load_retry">Wiederholen</string>
+</resources>

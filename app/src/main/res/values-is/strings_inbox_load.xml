@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Ekki tókst að hlaða skilaboðunum þínum</string>
+    <string name="inbox_load_failed_body">Villa kom upp við lestur skilaboðanna þinna. Pikkaðu á Reyna aftur.</string>
+    <string name="inbox_load_retry">Reyna aftur</string>
+</resources>

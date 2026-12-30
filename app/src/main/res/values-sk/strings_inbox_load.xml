@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Správy sa nepodarilo načítať</string>
+    <string name="inbox_load_failed_body">Pri čítaní správ sa vyskytla chyba. Klepnite na Skúsiť znova.</string>
+    <string name="inbox_load_retry">Skúsiť znova</string>
+</resources>

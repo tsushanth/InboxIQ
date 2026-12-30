@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">לא ניתן לטעון את ההודעות שלך</string>
+    <string name="inbox_load_failed_body">אירעה שגיאה בזמן קריאת ההודעות שלך. יש להקיש על ניסיון חוזר.</string>
+    <string name="inbox_load_retry">ניסיון חוזר</string>
+</resources>

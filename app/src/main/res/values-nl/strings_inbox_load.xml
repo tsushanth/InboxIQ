@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Berichten konden niet worden geladen</string>
+    <string name="inbox_load_failed_body">Er is iets misgegaan bij het lezen van je berichten. Tik op Opnieuw proberen.</string>
+    <string name="inbox_load_retry">Opnieuw proberen</string>
+</resources>

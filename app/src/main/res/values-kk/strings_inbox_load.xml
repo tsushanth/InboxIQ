@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Хабарламаларды жүктеу мүмкін болмады</string>
+    <string name="inbox_load_failed_body">Хабарламаларды оқу кезінде қате орын алды. Қайталап көру үшін «Қайталау» түймесін басыңыз.</string>
+    <string name="inbox_load_retry">Қайталау</string>
+</resources>

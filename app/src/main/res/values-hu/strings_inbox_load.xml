@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Az üzeneteket nem sikerült betölteni</string>
+    <string name="inbox_load_failed_body">Hiba történt az üzenetek olvasása közben. Koppintson az Újrapróbálás gombra.</string>
+    <string name="inbox_load_retry">Újrapróbálás</string>
+</resources>

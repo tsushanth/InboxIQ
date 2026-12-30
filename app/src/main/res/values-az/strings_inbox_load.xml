@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Mesajlarınızı yükləmək olmadı</string>
+    <string name="inbox_load_failed_body">Mesajlarınızı oxuyarkən xəta baş verdi. Yenidən cəhd etmək üçün «Yenidən cəhd edin» düyməsinə toxunun.</string>
+    <string name="inbox_load_retry">Yenidən cəhd edin</string>
+</resources>

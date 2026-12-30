@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">ನಿಮ್ಮ ಸಂದೇಶಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="inbox_load_failed_body">ನಿಮ್ಮ ಸಂದೇಶಗಳನ್ನು ಓದುವಾಗ ಏನೋ ತಪ್ಪಾಯಿತು. ಮರುಪ್ರಯತ್ನಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="inbox_load_retry">ಮರುಪ್ರಯತ್ನಿಸಿ</string>
+</resources>

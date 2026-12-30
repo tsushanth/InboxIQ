@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Nepavyko įkelti pranešimų</string>
+    <string name="inbox_load_failed_body">Skaitant pranešimus įvyko klaida. Palieskite Bandyti dar kartą.</string>
+    <string name="inbox_load_retry">Bandyti dar kartą</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Не могу да учитам поруке</string>
+    <string name="inbox_load_failed_body">Дошло је до грешке при читању порука. Додирните Покушај поново.</string>
+    <string name="inbox_load_retry">Покушај поново</string>
+</resources>

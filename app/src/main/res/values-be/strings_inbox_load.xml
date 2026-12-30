@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Не ўдалося загрузіць вашы паведамленні</string>
+    <string name="inbox_load_failed_body">Пры чытанні паведамленняў адбылася памылка. Націсніце «Паўтарыць», каб спрабаваць яшчэ раз.</string>
+    <string name="inbox_load_retry">Паўтарыць</string>
+</resources>

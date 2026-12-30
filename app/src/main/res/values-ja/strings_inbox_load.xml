@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">メッセージを読み込めませんでした</string>
+    <string name="inbox_load_failed_body">メッセージの読み込み中にエラーが発生しました。「再試行」をタップしてください。</string>
+    <string name="inbox_load_retry">再試行</string>
+</resources>

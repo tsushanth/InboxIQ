@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Non se puideron cargar as túas mensaxes</string>
+    <string name="inbox_load_failed_body">Produciuse un erro ao ler as túas mensaxes. Toca en Repetir.</string>
+    <string name="inbox_load_retry">Repetir</string>
+</resources>
