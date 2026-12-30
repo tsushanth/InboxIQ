@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Inbox list could not be read (InboxViewModel.loadFailed): an error state with Retry, not an empty inbox. -->
+    <string name="inbox_load_failed_title">Couldn\'t load your messages</string>
+    <string name="inbox_load_failed_body">Something went wrong while reading your messages. Tap Retry to try again.</string>
+    <string name="inbox_load_retry">Retry</string>
+</resources>

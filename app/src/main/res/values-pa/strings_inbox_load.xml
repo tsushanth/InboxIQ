@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">ਤੁਹਾਡੇ ਸੁਨੇਹੇ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੇ</string>
+    <string name="inbox_load_failed_body">ਤੁਹਾਡੇ ਸੁਨੇਹੇ ਪੜ੍ਹਦੇ ਸਮੇਂ ਕੋਈ ਸਮੱਸਿਆ ਆਈ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="inbox_load_retry">ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+</resources>

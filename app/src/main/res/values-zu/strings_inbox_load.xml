@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Yehluleka ukulayisha imilayezo yakho</string>
+    <string name="inbox_load_failed_body">Kube nenkinga ngesikhathi ufunda imilayezo yakho. Thepha Zama futhi.</string>
+    <string name="inbox_load_retry">Zama futhi</string>
+</resources>

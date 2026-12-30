@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Nie udało się wczytać wiadomości</string>
+    <string name="inbox_load_failed_body">Wystąpił błąd podczas odczytu wiadomości. Stuknij Ponów, aby spróbować ponownie.</string>
+    <string name="inbox_load_retry">Ponów</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">No s\'han pogut carregar els missatges</string>
+    <string name="inbox_load_failed_body">S\'ha produït un error en llegir els missatges. Toca Torna-ho a provar.</string>
+    <string name="inbox_load_retry">Torna-ho a provar</string>
+</resources>

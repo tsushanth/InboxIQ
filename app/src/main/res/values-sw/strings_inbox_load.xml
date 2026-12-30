@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Imeshindwa kupakia ujumbe wako</string>
+    <string name="inbox_load_failed_body">Hitilafu imetokea wakati wa kusoma ujumbe wako. Gusa Jaribu tena.</string>
+    <string name="inbox_load_retry">Jaribu tena</string>
+</resources>

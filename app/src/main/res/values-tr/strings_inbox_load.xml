@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Mesajların yüklenemedi</string>
+    <string name="inbox_load_failed_body">Mesajların okunurken bir hata oluştu. Yeniden dene düğmesine dokunun.</string>
+    <string name="inbox_load_retry">Yeniden dene</string>
+</resources>

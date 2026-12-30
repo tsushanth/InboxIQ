@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Hindi ma-load ang iyong mga mensahe</string>
+    <string name="inbox_load_failed_body">May nangyaring mali habang binabasa ang iyong mga mensahe. I-tap ang Subukan muli.</string>
+    <string name="inbox_load_retry">Subukan muli</string>
+</resources>

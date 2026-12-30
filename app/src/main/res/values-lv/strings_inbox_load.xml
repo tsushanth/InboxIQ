@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Neizdevās ielādēt ziņas</string>
+    <string name="inbox_load_failed_body">Lasot ziņas, radās kļūda. Pieskarieties pie Mēģināt vēlreiz.</string>
+    <string name="inbox_load_retry">Mēģināt vēlreiz</string>
+</resources>

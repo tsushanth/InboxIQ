@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">ບໍ່ສາມາດໂຫຼດຂໍ້ຄວາມຂອງທ່ານໄດ້</string>
+    <string name="inbox_load_failed_body">ເກີດຂໍ້ຜິດພາດໃນການອ່ານຂໍ້ຄວາມຂອງທ່ານ. ແຕະ ລອງໃໝ່.</string>
+    <string name="inbox_load_retry">ລອງໃໝ່</string>
+</resources>

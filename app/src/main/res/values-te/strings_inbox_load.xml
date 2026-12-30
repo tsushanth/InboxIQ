@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">మీ సందేశాలను లోడ్ చేయలేకపోయాం</string>
+    <string name="inbox_load_failed_body">మీ సందేశాలను చదివేటప్పుడు సమస్య వచ్చింది. మళ్లీ ప్రయత్నించు నొక్కండి.</string>
+    <string name="inbox_load_retry">మళ్లీ ప్రయత్నించు</string>
+</resources>

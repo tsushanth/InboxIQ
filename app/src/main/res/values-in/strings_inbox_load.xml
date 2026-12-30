@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Pesan tidak dapat dimuat</string>
+    <string name="inbox_load_failed_body">Terjadi kesalahan saat membaca pesan Anda. Ketuk Coba lagi.</string>
+    <string name="inbox_load_retry">Coba lagi</string>
+</resources>

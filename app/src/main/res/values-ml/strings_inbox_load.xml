@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">നിങ്ങളുടെ സന്ദേശങ്ങൾ ലോഡ് ചെയ്യാനായില്ല</string>
+    <string name="inbox_load_failed_body">നിങ്ങളുടെ സന്ദേശങ്ങൾ വായിക്കുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക ടാപ്പ് ചെയ്യുക.</string>
+    <string name="inbox_load_retry">വീണ്ടും ശ്രമിക്കുക</string>
+</resources>

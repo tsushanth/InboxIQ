@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">آپ کے پیغامات لوڈ نہیں ہو سکے</string>
+    <string name="inbox_load_failed_body">آپ کے پیغامات پڑھتے وقت خرابی پیش آئی۔ دوبارہ کوشش کریں پر ٹیپ کریں۔</string>
+    <string name="inbox_load_retry">دوبارہ کوشش کریں</string>
+</resources>

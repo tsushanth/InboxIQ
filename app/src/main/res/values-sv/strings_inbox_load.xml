@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Det gick inte att läsa in dina meddelanden</string>
+    <string name="inbox_load_failed_body">Något gick fel när dina meddelanden lästes in. Tryck på Försök igen.</string>
+    <string name="inbox_load_retry">Försök igen</string>
+</resources>

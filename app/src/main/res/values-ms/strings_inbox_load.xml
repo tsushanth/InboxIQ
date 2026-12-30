@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Mesej anda tidak dapat dimuatkan</string>
+    <string name="inbox_load_failed_body">Ralat berlaku semasa membaca mesej anda. Ketik Cuba semula.</string>
+    <string name="inbox_load_retry">Cuba semula</string>
+</resources>

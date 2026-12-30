@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Kunne ikke indlæse dine beskeder</string>
+    <string name="inbox_load_failed_body">Der opstod en fejl under læsning af dine beskeder. Tryk på Prøv igen.</string>
+    <string name="inbox_load_retry">Prøv igen</string>
+</resources>

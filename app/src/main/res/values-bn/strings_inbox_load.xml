@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">আপনার বার্তাগুলি লোড করা যায়নি</string>
+    <string name="inbox_load_failed_body">আপনার বার্তাগুলি পড়ার সময় একটি সমস্যা হয়েছে। আবার চেষ্টা করতে «আবার চেষ্টা করুন» ট্যাপ করুন।</string>
+    <string name="inbox_load_retry">আবার চেষ্টা করুন</string>
+</resources>

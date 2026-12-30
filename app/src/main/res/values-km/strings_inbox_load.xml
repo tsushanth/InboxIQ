@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">មិនអាចផ្ទុកសារបានទេ</string>
+    <string name="inbox_load_failed_body">មានបញ្ហាកើតឡើងពេលអានសាររបស់អ្នក។ ចុច ព្យាយាមម្ដងទៀត។</string>
+    <string name="inbox_load_retry">ព្យាយាមម្ដងទៀត</string>
+</resources>

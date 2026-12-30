@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">No se pudieron cargar tus mensajes</string>
+    <string name="inbox_load_failed_body">Se produjo un error al leer tus mensajes. Toca Reintentar.</string>
+    <string name="inbox_load_retry">Reintentar</string>
+</resources>

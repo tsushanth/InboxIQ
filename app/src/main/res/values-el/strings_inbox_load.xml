@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Δεν ήταν δυνατή η φόρτωση των μηνυμάτων σας</string>
+    <string name="inbox_load_failed_body">Παρουσιάστηκε σφάλμα κατά την ανάγνωση των μηνυμάτων σας. Πατήστε Επανάληψη.</string>
+    <string name="inbox_load_retry">Επανάληψη</string>
+</resources>

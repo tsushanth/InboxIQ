@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Sporočil ni bilo mogoče naložiti</string>
+    <string name="inbox_load_failed_body">Pri branju sporočil je prišlo do napake. Tapnite Poskusi znova.</string>
+    <string name="inbox_load_retry">Poskusi znova</string>
+</resources>

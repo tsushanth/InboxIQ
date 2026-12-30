@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Xabarlaringizni yuklab bo‘lmadi</string>
+    <string name="inbox_load_failed_body">Xabarlarni o‘qishda xatolik yuz berdi. Qayta urinish tugmasini bosing.</string>
+    <string name="inbox_load_retry">Qayta urinish</string>
+</resources>

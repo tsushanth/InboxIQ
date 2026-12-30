@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">შეტყობინებების ჩატვირთვა ვერ მოხერხდა</string>
+    <string name="inbox_load_failed_body">შეტყობინებების წაკითხვისას შეცდომა მოხდა. შეეხეთ „ხელახლა ცდა“-ს.</string>
+    <string name="inbox_load_retry">ხელახლა ცდა</string>
+</resources>

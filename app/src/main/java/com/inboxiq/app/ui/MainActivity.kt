@@ -317,6 +317,7 @@ class MainActivity : ComponentActivity() {
     private fun AppRoot() {
         val screen = vm.screen
         val rows by vm.rows.collectAsState()
+        val loadFailed by vm.loadFailed.collectAsState()
         val names by vm.names.collectAsState()
         val blocked by vm.blocked.collectAsState()
         val importStatus by ImportStatusHolder.status.collectAsState()
@@ -392,6 +393,7 @@ class MainActivity : ComponentActivity() {
                                 InboxScreen(
                                     rows = rows, names = names, isDefaultHandler = isDefault, callbacks = inboxCallbacks,
                                     search = vm::search, activeAddress = activeAddress, twoPane = true, importStatus = importStatus, firstRun = firstRunUi,
+                                    loadFailed = loadFailed, onRetryLoad = vm::retryLoad,
                                     modifier = Modifier.width(380.dp).fillMaxHeight(),
                                 )
                                 Box(Modifier.weight(1f).fillMaxHeight()) {
@@ -400,7 +402,8 @@ class MainActivity : ComponentActivity() {
                                 }
                             }
                         } else {
-                            InboxScreen(rows, names, isDefault, inboxCallbacks, search = vm::search, importStatus = importStatus, firstRun = firstRunUi)
+                            InboxScreen(rows, names, isDefault, inboxCallbacks, search = vm::search, importStatus = importStatus, firstRun = firstRunUi,
+                                loadFailed = loadFailed, onRetryLoad = vm::retryLoad)
                         }
                     }
                     screen is Screen.Thread -> ThreadHost(screen.address, showBack = true)

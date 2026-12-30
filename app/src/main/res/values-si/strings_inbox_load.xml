@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">ඔබේ පණිවිඩ පූරණය කළ නොහැකි විය</string>
+    <string name="inbox_load_failed_body">ඔබේ පණිවිඩ කියවීමේදී දෝෂයක් ඇති විය. නැවත උත්සාහ කරන්න ට තට්ටු කරන්න.</string>
+    <string name="inbox_load_retry">නැවත උත්සාහ කරන්න</string>
+</resources>

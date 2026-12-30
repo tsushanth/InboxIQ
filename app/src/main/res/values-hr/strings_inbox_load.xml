@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Poruke nije moguće učitati</string>
+    <string name="inbox_load_failed_body">Došlo je do pogreške pri čitanju poruka. Dodirnite Pokušaj ponovno.</string>
+    <string name="inbox_load_retry">Pokušaj ponovno</string>
+</resources>

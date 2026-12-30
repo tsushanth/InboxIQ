@@ -31,7 +31,9 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -57,14 +59,37 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
     val actions = ThreadActions(db, { MmsImageStore.deleteAll(app, it) }, tombstones = com.inboxiq.app.sms.ImportTombstones(app),
         readSync = com.inboxiq.app.sms.ProviderReadSync.create(app))
 
+    // Bumped by [retryLoad] to subscribe to the database again after a failed load.
+    private val reload = MutableStateFlow(0)
+    private val _loadFailed = MutableStateFlow(false)
+
+    /**
+     * true when reading the inbox from the database failed. The screen then says "couldn't load" with Retry, which is not
+     * the same as an empty inbox. A failure used to escape [stateIn] and crash the app.
+     */
+    val loadFailed: StateFlow<Boolean> = _loadFailed
+
     /** null until the first database emission, so the screen can show a loading state instead of "empty". */
-    val rows: StateFlow<List<ThreadRow>?> = combine(
-        db.messageDao().observeThreadList(),
-        db.threadStateDao().observeAll(),
-    ) { threads, states -> InboxLogic.join(threads, states) }
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+    @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
+    val rows: StateFlow<List<ThreadRow>?> = reload.flatMapLatest {
+        InboxLoad.guarded(
+            combine(
+                db.messageDao().observeThreadList(),
+                db.threadStateDao().observeAll(),
+            ) { threads, states -> InboxLogic.join(threads, states) },
+            onFailed = { e -> TapFeedback.report("inbox_load", e); _loadFailed.value = true },
+            onLoaded = { _loadFailed.value = false },
+        )
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    /** The inbox's Retry after a failed load: shows loading again and re-reads the database. */
+    fun retryLoad() {
+        _loadFailed.value = false
+        reload.value++
+    }
 
     val blocked: StateFlow<List<String>> = db.blockedNumberDao().observeBlockedAddresses()
+        .catch { e -> TapFeedback.report("blocked_load", e); emit(emptyList()) }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
     private val _names = MutableStateFlow<Map<String, String?>>(emptyMap())

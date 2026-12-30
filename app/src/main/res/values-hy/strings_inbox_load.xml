@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Չհաջողվեց բեռնել ձեր հաղորդագրությունները</string>
+    <string name="inbox_load_failed_body">Հաղորդագրությունները կարդալիս սխալ առաջացավ։ Հպեք «Կրկին փորձել»։</string>
+    <string name="inbox_load_retry">Կրկին փորձել</string>
+</resources>

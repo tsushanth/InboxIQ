@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">መልዕክቶችዎን መጫን አልተቻለም</string>
+    <string name="inbox_load_failed_body">መልዕክቶችዎን በማንበብ ጊዜ ችግር ተፈጥሯል። ለመሞከር «እንደገና ሞክር» የሚለውን ይንኩ።</string>
+    <string name="inbox_load_retry">እንደገና ሞክር</string>
+</resources>

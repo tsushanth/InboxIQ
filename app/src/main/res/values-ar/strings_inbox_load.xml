@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">تعذّر تحميل رسائلك</string>
+    <string name="inbox_load_failed_body">حدث خطأ أثناء قراءة رسائلك. اضغط على «إعادة المحاولة» للمحاولة مجددًا.</string>
+    <string name="inbox_load_retry">إعادة المحاولة</string>
+</resources>

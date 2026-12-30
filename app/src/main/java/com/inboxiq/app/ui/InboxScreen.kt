@@ -36,6 +36,7 @@ import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.DoneAll
+import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.Inbox
 import androidx.compose.material.icons.filled.Label
 import androidx.compose.material.icons.filled.MoreVert
@@ -163,6 +164,8 @@ fun InboxScreen(
     twoPane: Boolean = false,
     importStatus: ImportStatus = ImportStatus(),
     firstRun: FirstRunUi = FirstRunUi(),
+    loadFailed: Boolean = false,
+    onRetryLoad: () -> Unit = {},
 ) {
     var tab by rememberSaveable { mutableStateOf(initialTab) }
     var showArchived by rememberSaveable { mutableStateOf(initialShowArchived) }
@@ -264,6 +267,15 @@ fun InboxScreen(
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                         if (importStatus.showStrip) ImportStrip(importStatus, callbacks.onRetryImport)
                         when {
+                            // Reading the inbox failed: say so with Retry ("couldn't load" is not "no messages").
+                            loadFailed -> StateMessage(
+                                icon = Icons.Filled.ErrorOutline,
+                                title = stringResource(R.string.inbox_load_failed_title),
+                                body = stringResource(R.string.inbox_load_failed_body),
+                                modifier = Modifier.fillMaxSize(),
+                                actionLabel = stringResource(R.string.inbox_load_retry),
+                                onAction = onRetryLoad,
+                            )
                             rows == null -> LoadingState()
                             shown.isEmpty() && importStatus.running && tab == InboxTab.ALL && !showArchived -> StateMessage(
                                 icon = Icons.Filled.Inbox,

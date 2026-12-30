@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">તમારા સંદેશા લોડ કરી શકાયા નહીં</string>
+    <string name="inbox_load_failed_body">તમારા સંદેશા વાંચતી વખતે કંઈક ખોટું થયું. ફરી પ્રયાસ કરો પર ટૅપ કરો.</string>
+    <string name="inbox_load_retry">ફરી પ્રયાસ કરો</string>
+</resources>

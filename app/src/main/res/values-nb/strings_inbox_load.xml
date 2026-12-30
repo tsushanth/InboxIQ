@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Kunne ikke laste inn meldingene dine</string>
+    <string name="inbox_load_failed_body">Noe gikk galt da meldingene dine ble lest. Trykk på Prøv igjen.</string>
+    <string name="inbox_load_retry">Prøv igjen</string>
+</resources>

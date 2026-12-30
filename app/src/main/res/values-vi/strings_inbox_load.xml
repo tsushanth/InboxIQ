@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Không thể tải tin nhắn của bạn</string>
+    <string name="inbox_load_failed_body">Đã xảy ra lỗi khi đọc tin nhắn của bạn. Hãy nhấn Thử lại.</string>
+    <string name="inbox_load_retry">Thử lại</string>
+</resources>

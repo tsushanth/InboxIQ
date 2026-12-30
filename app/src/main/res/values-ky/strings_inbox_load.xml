@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">Билдирүүлөрүңүздү жүктөө мүмкүн болбоду</string>
+    <string name="inbox_load_failed_body">Билдирүүлөрүңүздү окуганда ката кетти. Кайра аракет кылуу баскычын басыңыз.</string>
+    <string name="inbox_load_retry">Кайра аракет кылуу</string>
+</resources>

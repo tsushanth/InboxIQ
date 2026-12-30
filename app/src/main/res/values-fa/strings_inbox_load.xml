@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_load_failed_title">پیام‌های شما بارگذاری نشد</string>
+    <string name="inbox_load_failed_body">هنگام خواندن پیام‌های شما خطایی رخ داد. برای تلاش دوباره، روی «تلاش مجدد» ضربه بزنید.</string>
+    <string name="inbox_load_retry">تلاش مجدد</string>
+</resources>
