@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">அது வேலை செய்யவில்லை. மீண்டும் முயலவும்.</string>
+    <string name="tap_no_settings">இந்த ஃபோனில் அமைப்புகளைத் திறக்க முடியவில்லை.</string>
+    <string name="tap_app_unavailable">அந்தச் செயலியைத் திறக்க முடியவில்லை.</string>
+    <string name="tap_send_not_default">அனுப்பப்படவில்லை: InboxIQ உங்கள் இயல்பு SMS செயலியாக இருக்கும்போது மட்டுமே குறுஞ்செய்திகளை அனுப்ப முடியும்.</string>
+    <string name="tap_send_failed">இந்தக் குறுஞ்செய்தியை அனுப்ப முடியவில்லை. சிக்னல் மற்றும் SIM கார்டைச் சரிபார்த்து மீண்டும் முயலவும்.</string>
+    <string name="tap_sms_retry_manual">தோல்வியடைந்த குறுஞ்செய்தியை InboxIQ தானாக மீண்டும் அனுப்ப முடியாது. அதை நகலெடுத்து மீண்டும் அனுப்பவும்.</string>
+    <string name="tap_mms_retrying">படத்தை மீண்டும் அனுப்புகிறது</string>
+    <string name="tap_mms_retry_failed">படத்தை மீண்டும் அனுப்ப முடியவில்லை. சிக்னலைச் சரிபார்த்து மீண்டும் முயலவும்.</string>
+    <string name="tap_role_not_granted">InboxIQ-ஐ உங்கள் SMS செயலியாக Android அமைக்கவில்லை. இயல்புச் செயலிகள் அமைப்புகளில் நீங்கள் அதைத் தேர்ந்தெடுக்கலாம்.</string>
+    <string name="tap_contact_no_number">அந்தத் தொடர்பில் தொலைபேசி எண் சேமிக்கப்படவில்லை.</string>
+    <string name="tap_mic_settings">InboxIQ-க்கான மைக்ரோஃபோன் அணுகல் முடக்கப்பட்டுள்ளது. அமைப்புகளில் அனுமதிகள் என்பதன் கீழ் அதை இயக்கவும்.</string>
+    <string name="tap_share_failed">இதைப் பகிர முடியவில்லை. இந்த ஃபோனில் எந்தச் செயலியும் இதை ஏற்க முடியாது.</string>
+    <string name="tap_numbers_blocked">தடுக்கப்பட்டது. அமைப்புகளில் தடுக்கப்பட்ட எண்கள் என்பதன் கீழ் எண்களின் தடையை நீக்கலாம்.</string>
+    <string name="tap_no_file_picker">இந்த ஃபோனில் கோப்புத் தேர்வி இல்லாததால், காப்புப் பிரதிகளை இங்கே சேமிக்கவோ மீட்டெடுக்கவோ முடியாது.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Dit het nie gewerk nie. Probeer asseblief weer.</string>
+    <string name="tap_no_settings">Kon nie Instellings op hierdie foon oopmaak nie.</string>
+    <string name="tap_app_unavailable">Kon nie daardie app oopmaak nie.</string>
+    <string name="tap_send_not_default">Nie gestuur nie: InboxIQ kan slegs boodskappe stuur solank dit jou standaard SMS-app is.</string>
+    <string name="tap_send_failed">Kon nie hierdie boodskap stuur nie. Kontroleer jou sein en SIM, en probeer weer.</string>
+    <string name="tap_sms_retry_manual">InboxIQ kan nie \'n misluukte boodskap self weer stuur nie. Kopieer dit en stuur dit weer.</string>
+    <string name="tap_mms_retrying">Stuur die prent weer</string>
+    <string name="tap_mms_retry_failed">Kon nie die prent weer stuur nie. Kontroleer jou sein en probeer weer.</string>
+    <string name="tap_role_not_granted">Android het InboxIQ nie as jou SMS-app gestel nie. Jy kan dit kies in Standaardprogramme-instellings.</string>
+    <string name="tap_contact_no_number">Hierdie kontak het geen foonnommer gestoor nie.</string>
+    <string name="tap_mic_settings">Mikrofoontoegang is af vir InboxIQ. Skakel dit aan in Instellings, onder Toestemmings.</string>
+    <string name="tap_share_failed">Kon nie hierdie deel nie. Geen app op hierdie foon kan dit hanteer nie.</string>
+    <string name="tap_numbers_blocked">Geblokkeer. Jy kan nommers ontblokkeer in Instellings, onder Geblokkeerde nommers.</string>
+    <string name="tap_no_file_picker">Hierdie foon het geen lêerkieser nie, so rugsteunlêers kan hier nie gestoor of herstel word nie.</string>
+</resources>

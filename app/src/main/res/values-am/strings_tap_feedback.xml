@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">አልሰራም። እባክዎ እንደገና ይሞክሩ።</string>
+    <string name="tap_no_settings">በዚህ ስልክ ቅንብሮችን መክፈት አልተቻለም።</string>
+    <string name="tap_app_unavailable">ያንን መተግበሪያ መክፈት አልተቻለም።</string>
+    <string name="tap_send_not_default">አልተላከም፦ InboxIQ ነባሪ የኤስኤምኤስ መተግበሪያዎ ሲሆን ብቻ መልዕክት መላክ ይችላል።</string>
+    <string name="tap_send_failed">ይህንን መልዕክት መላክ አልተቻለም። ሲግናልዎን እና ሲምዎን ያረጋግጡ፣ ከዚያ እንደገና ይሞክሩ።</string>
+    <string name="tap_sms_retry_manual">InboxIQ ያልተላከ መልዕክትን በራሱ እንደገና መላክ አይችልም። ገልብጠው እንደገና ይላኩት።</string>
+    <string name="tap_mms_retrying">ምስሉን እንደገና በመላክ ላይ</string>
+    <string name="tap_mms_retry_failed">ምስሉን እንደገና መላክ አልተቻለም። ሲግናልዎን ያረጋግጡ፣ ከዚያ እንደገና ይሞክሩ።</string>
+    <string name="tap_role_not_granted">አንድሮይድ InboxIQን የኤስኤምኤስ መተግበሪያዎ አላደረገውም። በነባሪ መተግበሪያዎች ቅንብር ውስጥ መምረጥ ይችላሉ።</string>
+    <string name="tap_contact_no_number">ይህ እውቂያ የተቀመጠ ስልክ ቁጥር የለውም።</string>
+    <string name="tap_mic_settings">ለInboxIQ የማይክሮፎን ፍቃድ ጠፍቷል። በቅንብሮች ውስጥ፣ በፈቃዶች ስር ያብሩት።</string>
+    <string name="tap_share_failed">ይህንን ማጋራት አልተቻለም። በዚህ ስልክ ላይ ይህንን ሊወስድ የሚችል መተግበሪያ የለም።</string>
+    <string name="tap_numbers_blocked">ታግዷል። በቅንብሮች ውስጥ፣ በታገዱ ቁጥሮች ስር ቁጥሮችን ማንሳት ይችላሉ።</string>
+    <string name="tap_no_file_picker">ይህ ስልክ የፋይል መምረጫ የለውም፣ ስለዚህ ምትኬዎች እዚህ ሊቀመጡ ወይም ሊመለሱ አይችሉም።</string>
+</resources>

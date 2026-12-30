@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Nepavyko. Bandykite dar kartą.</string>
+    <string name="tap_no_settings">Šiame telefone nepavyko atidaryti Nustatymų.</string>
+    <string name="tap_app_unavailable">Nepavyko atidaryti tos programos.</string>
+    <string name="tap_send_not_default">Neišsiųsta: InboxIQ gali siųsti žinutes tik tada, kai yra jūsų numatytoji SMS programa.</string>
+    <string name="tap_send_failed">Nepavyko išsiųsti šios žinutės. Patikrinkite signalą ir SIM kortelę, tada bandykite dar kartą.</string>
+    <string name="tap_sms_retry_manual">InboxIQ negali savarankiškai iš naujo išsiųsti nepavykusios žinutės. Nukopijuokite ją ir išsiųskite dar kartą.</string>
+    <string name="tap_mms_retrying">Iš naujo siunčiamas paveikslėlis</string>
+    <string name="tap_mms_retry_failed">Nepavyko iš naujo išsiųsti paveikslėlio. Patikrinkite signalą ir bandykite dar kartą.</string>
+    <string name="tap_role_not_granted">Android nenustatė InboxIQ kaip jūsų SMS programos. Galite ją pasirinkti Numatytųjų programų nustatymuose.</string>
+    <string name="tap_contact_no_number">Tas kontaktas neturi išsaugoto telefono numerio.</string>
+    <string name="tap_mic_settings">InboxIQ prieiga prie mikrofono išjungta. Įjunkite ją Nustatymuose, skiltyje Leidimai.</string>
+    <string name="tap_share_failed">Nepavyko bendrinti. Joks šio telefono programa negali to priimti.</string>
+    <string name="tap_numbers_blocked">Užblokuota. Numerius galite atblokuoti Nustatymuose, skiltyje Užblokuoti numeriai.</string>
+    <string name="tap_no_file_picker">Šiame telefone nėra failų parinkiklio, todėl atsarginių kopijų čia negalima išsaugoti ar atkurti.</string>
+</resources>

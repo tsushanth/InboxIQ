@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">لم تنجح العملية. يرجى المحاولة مرة أخرى.</string>
+    <string name="tap_no_settings">تعذّر فتح الإعدادات على هذا الهاتف.</string>
+    <string name="tap_app_unavailable">تعذّر فتح هذا التطبيق.</string>
+    <string name="tap_send_not_default">لم يُرسل: يمكن لتطبيق InboxIQ إرسال الرسائل النصية فقط عندما يكون تطبيق الرسائل القصيرة الافتراضي لديك.</string>
+    <string name="tap_send_failed">تعذّر إرسال هذه الرسالة. تحقّق من الإشارة وبطاقة SIM، ثم حاول مرة أخرى.</string>
+    <string name="tap_sms_retry_manual">لا يستطيع InboxIQ إعادة إرسال رسالة فشل إرسالها بمفرده. انسخها وأرسلها مرة أخرى.</string>
+    <string name="tap_mms_retrying">جارٍ إعادة إرسال الصورة</string>
+    <string name="tap_mms_retry_failed">تعذّر إعادة إرسال الصورة. تحقّق من الإشارة، ثم حاول مرة أخرى.</string>
+    <string name="tap_role_not_granted">لم يجعل Android تطبيق InboxIQ تطبيق الرسائل القصيرة لديك. يمكنك اختياره من إعدادات التطبيقات الافتراضية.</string>
+    <string name="tap_contact_no_number">لا يحتوي هذه الجهة على رقم هاتف محفوظ.</string>
+    <string name="tap_mic_settings">الوصول إلى الميكروفون متوقف لتطبيق InboxIQ. فعّله من الإعدادات، ضمن الأذونات.</string>
+    <string name="tap_share_failed">تعذّرت مشاركة هذا. لا يوجد تطبيق على هذا الهاتف يمكنه معالجته.</string>
+    <string name="tap_numbers_blocked">تم الحظر. يمكنك إلغاء حظر الأرقام من الإعدادات، ضمن الأرقام المحظورة.</string>
+    <string name="tap_no_file_picker">لا يتوفر على هذا الهاتف أداة لاختيار الملفات، لذلك لا يمكن حفظ النسخ الاحتياطية أو استعادتها هنا.</string>
+</resources>

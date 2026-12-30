@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">അത് പ്രവർത്തിച്ചില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="tap_no_settings">ഈ ഫോണിൽ ക്രമീകരണങ്ങൾ തുറക്കാനായില്ല.</string>
+    <string name="tap_app_unavailable">ആ ആപ്പ് തുറക്കാനായില്ല.</string>
+    <string name="tap_send_not_default">അയച്ചില്ല: നിങ്ങളുടെ സ്ഥിര SMS ആപ്പ് ആയിരിക്കുമ്പോൾ മാത്രമേ InboxIQ-ന് സന്ദേശങ്ങൾ അയക്കാനാകൂ.</string>
+    <string name="tap_send_failed">ഈ സന്ദേശം അയക്കാനായില്ല. സിഗ്നലും SIM-ഉം പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="tap_sms_retry_manual">പരാജയപ്പെട്ട സന്ദേശം InboxIQ-ന് സ്വയം വീണ്ടും അയക്കാനാകില്ല. അത് പകർത്തി വീണ്ടും അയക്കുക.</string>
+    <string name="tap_mms_retrying">ചിത്രം വീണ്ടും അയക്കുന്നു</string>
+    <string name="tap_mms_retry_failed">ചിത്രം വീണ്ടും അയക്കാനായില്ല. സിഗ്നൽ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="tap_role_not_granted">InboxIQ-നെ നിങ്ങളുടെ SMS ആപ്പ് ആയി Android സജ്ജമാക്കിയില്ല. സ്ഥിര ആപ്പുകൾ ക്രമീകരണത്തിൽ നിങ്ങൾക്ക് അത് തിരഞ്ഞെടുക്കാം.</string>
+    <string name="tap_contact_no_number">ആ കോൺടാക്റ്റിൽ ഫോൺ നമ്പർ സേവ് ചെയ്തിട്ടില്ല.</string>
+    <string name="tap_mic_settings">InboxIQ-ന് മൈക്രോഫോൺ അനുമതി ഓഫാണ്. ക്രമീകരണങ്ങളിലെ അനുമതികൾ വിഭാഗത്തിൽ അത് ഓണാക്കുക.</string>
+    <string name="tap_share_failed">ഇത് പങ്കിടാനായില്ല. ഈ ഫോണിൽ ഇത് സ്വീകരിക്കാൻ കഴിയുന്ന ആപ്പുകളൊന്നുമില്ല.</string>
+    <string name="tap_numbers_blocked">തടഞ്ഞിരിക്കുന്നു. ക്രമീകരണങ്ങളിലെ തടഞ്ഞ നമ്പറുകൾ വിഭാഗത്തിൽ നമ്പറുകൾ അൺബ്ലോക്ക് ചെയ്യാം.</string>
+    <string name="tap_no_file_picker">ഈ ഫോണിൽ ഫയൽ പിക്കർ ഇല്ലാത്തതിനാൽ ബാക്കപ്പുകൾ ഇവിടെ സേവ് ചെയ്യാനോ പുനഃസ്ഥാപിക്കാനോ കഴിയില്ല.</string>
+</resources>

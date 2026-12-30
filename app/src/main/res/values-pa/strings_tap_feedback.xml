@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">ਇਹ ਕੰਮ ਨਹੀਂ ਹੋਇਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="tap_no_settings">ਇਸ ਫ਼ੋਨ \'ਤੇ ਸੈਟਿੰਗਾਂ ਨਹੀਂ ਖੁੱਲ੍ਹ ਸਕੀਆਂ।</string>
+    <string name="tap_app_unavailable">ਉਹ ਐਪ ਨਹੀਂ ਖੁੱਲ੍ਹ ਸਕੀ।</string>
+    <string name="tap_send_not_default">ਨਹੀਂ ਭੇਜਿਆ ਗਿਆ: InboxIQ ਸਿਰਫ਼ ਉਦੋਂ ਹੀ ਸੁਨੇਹੇ ਭੇਜ ਸਕਦੀ ਹੈ ਜਦੋਂ ਇਹ ਤੁਹਾਡੀ ਡਿਫ਼ਾਲਟ SMS ਐਪ ਹੋਵੇ।</string>
+    <string name="tap_send_failed">ਇਹ ਸੁਨੇਹਾ ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਆਪਣਾ ਸਿਗਨਲ ਅਤੇ SIM ਚੈੱਕ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="tap_sms_retry_manual">InboxIQ ਅਸਫ਼ਲ ਹੋਏ SMS ਨੂੰ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਨਹੀਂ ਭੇਜ ਸਕਦੀ। ਇਸਨੂੰ ਕਾਪੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਭੇਜੋ।</string>
+    <string name="tap_mms_retrying">ਤਸਵੀਰ ਦੁਬਾਰਾ ਭੇਜੀ ਜਾ ਰਹੀ ਹੈ</string>
+    <string name="tap_mms_retry_failed">ਤਸਵੀਰ ਦੁਬਾਰਾ ਨਹੀਂ ਭੇਜੀ ਜਾ ਸਕੀ। ਆਪਣਾ ਸਿਗਨਲ ਚੈੱਕ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="tap_role_not_granted">Android ਨੇ InboxIQ ਨੂੰ ਤੁਹਾਡੀ SMS ਐਪ ਨਹੀਂ ਬਣਾਇਆ। ਤੁਸੀਂ ਇਸਨੂੰ ਡਿਫ਼ਾਲਟ ਐਪਾਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚੁਣ ਸਕਦੇ ਹੋ।</string>
+    <string name="tap_contact_no_number">ਉਸ ਸੰਪਰਕ ਦਾ ਕੋਈ ਫ਼ੋਨ ਨੰਬਰ ਸੇਵ ਨਹੀਂ ਹੈ।</string>
+    <string name="tap_mic_settings">InboxIQ ਲਈ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਬੰਦ ਹੈ। ਇਸਨੂੰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ, ਇਜਾਜ਼ਤਾਂ ਦੇ ਹੇਠਾਂ ਚਾਲੂ ਕਰੋ।</string>
+    <string name="tap_share_failed">ਇਹ ਸਾਂਝਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਇਸ ਫ਼ੋਨ \'ਤੇ ਕੋਈ ਵੀ ਐਪ ਇਸਨੂੰ ਨਹੀਂ ਲੈ ਸਕਦੀ।</string>
+    <string name="tap_numbers_blocked">ਬਲਾਕ ਕੀਤਾ ਗਿਆ। ਤੁਸੀਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ, ਬਲਾਕ ਕੀਤੇ ਨੰਬਰਾਂ ਦੇ ਹੇਠਾਂ ਨੰਬਰ ਅਨਬਲਾਕ ਕਰ ਸਕਦੇ ਹੋ।</string>
+    <string name="tap_no_file_picker">ਇਸ ਫ਼ੋਨ ਵਿੱਚ ਫ਼ਾਈਲ ਚੁਣਨ ਵਾਲਾ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇੱਥੇ ਬੈਕਅੱਪ ਸੇਵ ਜਾਂ ਰੀਸਟੋਰ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕਦੇ।</string>
+</resources>

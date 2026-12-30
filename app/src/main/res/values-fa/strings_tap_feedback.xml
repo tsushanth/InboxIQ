@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">کار نکرد. لطفاً دوباره امتحان کنید.</string>
+    <string name="tap_no_settings">در این گوشی نمی‌توان تنظیمات را باز کرد.</string>
+    <string name="tap_app_unavailable">نمی‌توان آن برنامه را باز کرد.</string>
+    <string name="tap_send_not_default">ارسال نشد: InboxIQ فقط وقتی می‌تواند پیامک بفرستد که برنامه پیش‌فرض پیامک شما باشد.</string>
+    <string name="tap_send_failed">این پیامک ارسال نشد. آنتن و سیم‌کارت را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="tap_sms_retry_manual">InboxIQ نمی‌تواند پیامک ناموفق را خودش دوباره بفرستد. آن را کپی کنید و دوباره ارسال کنید.</string>
+    <string name="tap_mms_retrying">در حال ارسال دوباره تصویر</string>
+    <string name="tap_mms_retry_failed">تصویر دوباره ارسال نشد. آنتن را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="tap_role_not_granted">اندروید InboxIQ را به عنوان برنامه پیامک شما تنظیم نکرد. می‌توانید آن را در تنظیمات برنامه‌های پیش‌فرض انتخاب کنید.</string>
+    <string name="tap_contact_no_number">این مخاطب شماره تلفنی ذخیره‌شده ندارد.</string>
+    <string name="tap_mic_settings">دسترسی به میکروفون برای InboxIQ خاموش است. آن را در تنظیمات، در بخش مجوزها روشن کنید.</string>
+    <string name="tap_share_failed">این را نمی‌توان به اشتراک گذاشت. هیچ برنامه‌ای روی این گوشی نمی‌تواند آن را دریافت کند.</string>
+    <string name="tap_numbers_blocked">مسدود شد. می‌توانید در تنظیمات، در بخش شماره‌های مسدودشده، شماره‌ها را از مسدودی خارج کنید.</string>
+    <string name="tap_no_file_picker">این گوشی انتخابگر فایل ندارد، بنابراین پشتیبان‌ها را اینجا نمی‌توان ذخیره یا بازیابی کرد.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Gagal. Silakan coba lagi.</string>
+    <string name="tap_no_settings">Tidak dapat membuka Setelan di ponsel ini.</string>
+    <string name="tap_app_unavailable">Tidak dapat membuka aplikasi tersebut.</string>
+    <string name="tap_send_not_default">Tidak terkirim: InboxIQ hanya dapat mengirim SMS saat menjadi aplikasi SMS default Anda.</string>
+    <string name="tap_send_failed">Tidak dapat mengirim pesan ini. Periksa sinyal dan SIM, lalu coba lagi.</string>
+    <string name="tap_sms_retry_manual">InboxIQ tidak dapat mengirim ulang SMS yang gagal secara otomatis. Salin pesan tersebut dan kirim ulang.</string>
+    <string name="tap_mms_retrying">Mengirim ulang gambar</string>
+    <string name="tap_mms_retry_failed">Tidak dapat mengirim ulang gambar. Periksa sinyal, lalu coba lagi.</string>
+    <string name="tap_role_not_granted">Android tidak menjadikan InboxIQ sebagai aplikasi SMS Anda. Anda dapat memilihnya di setelan Aplikasi default.</string>
+    <string name="tap_contact_no_number">Kontak tersebut tidak memiliki nomor telepon yang tersimpan.</string>
+    <string name="tap_mic_settings">Akses mikrofon untuk InboxIQ dinonaktifkan. Aktifkan di Setelan, pada bagian Izin.</string>
+    <string name="tap_share_failed">Tidak dapat membagikan ini. Tidak ada aplikasi di ponsel ini yang dapat menerimanya.</string>
+    <string name="tap_numbers_blocked">Diblokir. Anda dapat membuka blokir nomor di Setelan, pada bagian Nomor yang diblokir.</string>
+    <string name="tap_no_file_picker">Ponsel ini tidak memiliki pemilih file, sehingga cadangan tidak dapat disimpan atau dipulihkan di sini.</string>
+</resources>

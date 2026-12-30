@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Se ei onnistunut. Yritä uudelleen.</string>
+    <string name="tap_no_settings">Asetuksia ei voi avata tässä puhelimessa.</string>
+    <string name="tap_app_unavailable">Sovellusta ei voi avata.</string>
+    <string name="tap_send_not_default">Ei lähetetty: InboxIQ voi lähettää tekstiviestejä vain, kun se on oletussovellus SMS-viesteille.</string>
+    <string name="tap_send_failed">Tekstiviestiä ei voitu lähettää. Tarkista signaali ja SIM-kortti ja yritä uudelleen.</string>
+    <string name="tap_sms_retry_manual">InboxIQ ei voi lähettää epäonnistunutta viestiä uudelleen itse. Kopioi viesti ja lähetä se uudelleen.</string>
+    <string name="tap_mms_retrying">Kuvaa lähetetään uudelleen</string>
+    <string name="tap_mms_retry_failed">Kuvaa ei voitu lähettää uudelleen. Tarkista signaali ja yritä uudelleen.</string>
+    <string name="tap_role_not_granted">Android ei asettanut InboxIQ:ta SMS-sovelluksekseen. Voit valita sen Oletussovellukset-asetuksissa.</string>
+    <string name="tap_contact_no_number">Tällä yhteystiedolla ei ole tallennettua puhelinnumeroa.</string>
+    <string name="tap_mic_settings">InboxIQ:n mikrofonin käyttöoikeus on pois päältä. Ota se käyttöön asetuksissa kohdassa Oikeudet.</string>
+    <string name="tap_share_failed">Tätä ei voitu jakaa. Mikään sovellus tässä puhelimessa ei voi vastaanottaa sitä.</string>
+    <string name="tap_numbers_blocked">Estetty. Voit poistaa numeroiden eston asetuksissa kohdasta Estetyt numerot.</string>
+    <string name="tap_no_file_picker">Tässä puhelimessa ei ole tiedostonvalitsinta, joten varmuuskopioita ei voi tallentaa tai palauttaa täällä.</string>
+</resources>

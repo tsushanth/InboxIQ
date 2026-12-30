@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Нещо се обърка. Моля, опитайте отново.</string>
+    <string name="tap_no_settings">Настройките не можаха да се отворят на този телефон.</string>
+    <string name="tap_app_unavailable">Приложението не можа да се отвори.</string>
+    <string name="tap_send_not_default">Не е изпратено: InboxIQ може да изпраща SMS съобщения само когато е вашето основно приложение за SMS.</string>
+    <string name="tap_send_failed">Съобщението не можа да бъде изпратено. Проверете сигнала и SIM картата и опитайте отново.</string>
+    <string name="tap_sms_retry_manual">InboxIQ не може сам да изпрати отново неуспешно съобщение. Копирайте го и го изпратете отново.</string>
+    <string name="tap_mms_retrying">Изпраща се отново снимката</string>
+    <string name="tap_mms_retry_failed">Снимката не можа да бъде изпратена отново. Проверете сигнала и опитайте отново.</string>
+    <string name="tap_role_not_granted">Android не направи InboxIQ ваше приложение за SMS. Можете да го изберете в настройките за Стандартни приложения.</string>
+    <string name="tap_contact_no_number">Този контакт няма запазен телефонен номер.</string>
+    <string name="tap_mic_settings">Достъпът до микрофона е изключен за InboxIQ. Включете го в Настройки, в Разрешения.</string>
+    <string name="tap_share_failed">Не можа да се сподели. Никое приложение на този телефон не може да го приеме.</string>
+    <string name="tap_numbers_blocked">Блокирано. Можете да отблокирате номера в Настройки, в Блокирани номера.</string>
+    <string name="tap_no_file_picker">Този телефон няма файлов избирач, така че резервните копия не могат да се запазват или възстановяват тук.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Feedback for taps that used to fail silently (ui/TapFeedback.kt, unresponsive-tap audit 2026-12-29). -->
+    <string name="tap_error_generic">That didn\'t work. Please try again.</string>
+    <string name="tap_no_settings">Couldn\'t open Settings on this phone.</string>
+    <string name="tap_app_unavailable">Couldn\'t open that app.</string>
+    <string name="tap_send_not_default">Not sent: InboxIQ can send texts only while it is your default SMS app.</string>
+    <string name="tap_send_failed">Couldn\'t send this text. Check your signal and SIM, then try again.</string>
+    <string name="tap_sms_retry_manual">InboxIQ can\'t resend a failed text by itself. Copy it and send it again.</string>
+    <string name="tap_mms_retrying">Sending the picture again</string>
+    <string name="tap_mms_retry_failed">Couldn\'t resend the picture. Check your signal, then try again.</string>
+    <string name="tap_role_not_granted">Android didn\'t make InboxIQ your SMS app. You can choose it in Default apps settings.</string>
+    <string name="tap_contact_no_number">That contact has no phone number saved.</string>
+    <string name="tap_mic_settings">Microphone access is off for InboxIQ. Turn it on in Settings, under Permissions.</string>
+    <string name="tap_share_failed">Couldn\'t share this. No app on this phone can take it.</string>
+    <string name="tap_numbers_blocked">Blocked. You can unblock numbers in Settings, under Blocked numbers.</string>
+    <string name="tap_no_file_picker">This phone has no file picker, so backups can\'t be saved or restored here.</string>
+</resources>

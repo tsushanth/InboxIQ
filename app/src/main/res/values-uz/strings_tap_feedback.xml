@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Amal bajarilmadi. Iltimos, qayta urining.</string>
+    <string name="tap_no_settings">Bu telefonda Sozlamalarni ochib bo‘lmadi.</string>
+    <string name="tap_app_unavailable">Bu ilovani ochib bo‘lmadi.</string>
+    <string name="tap_send_not_default">Yuborilmadi: InboxIQ faqat standart SMS ilovangiz bo‘lganda xabar yuborishi mumkin.</string>
+    <string name="tap_send_failed">Bu xabarni yuborib bo‘lmadi. Signal va SIM-kartani tekshirib, qayta urining.</string>
+    <string name="tap_sms_retry_manual">InboxIQ muvaffaqiyatsiz xabarni o‘zi qayta yubora olmaydi. Uni nusxalab, qayta yuboring.</string>
+    <string name="tap_mms_retrying">Rasm qayta yuborilmoqda</string>
+    <string name="tap_mms_retry_failed">Rasmni qayta yuborib bo‘lmadi. Signalni tekshirib, qayta urining.</string>
+    <string name="tap_role_not_granted">Android InboxIQ’ni SMS ilovangiz sifatida o‘rnatmadi. Buni Standart ilovalar sozlamalarida tanlashingiz mumkin.</string>
+    <string name="tap_contact_no_number">Bu kontaktda telefon raqami saqlanmagan.</string>
+    <string name="tap_mic_settings">InboxIQ uchun mikrofonga kirish o‘chirilgan. Uni Sozlamalar’dagi Ruxsatlar bo‘limidan yoqing.</string>
+    <string name="tap_share_failed">Bu ulashilmadi. Bu telefondagi hech qanday ilova uni qabul qila olmaydi.</string>
+    <string name="tap_numbers_blocked">Bloklandi. Raqamlarni blokdan chiqarish uchun Sozlamalar’dagi Bloklangan raqamlar bo‘limiga o‘ting.</string>
+    <string name="tap_no_file_picker">Bu telefonda fayl tanlagich yo‘q, shuning uchun zaxira nusxalar bu yerda saqlanmaydi yoki tiklanmaydi.</string>
+</resources>

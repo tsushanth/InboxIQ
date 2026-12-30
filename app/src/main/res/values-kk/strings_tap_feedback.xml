@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Сәтсіз аяқталды. Қайтадан көріңіз.</string>
+    <string name="tap_no_settings">Бұл телефонда Параметрлерді ашу мүмкін болмады.</string>
+    <string name="tap_app_unavailable">Бұл қолданбаны ашу мүмкін болмады.</string>
+    <string name="tap_send_not_default">Жіберілмеді: InboxIQ тек әдепкі SMS қолданбасы болғанда ғана хабарлама жібере алады.</string>
+    <string name="tap_send_failed">Бұл хабарламаны жіберу мүмкін болмады. Сигналды және SIM картаны тексеріп, қайтадан көріңіз.</string>
+    <string name="tap_sms_retry_manual">InboxIQ сәтсіз SMS-ті өздігінен қайта жібере алмайды. Оны көшіріп алып, қайта жіберіңіз.</string>
+    <string name="tap_mms_retrying">Суретті қайта жіберу</string>
+    <string name="tap_mms_retry_failed">Суретті қайта жіберу мүмкін болмады. Сигналды тексеріп, қайтадан көріңіз.</string>
+    <string name="tap_role_not_granted">Android InboxIQ-ді SMS қолданбаңыз ретінде орнатпады. Оны Әдепкі қолданбалар параметрлерінен таңдауға болады.</string>
+    <string name="tap_contact_no_number">Бұл контактіде сақталған телефон нөмірі жоқ.</string>
+    <string name="tap_mic_settings">InboxIQ үшін микрофонға қатынау өшірулі. Параметрлерден, Рұқсаттар бөлімінен қосыңыз.</string>
+    <string name="tap_share_failed">Бұл мазмұнмен бөлісу мүмкін болмады. Бұл телефондағы ешбір қолданба оны қабылдай алмайды.</string>
+    <string name="tap_numbers_blocked">Бөгеттелді. Нөмірлерді Параметрлерден, Бұғатталған нөмірлер бөлімінен бөгеттен шығаруға болады.</string>
+    <string name="tap_no_file_picker">Бұл телефонда файл таңдағыш жоқ, сондықтан резервтік көшірмелерді осы жерде сақтау немесе қалпына келтіру мүмкін емес.</string>
+</resources>

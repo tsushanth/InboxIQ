@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Иштеген жок. Кайра аракет кылыңыз.</string>
+    <string name="tap_no_settings">Бул телефондо Параметрлерди ачуу мүмкүн болгон жок.</string>
+    <string name="tap_app_unavailable">Ал колдонмону ачуу мүмкүн болгон жок.</string>
+    <string name="tap_send_not_default">Жөнөтүлгөн жок: InboxIQ демейки SMS колдонмо болгондо гана билдирүү жибере алат.</string>
+    <string name="tap_send_failed">Бул билдирүүнү жөнөтүү мүмкүн болгон жок. Сигналды жана SIM-картаны текшерип, кайра аракет кылыңыз.</string>
+    <string name="tap_sms_retry_manual">InboxIQ ийгиликсиз билдирүүнү өз алдынча кайра жөнөтө албайт. Аны көчүрүп, кайра жөнөтүңүз.</string>
+    <string name="tap_mms_retrying">Сүрөт кайра жөнөтүлүүдө</string>
+    <string name="tap_mms_retry_failed">Сүрөттү кайра жөнөтүү мүмкүн болгон жок. Сигналды текшерип, кайра аракет кылыңыз.</string>
+    <string name="tap_role_not_granted">Android InboxIQ\'ду SMS колдонмо кылып койгон жок. Аны Демейки колдонмолор параметрлеринен тандасаңыз болот.</string>
+    <string name="tap_contact_no_number">Бул байланышта сакталган телефон номери жок.</string>
+    <string name="tap_mic_settings">InboxIQ үчүн микрофонго уруксат өчүк. Параметрлерде, Уруксаттар бөлүмүнөн аны күйгүзүңүз.</string>
+    <string name="tap_share_failed">Бул нерсени бөлүшүү мүмкүн болгон жок. Бул телефондогу бир дагы колдонмо аны кабыл алалбайт.</string>
+    <string name="tap_numbers_blocked">Бөгөттөлдү. Параметрлерде, Бөгөттөлгөн номерлер бөлүмүнөн номерлердин бөгөттөн чыгара аласыз.</string>
+    <string name="tap_no_file_picker">Бул телефондо файл тандагыч жок, ошондуктан резервдик көчүрмөлөр бул жерде сакталбайт же калыбына келтирилбейт.</string>
+</resources>

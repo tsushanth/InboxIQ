@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Akusebenzanga. Sicela uzame futhi.</string>
+    <string name="tap_no_settings">Ayikwazanga ukuvula Izilungiselelo kule foni.</string>
+    <string name="tap_app_unavailable">Ayikwazanga ukuvula lolo hlelo lokusebenza.</string>
+    <string name="tap_send_not_default">Akuthunyelwe: I-InboxIQ ingathumela imilayezo kuphela uma iyi-app yakho yokuthumela i-SMS ezenzakalelayo.</string>
+    <string name="tap_send_failed">Ayikwazanga ukuthumela lo mlayezo. Hlola isignali ne-SIM, bese uzama futhi.</string>
+    <string name="tap_sms_retry_manual">I-InboxIQ ayikwazi ukuphinda ithumele umlayezo ohlulekile ngokuzenzakalela. Kopisha uwuthumele futhi.</string>
+    <string name="tap_mms_retrying">Kuphinda kuthunyelwa isithombe</string>
+    <string name="tap_mms_retry_failed">Ayikwazanga ukuphinda uthumele isithombe. Hlola isignali, bese uzama futhi.</string>
+    <string name="tap_role_not_granted">I-Android ayenzanga i-InboxIQ ibe yi-app yakho ye-SMS. Ungayikhetha kumasethingi Ama-app azenzakalelayo.</string>
+    <string name="tap_contact_no_number">Lolo xhumana naye akanayo inombolo yocingo elonga.</string>
+    <string name="tap_mic_settings">Ukufinyelela kumakrofoni kuvaliwe ku-InboxIQ. Vula kuIzilungiselelo, ngaphansi kweZimvume.</string>
+    <string name="tap_share_failed">Ayikwazanga ukwabelana ngalokhu. Akukho app kule foni engakwamukela.</string>
+    <string name="tap_numbers_blocked">Ivinjiwe. Ungavula izinombolo kuIzilungiselelo, ngaphansi kweziNombolo ezivinjiwe.</string>
+    <string name="tap_no_file_picker">Le foni alinaye umkhethi wamafayela, ngakho amakhophi asekela ahlale engagcinwa noma abuyiselwe lapha.</string>
+</resources>

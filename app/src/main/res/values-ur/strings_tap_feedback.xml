@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">یہ کام نہیں ہوا۔ براہ کرم دوبارہ کوشش کریں۔</string>
+    <string name="tap_no_settings">اس فون پر ترتیبات نہیں کھل سکیں۔</string>
+    <string name="tap_app_unavailable">وہ ایپ نہیں کھل سکی۔</string>
+    <string name="tap_send_not_default">نہیں بھیجا گیا: InboxIQ صرف اس وقت پیغامات بھیج سکتی ہے جب یہ آپ کی ڈیفالٹ SMS ایپ ہو۔</string>
+    <string name="tap_send_failed">یہ پیغام نہیں بھیجا جا سکا۔ سگنل اور SIM چیک کریں، پھر دوبارہ کوشش کریں۔</string>
+    <string name="tap_sms_retry_manual">InboxIQ ناکام پیغام خود بخود دوبارہ نہیں بھیج سکتی۔ اسے کاپی کریں اور دوبارہ بھیجیں۔</string>
+    <string name="tap_mms_retrying">تصویر دوبارہ بھیجی جا رہی ہے</string>
+    <string name="tap_mms_retry_failed">تصویر دوبارہ نہیں بھیجی جا سکی۔ سگنل چیک کریں، پھر دوبارہ کوشش کریں۔</string>
+    <string name="tap_role_not_granted">Android نے InboxIQ کو آپ کی SMS ایپ کے طور پر سیٹ نہیں کیا۔ آپ اسے ڈیفالٹ ایپس کی ترتیبات میں منتخب کر سکتے ہیں۔</string>
+    <string name="tap_contact_no_number">اس رابطے کا کوئی فون نمبر محفوظ نہیں ہے۔</string>
+    <string name="tap_mic_settings">InboxIQ کے لیے مائیکروفون تک رسائی بند ہے۔ اسے ترتیبات میں، اجازتوں کے تحت آن کریں۔</string>
+    <string name="tap_share_failed">یہ شیئر نہیں ہو سکا۔ اس فون پر کوئی ایپ اسے قبول نہیں کر سکتی۔</string>
+    <string name="tap_numbers_blocked">مسدود کر دیا گیا۔ آپ ترتیبات میں، مسدود نمبرز کے تحت نمبرز کو ان بلاک کر سکتے ہیں۔</string>
+    <string name="tap_no_file_picker">اس فون میں فائل پिکر نہیں ہے، اس لیے بیک اپ یہاں محفوظ یا بحال نہیں کیے جا سکتے۔</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Þetta tókst ekki. Reyndu aftur.</string>
+    <string name="tap_no_settings">Ekki tókst að opna Stillingar í þessum síma.</string>
+    <string name="tap_app_unavailable">Ekki tókst að opna þetta forrit.</string>
+    <string name="tap_send_not_default">Ekki sent: InboxIQ getur aðeins sent SMS-skilaboð á meðan það er sjálfgefna SMS-forritið þitt.</string>
+    <string name="tap_send_failed">Ekki tókst að senda þessi skilaboð. Athugaðu merkið og SIM-kortið og reyndu aftur.</string>
+    <string name="tap_sms_retry_manual">InboxIQ getur ekki sent misheppnuð SMS-skilaboð aftur sjálfkrafa. Afritaðu þau og sendu aftur.</string>
+    <string name="tap_mms_retrying">Sendi myndina aftur</string>
+    <string name="tap_mms_retry_failed">Ekki tókst að senda myndina aftur. Athugaðu merkið og reyndu aftur.</string>
+    <string name="tap_role_not_granted">Android gerði InboxIQ ekki að SMS-forritinu þínu. Þú getur valið það í stillingum fyrir Sjálfgefin forrit.</string>
+    <string name="tap_contact_no_number">Engu símanúmeri er vistað fyrir þennan tengilið.</string>
+    <string name="tap_mic_settings">Aðgangur að hljóðnema er slökktur fyrir InboxIQ. Kveiktu á honum í Stillingum, undir Heimildir.</string>
+    <string name="tap_share_failed">Ekki tókst að deila þessu. Ekkert forrit í þessum síma getur tekið við því.</string>
+    <string name="tap_numbers_blocked">Lokað. Þú getur aflokað númerum í Stillingum, undir Lokuð númer.</string>
+    <string name="tap_no_file_picker">Í þessum síma er enginn skráavelja, þannig að ekki er hægt að vista eða endurheimta afrit hér.</string>
+</resources>

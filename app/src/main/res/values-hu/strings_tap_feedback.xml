@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Ez nem sikerült. Próbálja újra.</string>
+    <string name="tap_no_settings">A Beállításokat nem lehet megnyitni ezen a telefonon.</string>
+    <string name="tap_app_unavailable">Ezt az alkalmazást nem lehet megnyitni.</string>
+    <string name="tap_send_not_default">Nem küldve: az InboxIQ csak akkor tud SMS-eket küldeni, ha ez az alapértelmezett SMS-alkalmazás.</string>
+    <string name="tap_send_failed">Nem sikerült elküldeni ezt az SMS-t. Ellenőrizze a jelet és a SIM-kártyát, majd próbálja újra.</string>
+    <string name="tap_sms_retry_manual">Az InboxIQ nem tudja önállóan újraküldeni a sikertelen SMS-t. Másolja ki, és küldje el újra.</string>
+    <string name="tap_mms_retrying">A kép újraküldése</string>
+    <string name="tap_mms_retry_failed">A képet nem sikerült újraküldeni. Ellenőrizze a jelet, majd próbálja újra.</string>
+    <string name="tap_role_not_granted">Az Android nem állította be az InboxIQ-t SMS-alkalmazásnak. Ezt az Alapértelmezett alkalmazások beállításai között választhatja ki.</string>
+    <string name="tap_contact_no_number">Ennél a névjegynél nincs mentett telefonszám.</string>
+    <string name="tap_mic_settings">Az InboxIQ mikrofonhozzáférése ki van kapcsolva. Kapcsolja be a Beállításokban, az Engedélyek alatt.</string>
+    <string name="tap_share_failed">Ezt nem lehet megosztani. A telefonon egyetlen alkalmazás sem tudja fogadni.</string>
+    <string name="tap_numbers_blocked">Letiltva. A számokat a Beállításokban, a Letiltott számok alatt tudja feloldani.</string>
+    <string name="tap_no_file_picker">Ezen a telefonon nincs fájlválasztó, ezért a biztonsági mentések itt nem menthetők és nem állíthatók vissza.</string>
+</resources>

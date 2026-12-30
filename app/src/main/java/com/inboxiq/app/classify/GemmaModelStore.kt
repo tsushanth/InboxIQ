@@ -38,8 +38,30 @@ object GemmaModelStore {
 
     fun isReady(context: Context): Boolean = modelPath(context) != null
 
-    fun requestDownload(context: Context) {
-        AssetPackManagerFactory.getInstance(context).fetch(listOf(PACK_NAME))
+    /**
+     * Asks Play for the pack. When Play refuses (not installed from Play, Play Store missing or out of date, no space)
+     * no state update ever arrives, so the Settings hint said "Starting download" for good: [onFailed] gets the error code.
+     */
+    fun requestDownload(context: Context, onFailed: (Int) -> Unit = {}) {
+        try {
+            AssetPackManagerFactory.getInstance(context).fetch(listOf(PACK_NAME))
+                .addOnFailureListener { onFailed((it as? com.google.android.play.core.assetpacks.AssetPackException)?.errorCode ?: -1) }
+        } catch (e: Exception) {
+            onFailed(-1)
+        }
+    }
+
+    /**
+     * Play's "download over mobile data / large download?" dialog. Without it a pack waiting for confirmation never moves,
+     * and the hint "Tap to confirm" re-sent the same fetch. False when Play has nothing to confirm.
+     */
+    fun showConfirmation(
+        context: Context,
+        launcher: androidx.activity.result.ActivityResultLauncher<androidx.activity.result.IntentSenderRequest>,
+    ): Boolean = try {
+        AssetPackManagerFactory.getInstance(context).showConfirmationDialog(launcher)
+    } catch (e: Exception) {
+        false
     }
 
     fun cancelDownload(context: Context) {

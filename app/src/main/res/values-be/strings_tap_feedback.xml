@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Не атрымалася. Калі ласка, паспрабуйце яшчэ раз.</string>
+    <string name="tap_no_settings">Не ўдалося адкрыць налады на гэтым тэлефоне.</string>
+    <string name="tap_app_unavailable">Не ўдалося адкрыць гэтую праграму.</string>
+    <string name="tap_send_not_default">Не адпраўлена: InboxIQ можа адпраўляць SMS, толькі калі ён ваша прадвызначаная праграма SMS.</string>
+    <string name="tap_send_failed">Не ўдалося адправіць гэтае паведамленне. Праверце сігнал і SIM-картку і паспрабуйце зноў.</string>
+    <string name="tap_sms_retry_manual">InboxIQ не можа сам паўторна адправіць няўдалае паведамленне. Скапіруйце яго і адпраўце яшчэ раз.</string>
+    <string name="tap_mms_retrying">Паўторная адпраўка малюнка</string>
+    <string name="tap_mms_retry_failed">Не ўдалося паўторна адправіць малюнак. Праверце сігнал і паспрабуйце зноў.</string>
+    <string name="tap_role_not_granted">Android не зрабіў InboxIQ вашай праграмай SMS. Вы можаце выбраць яе ў наладах Прадвызначаныя праграмы.</string>
+    <string name="tap_contact_no_number">У гэтага кантакту не захаваны нумар тэлефона.</string>
+    <string name="tap_mic_settings">Доступ да мікрафона для InboxIQ выключаны. Уключыце яго ў наладах, у раздзеле Дазволы.</string>
+    <string name="tap_share_failed">Не ўдалося падзяліцца. Ні адна праграма на гэтым тэлефоне не можа гэта прыняць.</string>
+    <string name="tap_numbers_blocked">Заблакавана. Разблакаваць нумары можна ў наладах, у раздзеле Заблакіраваныя нумары.</string>
+    <string name="tap_no_file_picker">На гэтым тэлефоне няма сродку выбару файлаў, таму рэзервовыя копіі тут нельга захаваць або аднавіць.</string>
+</resources>

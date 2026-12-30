@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Neizdevās. Lūdzu, mēģiniet vēlreiz.</string>
+    <string name="tap_no_settings">Šajā tālrunī nevarēja atvērt Iestatījumus.</string>
+    <string name="tap_app_unavailable">Nevarēja atvērt šo lietotni.</string>
+    <string name="tap_send_not_default">Nav nosūtīts: InboxIQ var sūtīt ziņas tikai tad, ja tā ir jūsu noklusējuma SMS lietotne.</string>
+    <string name="tap_send_failed">Nevarēja nosūtīt šo ziņu. Pārbaudiet signālu un SIM karti un mēģiniet vēlreiz.</string>
+    <string name="tap_sms_retry_manual">InboxIQ nevar pati no jauna nosūtīt neizdevušos ziņu. Nokopējiet to un nosūtiet vēlreiz.</string>
+    <string name="tap_mms_retrying">Attēls tiek nosūtīts vēlreiz</string>
+    <string name="tap_mms_retry_failed">Nevarēja no jauna nosūtīt attēlu. Pārbaudiet signālu un mēģiniet vēlreiz.</string>
+    <string name="tap_role_not_granted">Android nenoteica InboxIQ kā jūsu SMS lietotni. Varat to izvēlēties sadaļā Noklusējuma lietotnes iestatījumos.</string>
+    <string name="tap_contact_no_number">Šim kontaktam nav saglabāts tālruņa numurs.</string>
+    <string name="tap_mic_settings">InboxIQ piekļuve mikrofonam ir izslēgta. Ieslēdziet to iestatījumos sadaļā Atļaujas.</string>
+    <string name="tap_share_failed">Nevarēja kopīgot. Šajā tālrunī nav lietotnes, kas to varētu pieņemt.</string>
+    <string name="tap_numbers_blocked">Bloķēts. Numurus var atbloķēt iestatījumos sadaļā Bloķētie numuri.</string>
+    <string name="tap_no_file_picker">Šajā tālrunī nav failu atlasītāja, tāpēc dublējumkopijas šeit nevar saglabāt vai atjaunot.</string>
+</resources>

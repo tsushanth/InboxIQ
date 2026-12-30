@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">ดำเนินการไม่สำเร็จ โปรดลองอีกครั้ง</string>
+    <string name="tap_no_settings">ไม่สามารถเปิดการตั้งค่าในโทรศัพท์เครื่องนี้ได้</string>
+    <string name="tap_app_unavailable">ไม่สามารถเปิดแอปนั้นได้</string>
+    <string name="tap_send_not_default">ยังไม่ได้ส่ง: InboxIQ จะส่งข้อความได้ก็ต่อเมื่อเป็นแอป SMS เริ่มต้นของคุณเท่านั้น</string>
+    <string name="tap_send_failed">ส่งข้อความนี้ไม่ได้ โปรดตรวจสอบสัญญาณและซิมการ์ดแล้วลองอีกครั้ง</string>
+    <string name="tap_sms_retry_manual">InboxIQ ไม่สามารถส่งข้อความที่ล้มเหลวอีกครั้งด้วยตัวเองได้ โปรดคัดลอกแล้วส่งอีกครั้ง</string>
+    <string name="tap_mms_retrying">กำลังส่งรูปภาพอีกครั้ง</string>
+    <string name="tap_mms_retry_failed">ส่งรูปภาพอีกครั้งไม่ได้ โปรดตรวจสอบสัญญาณแล้วลองอีกครั้ง</string>
+    <string name="tap_role_not_granted">Android ไม่ได้ตั้ง InboxIQ เป็นแอป SMS ของคุณ คุณสามารถเลือกได้ในการตั้งค่าแอปเริ่มต้น</string>
+    <string name="tap_contact_no_number">ผู้ติดต่อนี้ยังไม่มีหมายเลขโทรศัพท์ที่บันทึกไว้</string>
+    <string name="tap_mic_settings">การเข้าถึงไมโครโฟนสำหรับ InboxIQ ปิดอยู่ เปิดได้ในการตั้งค่า ภายใต้สิทธิ์การใช้งาน</string>
+    <string name="tap_share_failed">แชร์รายการนี้ไม่ได้ ไม่มีแอปใดในโทรศัพท์เครื่องนี้ที่รับไปได้</string>
+    <string name="tap_numbers_blocked">ถูกบล็อกแล้ว คุณสามารถเลิกบล็อกหมายเลขได้ในการตั้งค่า ภายใต้หมายเลขที่ถูกบล็อก</string>
+    <string name="tap_no_file_picker">โทรศัพท์เครื่องนี้ไม่มีตัวเลือกไฟล์ จึงไม่สามารถบันทึกหรือกู้คืนข้อมูลสำรองที่นี่ได้</string>
+</resources>

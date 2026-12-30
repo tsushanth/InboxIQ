@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">No ha funcionat. Torna-ho a provar.</string>
+    <string name="tap_no_settings">No s\'ha pogut obrir la Configuració d\'aquest telèfon.</string>
+    <string name="tap_app_unavailable">No s\'ha pogut obrir aquesta aplicació.</string>
+    <string name="tap_send_not_default">No s\'ha enviat: InboxIQ només pot enviar SMS mentre sigui la teva aplicació SMS predeterminada.</string>
+    <string name="tap_send_failed">No s\'ha pogut enviar aquest missatge. Comprova la cobertura i la SIM i torna-ho a provar.</string>
+    <string name="tap_sms_retry_manual">InboxIQ no pot tornar a enviar un SMS fallit per si sola. Copia\'l i envia\'l de nou.</string>
+    <string name="tap_mms_retrying">S\'està tornant a enviar la imatge</string>
+    <string name="tap_mms_retry_failed">No s\'ha pogut tornar a enviar la imatge. Comprova la cobertura i torna-ho a provar.</string>
+    <string name="tap_role_not_granted">Android no ha establert InboxIQ com a aplicació SMS. Pots triar-la a la configuració d\'Aplicacions predeterminades.</string>
+    <string name="tap_contact_no_number">Aquest contacte no té cap número de telèfon desat.</string>
+    <string name="tap_mic_settings">L\'accés al micròfon està desactivat per a InboxIQ. Activa\'l a Configuració, dins de Permisos.</string>
+    <string name="tap_share_failed">No s\'ha pogut compartir. Cap aplicació d\'aquest telèfon pot gestionar-ho.</string>
+    <string name="tap_numbers_blocked">Bloquejat. Pots desbloquejar números a Configuració, dins de Números bloquejats.</string>
+    <string name="tap_no_file_picker">Aquest telèfon no té selector de fitxers, així que aquí no es poden desar ni restaurar les còpies de seguretat.</string>
+</resources>

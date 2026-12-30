@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Δεν λειτούργησε. Δοκιμάστε ξανά.</string>
+    <string name="tap_no_settings">Δεν ήταν δυνατό το άνοιγμα των Ρυθμίσεων σε αυτό το τηλέφωνο.</string>
+    <string name="tap_app_unavailable">Δεν ήταν δυνατό το άνοιγμα αυτής της εφαρμογής.</string>
+    <string name="tap_send_not_default">Δεν στάλθηκε: Το InboxIQ μπορεί να στέλνει SMS μόνο όταν είναι η προεπιλεγμένη εφαρμογή SMS.</string>
+    <string name="tap_send_failed">Δεν ήταν δυνατή η αποστολή αυτού του μηνύματος. Ελέγξτε το σήμα και την κάρτα SIM και δοκιμάστε ξανά.</string>
+    <string name="tap_sms_retry_manual">Το InboxIQ δεν μπορεί να στείλει ξανά μόνο του ένα αποτυχημένο SMS. Αντιγράψτε το και στείλτε το ξανά.</string>
+    <string name="tap_mms_retrying">Γίνεται νέα αποστολή της εικόνας</string>
+    <string name="tap_mms_retry_failed">Δεν ήταν δυνατή η νέα αποστολή της εικόνας. Ελέγξτε το σήμα και δοκιμάστε ξανά.</string>
+    <string name="tap_role_not_granted">Το Android δεν όρισε το InboxIQ ως εφαρμογή SMS. Μπορείτε να το επιλέξετε στις Ρυθμίσεις, στις Προεπιλεγμένες εφαρμογές.</string>
+    <string name="tap_contact_no_number">Αυτή η επαφή δεν έχει αποθηκευμένο αριθμό τηλεφώνου.</string>
+    <string name="tap_mic_settings">Η πρόσβαση στο μικρόφωνο είναι απενεργοποιημένη για το InboxIQ. Ενεργοποιήστε την στις Ρυθμίσεις, στις Άδειες.</string>
+    <string name="tap_share_failed">Δεν ήταν δυνατή η κοινοποίηση. Καμία εφαρμογή σε αυτό το τηλέφωνο δεν μπορεί να το χειριστεί.</string>
+    <string name="tap_numbers_blocked">Αποκλείστηκε. Μπορείτε να καταργήσετε τον αποκλεισμό αριθμών στις Ρυθμίσεις, στους Αποκλεισμένους αριθμούς.</string>
+    <string name="tap_no_file_picker">Αυτό το τηλέφωνο δεν διαθέτει επιλογέα αρχείων, οπότε τα αντίγραφα ασφαλείας δεν μπορούν να αποθηκευτούν ή να επαναφερθούν εδώ.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">Ez da funtzionatu. Saiatu berriro.</string>
+    <string name="tap_no_settings">Ezin izan dira telefono honetako ezarpenak ireki.</string>
+    <string name="tap_app_unavailable">Ezin izan da aplikazio hori ireki.</string>
+    <string name="tap_send_not_default">Ez da bidali: InboxIQk SMSak bidali ditzake soilik lehenetsitako SMS aplikazioa denean.</string>
+    <string name="tap_send_failed">Ezin izan da SMS hau bidali. Egiaztatu seinalea eta SIM txartela, eta saiatu berriro.</string>
+    <string name="tap_sms_retry_manual">InboxIQk ezin du huts egin duen SMS bat berez berriro bidali. Kopiatu eta bidali berriro.</string>
+    <string name="tap_mms_retrying">Irudia berriro bidaltzen</string>
+    <string name="tap_mms_retry_failed">Ezin izan da irudia berriro bidali. Egiaztatu seinalea eta saiatu berriro.</string>
+    <string name="tap_role_not_granted">Androidek ez du InboxIQ zure SMS aplikazio gisa ezarri. Ezarpenetako Lehenetsitako aplikazioak atalean aukeratu dezakezu.</string>
+    <string name="tap_contact_no_number">Kontaktu horrek ez du telefono zenbakirik gordeta.</string>
+    <string name="tap_mic_settings">InboxIQk ez du mikrofonoa erabiltzeko baimenik. Aktibatu ezarpenetan, Baimenak atalean.</string>
+    <string name="tap_share_failed">Ezin izan da partekatu. Telefono honetako aplikazio batek ere ezin du jaso.</string>
+    <string name="tap_numbers_blocked">Blokeatuta. Zenbakiak desblokeatu ditzakezu ezarpenetan, Blokeatutako zenbakiak atalean.</string>
+    <string name="tap_no_file_picker">Telefono honek ez du fitxategi hautatzailerik, beraz, babeskopiak ezin dira hemen gorde edo leheneratu.</string>
+</resources>

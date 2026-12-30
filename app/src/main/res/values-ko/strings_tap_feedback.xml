@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_error_generic">작동하지 않았습니다. 다시 시도해 주세요.</string>
+    <string name="tap_no_settings">이 휴대전화에서 설정을 열 수 없습니다.</string>
+    <string name="tap_app_unavailable">해당 앱을 열 수 없습니다.</string>
+    <string name="tap_send_not_default">전송되지 않음: InboxIQ는 기본 SMS 앱일 때만 문자를 보낼 수 있습니다.</string>
+    <string name="tap_send_failed">이 문자를 보낼 수 없습니다. 신호와 SIM을 확인한 후 다시 시도해 주세요.</string>
+    <string name="tap_sms_retry_manual">InboxIQ는 실패한 문자를 자동으로 다시 보낼 수 없습니다. 복사한 후 다시 보내 주세요.</string>
+    <string name="tap_mms_retrying">사진을 다시 보내는 중</string>
+    <string name="tap_mms_retry_failed">사진을 다시 보낼 수 없습니다. 신호를 확인한 후 다시 시도해 주세요.</string>
+    <string name="tap_role_not_granted">Android가 InboxIQ를 SMS 앱으로 설정하지 않았습니다. 기본 앱 설정에서 선택할 수 있습니다.</string>
+    <string name="tap_contact_no_number">이 연락처에 저장된 전화번호가 없습니다.</string>
+    <string name="tap_mic_settings">InboxIQ의 마이크 액세스가 꺼져 있습니다. 설정의 권한에서 켜 주세요.</string>
+    <string name="tap_share_failed">공유할 수 없습니다. 이 휴대전화의 어떤 앱도 이 항목을 처리할 수 없습니다.</string>
+    <string name="tap_numbers_blocked">차단되었습니다. 설정의 차단된 번호에서 차단을 해제할 수 있습니다.</string>
+    <string name="tap_no_file_picker">이 휴대전화에는 파일 선택기가 없어서 백업을 저장하거나 복원할 수 없습니다.</string>
+</resources>
