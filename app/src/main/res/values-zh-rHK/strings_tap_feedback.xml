@@ -14,4 +14,6 @@
     <string name="tap_share_failed">無法分享。此手機上沒有可以接收此內容的應用程式。</string>
     <string name="tap_numbers_blocked">已封鎖。你可以在「設定」的「已封鎖號碼」中解除封鎖。</string>
     <string name="tap_no_file_picker">此手機沒有檔案選擇器，因此無法在此儲存或還原備份。</string>
+    <string name="tap_sms_resending">正在重新傳送短訊</string>
+    <string name="tap_sms_already_sending">此短訊正在傳送中。</string>
 </resources>

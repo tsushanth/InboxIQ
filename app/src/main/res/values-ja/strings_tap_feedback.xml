@@ -14,4 +14,6 @@
     <string name="tap_share_failed">共有できませんでした。この端末にこれを受け取れるアプリがありません。</string>
     <string name="tap_numbers_blocked">ブロックされました。設定の「ブロックした番号」からブロックを解除できます。</string>
     <string name="tap_no_file_picker">この端末にはファイルピッカーがないため、ここではバックアップを保存または復元できません。</string>
+    <string name="tap_sms_resending">SMSを再送信しています</string>
+    <string name="tap_sms_already_sending">このSMSはすでに送信中です。</string>
 </resources>

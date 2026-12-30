@@ -14,4 +14,6 @@
     <string name="tap_share_failed">ਇਹ ਸਾਂਝਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਇਸ ਫ਼ੋਨ \'ਤੇ ਕੋਈ ਵੀ ਐਪ ਇਸਨੂੰ ਨਹੀਂ ਲੈ ਸਕਦੀ।</string>
     <string name="tap_numbers_blocked">ਬਲਾਕ ਕੀਤਾ ਗਿਆ। ਤੁਸੀਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ, ਬਲਾਕ ਕੀਤੇ ਨੰਬਰਾਂ ਦੇ ਹੇਠਾਂ ਨੰਬਰ ਅਨਬਲਾਕ ਕਰ ਸਕਦੇ ਹੋ।</string>
     <string name="tap_no_file_picker">ਇਸ ਫ਼ੋਨ ਵਿੱਚ ਫ਼ਾਈਲ ਚੁਣਨ ਵਾਲਾ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇੱਥੇ ਬੈਕਅੱਪ ਸੇਵ ਜਾਂ ਰੀਸਟੋਰ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕਦੇ।</string>
+    <string name="tap_sms_resending">ਟੈਕਸਟ ਦੁਬਾਰਾ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ</string>
+    <string name="tap_sms_already_sending">ਇਹ ਟੈਕਸਟ ਪਹਿਲਾਂ ਹੀ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ।</string>
 </resources>

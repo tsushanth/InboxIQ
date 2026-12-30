@@ -91,7 +91,27 @@ class OutgoingSmsSync(
     private val queue: ProviderWriteQueue,
     private val scheduleRetry: () -> Unit,
     private val isDefault: () -> Boolean,
+    private val normalize: (String) -> String = { it },
 ) {
+    /**
+     * The user tapped Retry on a failed text: move the provider row the first attempt wrote (failed or still in the outbox)
+     * back to the outbox instead of writing a second copy, so other SMS apps and a re-import see one message. No such row
+     * (it was never written, or someone deleted it) -> write it as [begin] would.
+     */
+    fun beginResend(messageId: Long, address: String, body: String, timestamp: Long): String? {
+        return try {
+            val existing = provider.findByDateAndBody(timestamp, body).firstOrNull {
+                normalize(it.address) == address &&
+                    (it.type == Telephony.Sms.MESSAGE_TYPE_FAILED || it.type == Telephony.Sms.MESSAGE_TYPE_OUTBOX || it.type == Telephony.Sms.MESSAGE_TYPE_QUEUED)
+            }
+            if (existing != null && provider.setType(existing.uri, Telephony.Sms.MESSAGE_TYPE_OUTBOX)) existing.uri.toString()
+            else begin(messageId, address, body, timestamp)
+        } catch (e: Exception) {
+            fail(messageId, e)
+            null
+        }
+    }
+
     /** Writes the message to the outbox before it is handed to SmsManager. Returns the provider row uri string, or null. */
     fun begin(messageId: Long, address: String, body: String, timestamp: Long): String? {
         return try {
@@ -135,6 +155,7 @@ class OutgoingSmsSync(
                 queue = ProviderWriteQueue(app),
                 scheduleRetry = { ProviderWriteScheduler.enqueue(app) },
                 isDefault = { DefaultSmsRole.isDefault(app) },
+                normalize = { PhoneNumberNormalizer.normalize(app, it) },
             )
         }
     }

@@ -15,4 +15,6 @@
     <string name="tap_share_failed">Couldn\'t share this. No app on this phone can take it.</string>
     <string name="tap_numbers_blocked">Blocked. You can unblock numbers in Settings, under Blocked numbers.</string>
     <string name="tap_no_file_picker">This phone has no file picker, so backups can\'t be saved or restored here.</string>
+    <string name="tap_sms_resending">Sending the text again</string>
+    <string name="tap_sms_already_sending">This text is already being sent.</string>
 </resources>

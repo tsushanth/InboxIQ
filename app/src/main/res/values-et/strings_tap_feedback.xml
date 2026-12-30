@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Seda ei saanud jagada. Ükski rakendus selles telefonis ei saa seda vastu võtta.</string>
     <string name="tap_numbers_blocked">Blokeeritud. Saad numbreid deblokeerida seadete jaotises Blokeeritud numbrid.</string>
     <string name="tap_no_file_picker">Selles telefonis pole failivalijat, seetõttu ei saa varukoopiaid siin salvestada ega taastada.</string>
+    <string name="tap_sms_resending">Teksti saadetakse uuesti</string>
+    <string name="tap_sms_already_sending">Seda sõnumit saadetakse juba.</string>
 </resources>

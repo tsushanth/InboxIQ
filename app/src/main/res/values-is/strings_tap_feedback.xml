@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Ekki tókst að deila þessu. Ekkert forrit í þessum síma getur tekið við því.</string>
     <string name="tap_numbers_blocked">Lokað. Þú getur aflokað númerum í Stillingum, undir Lokuð númer.</string>
     <string name="tap_no_file_picker">Í þessum síma er enginn skráavelja, þannig að ekki er hægt að vista eða endurheimta afrit hér.</string>
+    <string name="tap_sms_resending">Sendir textann aftur</string>
+    <string name="tap_sms_already_sending">Þessi texti er þegar í sendingu.</string>
 </resources>

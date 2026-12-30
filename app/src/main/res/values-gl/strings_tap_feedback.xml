@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Non se puido compartir isto. Ningunha aplicación deste teléfono pode recibilo.</string>
     <string name="tap_numbers_blocked">Bloqueado. Podes desbloquear números en Axustes, en Números bloqueados.</string>
     <string name="tap_no_file_picker">Este teléfono non ten selector de ficheiros, polo que as copias de seguranza non se poden gardar nin restaurar aquí.</string>
+    <string name="tap_sms_resending">Enviando de novo a mensaxe</string>
+    <string name="tap_sms_already_sending">Esta mensaxe xa se está enviando.</string>
 </resources>

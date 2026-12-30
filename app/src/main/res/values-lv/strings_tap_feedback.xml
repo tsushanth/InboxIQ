@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Nevarēja kopīgot. Šajā tālrunī nav lietotnes, kas to varētu pieņemt.</string>
     <string name="tap_numbers_blocked">Bloķēts. Numurus var atbloķēt iestatījumos sadaļā Bloķētie numuri.</string>
     <string name="tap_no_file_picker">Šajā tālrunī nav failu atlasītāja, tāpēc dublējumkopijas šeit nevar saglabāt vai atjaunot.</string>
+    <string name="tap_sms_resending">Teksta ziņa tiek sūtīta atkārtoti</string>
+    <string name="tap_sms_already_sending">Šī ziņa jau tiek sūtīta.</string>
 </resources>

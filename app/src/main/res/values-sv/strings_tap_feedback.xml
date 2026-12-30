@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Det gick inte att dela detta. Ingen app på telefonen kan ta emot det.</string>
     <string name="tap_numbers_blocked">Blockerad. Du kan avblockera nummer i Inställningar under Blockerade nummer.</string>
     <string name="tap_no_file_picker">Den här telefonen har ingen filväljare, så säkerhetskopior kan inte sparas eller återställas här.</string>
+    <string name="tap_sms_resending">Skickar meddelandet igen</string>
+    <string name="tap_sms_already_sending">Detta meddelande skickas redan.</string>
 </resources>

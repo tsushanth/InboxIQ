@@ -342,6 +342,32 @@ class ProviderWritesTest {
     }
 
     @Test
+    fun `retry of a failed text moves the same provider row back to the outbox, no second copy`() = runTest {
+        val ts = 1_800_000_000_000L
+        val sync = OutgoingSmsSync(provider, queue, { retryScheduled++ }, isDefault = { true }, normalize = normalize)
+        val id = db.messageDao().insert(MessageEntity(threadId = 0, address = "+15550100123", body = "late", timestamp = ts, isIncoming = false, sendStatus = SendStatus.PENDING))
+        val first = sync.begin(id, "+15550100123", "late", ts)!!
+        sync.finish(id, first, ok = false, errorCode = 4)
+        assertEquals(Telephony.Sms.MESSAGE_TYPE_FAILED, fake.sms.single().type)
+
+        val again = sync.beginResend(id, "+15550100123", "late", ts)
+        assertEquals(first, again)
+        assertEquals(Telephony.Sms.MESSAGE_TYPE_OUTBOX, fake.sms.single().type)
+        sync.finish(id, again, ok = true, errorCode = -1)
+        assertEquals(Telephony.Sms.MESSAGE_TYPE_SENT, fake.sms.single().type)
+        assertEquals(0, (importAll() as HistoryImport.Outcome.Done).inserted)
+    }
+
+    @Test
+    fun `retry with no provider row from the first attempt writes one`() = runTest {
+        val ts = 1_800_000_000_000L
+        val sync = OutgoingSmsSync(provider, queue, { retryScheduled++ }, isDefault = { true }, normalize = normalize)
+        val id = db.messageDao().insert(MessageEntity(threadId = 0, address = "+15550100123", body = "late", timestamp = ts, isIncoming = false, sendStatus = SendStatus.PENDING))
+        assertNotNull(sync.beginResend(id, "+15550100123", "late", ts))
+        assertEquals(Telephony.Sms.MESSAGE_TYPE_OUTBOX, fake.sms.single().type)
+    }
+
+    @Test
     fun `failed send marks the provider row failed with the error code`() = runTest {
         val ts = 1_800_000_000_000L
         val id = db.messageDao().insert(MessageEntity(threadId = 0, address = "+15550100123", body = "x", timestamp = ts, isIncoming = false, sendStatus = SendStatus.PENDING))

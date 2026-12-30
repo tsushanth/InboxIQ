@@ -213,18 +213,45 @@ class InboxViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     /**
-     * "Retry now" under a failed message. Pictures are handed to the radio again; a plain text has no resend path
-     * (MmsSender.retry only knows pictures), so it says how to send it again and offers to copy it.
+     * "Retry now" under a failed message. A plain text is sent again through the normal send path (SmsSender.resend: same
+     * row, Failed -> Sending -> carrier's answer, guarded against a double send). When InboxIQ cannot send (not the default
+     * SMS app, no SIM) it keeps explaining how to send it again and offers to copy it. Pictures are handed to the radio again.
      */
     fun retryMessage(id: Long, copy: (String) -> Unit) {
         launch {
             val msg = db.messageDao().getById(id)
             when {
                 msg == null -> say(app.getString(R.string.tap_error_generic))
-                msg.imagePartUri == null -> say(app.getString(R.string.tap_sms_retry_manual), app.getString(R.string.ui_copy_text)) { copy(msg.body) }
+                msg.imagePartUri == null -> retryText(msg, copy)
                 com.inboxiq.app.sms.MmsSender.retry(app, msg) -> say(app.getString(R.string.tap_mms_retrying))
                 else -> say(app.getString(R.string.tap_mms_retry_failed))
             }
+        }
+    }
+
+    private suspend fun retryText(msg: MessageEntity, copy: (String) -> Unit) {
+        val action = com.inboxiq.app.sms.TextRetry.decide(
+            isDefaultSmsApp = com.inboxiq.app.sms.DefaultSmsRole.isDefault(app),
+            simReady = com.inboxiq.app.sms.TextRetry.simReady(app),
+        )
+        if (action == com.inboxiq.app.sms.TextRetry.Action.EXPLAIN) {
+            say(app.getString(R.string.tap_sms_retry_manual), app.getString(R.string.ui_copy_text)) { copy(msg.body) }
+            return
+        }
+        val result = try {
+            SmsSender.resend(app, msg.id)
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            // The radio refused the hand-off (SmsSender marked the row failed again).
+            TapFeedback.report("resend", e)
+            say(app.getString(R.string.tap_send_failed))
+            return
+        }
+        when (result) {
+            SmsSender.ResendResult.SENDING -> say(app.getString(R.string.tap_sms_resending))
+            SmsSender.ResendResult.NOT_FAILED -> say(app.getString(R.string.tap_sms_already_sending))
+            SmsSender.ResendResult.GONE -> say(app.getString(R.string.tap_error_generic))
         }
     }
 

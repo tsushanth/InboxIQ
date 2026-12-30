@@ -14,4 +14,6 @@
     <string name="tap_share_failed">ამის გაზიარება ვერ მოხერხდა. ამ ტელეფონზე ვერცერთი აპლიკაცია ვერ მიიღებს მას.</string>
     <string name="tap_numbers_blocked">დაბლოკილია. ნომრების განბლოკვა შეგიძლიათ პარამეტრებში, დაბლოკილი ნომრების განყოფილებაში.</string>
     <string name="tap_no_file_picker">ამ ტელეფონზე ფაილის ამრჩევი არ არის, ამიტომ სარეზერვო ასლების შენახვა ან აღდგენა აქ შეუძლებელია.</string>
+    <string name="tap_sms_resending">ტექსტი ხელახლა იგზავნება</string>
+    <string name="tap_sms_already_sending">ეს ტექსტი უკვე იგზავნება.</string>
 </resources>

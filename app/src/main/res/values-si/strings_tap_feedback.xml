@@ -14,4 +14,6 @@
     <string name="tap_share_failed">මෙය බෙදා ගැනීමට නොහැකි විය. මෙම දුරකථනයේ කිසිදු යෙදුමකට එය ලබාගත නොහැක.</string>
     <string name="tap_numbers_blocked">අවහිර කළ. සැකසීම් තුළ, අවහිර කළ අංක යටතේ අංක අවහිරතාවය ඉවත් කළ හැක.</string>
     <string name="tap_no_file_picker">මෙම දුරකථනයේ ගොනු තෝරන්නෙක් නැත, එබැවින් මෙහි උපස්ථ සුරැකීමට හෝ ප්‍රතිෂ්ඨාපනය කිරීමට නොහැක.</string>
+    <string name="tap_sms_resending">පෙළ නැවත යවමින්</string>
+    <string name="tap_sms_already_sending">මෙම පෙළ දැනටමත් යවමින් පවතී.</string>
 </resources>

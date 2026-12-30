@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Bu paylaşılamadı. Bu telefondaki hiçbir uygulama bunu işleyemiyor.</string>
     <string name="tap_numbers_blocked">Engellendi. Engeli kaldırmak için Ayarlar\'da, Engellenen numaralar altından işlem yapabilirsiniz.</string>
     <string name="tap_no_file_picker">Bu telefonda dosya seçici yok, bu yüzden yedeklemeler burada kaydedilemez veya geri yüklenemez.</string>
+    <string name="tap_sms_resending">Mesaj yeniden gönderiliyor</string>
+    <string name="tap_sms_already_sending">Bu mesaj zaten gönderiliyor.</string>
 </resources>

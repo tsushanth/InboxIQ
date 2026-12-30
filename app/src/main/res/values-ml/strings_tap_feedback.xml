@@ -14,4 +14,6 @@
     <string name="tap_share_failed">ഇത് പങ്കിടാനായില്ല. ഈ ഫോണിൽ ഇത് സ്വീകരിക്കാൻ കഴിയുന്ന ആപ്പുകളൊന്നുമില്ല.</string>
     <string name="tap_numbers_blocked">തടഞ്ഞിരിക്കുന്നു. ക്രമീകരണങ്ങളിലെ തടഞ്ഞ നമ്പറുകൾ വിഭാഗത്തിൽ നമ്പറുകൾ അൺബ്ലോക്ക് ചെയ്യാം.</string>
     <string name="tap_no_file_picker">ഈ ഫോണിൽ ഫയൽ പിക്കർ ഇല്ലാത്തതിനാൽ ബാക്കപ്പുകൾ ഇവിടെ സേവ് ചെയ്യാനോ പുനഃസ്ഥാപിക്കാനോ കഴിയില്ല.</string>
+    <string name="tap_sms_resending">സന്ദേശം വീണ്ടും അയയ്ക്കുന്നു</string>
+    <string name="tap_sms_already_sending">ഈ സന്ദേശം ഇതിനകം അയയ്ക്കുന്നുണ്ട്.</string>
 </resources>

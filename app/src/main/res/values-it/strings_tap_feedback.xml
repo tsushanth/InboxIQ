@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Impossibile condividere questo contenuto. Nessuna app su questo telefono può gestirlo.</string>
     <string name="tap_numbers_blocked">Bloccato. Puoi sbloccare i numeri in Impostazioni, in Numeri bloccati.</string>
     <string name="tap_no_file_picker">Su questo telefono non c\'è un selettore di file, quindi qui non è possibile salvare o ripristinare i backup.</string>
+    <string name="tap_sms_resending">Invio del messaggio in corso</string>
+    <string name="tap_sms_already_sending">Questo messaggio è già in fase di invio.</string>
 </resources>

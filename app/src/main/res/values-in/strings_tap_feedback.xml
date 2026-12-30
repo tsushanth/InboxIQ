@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Tidak dapat membagikan ini. Tidak ada aplikasi di ponsel ini yang dapat menerimanya.</string>
     <string name="tap_numbers_blocked">Diblokir. Anda dapat membuka blokir nomor di Setelan, pada bagian Nomor yang diblokir.</string>
     <string name="tap_no_file_picker">Ponsel ini tidak memiliki pemilih file, sehingga cadangan tidak dapat disimpan atau dipulihkan di sini.</string>
+    <string name="tap_sms_resending">Mengirim ulang teks</string>
+    <string name="tap_sms_already_sending">Teks ini sedang dikirim.</string>
 </resources>

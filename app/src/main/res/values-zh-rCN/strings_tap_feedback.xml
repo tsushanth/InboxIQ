@@ -14,4 +14,6 @@
     <string name="tap_share_failed">无法分享。此手机上没有可以接收该内容的应用。</string>
     <string name="tap_numbers_blocked">已屏蔽。你可以在“设置”的“已屏蔽号码”中取消屏蔽。</string>
     <string name="tap_no_file_picker">此手机没有文件选择器，因此无法在此保存或恢复备份。</string>
+    <string name="tap_sms_resending">正在重新发送短信</string>
+    <string name="tap_sms_already_sending">此短信正在发送中。</string>
 </resources>

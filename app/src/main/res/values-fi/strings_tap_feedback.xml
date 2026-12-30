@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Tätä ei voitu jakaa. Mikään sovellus tässä puhelimessa ei voi vastaanottaa sitä.</string>
     <string name="tap_numbers_blocked">Estetty. Voit poistaa numeroiden eston asetuksissa kohdasta Estetyt numerot.</string>
     <string name="tap_no_file_picker">Tässä puhelimessa ei ole tiedostonvalitsinta, joten varmuuskopioita ei voi tallentaa tai palauttaa täällä.</string>
+    <string name="tap_sms_resending">Tekstiviestiä lähetetään uudelleen</string>
+    <string name="tap_sms_already_sending">Tätä viestiä lähetetään jo.</string>
 </resources>

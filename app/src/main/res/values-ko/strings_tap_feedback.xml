@@ -14,4 +14,6 @@
     <string name="tap_share_failed">공유할 수 없습니다. 이 휴대전화의 어떤 앱도 이 항목을 처리할 수 없습니다.</string>
     <string name="tap_numbers_blocked">차단되었습니다. 설정의 차단된 번호에서 차단을 해제할 수 있습니다.</string>
     <string name="tap_no_file_picker">이 휴대전화에는 파일 선택기가 없어서 백업을 저장하거나 복원할 수 없습니다.</string>
+    <string name="tap_sms_resending">문자를 다시 보내는 중</string>
+    <string name="tap_sms_already_sending">이 문자는 이미 전송 중입니다.</string>
 </resources>

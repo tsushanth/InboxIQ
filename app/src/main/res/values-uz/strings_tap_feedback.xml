@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Bu ulashilmadi. Bu telefondagi hech qanday ilova uni qabul qila olmaydi.</string>
     <string name="tap_numbers_blocked">Bloklandi. Raqamlarni blokdan chiqarish uchun Sozlamalar’dagi Bloklangan raqamlar bo‘limiga o‘ting.</string>
     <string name="tap_no_file_picker">Bu telefonda fayl tanlagich yo‘q, shuning uchun zaxira nusxalar bu yerda saqlanmaydi yoki tiklanmaydi.</string>
+    <string name="tap_sms_resending">Matn qayta yuborilmoqda</string>
+    <string name="tap_sms_already_sending">Bu matn allaqachon yuborilmoqda.</string>
 </resources>

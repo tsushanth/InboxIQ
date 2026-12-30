@@ -14,4 +14,6 @@
     <string name="tap_share_failed">এটি শেয়ার করা যায়নি। এই ফোনের কোনো অ্যাপ এটি নিতে পারে না।</string>
     <string name="tap_numbers_blocked">ব্লক করা হয়েছে। সেটিংসে, ব্লক করা নম্বর-এর অধীনে নম্বর আনব্লক করতে পারবেন।</string>
     <string name="tap_no_file_picker">এই ফোনে কোনো ফাইল পিকার নেই, তাই এখানে ব্যাকআপ সংরক্ষণ বা পুনরুদ্ধার করা যাবে না।</string>
+    <string name="tap_sms_resending">বার্তাটি আবার পাঠানো হচ্ছে</string>
+    <string name="tap_sms_already_sending">এই বার্তাটি ইতিমধ্যে পাঠানো হচ্ছে।</string>
 </resources>

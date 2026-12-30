@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Бул нерсени бөлүшүү мүмкүн болгон жок. Бул телефондогу бир дагы колдонмо аны кабыл алалбайт.</string>
     <string name="tap_numbers_blocked">Бөгөттөлдү. Параметрлерде, Бөгөттөлгөн номерлер бөлүмүнөн номерлердин бөгөттөн чыгара аласыз.</string>
     <string name="tap_no_file_picker">Бул телефондо файл тандагыч жок, ошондуктан резервдик көчүрмөлөр бул жерде сакталбайт же калыбына келтирилбейт.</string>
+    <string name="tap_sms_resending">Текст кайра жөнөтүлүүдө</string>
+    <string name="tap_sms_already_sending">Бул текст азыр жөнөтүлүп жатат.</string>
 </resources>

@@ -14,4 +14,6 @@
     <string name="tap_share_failed">No s\'ha pogut compartir. Cap aplicació d\'aquest telèfon pot gestionar-ho.</string>
     <string name="tap_numbers_blocked">Bloquejat. Pots desbloquejar números a Configuració, dins de Números bloquejats.</string>
     <string name="tap_no_file_picker">Aquest telèfon no té selector de fitxers, així que aquí no es poden desar ni restaurar les còpies de seguretat.</string>
+    <string name="tap_sms_resending">S\'està tornant a enviar el missatge</string>
+    <string name="tap_sms_already_sending">Aquest missatge ja s\'està enviant.</string>
 </resources>

@@ -14,4 +14,6 @@
     <string name="tap_share_failed">לא ניתן לשתף את זה. אף אפליקציה בטלפון הזה לא יכולה לקבל את זה.</string>
     <string name="tap_numbers_blocked">חסום. אפשר לבטל את החסימה של מספרים בהגדרות, תחת מספרים חסומים.</string>
     <string name="tap_no_file_picker">בטלפון הזה אין בורר קבצים, ולכן לא ניתן לשמור או לשחזר גיבויים כאן.</string>
+    <string name="tap_sms_resending">שולח שוב את ההודעה</string>
+    <string name="tap_sms_already_sending">הודעה זו כבר בתהליך שליחה.</string>
 </resources>

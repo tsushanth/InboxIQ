@@ -14,4 +14,6 @@
     <string name="tap_share_failed">یہ شیئر نہیں ہو سکا۔ اس فون پر کوئی ایپ اسے قبول نہیں کر سکتی۔</string>
     <string name="tap_numbers_blocked">مسدود کر دیا گیا۔ آپ ترتیبات میں، مسدود نمبرز کے تحت نمبرز کو ان بلاک کر سکتے ہیں۔</string>
     <string name="tap_no_file_picker">اس فون میں فائل پिکر نہیں ہے، اس لیے بیک اپ یہاں محفوظ یا بحال نہیں کیے جا سکتے۔</string>
+    <string name="tap_sms_resending">پیغام دوبارہ بھیجا جا رہا ہے</string>
+    <string name="tap_sms_already_sending">یہ پیغام پہلے ہی بھیجا جا رہا ہے۔</string>
 </resources>

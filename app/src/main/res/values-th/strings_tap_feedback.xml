@@ -14,4 +14,6 @@
     <string name="tap_share_failed">แชร์รายการนี้ไม่ได้ ไม่มีแอปใดในโทรศัพท์เครื่องนี้ที่รับไปได้</string>
     <string name="tap_numbers_blocked">ถูกบล็อกแล้ว คุณสามารถเลิกบล็อกหมายเลขได้ในการตั้งค่า ภายใต้หมายเลขที่ถูกบล็อก</string>
     <string name="tap_no_file_picker">โทรศัพท์เครื่องนี้ไม่มีตัวเลือกไฟล์ จึงไม่สามารถบันทึกหรือกู้คืนข้อมูลสำรองที่นี่ได้</string>
+    <string name="tap_sms_resending">กำลังส่งข้อความอีกครั้ง</string>
+    <string name="tap_sms_already_sending">ข้อความนี้กำลังถูกส่งอยู่แล้ว</string>
 </resources>

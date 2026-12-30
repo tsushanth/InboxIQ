@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Hindi maibahagi ito. Walang app sa telepono na ito ang makakatanggap nito.</string>
     <string name="tap_numbers_blocked">Na-block. Maaari mong i-unblock ang mga numero sa Mga Setting, sa ilalim ng Mga naka-block na numero.</string>
     <string name="tap_no_file_picker">Walang file picker ang telepono na ito, kaya hindi maisave o maibalik dito ang mga backup.</string>
+    <string name="tap_sms_resending">Muling ipinapadala ang text</string>
+    <string name="tap_sms_already_sending">Ipinapadala na ang text na ito.</string>
 </resources>
