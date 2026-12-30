@@ -2,6 +2,12 @@
 
 Newest first. Parity rule: whatever runs in production is on `main` (tree compared for the deployed paths). Releases before 0.6.1 are recorded only as git tags `play/<version>-<code>`.
 
+## Android 0.6.16 (30) 2026-12-30: production 100% submitted (in review at time of writing)
+- Carries #82 (Play in-app update dialog), #83-#85 (unresponsive-tap audit: send, retry, default-app, mic, share, pickers, model download never fail silently; Retry resends a failed text; inbox list shows "Couldn't load your messages" with Retry instead of crashing).
+- Built from `main` `14150df` (squash of #86 version bump), `:app:bundleCoreRelease :app:assembleCoreRelease`, no minify change, the gitignored model assets taken from the main checkout (not committed). AAB sha256 `6d50f3efc41cbc7f63eba1501cebdfa4756f4ddc14897d6f69a4c132e6a6aa85`.
+- Play edit `15366920855178126038`, production `completed` (100%), notes "Small fixes and improvements.". Rollback: ship 31 from a revert.
+- S22 release build (real package; old sideloaded 22 uninstalled first, so Google Messages is now the S22's default SMS app): cold start, not-default banner, "Choose InboxIQ as default" opens the role dialog; 0 FATAL. Not reproduced on the phone: send while not default (no compose without the default role) and Samsung's "Don't ask again" path.
+
 ## Android 0.6.14 (28) 2026-12-26: production completed 100%
 - Carries [PR 78](https://github.com/tsushanth/InboxIQ/pull/78): Settings switch "Message notifications" ("Show a notification when a text arrives."). Off works like a muted conversation: no notice for incoming texts, every text still received and saved; delivery-fix notices and Android's own channel settings are not affected. On by default. Local debug funnel steps for switching it on or off; nothing leaves the phone. Owner approved the wording 2026-12-26 (status page item notif-wording-batch = yes).
 - Built from `main` `f08f32d` (squash of #78, tree identical to the PR head), `:app:testCoreDebugUnitTest :app:bundleCoreRelease`, no minify, the gitignored sorting-model file copied in.
