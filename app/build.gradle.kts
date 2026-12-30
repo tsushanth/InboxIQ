@@ -21,8 +21,8 @@ android {
         applicationId = "com.inboxiq.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 29
-        versionName = "0.6.15"
+        versionCode = 30
+        versionName = "0.6.16"
 
         // Native whisper.cpp build for on-device voice-memo transcription (zero network).
         ndk {
