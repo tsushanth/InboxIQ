@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Ayikwazanga ukwabelana ngalokhu. Akukho app kule foni engakwamukela.</string>
     <string name="tap_numbers_blocked">Ivinjiwe. Ungavula izinombolo kuIzilungiselelo, ngaphansi kweziNombolo ezivinjiwe.</string>
     <string name="tap_no_file_picker">Le foni alinaye umkhethi wamafayela, ngakho amakhophi asekela ahlale engagcinwa noma abuyiselwe lapha.</string>
+    <string name="tap_sms_resending">Ithekisi iyaphinde ithunyelwe</string>
+    <string name="tap_sms_already_sending">Lo mbhalo usuvele uyathunyelwa.</string>
 </resources>

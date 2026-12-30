@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Nie udało się udostępnić tego. Żadna aplikacja w tym telefonie nie może tego przyjąć.</string>
     <string name="tap_numbers_blocked">Zablokowano. Numery możesz odblokować w Ustawieniach, w sekcji Zablokowane numery.</string>
     <string name="tap_no_file_picker">Ten telefon nie ma narzędzia do wyboru plików, więc kopii zapasowych nie można tu zapisać ani przywrócić.</string>
+    <string name="tap_sms_resending">Ponowne wysyłanie wiadomości</string>
+    <string name="tap_sms_already_sending">Ta wiadomość jest już wysyłana.</string>
 </resources>

@@ -14,4 +14,6 @@
     <string name="tap_share_failed">यो साझा गर्न सकिएन। यस फोनमा यो लिन सक्ने कुनै एप छैन।</string>
     <string name="tap_numbers_blocked">ब्लक गरियो। सेटिङ्समा, ब्लक गरिएका नम्बरहरू अन्तर्गत नम्बरहरू अनब्लक गर्न सक्नुहुन्छ।</string>
     <string name="tap_no_file_picker">यस फोनमा फाइल पिकर नभएकाले ब्याकअप यहाँ सेभ वा रिस्टोर गर्न सकिँदैन।</string>
+    <string name="tap_sms_resending">सन्देश फेरि पठाउँदै</string>
+    <string name="tap_sms_already_sending">यो सन्देश पहिल्यै पठाइँदैछ।</string>
 </resources>

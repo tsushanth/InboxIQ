@@ -14,4 +14,6 @@
     <string name="tap_share_failed">این را نمی‌توان به اشتراک گذاشت. هیچ برنامه‌ای روی این گوشی نمی‌تواند آن را دریافت کند.</string>
     <string name="tap_numbers_blocked">مسدود شد. می‌توانید در تنظیمات، در بخش شماره‌های مسدودشده، شماره‌ها را از مسدودی خارج کنید.</string>
     <string name="tap_no_file_picker">این گوشی انتخابگر فایل ندارد، بنابراین پشتیبان‌ها را اینجا نمی‌توان ذخیره یا بازیابی کرد.</string>
+    <string name="tap_sms_resending">در حال ارسال دوباره پیامک</string>
+    <string name="tap_sms_already_sending">این پیامک در حال ارسال است.</string>
 </resources>

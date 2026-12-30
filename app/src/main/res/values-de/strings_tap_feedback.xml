@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Das kann nicht geteilt werden. Keine App auf diesem Telefon kann es verarbeiten.</string>
     <string name="tap_numbers_blocked">Blockiert. Du kannst Nummern in den Einstellungen unter Blockierte Nummern wieder freigeben.</string>
     <string name="tap_no_file_picker">Auf diesem Telefon gibt es keine Dateiauswahl, daher können hier keine Sicherungen gespeichert oder wiederhergestellt werden.</string>
+    <string name="tap_sms_resending">Nachricht wird erneut gesendet</string>
+    <string name="tap_sms_already_sending">Diese Nachricht wird bereits gesendet.</string>
 </resources>

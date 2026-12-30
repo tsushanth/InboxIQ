@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Imeshindikana kushiriki hii. Hakuna programu kwenye simu hii inayoweza kuipokea.</string>
     <string name="tap_numbers_blocked">Imezuiwa. Unaweza kufungua nambari katika Mipangilio, chini ya Nambari zilizozuiwa.</string>
     <string name="tap_no_file_picker">Simu hii haina kichagua faili, kwa hiyo nakala rudufu haziwezi kuhifadhiwa au kurejeshwa hapa.</string>
+    <string name="tap_sms_resending">Inatuma tena ujumbe</string>
+    <string name="tap_sms_already_sending">Ujumbe huu unatumwa tayari.</string>
 </resources>

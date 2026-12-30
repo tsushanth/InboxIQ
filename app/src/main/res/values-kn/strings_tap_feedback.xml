@@ -14,4 +14,6 @@
     <string name="tap_share_failed">ಇದನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಈ ಫೋನಿನ ಯಾವುದೇ ಆ್ಯಪ್ ಇದನ್ನು ಸ್ವೀಕರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
     <string name="tap_numbers_blocked">ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ, ನಿರ್ಬಂಧಿಸಿದ ಸಂಖ್ಯೆಗಳ ಅಡಿಯಲ್ಲಿ ನೀವು ಸಂಖ್ಯೆಗಳ ನಿರ್ಬಂಧ ತೆಗೆಯಬಹುದು.</string>
     <string name="tap_no_file_picker">ಈ ಫೋನಿನಲ್ಲಿ ಫೈಲ್ ಆಯ್ಕೆಗಾರ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಇಲ್ಲಿ ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಉಳಿಸಲು ಅಥವಾ ಮರುಸ್ಥಾಪಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <string name="tap_sms_resending">ಪಠ್ಯವನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="tap_sms_already_sending">ಈ ಪಠ್ಯವನ್ನು ಈಗಾಗಲೇ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ.</string>
 </resources>

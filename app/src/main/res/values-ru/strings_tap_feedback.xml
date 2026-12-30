@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Не удалось поделиться. Ни одно приложение на этом телефоне не может это принять.</string>
     <string name="tap_numbers_blocked">Заблокировано. Разблокировать номера можно в настройках, в разделе «Заблокированные номера».</string>
     <string name="tap_no_file_picker">На этом телефоне нет средства выбора файлов, поэтому резервные копии здесь нельзя сохранить или восстановить.</string>
+    <string name="tap_sms_resending">Сообщение отправляется повторно</string>
+    <string name="tap_sms_already_sending">Это сообщение уже отправляется.</string>
 </resources>

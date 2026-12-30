@@ -79,6 +79,13 @@ interface MessageDao {
     @Query("UPDATE messages SET sendStatus = :status WHERE id = :id")
     suspend fun updateSendStatus(id: Long, status: SendStatus)
 
+    /**
+     * Retry on a failed text: FAILED -> PENDING in one statement. Returns 1 only for the tap that won, so a double tap (or
+     * a Retry while the resend is still out) never hands the same text to the radio twice.
+     */
+    @Query("UPDATE messages SET sendStatus = 'PENDING' WHERE id = :id AND sendStatus = 'FAILED' AND isIncoming = 0")
+    suspend fun claimFailedForResend(id: Long): Int
+
     /** A multipart text reports once per part; a later OK must not hide an earlier failure. Returns 1 if the row is now SENT. */
     @Query("UPDATE messages SET sendStatus = 'SENT' WHERE id = :id AND sendStatus != 'FAILED'")
     suspend fun markSentUnlessFailed(id: Long): Int

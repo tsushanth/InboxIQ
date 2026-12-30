@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Ezt nem lehet megosztani. A telefonon egyetlen alkalmazás sem tudja fogadni.</string>
     <string name="tap_numbers_blocked">Letiltva. A számokat a Beállításokban, a Letiltott számok alatt tudja feloldani.</string>
     <string name="tap_no_file_picker">Ezen a telefonon nincs fájlválasztó, ezért a biztonsági mentések itt nem menthetők és nem állíthatók vissza.</string>
+    <string name="tap_sms_resending">Üzenet újraküldése folyamatban</string>
+    <string name="tap_sms_already_sending">Ez az üzenet már küldés alatt áll.</string>
 </resources>

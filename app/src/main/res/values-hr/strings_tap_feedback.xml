@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Ovo nije moguće dijeliti. Nijedna aplikacija na ovom telefonu to ne može primiti.</string>
     <string name="tap_numbers_blocked">Blokirano. Brojeve možete deblokirati u Postavkama, pod Blokirani brojevi.</string>
     <string name="tap_no_file_picker">Ovaj telefon nema birač datoteka, pa se sigurnosne kopije ovdje ne mogu spremiti ni vratiti.</string>
+    <string name="tap_sms_resending">Tekst se ponovno šalje</string>
+    <string name="tap_sms_already_sending">Ova se poruka već šalje.</string>
 </resources>

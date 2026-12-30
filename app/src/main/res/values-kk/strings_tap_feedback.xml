@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Бұл мазмұнмен бөлісу мүмкін болмады. Бұл телефондағы ешбір қолданба оны қабылдай алмайды.</string>
     <string name="tap_numbers_blocked">Бөгеттелді. Нөмірлерді Параметрлерден, Бұғатталған нөмірлер бөлімінен бөгеттен шығаруға болады.</string>
     <string name="tap_no_file_picker">Бұл телефонда файл таңдағыш жоқ, сондықтан резервтік көшірмелерді осы жерде сақтау немесе қалпына келтіру мүмкін емес.</string>
+    <string name="tap_sms_resending">Мәтін қайта жіберілуде</string>
+    <string name="tap_sms_already_sending">Бұл мәтін қазірдің өзінде жіберілуде.</string>
 </resources>

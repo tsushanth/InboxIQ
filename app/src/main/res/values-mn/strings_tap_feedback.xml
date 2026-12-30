@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Үүнийг хуваалцаж чадсангүй. Энэ утсан дээр үүнийг авах апп байхгүй байна.</string>
     <string name="tap_numbers_blocked">Блоклогдсон. Тохиргоо дотроос Блоклосон дугаарууд хэсгээс дугаарын блокыг тайлж болно.</string>
     <string name="tap_no_file_picker">Энэ утсан дээр файл сонгогч байхгүй тул нөөц хуулбарыг энд хадгалах эсвэл сэргээх боломжгүй.</string>
+    <string name="tap_sms_resending">Текстийг дахин илгээж байна</string>
+    <string name="tap_sms_already_sending">Энэ текстийг аль хэдийн илгээж байна.</string>
 </resources>

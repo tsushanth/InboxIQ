@@ -14,4 +14,6 @@
     <string name="tap_share_failed">تعذّرت مشاركة هذا. لا يوجد تطبيق على هذا الهاتف يمكنه معالجته.</string>
     <string name="tap_numbers_blocked">تم الحظر. يمكنك إلغاء حظر الأرقام من الإعدادات، ضمن الأرقام المحظورة.</string>
     <string name="tap_no_file_picker">لا يتوفر على هذا الهاتف أداة لاختيار الملفات، لذلك لا يمكن حفظ النسخ الاحتياطية أو استعادتها هنا.</string>
+    <string name="tap_sms_resending">جارٍ إعادة إرسال الرسالة</string>
+    <string name="tap_sms_already_sending">هذه الرسالة قيد الإرسال بالفعل.</string>
 </resources>

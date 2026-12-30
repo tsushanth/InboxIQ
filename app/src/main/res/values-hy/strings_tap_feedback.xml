@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Չհաջողվեց կիսվել սրանով։ Այս հեռախոսի ոչ մի հավելված չի կարող այն ընդունել։</string>
     <string name="tap_numbers_blocked">Արգելափակված է։ Համարների արգելափակումը կարող եք հանել Կարգավորումներում՝ Արգելափակված համարներ բաժնից։</string>
     <string name="tap_no_file_picker">Այս հեռախոսում ֆայլերի ընտրիչ չկա, ուստի պահուստները այստեղ չեն կարող պահվել կամ վերականգնվել։</string>
+    <string name="tap_sms_resending">Տեքստը կրկին ուղարկվում է</string>
+    <string name="tap_sms_already_sending">Այս տեքստն արդեն ուղարկվում է։</string>
 </resources>

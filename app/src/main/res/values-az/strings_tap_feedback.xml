@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Bunu paylaşmaq olmadı. Bu telefonda onu qəbul edə bilən tətbiq yoxdur.</string>
     <string name="tap_numbers_blocked">Bloklandı. Ayarlar bölməsində, Bloklanmış nömrələr altında nömrələrin blokunu aça bilərsiniz.</string>
     <string name="tap_no_file_picker">Bu telefonda fayl seçicisi yoxdur, buna görə ehtiyat nüsxələr burada saxlanıla və ya bərpa edilə bilməz.</string>
+    <string name="tap_sms_resending">Mesaj yenidən göndərilir</string>
+    <string name="tap_sms_already_sending">Bu mesaj artıq göndərilir.</string>
 </resources>

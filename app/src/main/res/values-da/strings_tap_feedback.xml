@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Dette kunne ikke deles. Ingen app på denne telefon kan håndtere det.</string>
     <string name="tap_numbers_blocked">Blokeret. Du kan fjerne blokeringen af numre under Blokerede numre i Indstillinger.</string>
     <string name="tap_no_file_picker">Denne telefon har ingen filvælger, så sikkerhedskopier kan ikke gemmes eller gendannes her.</string>
+    <string name="tap_sms_resending">Sender beskeden igen</string>
+    <string name="tap_sms_already_sending">Denne besked sendes allerede.</string>
 </resources>

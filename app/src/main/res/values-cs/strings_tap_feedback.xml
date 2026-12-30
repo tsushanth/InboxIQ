@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Tuto položku nelze sdílet. Žádná aplikace v tomto telefonu ji nedokáže zpracovat.</string>
     <string name="tap_numbers_blocked">Zablokováno. Čísla můžete odblokovat v Nastavení v části Blokovaná čísla.</string>
     <string name="tap_no_file_picker">Tento telefon nemá nástroj pro výběr souborů, takže zálohy zde nelze uložit ani obnovit.</string>
+    <string name="tap_sms_resending">Odesílání zprávy se opakuje</string>
+    <string name="tap_sms_already_sending">Tato zpráva se už odesílá.</string>
 </resources>

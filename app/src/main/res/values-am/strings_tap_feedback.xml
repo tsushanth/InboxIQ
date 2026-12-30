@@ -14,4 +14,6 @@
     <string name="tap_share_failed">ይህንን ማጋራት አልተቻለም። በዚህ ስልክ ላይ ይህንን ሊወስድ የሚችል መተግበሪያ የለም።</string>
     <string name="tap_numbers_blocked">ታግዷል። በቅንብሮች ውስጥ፣ በታገዱ ቁጥሮች ስር ቁጥሮችን ማንሳት ይችላሉ።</string>
     <string name="tap_no_file_picker">ይህ ስልክ የፋይል መምረጫ የለውም፣ ስለዚህ ምትኬዎች እዚህ ሊቀመጡ ወይም ሊመለሱ አይችሉም።</string>
+    <string name="tap_sms_resending">ጽሑፉ እንደገና እየተላከ ነው</string>
+    <string name="tap_sms_already_sending">ይህ ጽሑፍ አስቀድሞ እየተላከ ነው።</string>
 </resources>

@@ -14,4 +14,6 @@
     <string name="tap_share_failed">இதைப் பகிர முடியவில்லை. இந்த ஃபோனில் எந்தச் செயலியும் இதை ஏற்க முடியாது.</string>
     <string name="tap_numbers_blocked">தடுக்கப்பட்டது. அமைப்புகளில் தடுக்கப்பட்ட எண்கள் என்பதன் கீழ் எண்களின் தடையை நீக்கலாம்.</string>
     <string name="tap_no_file_picker">இந்த ஃபோனில் கோப்புத் தேர்வி இல்லாததால், காப்புப் பிரதிகளை இங்கே சேமிக்கவோ மீட்டெடுக்கவோ முடியாது.</string>
+    <string name="tap_sms_resending">உரை மீண்டும் அனுப்பப்படுகிறது</string>
+    <string name="tap_sms_already_sending">இந்த உரை ஏற்கெனவே அனுப்பப்பட்டு வருகிறது.</string>
 </resources>

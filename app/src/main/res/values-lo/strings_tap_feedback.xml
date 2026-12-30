@@ -14,4 +14,6 @@
     <string name="tap_share_failed">ບໍ່ສາມາດແບ່ງປັນສິ່ງນີ້ໄດ້. ບໍ່ມີແອັບໃດໃນໂທລະສັບນີ້ທີ່ຮັບໄວ້ໄດ້.</string>
     <string name="tap_numbers_blocked">ຖືກບລັອກແລ້ວ. ທ່ານສາມາດປົດບລັອກເບີໄດ້ໃນການຕັ້ງຄ່າ ພາຍໃຕ້ເບີທີ່ຖືກບລັອກ.</string>
     <string name="tap_no_file_picker">ໂທລະສັບນີ້ບໍ່ມີຕົວເລືອກໄຟລ໌, ດັ່ງນັ້ນບໍ່ສາມາດບັນທຶກ ຫຼື ກູ້ຄືນການສຳຮອງຂໍ້ມູນໄດ້ບ່ອນນີ້.</string>
+    <string name="tap_sms_resending">ກຳລັງສົ່ງຂໍ້ຄວາມອີກຄັ້ງ</string>
+    <string name="tap_sms_already_sending">ຂໍ້ຄວາມນີ້ກຳລັງຖືກສົ່ງຢູ່ແລ້ວ.</string>
 </resources>

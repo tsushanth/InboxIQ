@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Nu s-a putut partaja. Nicio aplicație de pe acest telefon nu o poate primi.</string>
     <string name="tap_numbers_blocked">Blocat. Poți debloca numere din Setări, la Numere blocate.</string>
     <string name="tap_no_file_picker">Acest telefon nu are un selector de fișiere, așa că backup-urile nu pot fi salvate sau restaurate aici.</string>
+    <string name="tap_sms_resending">Se retrimite mesajul</string>
+    <string name="tap_sms_already_sending">Acest mesaj se trimite deja.</string>
 </resources>

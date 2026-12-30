@@ -67,13 +67,58 @@ object SmsSender {
 
     private const val MAX_TIMESTAMP_BUMPS = 50
 
-    /** Step 2: hand a [prepare]d row to the radio. */
-    internal suspend fun transmit(context: Context, p: Prepared, countsAsReply: Boolean = true): Long {
+    /** Hands one text to SmsManager, on the SIM the conversation is on (dual-SIM; null keeps the phone's default SIM). */
+    private suspend fun handToRadio(context: Context, address: String, body: String, pendingIntent: PendingIntent) {
+        val smsManager = SendSubscription.manager(context, SendSubscription.forAddress(context, address))
+        val parts = smsManager.divideMessage(body)
+        if (parts.size > 1) {
+            val sentIntents = ArrayList<PendingIntent>().apply { repeat(parts.size) { add(pendingIntent) } }
+            smsManager.sendMultipartTextMessage(address, null, parts, sentIntents, null)
+        } else {
+            smsManager.sendTextMessage(address, null, body, pendingIntent, null)
+        }
+    }
+
+    /** Test seam for the radio hand-off (Robolectric has no working SmsManager). Production: [handToRadio]. */
+    @androidx.annotation.VisibleForTesting
+    internal var radio: suspend (Context, String, String, PendingIntent) -> Unit = ::handToRadio
+
+    /** What [resend] did. */
+    enum class ResendResult {
+        /** Handed to the radio again; the row is PENDING until the carrier answers (SmsSentReceiver: SENT or FAILED). */
+        SENDING,
+        /** The row is not FAILED any more (a resend is already out, or it went through): nothing sent. */
+        NOT_FAILED,
+        /** No such message (deleted meanwhile), or it is not a plain outgoing text. */
+        GONE,
+    }
+
+    /**
+     * Retry now on a failed plain text: sends the same row again through [transmit], so the bubble goes Failed -> Sending
+     * -> Sent/Failed in place (no second bubble). [MessageDao.claimFailedForResend] is the double-send guard. The caller
+     * checks the default-SMS role and the SIM first. A hand-off the radio refuses throws, as in [send], with the row FAILED.
+     */
+    suspend fun resend(context: Context, id: Long): ResendResult {
+        val dao = AppDatabase.get(context).messageDao()
+        val m = dao.getById(id) ?: return ResendResult.GONE
+        if (m.isIncoming || m.imagePartUri != null) return ResendResult.GONE
+        if (dao.claimFailedForResend(id) != 1) return ResendResult.NOT_FAILED
+        // countsAsReply = false: a send that needed a retry is not a calm moment to ask for a rating.
+        transmit(context, Prepared(id, m.address, m.body, m.timestamp), countsAsReply = false, resend = true)
+        return ResendResult.SENDING
+    }
+
+    /** Step 2: hand a [prepare]d row to the radio. [resend] = the row was sent before and failed (see [resend]). */
+    internal suspend fun transmit(context: Context, p: Prepared, countsAsReply: Boolean = true, resend: Boolean = false): Long {
         val (id, address, body, timestamp) = p
         val dao = AppDatabase.get(context).messageDao()
         val sync = OutgoingSmsSync.create(context)
         // A default SMS app owns the provider's outbox -> sent transition. Failure is queued, never fatal.
-        val providerUri = if (id > 0) sync.begin(id, address, body, timestamp) else null
+        val providerUri = when {
+            id <= 0 -> null
+            resend -> sync.beginResend(id, address, body, timestamp)
+            else -> sync.begin(id, address, body, timestamp)
+        }
 
         val sentIntent = Intent(context, SmsSentReceiver::class.java).apply {
             putExtra(EXTRA_MESSAGE_ID, id)
@@ -88,15 +133,7 @@ object SmsSender {
         )
 
         try {
-            // The SIM the conversation is on (dual-SIM); null keeps the phone's default SIM.
-            val smsManager = SendSubscription.manager(context, SendSubscription.forAddress(context, address))
-            val parts = smsManager.divideMessage(body)
-            if (parts.size > 1) {
-                val sentIntents = ArrayList<PendingIntent>().apply { repeat(parts.size) { add(pendingIntent) } }
-                smsManager.sendMultipartTextMessage(address, null, parts, sentIntents, null)
-            } else {
-                smsManager.sendTextMessage(address, null, body, pendingIntent, null)
-            }
+            radio(context, address, body, pendingIntent)
         } catch (e: Exception) {
             // Handing off to the radio failed outright: no result broadcast will ever come, so settle the
             // row (ours and the provider's outbox copy) as failed instead of leaving it pending forever.

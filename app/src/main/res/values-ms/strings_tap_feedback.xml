@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Tidak dapat berkongsi ini. Tiada apl pada telefon ini yang boleh menerimanya.</string>
     <string name="tap_numbers_blocked">Disekat. Anda boleh menyahsekat nombor dalam Tetapan, di bawah Nombor yang disekat.</string>
     <string name="tap_no_file_picker">Telefon ini tiada pemilih fail, jadi sandaran tidak boleh disimpan atau dipulihkan di sini.</string>
+    <string name="tap_sms_resending">Menghantar semula teks</string>
+    <string name="tap_sms_already_sending">Teks ini sudah dihantar.</string>
 </resources>

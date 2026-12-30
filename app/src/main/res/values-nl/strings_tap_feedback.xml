@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Dit kon niet worden gedeeld. Geen enkele app op deze telefoon kan het verwerken.</string>
     <string name="tap_numbers_blocked">Geblokkeerd. Je kunt nummers deblokkeren in Instellingen, onder Geblokkeerde nummers.</string>
     <string name="tap_no_file_picker">Deze telefoon heeft geen bestandskiezer, dus back-ups kunnen hier niet worden opgeslagen of hersteld.</string>
+    <string name="tap_sms_resending">Sms wordt opnieuw verzonden</string>
+    <string name="tap_sms_already_sending">Deze sms wordt al verzonden.</string>
 </resources>

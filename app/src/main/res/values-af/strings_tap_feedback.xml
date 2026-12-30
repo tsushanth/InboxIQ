@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Kon nie hierdie deel nie. Geen app op hierdie foon kan dit hanteer nie.</string>
     <string name="tap_numbers_blocked">Geblokkeer. Jy kan nommers ontblokkeer in Instellings, onder Geblokkeerde nommers.</string>
     <string name="tap_no_file_picker">Hierdie foon het geen lêerkieser nie, so rugsteunlêers kan hier nie gestoor of herstel word nie.</string>
+    <string name="tap_sms_resending">Stuur die teks weer</string>
+    <string name="tap_sms_already_sending">Hierdie teks word reeds gestuur.</string>
 </resources>

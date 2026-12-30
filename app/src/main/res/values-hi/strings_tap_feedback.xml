@@ -14,4 +14,6 @@
     <string name="tap_share_failed">इसे शेयर नहीं किया जा सका। इस फ़ोन का कोई भी ऐप इसे स्वीकार नहीं कर सकता।</string>
     <string name="tap_numbers_blocked">ब्लॉक किया गया। आप सेटिंग में, ब्लॉक किए गए नंबर के अंतर्गत नंबर अनब्लॉक कर सकते हैं।</string>
     <string name="tap_no_file_picker">इस फ़ोन में फ़ाइल पिकर नहीं है, इसलिए बैकअप यहाँ सेव या रीस्टोर नहीं किए जा सकते।</string>
+    <string name="tap_sms_resending">मैसेज फिर से भेजा जा रहा है</string>
+    <string name="tap_sms_already_sending">यह मैसेज पहले से भेजा जा रहा है।</string>
 </resources>

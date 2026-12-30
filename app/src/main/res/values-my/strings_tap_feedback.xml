@@ -14,4 +14,6 @@
     <string name="tap_share_failed">ဤအရာကို မျှဝေ၍ မရပါ။ ဤဖုန်းရှိ အက်ပ်မှ လက်ခံနိုင်မည်မဟုတ်ပါ။</string>
     <string name="tap_numbers_blocked">ပိတ်ထားသည်။ ဆက်တင်များတွင် ပိတ်ထားသော နံပါတ်များအောက်မှ နံပါတ်များကို ပြန်ဖွင့်နိုင်ပါသည်။</string>
     <string name="tap_no_file_picker">ဤဖုန်းတွင် ဖိုင်ရွေးချယ်ကိရိယာ မရှိသဖြင့် အရန်သိမ်းဆည်းမှုများကို ဤနေရာတွင် သိမ်း/ပြန်ယူ၍ မရပါ။</string>
+    <string name="tap_sms_resending">စာကို ပြန်ပို့နေသည်</string>
+    <string name="tap_sms_already_sending">ဤစာကို ပို့နေပြီးဖြစ်သည်။</string>
 </resources>

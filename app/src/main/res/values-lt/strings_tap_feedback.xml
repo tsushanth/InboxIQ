@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Nepavyko bendrinti. Joks šio telefono programa negali to priimti.</string>
     <string name="tap_numbers_blocked">Užblokuota. Numerius galite atblokuoti Nustatymuose, skiltyje Užblokuoti numeriai.</string>
     <string name="tap_no_file_picker">Šiame telefone nėra failų parinkiklio, todėl atsarginių kopijų čia negalima išsaugoti ar atkurti.</string>
+    <string name="tap_sms_resending">Tekstinis pranešimas siunčiamas iš naujo</string>
+    <string name="tap_sms_already_sending">Šis pranešimas jau siunčiamas.</string>
 </resources>

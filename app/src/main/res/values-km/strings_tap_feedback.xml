@@ -14,4 +14,6 @@
     <string name="tap_share_failed">មិនអាចចែករំលែកនេះបានទេ។ គ្មានកម្មវិធីណាមួយនៅលើទូរសព្ទនេះអាចទទួលវាបានទេ។</string>
     <string name="tap_numbers_blocked">បានទប់ស្កាត់។ អ្នកអាចដករាយលេខចេញពីការទប់ស្កាត់នៅក្នុងការកំណត់ ក្រោមលេខដែលបានទប់ស្កាត់។</string>
     <string name="tap_no_file_picker">ទូរសព្ទនេះមិនមានកម្មវិធីជ្រើសរើសឯកសារទេ ដូច្នេះមិនអាចរក្សាទុក ឬស្ដារការបម្រុងទុកនៅទីនេះបានទេ។</string>
+    <string name="tap_sms_resending">កំពុងផ្ញើសារម្ដងទៀត</string>
+    <string name="tap_sms_already_sending">សារនេះកំពុងត្រូវបានផ្ញើរួចហើយ។</string>
 </resources>

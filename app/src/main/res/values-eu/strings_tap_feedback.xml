@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Ezin izan da partekatu. Telefono honetako aplikazio batek ere ezin du jaso.</string>
     <string name="tap_numbers_blocked">Blokeatuta. Zenbakiak desblokeatu ditzakezu ezarpenetan, Blokeatutako zenbakiak atalean.</string>
     <string name="tap_no_file_picker">Telefono honek ez du fitxategi hautatzailerik, beraz, babeskopiak ezin dira hemen gorde edo leheneratu.</string>
+    <string name="tap_sms_resending">Testua berriro bidaltzen ari da</string>
+    <string name="tap_sms_already_sending">Mezu hau dagoeneko bidaltzen ari da.</string>
 </resources>

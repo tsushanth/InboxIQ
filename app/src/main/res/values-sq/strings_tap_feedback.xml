@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Nuk mund ta ndaj këtë. Asnjë aplikacion në këtë telefon nuk mund ta pranojë.</string>
     <string name="tap_numbers_blocked">I bllokuar. Mund t\'i zhbllokoni numrat te Cilësimet, nën Numrat e bllokuar.</string>
     <string name="tap_no_file_picker">Ky telefon nuk ka zgjedhës skedarësh, ndaj kopjet rezervë nuk mund të ruhen ose rikthehen këtu.</string>
+    <string name="tap_sms_resending">Po dërgohet përsëri mesazhi</string>
+    <string name="tap_sms_already_sending">Ky mesazh po dërgohet tashmë.</string>
 </resources>

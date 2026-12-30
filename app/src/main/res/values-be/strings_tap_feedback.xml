@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Не ўдалося падзяліцца. Ні адна праграма на гэтым тэлефоне не можа гэта прыняць.</string>
     <string name="tap_numbers_blocked">Заблакавана. Разблакаваць нумары можна ў наладах, у раздзеле Заблакіраваныя нумары.</string>
     <string name="tap_no_file_picker">На гэтым тэлефоне няма сродку выбару файлаў, таму рэзервовыя копіі тут нельга захаваць або аднавіць.</string>
+    <string name="tap_sms_resending">Тэкст адпраўляецца паўторна</string>
+    <string name="tap_sms_already_sending">Гэты тэкст ужо адпраўляецца.</string>
 </resources>

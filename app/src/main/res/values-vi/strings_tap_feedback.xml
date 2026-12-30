@@ -14,4 +14,6 @@
     <string name="tap_share_failed">Không thể chia sẻ. Không có ứng dụng nào trên điện thoại này có thể nhận nội dung này.</string>
     <string name="tap_numbers_blocked">Đã chặn. Bạn có thể bỏ chặn số trong Cài đặt, mục Số đã chặn.</string>
     <string name="tap_no_file_picker">Điện thoại này không có trình chọn tệp, nên không thể lưu hoặc khôi phục bản sao lưu ở đây.</string>
+    <string name="tap_sms_resending">Đang gửi lại tin nhắn</string>
+    <string name="tap_sms_already_sending">Tin nhắn này đang được gửi.</string>
 </resources>
