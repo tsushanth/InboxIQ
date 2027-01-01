@@ -903,12 +903,8 @@ private fun VoiceButton(onText: (String) -> Unit) {
         if (!granted) Toast.makeText(context, context.getString(R.string.toast_allow_microphone), Toast.LENGTH_SHORT).show()
     }
     val askMic: () -> Unit = {
-        if (TapFeedback.permanentlyDenied(context, Manifest.permission.RECORD_AUDIO)) {
-            // Android no longer shows the dialog: asking again did nothing, every time. The app's settings page is the way back.
-            TapFeedback.toast(context, R.string.tap_mic_settings)
-            TapFeedback.startActivity(context, TapFeedback.appSettingsIntent(context), R.string.tap_no_settings)
-        } else {
-            TapFeedback.noteAsked(context, Manifest.permission.RECORD_AUDIO)
+        // Once Android no longer shows the dialog, asking again did nothing, every time: the app's settings page is the way back.
+        TapFeedback.askOrOpenSettings(context, Manifest.permission.RECORD_AUDIO, R.string.tap_mic_settings) {
             requestMic.launch(Manifest.permission.RECORD_AUDIO)
         }
     }

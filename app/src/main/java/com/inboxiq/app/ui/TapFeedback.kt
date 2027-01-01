@@ -10,6 +10,7 @@ import android.util.Log
 import android.widget.Toast
 import androidx.annotation.StringRes
 import androidx.core.app.ActivityCompat
+import com.inboxiq.app.R
 
 /**
  * One place for "a tap must never silently do nothing" (owner rule 2026-12-29): a guarded startActivity, the app-settings
@@ -76,6 +77,21 @@ object TapFeedback {
         val activity = findActivity(context) ?: return false
         return permanentlyDenied(asked, ActivityCompat.shouldShowRequestPermissionRationale(activity, permission))
     }
+
+    /**
+     * A tap that needs [permission]: asks through [ask], or, once Android no longer shows the dialog, shows [settingsMessage]
+     * and opens the app's settings page (asking again would do nothing, every time). Returns true when it asked.
+     */
+    fun askOrOpenSettings(context: Context, permission: String, @StringRes settingsMessage: Int, ask: () -> Unit): Boolean =
+        if (permanentlyDenied(context, permission)) {
+            toast(context, settingsMessage)
+            startActivity(context, appSettingsIntent(context), R.string.tap_no_settings)
+            false
+        } else {
+            noteAsked(context, permission)
+            ask()
+            true
+        }
 
     /** Pure form of [permanentlyDenied], for tests. */
     fun permanentlyDenied(askedBefore: Boolean, showRationale: Boolean): Boolean = askedBefore && !showRationale
