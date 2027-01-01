@@ -46,4 +46,7 @@ Filled in by the release agent from the PRs since the last Play release (`git lo
 
 | id | PR | Change | Steps | Pass |
 |---|---|---|---|---|
-| X1 | # | | | |
+| X1 | #92 | Inbox banner buttons wrap in German at large font, clear of the nav bar | de-DE app locale + `settings put system font_scale 1.3`, open the inbox while not default | "Was ändert sich?" and the other button are readable, on two lines if needed, above the nav bar; reset font scale |
+| X2 | #92 | Conversation header shows the whole number at large font | open a conversation (or the code conversation) at 1.3x font | the number wraps to its own line, not clipped to "+1" |
+| X3 | #92 | Inbox cards no longer push the list off screen | inbox with banner + notifications card | cards take at most ~40% of the height; tabs and list visible; Choose InboxIQ as default button reachable |
+| X4 | #92 | Crash-report email that cannot launch no longer crashes | Settings > send crash report / feedback with no mail app (or covered by unit test) | a message shows where to write; no crash |
