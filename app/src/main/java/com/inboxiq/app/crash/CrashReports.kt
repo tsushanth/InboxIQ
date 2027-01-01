@@ -115,11 +115,18 @@ object CrashReports {
     fun mailtoUri(subject: String, body: String): String =
         "mailto:" + Uri.encode(SUPPORT_EMAIL, "@") + "?subject=" + Uri.encode(subject) + "&body=" + Uri.encode(body)
 
-    /** Opens the user's email app with the report. False if no email app is installed. */
+    /**
+     * Opens the user's email app with the report. False if it could not be opened (no email app, a work profile that
+     * blocks it, or a non-Activity context): the caller then shows where to write instead of crashing or doing nothing.
+     */
     fun openEmail(context: Context, intro: String): Boolean = try {
-        context.startActivity(emailIntent(context, intro))
+        val intent = emailIntent(context, intro)
+        if (context !is android.app.Activity) intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        context.startActivity(intent)
         true
     } catch (e: ActivityNotFoundException) {
+        false
+    } catch (e: RuntimeException) {
         false
     }
 }

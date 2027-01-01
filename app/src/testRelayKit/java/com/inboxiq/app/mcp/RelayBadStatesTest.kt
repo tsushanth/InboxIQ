@@ -112,8 +112,16 @@ class RelayBadStatesTest {
         rule.waitForIdle()
     }
 
+    /** Waits for the network reply: it comes back on an IO thread and resumes on the (paused Robolectric) main looper. */
     private fun settle() {
-        rule.waitUntil(5_000) { current?.state?.value?.phase != LinkPhase.WORKING }
+        try {
+            rule.waitUntil(5_000) {
+                org.robolectric.Shadows.shadowOf(android.os.Looper.getMainLooper()).idle()
+                current?.state?.value?.phase != LinkPhase.WORKING
+            }
+        } catch (e: androidx.compose.ui.test.ComposeTimeoutException) {
+            throw AssertionError("still working after 5 s: state=${current?.state?.value}, start calls=${starts.size}", e)
+        }
         rule.waitForIdle()
     }
 

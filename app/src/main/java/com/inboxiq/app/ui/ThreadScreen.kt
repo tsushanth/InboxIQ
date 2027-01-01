@@ -240,27 +240,31 @@ fun ThreadScreen(
                             maxLines = 1,
                             overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
                         )
-                        Row(verticalAlignment = Alignment.CenterVertically) {
+                        // FlowRow: with a long label name, German and a large font the number used to be squeezed to "+1"
+                        // beside the chip and "Why?"; now it moves to its own line (screen-geometry check, 2027-01-01).
+                        @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+                        androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             threadLabel?.let {
                                 // The label is a property of the sender, so it's shown once, here, and tapping it says why.
-                                Box(Modifier.heightIn(min = 32.dp).clickable(onClickLabel = stringResource(R.string.thread_why_is_this, stringResource(LabelPalette.nameRes(it)))) { showWhy = true }, contentAlignment = Alignment.CenterStart) {
+                                Box(Modifier.align(Alignment.CenterVertically).heightIn(min = 32.dp).clickable(onClickLabel = stringResource(R.string.thread_why_is_this, stringResource(LabelPalette.nameRes(it)))) { showWhy = true }, contentAlignment = Alignment.CenterStart) {
                                     LabelChip(it)
                                 }
-                                Spacer(Modifier.width(6.dp))
                                 Text(
                                     stringResource(R.string.ui_why),
                                     style = MaterialTheme.typography.labelMedium,
                                     color = MaterialTheme.colorScheme.primary,
-                                    modifier = Modifier.clickable { showWhy = true }.padding(vertical = 8.dp),
+                                    modifier = Modifier.align(Alignment.CenterVertically).clickable { showWhy = true }.padding(vertical = 8.dp),
                                 )
                             }
                             if (displayName != null) {
-                                Spacer(Modifier.width(8.dp))
-                                Text(address, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
+                                Text(
+                                    address, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                                    modifier = Modifier.align(Alignment.CenterVertically).padding(start = 2.dp),
+                                )
                             }
                             if (muted) {
-                                Spacer(Modifier.width(8.dp))
-                                Icon(Icons.Filled.NotificationsOff, contentDescription = stringResource(R.string.ui_muted), modifier = Modifier.size(14.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                                Icon(Icons.Filled.NotificationsOff, contentDescription = stringResource(R.string.ui_muted), modifier = Modifier.align(Alignment.CenterVertically).size(14.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
                     }

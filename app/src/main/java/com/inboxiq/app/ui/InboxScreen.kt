@@ -399,6 +399,7 @@ private fun SearchBar(query: String, onChange: (String) -> Unit, onClose: () -> 
     }
 }
 
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
 private fun DefaultAppBanner(onRequest: () -> Unit, onWhatChanges: () -> Unit) {
     Surface(
@@ -418,7 +419,9 @@ private fun DefaultAppBanner(onRequest: () -> Unit, onWhatChanges: () -> Unit) {
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onPrimaryContainer,
             )
-            Row {
+            // FlowRow: in German at 1.3x font the two buttons don't fit side by side, and a Row squeezed "Was ändert sich?"
+            // into a one-letter-wide column that ran under the navigation bar (screen-geometry check, 2027-01-01).
+            androidx.compose.foundation.layout.FlowRow {
                 TextButton(onClick = onRequest) { Text(stringResource(R.string.ui_choose_inboxiq_as_default)) }
                 TextButton(onClick = onWhatChanges) { Text(stringResource(R.string.banner_what_changes)) }
             }
