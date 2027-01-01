@@ -10,7 +10,7 @@
     <string name="intro_example_2_name">Nümunə Bank</string>
     <string name="intro_example_2_body">Doğrulama kodunuz: 482913.</string>
     <string name="intro_example_3_name">Nümunə Mağaza</string>
-    <string name="intro_example_3_body">ŞOK ENDİRİM: yalnız bu gün 40% endirim.</string>
+    <string name="intro_example_3_body" formatted="false">ŞOK ENDİRİM: yalnız bu gün 40% endirim.</string>
     <string name="intro_example_4_name">Naməlum göndərən</string>
     <string name="intro_example_4_body">Bağlamanız saxlanılıb. Rüsumu usps-redelivery.top ünvanında ödəyin.</string>
     <string name="intro_example_copy_code">Kodu kopyala</string>

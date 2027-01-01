@@ -10,7 +10,7 @@
     <string name="intro_example_2_name">Namuna bank</string>
     <string name="intro_example_2_body">Tasdiqlash kodingiz: 482913.</string>
     <string name="intro_example_3_name">Namuna do\'kon</string>
-    <string name="intro_example_3_body">CHEGIRMA: faqat bugun 40% arzon.</string>
+    <string name="intro_example_3_body" formatted="false">CHEGIRMA: faqat bugun 40% arzon.</string>
     <string name="intro_example_4_name">Noma\'lum yuboruvchi</string>
     <string name="intro_example_4_body">Posilkangiz ushlab qolingan. To\'lovni usps-redelivery.top orqali to\'lang.</string>
     <string name="intro_example_copy_code">Kodni nusxalash</string>

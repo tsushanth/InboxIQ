@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -192,7 +193,10 @@ fun InboxScreen(
     val selectedRows = all.filter { it.address in selected }
     val toSelect = InboxLogic.unselected(shown, selected)
 
-    Box(modifier = modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+    androidx.compose.foundation.layout.BoxWithConstraints(modifier = modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+        // The cards above the list (not default yet, notifications off, first look) get at most this much height and
+        // scroll inside it: on a small phone in German at 1.3x font they used to push the tabs and the list off the screen.
+        val cardsMaxHeight = if (constraints.hasBoundedHeight) maxHeight * 0.4f else androidx.compose.ui.unit.Dp.Infinity
         Column(modifier = Modifier.fillMaxSize().statusBarsPadding()) {
             // ---- header ----
             when {
@@ -245,12 +249,14 @@ fun InboxScreen(
                 )
             }
 
-            if (!isDefaultHandler && !searching) {
-                DefaultAppBanner(callbacks.onRequestDefault, callbacks.onShowIntro)
-            }
-            if (!searching && !inSelection) {
-                if (firstRun.notificationsOff) NotificationsOffCard(firstRun.notificationsOpensSettings, callbacks.onEnableNotifications)
-                firstRun.firstLookSummary?.let { FirstLookCard(it, callbacks.onDismissFirstLook) }
+            Column(Modifier.heightIn(max = cardsMaxHeight).verticalScroll(rememberScrollState())) {
+                if (!isDefaultHandler && !searching) {
+                    DefaultAppBanner(callbacks.onRequestDefault, callbacks.onShowIntro)
+                }
+                if (!searching && !inSelection) {
+                    if (firstRun.notificationsOff) NotificationsOffCard(firstRun.notificationsOpensSettings, callbacks.onEnableNotifications)
+                    firstRun.firstLookSummary?.let { FirstLookCard(it, callbacks.onDismissFirstLook) }
+                }
             }
 
             if (searching) {

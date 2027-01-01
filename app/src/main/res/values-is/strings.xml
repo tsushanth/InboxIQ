@@ -10,7 +10,7 @@
     <string name="intro_example_2_name">Dæmibanki</string>
     <string name="intro_example_2_body">Staðfestingarkóðinn þinn er 482913.</string>
     <string name="intro_example_3_name">Dæmaverslun</string>
-    <string name="intro_example_3_body">FLASH SALE: 40% afsláttur aðeins í dag.</string>
+    <string name="intro_example_3_body" formatted="false">FLASH SALE: 40% afsláttur aðeins í dag.</string>
     <string name="intro_example_4_name">Óþekktur sendandi</string>
     <string name="intro_example_4_body">Pakkinn þinn er í haldi. Greiddu gjaldið á usps-redelivery.top.</string>
     <string name="intro_example_copy_code">Afrita kóða</string>

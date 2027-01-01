@@ -10,7 +10,7 @@
     <string name="intro_example_2_name">Näidispank</string>
     <string name="intro_example_2_body">Teie kinnituskood on 482913.</string>
     <string name="intro_example_3_name">Näidispood</string>
-    <string name="intro_example_3_body">KIIRMÜÜK: 40% soodsamalt ainult täna.</string>
+    <string name="intro_example_3_body" formatted="false">KIIRMÜÜK: 40% soodsamalt ainult täna.</string>
     <string name="intro_example_4_name">Tundmatu saatja</string>
     <string name="intro_example_4_body">Teie pakk on kinni peetud. Tasuge tasu aadressil usps-redelivery.top.</string>
     <string name="intro_example_copy_code">Kopeeri kood</string>

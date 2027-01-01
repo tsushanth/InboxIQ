@@ -8,6 +8,9 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -98,8 +101,17 @@ fun StateMessage(
     actionLabel: String? = null,
     onAction: (() -> Unit)? = null,
 ) {
+    // Scrolls when the space is short (a small phone, German at 1.3x font, the inbox's cards above it): the action button
+    // used to be cut off below the visible area, with no way to reach it (screen-geometry check, 2027-01-01). Still centred
+    // when it fits, and clear of the navigation bar at the end.
+    androidx.compose.foundation.layout.BoxWithConstraints(modifier.fillMaxWidth()) {
+    val minHeight = if (constraints.hasBoundedHeight) maxHeight else 0.dp
     Column(
-        modifier = modifier.fillMaxWidth().padding(horizontal = 32.dp, vertical = 40.dp),
+        modifier = Modifier.fillMaxWidth()
+            .verticalScroll(androidx.compose.foundation.rememberScrollState())
+            .heightIn(min = minHeight)
+            .navigationBarsPadding()
+            .padding(horizontal = 32.dp, vertical = 40.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
     ) {
@@ -112,5 +124,6 @@ fun StateMessage(
             Spacer(Modifier.height(20.dp))
             Button(onClick = onAction) { Text(actionLabel) }
         }
+    }
     }
 }

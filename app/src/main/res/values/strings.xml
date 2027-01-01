@@ -14,7 +14,7 @@
     <string name="intro_example_2_name">Example Bank</string>
     <string name="intro_example_2_body">Your verification code is 482913.</string>
     <string name="intro_example_3_name">Example Shop</string>
-    <string name="intro_example_3_body">FLASH SALE: 40% off today only.</string>
+    <string name="intro_example_3_body" formatted="false">FLASH SALE: 40% off today only.</string>
     <string name="intro_example_4_name">Unknown sender</string>
     <string name="intro_example_4_body">Your package is held. Pay the fee at usps-redelivery.top.</string>
     <string name="intro_example_copy_code">Copy code</string>
