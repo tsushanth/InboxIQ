@@ -134,6 +134,17 @@ class RelayLinkControllerTest {
         assertEquals("c2", r.s.challengeId)
     }
 
+    @Test fun `begin inside the cool-down says how long to wait and calls nothing`() = runTest {
+        val r = rig()
+        r.c.begin("+1"); advanceUntilIdle()
+        r.c.cancel()
+        r.clock += 20_000
+        r.c.begin("+1"); advanceUntilIdle()
+        assertEquals(1, r.client.startCalls)
+        assertEquals(LinkNotice.WAIT_BEFORE_REQUEST, r.s.notice)
+        assertEquals(40L, r.s.retryAfterSeconds)
+    }
+
     @Test fun `start rate limit shows the wait and blocks`() = runTest {
         val r = rig()
         r.client.start = StartResult.RateLimited(600)

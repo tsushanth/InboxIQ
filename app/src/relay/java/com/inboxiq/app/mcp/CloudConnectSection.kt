@@ -48,9 +48,11 @@ import kotlinx.coroutines.delay
  * connector.
  */
 @Composable
-fun CloudConnectSection() {
+fun CloudConnectSection(
+    controllerFor: (Context) -> RelayLinkController = RelayLinkUi::controller,
+) {
     val context = LocalContext.current
-    val controller = remember { RelayLinkUi.controller(context) }
+    val controller = remember { controllerFor(context) }
     val ui by controller.state.collectAsState()
     val status by RelayRuntime.status().collectAsState()
     var phoneNumber by remember { mutableStateOf(RelayConfig.phoneNumber(context) ?: "") }
@@ -156,9 +158,14 @@ fun CloudConnectSection() {
             Spacer(Modifier.width(8.dp))
             TextButton(onClick = { controller.cancel() }, enabled = !working) { Text(stringResource(R.string.relay_code_cancel)) }
         }
-    } else if (!ui.enabled && ui.notice == LinkNotice.CONFLICT_NEEDS_CODE) {
-        OutlinedButton(onClick = startVerify, enabled = !working, modifier = Modifier.padding(top = 8.dp)) {
-            Text(stringResource(R.string.relay_verify_action))
+    } else if (!ui.enabled && ui.notice in VERIFY_AGAIN_NOTICES) {
+        // The code expired or the relay refused this phone's key: the way forward is a new verification call, so offer it
+        // here (a Retry-style dead end, or only the switch, left people stuck). Disabled with the wait while cooling down.
+        OutlinedButton(onClick = startVerify, enabled = !working && waitSeconds == 0L, modifier = Modifier.padding(top = 8.dp)) {
+            Text(
+                if (waitSeconds > 0) stringResource(R.string.relay_code_resend_wait, waitSeconds.toInt())
+                else stringResource(R.string.relay_verify_action),
+            )
         }
     } else if (!ui.enabled && waitSeconds > 0 && (ui.notice == LinkNotice.LOCKED || ui.notice == LinkNotice.SEND_RATE_LIMITED)) {
         Text(
@@ -215,7 +222,11 @@ private fun noticeText(notice: LinkNotice, retryAfter: Long?): String? = when (n
     LinkNotice.DISCONNECTED_SERVER_UNREACHABLE -> stringResource(R.string.relay_notice_disconnected_unreachable)
     LinkNotice.DISCONNECTED_NO_REMOTE_REVOKE -> stringResource(R.string.relay_notice_disconnected_no_revoke)
     LinkNotice.REJECTED -> stringResource(R.string.relay_status_reconnect_needed)
+    LinkNotice.WAIT_BEFORE_REQUEST -> stringResource(R.string.relay_code_resend_wait, (retryAfter ?: 1L).toInt())
 }
+
+/** Notices after which the only way on is a new verification call: the section shows "Verify with a code". */
+private val VERIFY_AGAIN_NOTICES = setOf(LinkNotice.CONFLICT_NEEDS_CODE, LinkNotice.CODE_EXPIRED, LinkNotice.REJECTED)
 
 /** "5 minutes" style wait; rounds up so we never tell the user to retry too early. */
 fun formatWait(seconds: Long): String = when {

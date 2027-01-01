@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -192,7 +193,10 @@ fun InboxScreen(
     val selectedRows = all.filter { it.address in selected }
     val toSelect = InboxLogic.unselected(shown, selected)
 
-    Box(modifier = modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+    androidx.compose.foundation.layout.BoxWithConstraints(modifier = modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+        // The cards above the list (not default yet, notifications off, first look) get at most this much height and
+        // scroll inside it: on a small phone in German at 1.3x font they used to push the tabs and the list off the screen.
+        val cardsMaxHeight = if (constraints.hasBoundedHeight) maxHeight * 0.4f else androidx.compose.ui.unit.Dp.Infinity
         Column(modifier = Modifier.fillMaxSize().statusBarsPadding()) {
             // ---- header ----
             when {
@@ -245,12 +249,14 @@ fun InboxScreen(
                 )
             }
 
-            if (!isDefaultHandler && !searching) {
-                DefaultAppBanner(callbacks.onRequestDefault, callbacks.onShowIntro)
-            }
-            if (!searching && !inSelection) {
-                if (firstRun.notificationsOff) NotificationsOffCard(firstRun.notificationsOpensSettings, callbacks.onEnableNotifications)
-                firstRun.firstLookSummary?.let { FirstLookCard(it, callbacks.onDismissFirstLook) }
+            Column(Modifier.heightIn(max = cardsMaxHeight).verticalScroll(rememberScrollState())) {
+                if (!isDefaultHandler && !searching) {
+                    DefaultAppBanner(callbacks.onRequestDefault, callbacks.onShowIntro)
+                }
+                if (!searching && !inSelection) {
+                    if (firstRun.notificationsOff) NotificationsOffCard(firstRun.notificationsOpensSettings, callbacks.onEnableNotifications)
+                    firstRun.firstLookSummary?.let { FirstLookCard(it, callbacks.onDismissFirstLook) }
+                }
             }
 
             if (searching) {
@@ -273,6 +279,7 @@ fun InboxScreen(
                                 title = stringResource(R.string.inbox_load_failed_title),
                                 body = stringResource(R.string.inbox_load_failed_body),
                                 modifier = Modifier.fillMaxSize(),
+                                bottomClearance = FAB_CLEARANCE,
                                 actionLabel = stringResource(R.string.inbox_load_retry),
                                 onAction = onRetryLoad,
                             )
@@ -399,6 +406,7 @@ private fun SearchBar(query: String, onChange: (String) -> Unit, onClose: () -> 
     }
 }
 
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
 private fun DefaultAppBanner(onRequest: () -> Unit, onWhatChanges: () -> Unit) {
     Surface(
@@ -418,13 +426,18 @@ private fun DefaultAppBanner(onRequest: () -> Unit, onWhatChanges: () -> Unit) {
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onPrimaryContainer,
             )
-            Row {
+            // FlowRow: in German at 1.3x font the two buttons don't fit side by side, and a Row squeezed "Was ändert sich?"
+            // into a one-letter-wide column that ran under the navigation bar (screen-geometry check, 2027-01-01).
+            androidx.compose.foundation.layout.FlowRow {
                 TextButton(onClick = onRequest) { Text(stringResource(R.string.ui_choose_inboxiq_as_default)) }
                 TextButton(onClick = onWhatChanges) { Text(stringResource(R.string.banner_what_changes)) }
             }
         }
     }
 }
+
+/** Height the "New message" button takes at the bottom of the inbox (56 dp + 16 dp margin + a little air). */
+private val FAB_CLEARANCE = 80.dp
 
 // ---------------------------------------------------------------- the label tray
 
@@ -967,6 +980,7 @@ private fun EmptyInbox(tab: InboxTab, archived: Boolean, isDefault: Boolean, onR
         title = title,
         body = body,
         modifier = Modifier.fillMaxSize(),
+        bottomClearance = if (archived) 0.dp else FAB_CLEARANCE,
         actionLabel = if (tab == InboxTab.ALL && !isDefault && !archived) stringResource(R.string.ui_choose_inboxiq_as_default) else null,
         onAction = if (tab == InboxTab.ALL && !isDefault && !archived) onRequestDefault else null,
     )

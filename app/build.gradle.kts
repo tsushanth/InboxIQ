@@ -7,6 +7,9 @@ plugins {
     id("com.google.devtools.ksp")
 }
 
+// Set in settings.gradle.kts: RatingKit-Android's screengeometry, badstate-testing and lint-checks modules were found.
+val badstateKitFound: Boolean = gradle.extra.has("badstateKitFound") && gradle.extra["badstateKitFound"] == true
+
 val localProps = Properties().apply {
     val f = rootProject.file("local.properties")
     if (f.exists()) f.inputStream().use { load(it) }
@@ -97,6 +100,12 @@ android {
     }
 
     sourceSets {
+        // Tests that need RatingKit-Android's test kits (screengeometry, badstate-testing): only compiled when the kit was
+        // found (settings.gradle.kts), so a plain clone of this public repo still builds and tests.
+        if (badstateKitFound) {
+            getByName("test").java.srcDir("src/testKit/java")
+            maybeCreate("testRelay").java.srcDir("src/testRelayKit/java")
+        }
         // Lets MigrationTestHelper (room-testing) find the exported schema JSON under Robolectric.
         // Debug variant only, so release builds never carry the schema files.
         getByName("debug").assets.srcDir("$projectDir/schemas")
@@ -111,6 +120,9 @@ android {
 
     lint {
         baseline = file("lint-baseline.xml")
+        // RatingKit-Android :lint-checks (when the kit is present): raw "HTTP 500" / "HTTP $code" text shown to the user is
+        // an error here, not a warning, and :app:checkNoRawHttpText (part of `check`) fails the build on any finding.
+        error += "RawHttpTextInUi"
     }
 
     externalNativeBuild {
@@ -205,4 +217,33 @@ dependencies {
     testImplementation("org.mockito.kotlin:mockito-kotlin:5.4.0")
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
+
+    // Bug-prevention plan items 6 and 7. Test and lint only: nothing here reaches the APK.
+    if (badstateKitFound) {
+        testImplementation(project(":screengeometry"))
+        testImplementation(project(":badstate-testing"))
+        lintChecks(project(":lint-checks"))
+    }
 }
+
+// Fails when lint reports RawHttpTextInUi (raw "HTTP <code>" text shown to the user) for the core debug variant, the one the
+// store build is made from. Run: ./gradlew :app:checkNoRawHttpText. Without the kit the rule does not exist: says so, passes.
+val checkNoRawHttpText by tasks.registering {
+    group = "verification"
+    description = "Fails if lint found raw HTTP status text in the UI (RawHttpTextInUi)."
+    dependsOn("lintCoreDebug")
+    val report = layout.buildDirectory.file("reports/lint-results-coreDebug.xml")
+    val kit = badstateKitFound
+    doLast {
+        if (!kit) {
+            logger.warn("RawHttpTextInUi: RatingKit-Android lint-checks not found, rule not run")
+            return@doLast
+        }
+        val file = report.get().asFile
+        if (!file.exists()) throw GradleException("lint report missing: ${file.path}")
+        val hits = Regex("id=\"RawHttpTextInUi\"").findAll(file.readText()).count()
+        if (hits > 0) throw GradleException("RawHttpTextInUi: $hits place(s) show raw HTTP text to users. See ${file.path}")
+        logger.lifecycle("RawHttpTextInUi: 0 findings")
+    }
+}
+tasks.named("check") { dependsOn(checkNoRawHttpText) }

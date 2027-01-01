@@ -50,6 +50,22 @@ if (updateDir != null && whatsnewDir != null) {
     project(":whatsnew").projectDir = whatsnewDir
 }
 gradle.extra["updateIsStub"] = updateDir == null || whatsnewDir == null
+// Test and lint kits from the same private repository (bug-prevention plan items 6 and 7, 2027-01-01). None of them reaches
+// the APK: :screengeometry and :badstate-testing are testImplementation only, :lint-checks is lintChecks only.
+//  - :screengeometry  renders key screens under a 48 dp 3-button bar, gesture insets, dark + German + 1.3x font
+//  - :badstate-testing drives screens through offline / error / expired / permission refused / no app / empty / cancelled
+//  - :lint-checks     UnguardedStartActivity, RawHttpTextInUi (an error here), ExceptionMessageInUi, SilentCatchInTapHandler
+// A plain clone without the kit builds and tests as before: the kit-based tests (app/src/testKit) are simply left out.
+val kitRoot: File? = ratingkitDir?.parentFile
+val kitModules = listOf("screengeometry", "badstate-testing", "lint-checks")
+val kitFound = kitRoot != null && kitModules.all { File(kitRoot, "$it/build.gradle.kts").isFile }
+if (kitFound) {
+    for (m in kitModules) {
+        include(":$m")
+        project(":$m").projectDir = File(kitRoot, m)
+    }
+}
+gradle.extra["badstateKitFound"] = kitFound
 // UserSignalKit (the "Send feedback" question, app/.../feedback/ExitFeedback.kt) is also a separate, non-public repository.
 // Found in this order: -Pusersignal.dir=<path> or $USERSIGNAL_DIR, ~/Documents/GitHub/UserSignalKit-Android/usersignal,
 // ../UserSignalKit-Android/usersignal; otherwise usersignal-stub (same API, never grants a question, so "Send feedback"

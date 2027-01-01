@@ -16,6 +16,8 @@ enum class LinkNotice {
     NONE, ENTER_PHONE, CODE_SENT, WRONG_CODE, CODE_EXPIRED, ENTER_SIX_DIGITS, LOCKED,
     SEND_RATE_LIMITED, INVALID_PHONE, DESTINATION_NOT_ALLOWED, DELIVERY_FAILED, NETWORK,
     CONFLICT_NEEDS_CODE, DISCONNECTED_SERVER_UNREACHABLE, DISCONNECTED_NO_REMOTE_REVOKE, REJECTED,
+    /** A new call was asked for inside the cool-down: says how long to wait ([RelayLinkUiState.retryAfterSeconds]). */
+    WAIT_BEFORE_REQUEST,
 }
 
 data class RelayLinkUiState(
@@ -84,6 +86,16 @@ class RelayLinkController(
     /** Call after consent is on record. Also the "Verify" / "Reconnect" action. */
     fun begin(phone: String) {
         if (phone.isBlank()) { _state.update { it.copy(notice = LinkNotice.ENTER_PHONE) }; return }
+        val s = _state.value
+        if (s.phase != LinkPhase.WORKING && now() < s.blockedUntilMs) {
+            // Inside the cool-down the request is refused here; say so instead of doing nothing (owner rule: a tap never
+            // silently does nothing). A lockout / rate-limit notice already says how long to wait, so it stays.
+            if (s.notice != LinkNotice.LOCKED && s.notice != LinkNotice.SEND_RATE_LIMITED) {
+                val wait = (s.blockedUntilMs - now() + 999) / 1000
+                _state.update { it.copy(notice = LinkNotice.WAIT_BEFORE_REQUEST, retryAfterSeconds = wait) }
+            }
+            return
+        }
         requestCode(phone.trim())
     }
 

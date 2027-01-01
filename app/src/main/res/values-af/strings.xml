@@ -10,7 +10,7 @@
     <string name="intro_example_2_name">Voorbeeldbank</string>
     <string name="intro_example_2_body">Jou verifikasiekode is 482913.</string>
     <string name="intro_example_3_name">Voorbeeldwinkel</string>
-    <string name="intro_example_3_body">BLITSVERKOPING: 40% af slegs vandag.</string>
+    <string name="intro_example_3_body" formatted="false">BLITSVERKOPING: 40% af slegs vandag.</string>
     <string name="intro_example_4_name">Onbekende sender</string>
     <string name="intro_example_4_body">Jou pakket is opgehou. Betaal die fooi by usps-redelivery.top.</string>
     <string name="intro_example_copy_code">Kopieer kode</string>

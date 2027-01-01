@@ -10,7 +10,7 @@
     <string name="intro_example_2_name">Example Bank</string>
     <string name="intro_example_2_body">Jūsu verifikācijas kods ir 482913.</string>
     <string name="intro_example_3_name">Example Shop</string>
-    <string name="intro_example_3_body">zibpārdošana: 40% atlaide tikai šodien.</string>
+    <string name="intro_example_3_body" formatted="false">zibpārdošana: 40% atlaide tikai šodien.</string>
     <string name="intro_example_4_name">Nezināms sūtītājs</string>
     <string name="intro_example_4_body">Jūsu sūtījums ir aizturēts. Samaksājiet maksu usps-redelivery.top.</string>
     <string name="intro_example_copy_code">Kopēt kodu</string>
