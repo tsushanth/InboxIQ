@@ -1,0 +1,1 @@
+Fixes a crash when the crash-report email can't open, and layout fixes for German, large text and small phones.
