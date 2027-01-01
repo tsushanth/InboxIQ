@@ -100,6 +100,8 @@ fun StateMessage(
     modifier: Modifier = Modifier,
     actionLabel: String? = null,
     onAction: (() -> Unit)? = null,
+    /** Room kept free at the bottom, e.g. for a floating "New message" button that would otherwise cover the action. */
+    bottomClearance: androidx.compose.ui.unit.Dp = 0.dp,
 ) {
     // Scrolls when the space is short (a small phone, German at 1.3x font, the inbox's cards above it): the action button
     // used to be cut off below the visible area, with no way to reach it (screen-geometry check, 2027-01-01). Still centred
@@ -111,6 +113,7 @@ fun StateMessage(
             .verticalScroll(androidx.compose.foundation.rememberScrollState())
             .heightIn(min = minHeight)
             .navigationBarsPadding()
+            .padding(bottom = bottomClearance)
             .padding(horizontal = 32.dp, vertical = 40.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,

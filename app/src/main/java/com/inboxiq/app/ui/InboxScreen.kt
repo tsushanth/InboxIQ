@@ -279,6 +279,7 @@ fun InboxScreen(
                                 title = stringResource(R.string.inbox_load_failed_title),
                                 body = stringResource(R.string.inbox_load_failed_body),
                                 modifier = Modifier.fillMaxSize(),
+                                bottomClearance = FAB_CLEARANCE,
                                 actionLabel = stringResource(R.string.inbox_load_retry),
                                 onAction = onRetryLoad,
                             )
@@ -434,6 +435,9 @@ private fun DefaultAppBanner(onRequest: () -> Unit, onWhatChanges: () -> Unit) {
         }
     }
 }
+
+/** Height the "New message" button takes at the bottom of the inbox (56 dp + 16 dp margin + a little air). */
+private val FAB_CLEARANCE = 80.dp
 
 // ---------------------------------------------------------------- the label tray
 
@@ -976,6 +980,7 @@ private fun EmptyInbox(tab: InboxTab, archived: Boolean, isDefault: Boolean, onR
         title = title,
         body = body,
         modifier = Modifier.fillMaxSize(),
+        bottomClearance = if (archived) 0.dp else FAB_CLEARANCE,
         actionLabel = if (tab == InboxTab.ALL && !isDefault && !archived) stringResource(R.string.ui_choose_inboxiq_as_default) else null,
         onAction = if (tab == InboxTab.ALL && !isDefault && !archived) onRequestDefault else null,
     )
